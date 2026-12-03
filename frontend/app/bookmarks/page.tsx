@@ -597,6 +597,15 @@ function BookmarksPageContent() {
                       <span className="px-2 py-0.5 rounded-lg bg-[#1A1A1A] text-[#71717A] border border-[#262626] text-[10px] font-mono uppercase">
                         {b.difficulty || 'medium'}
                       </span>
+                      {(b.last_asked_in || b.last_asked_date) && (
+                        <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-amber-950/60 text-amber-300 border border-amber-700/50 text-[10px] font-mono font-bold">
+                          <span>🏛️</span>
+                          <span>
+                            {b.last_asked_in || 'PYQ'}
+                            {b.last_asked_date ? ` (${b.last_asked_date})` : ''}
+                          </span>
+                        </span>
+                      )}
                     </div>
 
                     <div className="flex items-center gap-2 self-end sm:self-center">

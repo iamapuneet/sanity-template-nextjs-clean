@@ -79,6 +79,8 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ id: 
         q.question_type,
         q.difficulty,
         q.language_code,
+        q.last_asked_in,
+        q.last_asked_date,
         s.name as subject_name,
         t.name as topic_name
       FROM assessment_questions aq

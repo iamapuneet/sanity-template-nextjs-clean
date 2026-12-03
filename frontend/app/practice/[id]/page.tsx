@@ -28,6 +28,8 @@ interface Question {
   language_code: string
   subject_name: string
   topic_name: string
+  last_asked_in?: string | null
+  last_asked_date?: string | null
   options: Option[]
 }
 
@@ -814,13 +816,22 @@ export default function ExamLiveInterface({ params }: { params: Promise<{ id: st
           <div>
             {/* Question Top Bar */}
             <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[#262626] mb-6">
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-2 flex-wrap">
                 <span className="px-3 py-1 rounded-xl bg-white text-black font-mono font-black text-xs">
                   Question {currentIndex + 1}
                 </span>
                 <span className="text-xs font-bold text-[#FAFAFA]">{currentQ?.subject_name}</span>
                 <span className="text-[#3F3F46]">•</span>
                 <span className="text-xs text-[#71717A]">{currentQ?.topic_name}</span>
+                {(currentQ?.last_asked_in || currentQ?.last_asked_date) && (
+                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg bg-amber-950/60 text-amber-300 border border-amber-700/50 text-[11px] font-mono font-bold">
+                    <span>🏛️</span>
+                    <span>
+                      {currentQ.last_asked_in || 'PYQ'}
+                      {currentQ.last_asked_date ? ` (${currentQ.last_asked_date})` : ''}
+                    </span>
+                  </span>
+                )}
               </div>
 
               <div className="flex items-center gap-2">

@@ -71,6 +71,8 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ id: 
         q.explanation,
         q.explanation_hi,
         q.difficulty,
+        q.last_asked_in,
+        q.last_asked_date,
         sub.name as subject_name,
         t.name as topic_name,
         aaq.order_index,

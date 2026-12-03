@@ -31,6 +31,8 @@ export interface BookmarkedQuestion {
   subject_code: string
   topic_id?: number
   topic_name?: string
+  last_asked_in?: string | null
+  last_asked_date?: string | null
   options: Option[]
 }
 

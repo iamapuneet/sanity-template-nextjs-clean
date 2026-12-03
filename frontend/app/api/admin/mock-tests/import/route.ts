@@ -14,10 +14,13 @@ interface QuestionInput {
   subject_name?: string
   topic_name?: string
   topic_slug?: string
+  topic?: string
   question_text?: string
   question_text_hi?: string
   explanation?: string
   explanation_hi?: string
+  last_asked_in?: string | null
+  last_asked_date?: string | null
   difficulty?: 'easy' | 'medium' | 'hard'
   marks?: number
   negative_marks?: number
@@ -29,6 +32,7 @@ interface MockTestImportPayload {
   exam_name?: string
   title: string
   description?: string
+  assessment_type?: string
   difficulty_level?: 'easy' | 'medium' | 'hard'
   duration_minutes?: number
   passing_percentage?: number
@@ -226,7 +230,7 @@ export async function POST(req: NextRequest) {
           subjectCounts[matchedSubject.code] = (subjectCounts[matchedSubject.code] || 0) + 1
 
           // B. Match Topic under this subject
-          const topicIdentifier = q.topic_name || q.topic_slug
+          const topicIdentifier = q.topic_name || q.topic_slug || q.topic
           let matchedTopic: any = null
 
           if (topicIdentifier) {
@@ -331,7 +335,7 @@ export async function POST(req: NextRequest) {
       slug,
       payload.description?.trim() || 'Official ExamForge Computer & General Syllabus Mock Drill.',
       matchedExam ? matchedExam.id : 1,
-      'mock',
+      payload.assessment_type || 'mock',
       payload.difficulty_level || 'medium',
       payload.duration_minutes || 60,
       totalQuestions,
@@ -350,7 +354,7 @@ export async function POST(req: NextRequest) {
       const subIdentifier = q.subject_code || q.subject_name
       const matchedSub =
         subjectLookup[subIdentifier!.toUpperCase()] || subjectLookup[normalize(subIdentifier)]
-      const topicIdentifier = q.topic_name || q.topic_slug
+      const topicIdentifier = q.topic_name || q.topic_slug || q.topic
       const matchedTop = topicLookup[`${matchedSub.id}:${normalize(topicIdentifier)}`]
 
       const questionMarks = q.marks !== undefined ? Number(q.marks) : marksPerQ
@@ -360,8 +364,8 @@ export async function POST(req: NextRequest) {
       // Insert into questions table
       const insertQQuery = `
         INSERT INTO questions 
-        (subject_id, topic_id, question_text, question_text_hi, question_type, difficulty, status, explanation, explanation_hi, default_marks, default_negative_marks, language_code, source, created_at)
-        VALUES ($1, $2, $3, $4, 'single_choice', $5, 'active', $6, $7, $8, $9, 'both', 'json_mock_importer', NOW())
+        (subject_id, topic_id, question_text, question_text_hi, question_type, difficulty, status, explanation, explanation_hi, last_asked_in, last_asked_date, default_marks, default_negative_marks, language_code, source, created_at)
+        VALUES ($1, $2, $3, $4, 'single_choice', $5, 'active', $6, $7, $8, $9, $10, $11, 'both', 'json_mock_importer', NOW())
         RETURNING id
       `
       const qRes = await client.query(insertQQuery, [
@@ -372,6 +376,8 @@ export async function POST(req: NextRequest) {
         q.difficulty || payload.difficulty_level || 'medium',
         q.explanation?.trim() || null,
         q.explanation_hi?.trim() || null,
+        q.last_asked_in ? String(q.last_asked_in).trim() : null,
+        q.last_asked_date ? String(q.last_asked_date).trim() : null,
         questionMarks,
         questionNegMarks,
       ])

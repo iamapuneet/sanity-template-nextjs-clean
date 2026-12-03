@@ -42,6 +42,8 @@ export async function GET(req: NextRequest) {
         q.difficulty,
         q.explanation,
         q.explanation_hi,
+        q.last_asked_in,
+        q.last_asked_date,
         q.default_marks,
         q.default_negative_marks,
         q.language_code,

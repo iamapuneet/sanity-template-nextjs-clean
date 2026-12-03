@@ -798,6 +798,15 @@ export default function ExamResultPage({ params }: { params: Promise<{ attemptId
                             </span>
                           </>
                         )}
+                        {(ans.last_asked_in || ans.last_asked_date) && (
+                          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-amber-950/60 text-amber-300 border border-amber-700/50 text-[10px] font-mono font-bold print:border-neutral-400 print:text-black print:bg-neutral-100">
+                            <span>🏛️</span>
+                            <span>
+                              {ans.last_asked_in || 'PYQ'}
+                              {ans.last_asked_date ? ` (${ans.last_asked_date})` : ''}
+                            </span>
+                          </span>
+                        )}
                       </div>
 
                       <div className="flex items-center gap-2">
