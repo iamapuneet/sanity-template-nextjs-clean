@@ -6,9 +6,11 @@ import { ResultPageSkeleton } from '@/app/components/Shimmer'
 import { Icons } from '@/components/admin/Icons'
 import { ExamForgeLogo } from '@/components/brand'
 import BookmarkModal from '@/components/student/BookmarkModal'
+import { decodeUrlId } from '@/lib/urlCrypto'
 
 export default function ExamResultPage({ params }: { params: Promise<{ attemptId: string }> }) {
   const { attemptId } = use(params)
+  const resolvedAttemptId = decodeUrlId(attemptId)
   const [data, setData] = useState<any>(null)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
@@ -35,7 +37,11 @@ export default function ExamResultPage({ params }: { params: Promise<{ attemptId
       try {
         setLoading(true)
         setError(null)
-        const res = await fetch(`/api/student/attempts/${attemptId}`)
+        if (!resolvedAttemptId) {
+          setError('Invalid or expired result link')
+          return
+        }
+        const res = await fetch(`/api/student/attempts/${resolvedAttemptId}`)
         const json = await res.json()
 
         if (!res.ok || !json.success) {

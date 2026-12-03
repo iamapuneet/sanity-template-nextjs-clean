@@ -7,6 +7,7 @@ import { Icons } from '@/components/admin/Icons'
 import { ExamPortalSkeleton } from '@/app/components/Shimmer'
 import { ExamForgeLogo } from '@/components/brand'
 import BookmarkModal from '@/components/student/BookmarkModal'
+import { decodeUrlId, encodeUrlId } from '@/lib/urlCrypto'
 
 interface Option {
   id: number
@@ -42,6 +43,7 @@ interface StudentSession {
 
 export default function ExamLiveInterface({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params)
+  const resolvedTestId = decodeUrlId(id)
   const router = useRouter()
 
   // State: 'loading' | 'auth_required' | 'instructions' | 'live'
@@ -141,7 +143,11 @@ export default function ExamLiveInterface({ params }: { params: Promise<{ id: st
         }
 
         // 2. Fetch Assessment Details (enforces server assignment check)
-        const resTest = await fetch(`/api/student/assessments/${id}`)
+        if (!resolvedTestId) {
+          router.replace('/practice')
+          return
+        }
+        const resTest = await fetch(`/api/student/assessments/${resolvedTestId}`)
         const jsonTest = await resTest.json()
 
         if (!jsonTest.success) {
@@ -202,7 +208,7 @@ export default function ExamLiveInterface({ params }: { params: Promise<{ id: st
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          assessment_id: Number(id),
+          assessment_id: resolvedTestId,
           student_id: student.id,
         }),
       })
@@ -465,7 +471,7 @@ export default function ExamLiveInterface({ params }: { params: Promise<{ id: st
 
       const json = await res.json()
       if (json.success) {
-        router.push(`/practice/result/${attemptId}`)
+        router.push(`/practice/result/${encodeUrlId(attemptId)}`)
       } else {
         alert(json.error || 'Submission failed.')
         setSubmitting(false)

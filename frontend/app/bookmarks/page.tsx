@@ -7,6 +7,7 @@ import { Icons } from '@/components/admin/Icons'
 import { ExamForgeLogo } from '@/components/brand'
 import { CardsGridSkeleton } from '@/app/components/Shimmer'
 import type { BookmarkedQuestion } from '@/components/student/BookmarkModal'
+import { encryptUrlPayload, decryptUrlPayload } from '@/lib/urlCrypto'
 
 interface SubjectSummary {
   id: string
@@ -19,7 +20,10 @@ function BookmarksPageContent() {
   const router = useRouter()
   const searchParams = useSearchParams()
 
-  const initialSubject = searchParams.get('subject') || 'all'
+  const initialSubject = useMemo(() => {
+    const dec = decryptUrlPayload<{ subject?: string }>(searchParams.get('p'))
+    return dec?.subject || searchParams.get('subject') || 'all'
+  }, [searchParams])
 
   const [student, setStudent] = useState<any>(null)
   const [subjects, setSubjects] = useState<any[]>([])
@@ -181,7 +185,8 @@ function BookmarksPageContent() {
 
   const handleSelectSubject = (id: string) => {
     setSelectedSubject(id)
-    const url = id === 'all' ? '/bookmarks' : `/bookmarks?subject=${id}`
+    const token = encryptUrlPayload({ subject: id })
+    const url = id === 'all' ? '/bookmarks' : `/bookmarks?p=${encodeURIComponent(token)}`
     router.replace(url, { scroll: false })
   }
 

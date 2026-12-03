@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useMemo } from 'react'
 import Link from 'next/link'
 import { Icons } from '@/components/admin/Icons'
+import { encodeUrlId } from '@/lib/urlCrypto'
 
 interface AttemptItem {
   id: number
@@ -280,7 +281,7 @@ export default function StudentResultsModal({
                   </div>
 
                   <Link
-                    href={`/practice/result/${att.id}`}
+                    href={`/practice/result/${encodeUrlId(att.id)}`}
                     onClick={onClose}
                     className="px-4 py-2 rounded-xl bg-white text-black hover:bg-[#E4E4E7] font-bold text-xs flex items-center gap-1.5 transition-all shadow-xs cursor-pointer"
                   >

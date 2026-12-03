@@ -6,6 +6,7 @@ import { useSearchParams, useRouter } from 'next/navigation'
 import { Icons } from '@/components/admin/Icons'
 import { CardsGridSkeleton } from '@/app/components/Shimmer'
 import OperatingSystemStudyView from '@/components/study/OperatingSystemStudyView'
+import { encryptUrlPayload, decryptUrlPayload } from '@/lib/urlCrypto'
 
 interface Subject {
   id: number
@@ -29,8 +30,9 @@ function StudyPortalContent() {
   const searchParams = useSearchParams()
   const router = useRouter()
 
-  const initialSubject = searchParams.get('subject') ? Number(searchParams.get('subject')) : 1
-  const initialTopic = searchParams.get('topic') ? Number(searchParams.get('topic')) : 540
+  const decStudy = decryptUrlPayload<{ subject?: number; topic?: number }>(searchParams.get('p'))
+  const initialSubject = decStudy?.subject ?? (searchParams.get('subject') ? Number(searchParams.get('subject')) : 1)
+  const initialTopic = decStudy?.topic ?? (searchParams.get('topic') ? Number(searchParams.get('topic')) : 540)
 
   const [subjects, setSubjects] = useState<Subject[]>([])
   const [topics, setTopics] = useState<Topic[]>([])
@@ -68,12 +70,14 @@ function StudyPortalContent() {
     const firstTop = topics.find((t) => t.subject_id === id && t.parent_id === null)
     const newTopicId = id === 1 ? 540 : (firstTop ? firstTop.id : 0)
     setSelectedTopicId(newTopicId)
-    router.replace(`/study?subject=${id}&topic=${newTopicId}`)
+    const token = encryptUrlPayload({ subject: id, topic: newTopicId })
+    router.replace(`/study?p=${encodeURIComponent(token)}`)
   }
 
   const handleSelectTopic = (id: number) => {
     setSelectedTopicId(id)
-    router.replace(`/study?subject=${selectedSubjectId}&topic=${id}`)
+    const token = encryptUrlPayload({ subject: selectedSubjectId, topic: id })
+    router.replace(`/study?p=${encodeURIComponent(token)}`)
   }
 
   // Filter topics for the current subject

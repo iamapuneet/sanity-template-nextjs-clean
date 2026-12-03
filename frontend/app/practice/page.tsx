@@ -7,6 +7,7 @@ import { Icons } from '@/components/admin/Icons'
 import { ExamForgeLogo } from '@/components/brand'
 import BookmarkModal from '@/components/student/BookmarkModal'
 import StudentResultsModal from '@/components/student/StudentResultsModal'
+import { encryptUrlPayload, decryptUrlPayload, encodeUrlId } from '@/lib/urlCrypto'
 
 interface SubjectItem {
   id: string
@@ -363,35 +364,47 @@ function PracticePortalContent() {
   const router = useRouter()
   const searchParams = useSearchParams()
 
+  const decryptedUrlState = useMemo(() => {
+    const token = searchParams.get('p')
+    return decryptUrlPayload<{
+      mode?: 'practice' | 'pyq'
+      step?: 1 | 2 | 3 | 4
+      subject?: string
+      topic?: string
+      diff?: 'easy' | 'medium' | 'hard' | null
+    }>(token)
+  }, [searchParams])
+
   // 4-Step Guided Flow State (1: Subject, 2: Topic, 3: Difficulty, 4: Practice Test)
   const initialStep = useMemo<1 | 2 | 3 | 4>(() => {
-    const s = searchParams.get('step')
-    if (s === '4') return 4
-    if (s === '3') return 3
-    if (s === '2') return 2
+    const s = decryptedUrlState?.step ?? searchParams.get('step')
+    if (String(s) === '4') return 4
+    if (String(s) === '3') return 3
+    if (String(s) === '2') return 2
     return 1
-  }, [searchParams])
+  }, [decryptedUrlState, searchParams])
 
   const initialSubject = useMemo<string>(() => {
-    const sub = searchParams.get('subject')
+    const sub = decryptedUrlState?.subject ?? searchParams.get('subject')
     if (sub && CORE_SUBJECT_OPTIONS.some((s) => s.id === sub)) return sub
     return 'all'
-  }, [searchParams])
+  }, [decryptedUrlState, searchParams])
 
   const initialTopic = useMemo<string>(() => {
-    const t = searchParams.get('topic')
+    const t = decryptedUrlState?.topic ?? searchParams.get('topic')
     return t || 'all'
-  }, [searchParams])
+  }, [decryptedUrlState, searchParams])
 
   const initialDiff = useMemo<'easy' | 'medium' | 'hard' | null>(() => {
-    const diff = searchParams.get('diff')
+    const diff = decryptedUrlState?.diff ?? searchParams.get('diff')
     if (diff === 'easy' || diff === 'medium' || diff === 'hard') return diff
     return null
-  }, [searchParams])
+  }, [decryptedUrlState, searchParams])
 
   const initialMode = useMemo<'practice' | 'pyq'>(() => {
-    return searchParams.get('mode') === 'pyq' ? 'pyq' : 'practice'
-  }, [searchParams])
+    const m = decryptedUrlState?.mode ?? searchParams.get('mode')
+    return m === 'pyq' ? 'pyq' : 'practice'
+  }, [decryptedUrlState, searchParams])
 
   const [assessments, setAssessments] = useState<AssessmentItem[]>([])
   const [subjects, setSubjects] = useState<SubjectItem[]>([])
@@ -472,7 +485,7 @@ function PracticePortalContent() {
     loadData()
   }, [])
 
-  // Sync navigation state with browser history URL
+  // Sync navigation state with browser history URL using encrypted opaque token
   const updateUrlParams = (
     step: 1 | 2 | 3 | 4,
     subId: string,
@@ -480,14 +493,15 @@ function PracticePortalContent() {
     diff: string | null,
     modeOverride?: 'practice' | 'pyq'
   ) => {
-    const params = new URLSearchParams()
     const activeMode = modeOverride || studyMode
-    if (activeMode === 'pyq') params.set('mode', 'pyq')
-    params.set('step', String(step))
-    if (subId && subId !== 'all') params.set('subject', subId)
-    if (topicName && topicName !== 'all') params.set('topic', topicName)
-    if (diff) params.set('diff', diff)
-    const newUrl = `${window.location.pathname}?${params.toString()}`
+    const token = encryptUrlPayload({
+      mode: activeMode,
+      step,
+      subject: subId || 'all',
+      topic: topicName || 'all',
+      diff: diff || null,
+    })
+    const newUrl = `${window.location.pathname}?p=${encodeURIComponent(token)}`
     window.history.pushState({ mode: activeMode, step, subId, topicName, diff }, '', newUrl)
   }
 
@@ -1575,7 +1589,7 @@ function PracticePortalContent() {
                           </a>
                         ) : (
                           <Link
-                            href={`/practice/${test.id}`}
+                            href={`/practice/${encodeUrlId(test.id)}`}
                             className="px-5 py-3 rounded-xl bg-white hover:bg-[#E5E5E5] text-black font-extrabold text-xs transition-colors flex items-center justify-center gap-1.5 shadow-md"
                           >
                             <span>Start Test</span>
