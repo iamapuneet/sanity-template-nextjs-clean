@@ -197,8 +197,18 @@ export default function MSWordPart2Notes() {
 
       {/* 3. Window Elements */}
       {show('p2-3') && (
-        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm sm:text-[15px] leading-relaxed text-[#D4D4D8] space-y-2">
+        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm sm:text-[15px] leading-relaxed text-[#D4D4D8] space-y-3">
           <Heading id="p2-3" num={3} title="Word Window के सभी Elements" />
+          <div className="rounded-xl bg-white p-3 border border-[#2A2A2A] overflow-hidden">
+            <img
+              src="/images/ms-word-ribbon-diagram.png"
+              alt="MS Word Ribbon UI Anatomy Diagram"
+              className="w-full h-auto rounded-lg"
+            />
+            <div className="text-center text-xs text-slate-600 font-medium mt-2">
+              Fig.: MS Word Ribbon Elements (Application Menu, Ribbon Tab, Group, Dialog Launcher, Split Button, Gallery)
+            </div>
+          </div>
           <ul className="list-disc pl-5 space-y-1.5">
             <li><b>Title Bar:</b> सबसे ऊपर, मध्य में फाइल का नाम दिखता है। बाईं ओर Control Button में 6 विकल्प: <b>Restore, Move, Size, Minimize, Maximize, Close (<Kbd>Alt+F4</Kbd>)</b>। दाईं ओर 3 बटन: Minimize, Maximize, Close।</li>
             <li><b>Menu / Tab Bar:</b> Title bar के नीचे (File, Home, Insert, Page Layout, References, Mailings, Review, View)।</li>

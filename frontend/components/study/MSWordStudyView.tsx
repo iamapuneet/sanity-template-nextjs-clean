@@ -340,6 +340,16 @@ export default function MSWordStudyView() {
             <SimpleBox title="खोलने का शॉर्टकट तरीका:">
               कीबोर्ड पर <Kbd>Win + R</Kbd> दबाएँ, बॉक्स में <code className="text-amber-300">winword</code> लिखें और Enter दबाएँ — Word तुरंत खुल जाएगा।
             </SimpleBox>
+            <div className="rounded-xl bg-white p-3 border border-[#2A2A2A] overflow-hidden">
+              <img
+                src="/images/ms-word-ribbon-diagram.png"
+                alt="MS Word Ribbon UI Anatomy Diagram"
+                className="w-full h-auto rounded-lg"
+              />
+              <div className="text-center text-xs text-slate-600 font-medium mt-2">
+                चित्र: MS Word Ribbon के सभी मुख्य भाग (Application Menu, Tabs, Groups, Dialog Launcher, Ribbon Gallery, Collapse Button)
+              </div>
+            </div>
             <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
               <li><b>Title Bar:</b> सबसे ऊपर, फाइल का नाम दिखाती है।</li>
               <li><b>Quick Access Toolbar:</b> ऊपर बाईं तरफ़ (Save, Undo, Redo)।</li>
