@@ -41,6 +41,15 @@ function StudyPortalContent() {
   const [selectedTopicId, setSelectedTopicId] = useState<number>(initialTopic)
   const [loading, setLoading] = useState(true)
   const [searchQuery, setSearchQuery] = useState('')
+  const [isFullMode, setIsFullMode] = useState(false)
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && isFullMode) setIsFullMode(false)
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [isFullMode])
 
   // Fetch subjects and topics
   useEffect(() => {
@@ -132,11 +141,18 @@ function StudyPortalContent() {
             </p>
 
             <div className="flex items-center gap-3 pt-2 flex-wrap">
+              <button
+                type="button"
+                onClick={() => setIsFullMode(true)}
+                className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-xs transition-colors flex items-center gap-2 shadow-xs cursor-pointer"
+              >
+                <span>⛶ Full Study Mode</span>
+              </button>
               <a
                 href="#study-viewer"
-                className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-xs transition-colors flex items-center gap-2 shadow-xs"
+                className="px-4 py-2 rounded-xl bg-[#1C1C1C] hover:bg-[#262626] text-[#FAFAFA] border border-[#333] font-semibold text-xs transition-colors flex items-center gap-2"
               >
-                <span>Read Operating System Notes</span>
+                <span>Read Notes</span>
                 <span>↓</span>
               </a>
               <Link
@@ -183,10 +199,68 @@ function StudyPortalContent() {
           </div>
         </div>
 
-        {/* Study Portal Layout: Topics Sidebar + Viewer */}
-        <div id="study-viewer" className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-          {/* Topics Navigation (4 cols) */}
-          <div className="lg:col-span-4 space-y-4">
+        {/* Study Portal Layout: Split View (3+9) or Full Mode */}
+        <div
+          id="study-viewer"
+          className={
+            isFullMode
+              ? 'fixed inset-0 z-50 bg-[#090909] overflow-y-auto'
+              : 'grid grid-cols-1 lg:grid-cols-12 gap-6'
+          }
+        >
+          {isFullMode && (
+            <div className="sticky top-0 z-30 bg-[#111111]/95 backdrop-blur border-b border-[#262626] px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+              <div className="flex items-center gap-3 min-w-0">
+                <span className="p-1.5 rounded-lg bg-blue-500/10 text-blue-400 border border-blue-500/20">
+                  <Icons.BookOpen size={16} />
+                </span>
+                <div className="truncate">
+                  <div className="text-xs font-bold text-white truncate">
+                    {currentTopic?.name || 'Study Mode'}
+                  </div>
+                  <div className="text-[10px] text-[#71717A]">
+                    {currentSubject?.name || 'Subject'} • Full Study Mode (Esc to exit)
+                  </div>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => handleSelectTopic(540)}
+                  className={`px-2.5 py-1.5 rounded-lg text-[11px] font-semibold border transition-colors ${
+                    isOperatingSystemModule
+                      ? 'bg-blue-600 text-white border-blue-500'
+                      : 'bg-[#181818] text-[#A1A1AA] border-[#2B2B2B] hover:text-white'
+                  }`}
+                >
+                  Operating System
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleSelectTopic(586)}
+                  className={`px-2.5 py-1.5 rounded-lg text-[11px] font-semibold border transition-colors ${
+                    isMSWordModule
+                      ? 'bg-emerald-600 text-white border-emerald-500'
+                      : 'bg-[#181818] text-[#A1A1AA] border-[#2B2B2B] hover:text-white'
+                  }`}
+                >
+                  MS Word
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setIsFullMode(false)}
+                  className="px-3 py-1.5 rounded-lg bg-[#FAFAFA] hover:bg-[#E4E4E7] text-[#090909] text-xs font-semibold transition-colors"
+                >
+                  ◧ Split View
+                </button>
+              </div>
+            </div>
+          )}
+
+          {/* Topics Navigation (3 cols in Split View, hidden in Full Mode) */}
+          {!isFullMode && (
+            <div className="lg:col-span-3 space-y-4 lg:sticky lg:top-24 lg:self-start">
             <div className="bg-[#121212] rounded-2xl border border-[#262626] p-4 space-y-3">
               <div className="flex items-center justify-between">
                 <span className="text-xs font-bold text-white flex items-center gap-1.5">
@@ -274,9 +348,10 @@ function StudyPortalContent() {
               </Link>
             </div>
           </div>
+          )}
 
-          {/* Viewer Area (8 cols) */}
-          <div className="lg:col-span-8 space-y-4">
+          {/* Viewer Area (9 cols in Split View, Full in Full Mode) */}
+          <div className={isFullMode ? 'max-w-5xl mx-auto px-4 sm:px-6 py-6 space-y-4' : 'lg:col-span-9 space-y-4'}>
             {isOperatingSystemModule ? (
               <OperatingSystemStudyView isAdmin={false} />
             ) : isMSWordModule ? (
