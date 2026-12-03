@@ -12,6 +12,17 @@ export async function POST(req: NextRequest) {
       )
     }
 
+    if (user.role !== 'student') {
+      return NextResponse.json(
+        {
+          success: false,
+          error: 'Exam submission is only available for student accounts. Please log in with student credentials.',
+          code: 'STUDENT_ROLE_REQUIRED',
+        },
+        { status: 403 }
+      )
+    }
+
     // 1. Account status verification
     const { active, reason } = await checkAccountStatus(user.id, user.role)
     if (!active) {

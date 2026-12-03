@@ -752,6 +752,43 @@ function PracticePortalContent() {
 
       {/* 2. Main Practice Layout */}
       <main className="max-w-5xl mx-auto px-4 py-8 flex-1 w-full space-y-8">
+        {/* Admin account notice box: Admins cannot take practice tests */}
+        {currentStudent?.role === 'admin' && (
+          <div className="p-5 sm:p-6 rounded-2xl bg-amber-950/35 border border-amber-600/50 text-amber-100 shadow-lg flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="flex items-start gap-3.5">
+              <div className="w-10 h-10 rounded-xl bg-amber-500/20 border border-amber-500/40 flex items-center justify-center text-xl shrink-0">
+                🛡️
+              </div>
+              <div className="space-y-1">
+                <h3 className="text-sm sm:text-base font-extrabold text-amber-200">
+                  Admin Login Detected — Practice Test Disabled
+                </h3>
+                <p className="text-xs sm:text-sm text-amber-100/90 leading-relaxed">
+                  Exam practice ke liye कृपया <strong>Student credentials</strong> se login karein. Admin account se test attempt nahi kiya ja sakta.
+                </p>
+                <p className="text-[11px] text-amber-200/70">
+                  Please log out and sign in with a Student account to start or submit mock tests.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-center gap-2.5 shrink-0 flex-wrap">
+              <a
+                href="/api/auth/logout?redirect=/practice"
+                className="px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-black font-extrabold text-xs transition-colors shadow-sm"
+              >
+                Login as Student
+              </a>
+              <Link
+                href="/admin"
+                className="px-4 py-2 rounded-xl bg-[#1C1C1C] hover:bg-[#262626] text-white border border-amber-500/30 font-bold text-xs transition-colors"
+              >
+                Go to Admin Panel
+              </Link>
+            </div>
+          </div>
+        )}
+
         {/* Unauthorized alert banner */}
         {searchParams.get('error') === 'unauthorized' && (
           <div className="p-4 rounded-xl bg-red-950/40 border border-red-800 text-red-300 text-xs flex items-center gap-2.5">
@@ -762,8 +799,8 @@ function PracticePortalContent() {
           </div>
         )}
 
-        {/* Empty assignments notice */}
-        {!loading && assessments.length === 0 && (
+        {/* Empty assignments notice (students only) */}
+        {!loading && assessments.length === 0 && currentStudent?.role !== 'admin' && (
           <div className="p-6 rounded-2xl bg-[#171717] border border-[#2E2E2E] text-center space-y-2">
             <div className="text-2xl">📋</div>
             <h3 className="text-sm font-bold text-white">No Mock Tests Currently Assigned</h3>
@@ -1411,13 +1448,23 @@ function PracticePortalContent() {
                       </div>
 
                       <div className="flex items-center gap-2 shrink-0">
-                        <Link
-                          href={`/practice/${test.id}`}
-                          className="px-5 py-3 rounded-xl bg-white hover:bg-[#E5E5E5] text-black font-extrabold text-xs transition-colors flex items-center justify-center gap-1.5 shadow-md"
-                        >
-                          <span>Start Test</span>
-                          <Icons.ChevronRight size={14} />
-                        </Link>
+                        {currentStudent?.role === 'admin' ? (
+                          <a
+                            href="/api/auth/logout?redirect=/practice"
+                            title="Logout admin and login with Student credentials"
+                            className="px-4 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-black font-extrabold text-xs transition-colors flex items-center justify-center gap-1.5 shadow-md"
+                          >
+                            <span>🔒 Login as Student</span>
+                          </a>
+                        ) : (
+                          <Link
+                            href={`/practice/${test.id}`}
+                            className="px-5 py-3 rounded-xl bg-white hover:bg-[#E5E5E5] text-black font-extrabold text-xs transition-colors flex items-center justify-center gap-1.5 shadow-md"
+                          >
+                            <span>Start Test</span>
+                            <Icons.ChevronRight size={14} />
+                          </Link>
+                        )}
                       </div>
                     </div>
                   )

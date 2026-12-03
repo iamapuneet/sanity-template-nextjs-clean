@@ -133,6 +133,11 @@ export default function ExamLiveInterface({ params }: { params: Promise<{ id: st
         const activeStudent = resProfile.student
         setStudent(activeStudent)
 
+        if (activeStudent.role === 'admin') {
+          router.replace('/practice')
+          return
+        }
+
         // 2. Fetch Assessment Details (enforces server assignment check)
         const resTest = await fetch(`/api/student/assessments/${id}`)
         const jsonTest = await resTest.json()

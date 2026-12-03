@@ -43,7 +43,11 @@ export async function GET(req: NextRequest) {
     await revokeSessionByToken(user.sessionToken)
   }
 
+  const redirectTarget = req.nextUrl.searchParams.get('redirect')
   const redirectUrl = new URL('/login', req.nextUrl)
+  if (redirectTarget && redirectTarget.startsWith('/')) {
+    redirectUrl.searchParams.set('redirect', redirectTarget)
+  }
   const response = NextResponse.redirect(redirectUrl)
 
   response.cookies.delete('examforge_session')
