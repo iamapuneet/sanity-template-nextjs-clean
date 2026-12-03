@@ -4,6 +4,7 @@ import React, { useState, useEffect, useMemo } from 'react'
 import Link from 'next/link'
 import { Icons } from '@/components/admin/Icons'
 import MSWordConceptNotes from './MSWordConceptNotes'
+import MSWordPart2Notes from './MSWordPart2Notes'
 
 const SECTION_META = [
   { id: 's1', num: 1, title: 'MS Word क्या है? (आसान परिचय)', keywords: 'ms word परिचय introduction wysiwyg docx doc' },
@@ -55,7 +56,7 @@ const NoteBox = ({ children }: { children: React.ReactNode }) => (
 )
 
 export default function MSWordStudyView() {
-  const [activeTab, setActiveTab] = useState<'easy' | 'concepts'>('easy')
+  const [activeTab, setActiveTab] = useState<'easy' | 'part2' | 'concepts'>('easy')
   const [searchQuery, setSearchQuery] = useState('')
   const [completed, setCompleted] = useState<Record<string, boolean>>({})
   const [openSections, setOpenSections] = useState<Record<string, boolean>>({
@@ -207,7 +208,7 @@ export default function MSWordStudyView() {
         <button
           type="button"
           onClick={() => setActiveTab('easy')}
-          className={`flex-1 min-w-[180px] px-4 py-2.5 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
+          className={`flex-1 min-w-[160px] px-4 py-2.5 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
             activeTab === 'easy' ? 'bg-blue-600 text-white shadow-xs' : 'bg-[#181818] text-[#A1A1AA] hover:text-white'
           }`}
         >
@@ -215,8 +216,19 @@ export default function MSWordStudyView() {
         </button>
         <button
           type="button"
+          onClick={() => setActiveTab('part2')}
+          className={`flex-1 min-w-[160px] px-4 py-2.5 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
+            activeTab === 'part2'
+              ? 'bg-purple-600 text-white shadow-xs'
+              : 'bg-[#181818] text-[#A1A1AA] hover:text-white'
+          }`}
+        >
+          📚 Part 2: Bilingual Notes &amp; 82 Shortcuts
+        </button>
+        <button
+          type="button"
           onClick={() => setActiveTab('concepts')}
-          className={`flex-1 min-w-[180px] px-4 py-2.5 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
+          className={`flex-1 min-w-[160px] px-4 py-2.5 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
             activeTab === 'concepts'
               ? 'bg-emerald-600 text-white shadow-xs'
               : 'bg-[#181818] text-[#A1A1AA] hover:text-white'
@@ -228,6 +240,8 @@ export default function MSWordStudyView() {
 
       {activeTab === 'concepts' ? (
         <MSWordConceptNotes />
+      ) : activeTab === 'part2' ? (
+        <MSWordPart2Notes />
       ) : (
         <>
           {/* Search + Expand/Collapse All + Quick Jump */}
