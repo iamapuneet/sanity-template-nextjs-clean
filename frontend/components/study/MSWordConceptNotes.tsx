@@ -34,7 +34,7 @@ const CONCEPT_SECTIONS = [
 ]
 
 const Kbd = ({ children }: { children: React.ReactNode }) => (
-  <kbd className="inline-block px-1.5 py-0.5 text-[11px] font-mono bg-[#1E293B] text-blue-200 border border-[#334155] border-b-2 rounded-md whitespace-nowrap">
+  <kbd className="inline-block px-1.5 py-0.5 text-xs font-mono bg-[#1E293B] text-blue-200 border border-[#334155] border-b-2 rounded-md whitespace-nowrap">
     {children}
   </kbd>
 )
@@ -59,7 +59,7 @@ export default function MSWordConceptNotes() {
 
   const Table = ({ headers, rows }: { headers: string[]; rows: React.ReactNode[][] }) => (
     <div className="overflow-x-auto my-2">
-      <table className="w-full text-xs border-collapse border border-[#2A2A2A]">
+      <table className="w-full text-xs sm:text-sm border-collapse border border-[#2A2A2A]">
         <thead>
           <tr className="bg-[#1A2438] text-blue-200">
             {headers.map((h, i) => (
@@ -120,7 +120,7 @@ export default function MSWordConceptNotes() {
 
       {/* 1. Basics & History */}
       {show('c1') && (
-        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs sm:text-sm text-[#D4D4D8] space-y-1.5">
+        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm sm:text-[15px] leading-relaxed text-[#D4D4D8] space-y-1.5">
           <Heading id="c1" num={1} title="Basics & History" />
           <ul className="list-disc pl-5 space-y-1">
             <li>MS Word = <b>Word Processing program</b> (Application software). Documents बनाना, edit, format करना।</li>
@@ -137,7 +137,7 @@ export default function MSWordConceptNotes() {
 
       {/* 2. Window / Interface */}
       {show('c2') && (
-        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs sm:text-sm text-[#D4D4D8] space-y-2">
+        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm sm:text-[15px] leading-relaxed text-[#D4D4D8] space-y-2">
           <Heading id="c2" num={2} title="Window / Interface" />
           <Table
             headers={['Part', 'Work']}
@@ -166,7 +166,7 @@ export default function MSWordConceptNotes() {
 
       {/* 3. File Formats & Extensions */}
       {show('c3') && (
-        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs sm:text-sm text-[#D4D4D8] space-y-2">
+        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm sm:text-[15px] leading-relaxed text-[#D4D4D8] space-y-2">
           <Heading id="c3" num={3} title="File Formats & Extensions" />
           <Table
             headers={['Extension', 'Meaning']}
@@ -189,7 +189,7 @@ export default function MSWordConceptNotes() {
 
       {/* 4. Save, Open, Close, Recovery */}
       {show('c4') && (
-        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs sm:text-sm text-[#D4D4D8]">
+        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm sm:text-[15px] leading-relaxed text-[#D4D4D8]">
           <Heading id="c4" num={4} title="Save, Open, Close, Recovery" />
           <ul className="list-disc pl-5 space-y-1">
             <li><b>Save</b>: वही file update करता है। <b>Save As</b>: नया name / location / format चुनने देता है।</li>
@@ -203,7 +203,7 @@ export default function MSWordConceptNotes() {
 
       {/* 5. Ribbon Tabs */}
       {show('c5') && (
-        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs sm:text-sm text-[#D4D4D8] space-y-2">
+        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm sm:text-[15px] leading-relaxed text-[#D4D4D8] space-y-2">
           <Heading id="c5" num={5} title="Ribbon Tabs - कौन सा option कहाँ" />
           <Table
             headers={['Tab', 'मुख्य features']}
@@ -225,7 +225,7 @@ export default function MSWordConceptNotes() {
 
       {/* 6. Keyboard Shortcuts */}
       {show('c6') && (
-        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs sm:text-sm text-[#D4D4D8] space-y-3">
+        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm sm:text-[15px] leading-relaxed text-[#D4D4D8] space-y-3">
           <Heading id="c6" num={6} title="Keyboard Shortcuts (Ctrl combinations)" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             <div>
@@ -316,7 +316,7 @@ export default function MSWordConceptNotes() {
 
       {/* 7. Function Keys */}
       {show('c7') && (
-        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs sm:text-sm text-[#D4D4D8]">
+        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm sm:text-[15px] leading-relaxed text-[#D4D4D8]">
           <Heading id="c7" num={7} title="Function Keys" />
           <Table
             headers={['Key', 'Work']}
@@ -344,7 +344,7 @@ export default function MSWordConceptNotes() {
 
       {/* 8. Selection & Navigation */}
       {show('c8') && (
-        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs sm:text-sm text-[#D4D4D8] space-y-2">
+        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm sm:text-[15px] leading-relaxed text-[#D4D4D8] space-y-2">
           <Heading id="c8" num={8} title="Selection & Navigation" />
           <Table
             headers={['Action', 'Result']}
@@ -372,7 +372,7 @@ export default function MSWordConceptNotes() {
       {(show('c9') || show('c10') || show('c11') || show('c12') || show('c13')) && (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {show('c9') && (
-            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs text-[#D4D4D8]">
+            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm leading-relaxed text-[#D4D4D8]">
               <Heading id="c9" num={9} title="Font / Character Formatting" />
               <ul className="list-disc pl-4 space-y-1">
                 <li>Default font: <b>Calibri</b> (365 में Aptos), Size: <b>11 pt</b>, Max: <b>1638 pt</b>।</li>
@@ -384,7 +384,7 @@ export default function MSWordConceptNotes() {
             </section>
           )}
           {show('c10') && (
-            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs text-[#D4D4D8]">
+            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm leading-relaxed text-[#D4D4D8]">
               <Heading id="c10" num={10} title="Paragraph Formatting" />
               <ul className="list-disc pl-4 space-y-1">
                 <li>4 Alignments: <b>Left, Center, Right, Justify</b> (Bottom/Top नहीं)। Default line spacing: <b>1.15</b>।</li>
@@ -396,7 +396,7 @@ export default function MSWordConceptNotes() {
             </section>
           )}
           {show('c11') && (
-            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs text-[#D4D4D8]">
+            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm leading-relaxed text-[#D4D4D8]">
               <Heading id="c11" num={11} title="Styles, Themes, Templates" />
               <ul className="list-disc pl-4 space-y-1">
                 <li><b>Styles</b> (Home): predefined formatting; एक साथ update; <b>Heading styles</b> से automatic TOC।</li>
@@ -407,7 +407,7 @@ export default function MSWordConceptNotes() {
             </section>
           )}
           {show('c12') && (
-            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs text-[#D4D4D8]">
+            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm leading-relaxed text-[#D4D4D8]">
               <Heading id="c12" num={12} title="Clipboard, Paste, Find & Replace" />
               <ul className="list-disc pl-4 space-y-1">
                 <li><b>Office Clipboard</b> = अधिकतम <b>24 items</b>।</li>
@@ -417,7 +417,7 @@ export default function MSWordConceptNotes() {
             </section>
           )}
           {show('c13') && (
-            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs text-[#D4D4D8] md:col-span-2">
+            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm leading-relaxed text-[#D4D4D8] md:col-span-2">
               <Heading id="c13" num={13} title="Proofing (Spell, Grammar, AutoCorrect)" />
               <ul className="list-disc pl-4 space-y-1">
                 <li><b>Red wavy underline</b> = संभावित spelling error। (Green/blue = grammar/style)।</li>
@@ -432,7 +432,7 @@ export default function MSWordConceptNotes() {
 
       {/* 14-15 */}
       {show('c14') && (
-        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs sm:text-sm text-[#D4D4D8]">
+        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm sm:text-[15px] leading-relaxed text-[#D4D4D8]">
           <Heading id="c14" num={14} title="Tables" />
           <ul className="list-disc pl-5 space-y-1">
             <li><b>Cell</b> = row और column का intersection। Tab = अगली cell; Shift+Tab = पिछली cell; <b>last cell में Tab = नई row</b>।</li>
@@ -444,7 +444,7 @@ export default function MSWordConceptNotes() {
       )}
 
       {show('c15') && (
-        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs sm:text-sm text-[#D4D4D8] space-y-2">
+        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm sm:text-[15px] leading-relaxed text-[#D4D4D8] space-y-2">
           <Heading id="c15" num={15} title="Insert Tab Features" />
           <Table
             headers={['Feature', 'Use']}
@@ -465,7 +465,7 @@ export default function MSWordConceptNotes() {
       {(show('c16') || show('c17') || show('c18') || show('c19') || show('c20')) && (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {show('c16') && (
-            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs text-[#D4D4D8]">
+            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm leading-relaxed text-[#D4D4D8]">
               <Heading id="c16" num={16} title="Page Setup & Layout" />
               <ul className="list-disc pl-4 space-y-1">
                 <li>Orientation: <b>Portrait</b> (default) / Landscape। Normal Margin: <b>1 inch</b>; Gutter = binding; Mirror Margins = facing pages।</li>
@@ -476,7 +476,7 @@ export default function MSWordConceptNotes() {
             </section>
           )}
           {show('c17') && (
-            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs text-[#D4D4D8]">
+            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm leading-relaxed text-[#D4D4D8]">
               <Heading id="c17" num={17} title="Header, Footer, Page Number" />
               <ul className="list-disc pl-4 space-y-1">
                 <li>Header = ऊपर, Footer = नीचे (double-click से जल्दी खुलता है)।</li>
@@ -486,7 +486,7 @@ export default function MSWordConceptNotes() {
             </section>
           )}
           {show('c18') && (
-            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs text-[#D4D4D8]">
+            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm leading-relaxed text-[#D4D4D8]">
               <Heading id="c18" num={18} title="References Tab" />
               <ul className="list-disc pl-4 space-y-1">
                 <li><b>Table of Contents</b> (Heading styles, <Kbd>F9</Kbd> update)।</li>
@@ -496,7 +496,7 @@ export default function MSWordConceptNotes() {
             </section>
           )}
           {show('c19') && (
-            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs text-[#D4D4D8]">
+            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm leading-relaxed text-[#D4D4D8]">
               <Heading id="c19" num={19} title="Review & Track Changes" />
               <ul className="list-disc pl-4 space-y-1">
                 <li><b>Track Changes</b> (<Kbd>Ctrl+Shift+E</Kbd>): All / Simple / No Markup / Original; Accept/Reject।</li>
@@ -506,7 +506,7 @@ export default function MSWordConceptNotes() {
             </section>
           )}
           {show('c20') && (
-            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs text-[#D4D4D8] md:col-span-2">
+            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm leading-relaxed text-[#D4D4D8] md:col-span-2">
               <Heading id="c20" num={20} title="Views & Zoom" />
               <Table
                 headers={['View', 'Use']}
@@ -528,7 +528,7 @@ export default function MSWordConceptNotes() {
       {(show('c21') || show('c22') || show('c23') || show('c24') || show('c25')) && (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {show('c21') && (
-            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs text-[#D4D4D8]">
+            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm leading-relaxed text-[#D4D4D8]">
               <Heading id="c21" num={21} title="Mail Merge" />
               <ul className="list-disc pl-4 space-y-1">
                 <li>Tab: <b>Mailings</b>। Form letters, labels, envelopes, e-mail, directory (Spreadsheet नहीं)।</li>
@@ -538,7 +538,7 @@ export default function MSWordConceptNotes() {
             </section>
           )}
           {show('c22') && (
-            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs text-[#D4D4D8]">
+            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm leading-relaxed text-[#D4D4D8]">
               <Heading id="c22" num={22} title="Printing" />
               <ul className="list-disc pl-4 space-y-1">
                 <li>Print: <Kbd>Ctrl+P</Kbd>। Pages: <code className="text-amber-300">1-3, 5</code> (hyphen = range, comma = अलग pages)।</li>
@@ -548,7 +548,7 @@ export default function MSWordConceptNotes() {
             </section>
           )}
           {show('c23') && (
-            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs text-[#D4D4D8]">
+            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm leading-relaxed text-[#D4D4D8]">
               <Heading id="c23" num={23} title="Security & Protection" />
               <ul className="list-disc pl-4 space-y-1">
                 <li><b>File → Info → Protect Document → Encrypt with Password</b>।</li>
@@ -558,7 +558,7 @@ export default function MSWordConceptNotes() {
             </section>
           )}
           {show('c24') && (
-            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs text-[#D4D4D8]">
+            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm leading-relaxed text-[#D4D4D8]">
               <Heading id="c24" num={24} title="Macros & Developer" />
               <ul className="list-disc pl-4 space-y-1">
                 <li><b>Macro</b> = repetitive tasks automate करना; <b>Macro Recorder</b>।</li>
@@ -568,7 +568,7 @@ export default function MSWordConceptNotes() {
             </section>
           )}
           {show('c25') && (
-            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs text-[#D4D4D8] md:col-span-2">
+            <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm leading-relaxed text-[#D4D4D8] md:col-span-2">
               <Heading id="c25" num={25} title="Hindi Typing" />
               <p><b>Unicode fonts</b> (Windows default): <b>Mangal</b>। Legacy: Kruti Dev, DevLys, Chanakya। BIS standard keyboard layout: <b>InScript</b>। Unicode हर device पर readable, searchable और copy-paste friendly है।</p>
             </section>
@@ -578,7 +578,7 @@ export default function MSWordConceptNotes() {
 
       {/* 26. Important Numbers & Defaults */}
       {show('c26') && (
-        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs sm:text-sm text-[#D4D4D8]">
+        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm sm:text-[15px] leading-relaxed text-[#D4D4D8]">
           <Heading id="c26" num={26} title="Important Numbers & Defaults (Quick Revision)" />
           <Table
             headers={['Item', 'Value']}
@@ -600,7 +600,7 @@ export default function MSWordConceptNotes() {
 
       {/* 27. Full Forms & Terms */}
       {show('c27') && (
-        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-xs sm:text-sm text-[#D4D4D8] space-y-2">
+        <section className="bg-[#121212] rounded-2xl border border-[#262626] p-5 text-sm sm:text-[15px] leading-relaxed text-[#D4D4D8] space-y-2">
           <Heading id="c27" num={27} title="Full Forms & Terms" />
           <ul className="list-disc pl-5 space-y-1 text-xs">
             <li><b>RTF</b> – Rich Text Format | <b>VBA</b> – Visual Basic for Applications</li>

@@ -30,26 +30,26 @@ const SECTION_META = [
 ]
 
 const Kbd = ({ children }: { children: React.ReactNode }) => (
-  <kbd className="inline-block px-1.5 py-0.5 text-[11px] font-mono bg-[#1E293B] text-blue-200 border border-[#334155] border-b-2 rounded-md whitespace-nowrap">
+  <kbd className="inline-block px-1.5 py-0.5 text-xs font-mono bg-[#1E293B] text-blue-200 border border-[#334155] border-b-2 rounded-md whitespace-nowrap">
     {children}
   </kbd>
 )
 
 const SimpleBox = ({ title, children }: { title: string; children: React.ReactNode }) => (
-  <div className="rounded-xl bg-[#171717] border border-[#2A2A2A] p-3.5 space-y-1 text-xs leading-relaxed">
+  <div className="rounded-xl bg-[#171717] border border-[#2A2A2A] p-4 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
     <div className="font-bold text-emerald-300">{title}</div>
     <div className="text-[#D4D4D8]">{children}</div>
   </div>
 )
 
 const ExamTip = ({ title = 'परीक्षा Point:', children }: { title?: string; children: React.ReactNode }) => (
-  <div className="border-l-4 border-blue-500 bg-blue-950/30 rounded-r-xl px-4 py-2.5 my-2 text-xs text-blue-100 leading-relaxed">
+  <div className="border-l-4 border-blue-500 bg-blue-950/30 rounded-r-xl px-4 py-3 my-2.5 text-sm leading-relaxed text-blue-100">
     <strong className="text-blue-300">{title}</strong> {children}
   </div>
 )
 
 const NoteBox = ({ children }: { children: React.ReactNode }) => (
-  <div className="border-l-4 border-amber-500 bg-amber-950/25 rounded-r-xl px-4 py-2.5 my-2 text-xs text-amber-100 leading-relaxed">
+  <div className="border-l-4 border-amber-500 bg-amber-950/25 rounded-r-xl px-4 py-3 my-2.5 text-sm leading-relaxed text-amber-100">
     {children}
   </div>
 )
@@ -159,7 +159,7 @@ export default function MSWordStudyView() {
           </button>
         </div>
 
-        {open && <div className="p-4 sm:p-5 text-xs sm:text-sm text-[#D4D4D8] space-y-3">{children}</div>}
+        {open && <div className="p-4 sm:p-5 text-sm sm:text-[15px] leading-relaxed text-[#D4D4D8] space-y-3">{children}</div>}
       </section>
     )
   }
@@ -304,7 +304,7 @@ export default function MSWordStudyView() {
             <SimpleBox title="याद रखने का आसान तरीका:">
               Word 2003 तक ऊपर छोटे-छोटे <b>Menus (File, Edit, View...)</b> आते थे। Word 2007 में इनकी जगह बड़ा <b>Ribbon</b> (बड़े बटन और ग्रुप) आ गया।
             </SimpleBox>
-            <ul className="list-disc pl-5 space-y-1 text-xs">
+            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
               <li><b>2007 में नया आया:</b> Ribbon, Office Button, <code className="text-amber-300">.docx</code>, Quick Access Toolbar, Live Preview, Mini Toolbar, SmartArt, Equation, Cover Page।</li>
               <li><b>2007 से पहले भी थे:</b> Spell Check, Find &amp; Replace, Mail Merge, Tables, Drop Cap, WordArt, Footnote/Endnote, Macros।</li>
             </ul>
@@ -326,7 +326,7 @@ export default function MSWordStudyView() {
             <SimpleBox title="खोलने का शॉर्टकट तरीका:">
               कीबोर्ड पर <Kbd>Win + R</Kbd> दबाएँ, बॉक्स में <code className="text-amber-300">winword</code> लिखें और Enter दबाएँ — Word तुरंत खुल जाएगा।
             </SimpleBox>
-            <ul className="list-disc pl-5 space-y-1 text-xs">
+            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
               <li><b>Title Bar:</b> सबसे ऊपर, फाइल का नाम दिखाती है।</li>
               <li><b>Quick Access Toolbar:</b> ऊपर बाईं तरफ़ (Save, Undo, Redo)।</li>
               <li><b>Ribbon:</b> सभी Tabs और Tools की पट्टी (<Kbd>Ctrl+F1</Kbd> से छिपा/दिखा सकते हैं)।</li>
@@ -341,7 +341,7 @@ export default function MSWordStudyView() {
               <b>Save (<Kbd>Ctrl+S</Kbd>):</b> उसी फाइल में नया काम जोड़कर सेव करता है।<br />
               <b>Save As (<Kbd>F12</Kbd>):</b> फाइल को <b>नए नाम</b>, <b>नई जगह</b> या <b>PDF</b> जैसे दूसरे फॉर्मेट में सेव करने देता है।
             </SimpleBox>
-            <ul className="list-disc pl-5 space-y-1 text-xs">
+            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
               <li>नया पेज: <Kbd>Ctrl+N</Kbd> | पुरानी फाइल खोलना: <Kbd>Ctrl+O</Kbd> | प्रिंट: <Kbd>Ctrl+P</Kbd></li>
               <li>केवल वर्तमान फाइल बंद: <Kbd>Ctrl+W</Kbd> | पूरा Word बंद: <Kbd>Alt+F4</Kbd></li>
               <li><b>AutoRecover:</b> अगर अचानक बिजली चली जाए तो Word हर <b>10 मिनट</b> में सेव की गई अस्थायी कॉपी से फाइल बचा लेता है।</li>
@@ -356,7 +356,7 @@ export default function MSWordStudyView() {
               • <Kbd>Ctrl + Click</Kbd> किसी वाक्य में = पूरा वाक्य Select।<br />
               • <Kbd>Ctrl + A</Kbd> = पूरा डॉक्युमेंट Select।
             </SimpleBox>
-            <ul className="list-disc pl-5 space-y-1 text-xs">
+            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
               <li><b>Word Wrap:</b> लाइन भरने पर शब्द अपने-आप अगली लाइन में चले जाते हैं, Enter दबाने की ज़रूरत नहीं।</li>
               <li><b>Cut (<Kbd>Ctrl+X</Kbd>) vs Copy (<Kbd>Ctrl+C</Kbd>):</b> Cut पुरानी जगह से हटाकर ले जाता है; Copy उसकी नकल बनाता है। (Paste: <Kbd>Ctrl+V</Kbd>)।</li>
               <li><b>Undo (<Kbd>Ctrl+Z</Kbd>) / Redo (<Kbd>Ctrl+Y</Kbd>):</b> गलती सुधारने के लिए (~100 स्टेप तक Undo)।</li>
@@ -366,7 +366,7 @@ export default function MSWordStudyView() {
 
           {/* 8 */}
           <ChapterCard id="s8" num={8} title="Home Tab – Font को सुंदर बनाना">
-            <ul className="list-disc pl-5 space-y-1 text-xs">
+            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
               <li><b>Bold (<Kbd>Ctrl+B</Kbd>), Italic (<Kbd>Ctrl+I</Kbd>), Underline (<Kbd>Ctrl+U</Kbd>)</b>।</li>
               <li><b>Subscript (<Kbd>Ctrl+=</Kbd>):</b> नीचे छोटा अक्षर जैसे H₂O | <b>Superscript (<Kbd>Ctrl+Shift+=</Kbd>):</b> ऊपर छोटा अक्षर जैसे x²।</li>
               <li><b>Change Case (<Kbd>Shift+F3</Kbd>):</b> अक्षरों को CAPITAL या small में बदलना।</li>
@@ -381,7 +381,7 @@ export default function MSWordStudyView() {
               • <b>Left (<Kbd>Ctrl+L</Kbd>):</b> बाईं तरफ़ बराबर | <b>Center (<Kbd>Ctrl+E</Kbd>):</b> बीच में (Heading के लिए)<br />
               • <b>Right (<Kbd>Ctrl+R</Kbd>):</b> दाईं तरफ़ बराबर | <b>Justify (<Kbd>Ctrl+J</Kbd>):</b> दोनों किनारे बिल्कुल सीधे (अखबार/किताब जैसा)।
             </SimpleBox>
-            <ul className="list-disc pl-5 space-y-1 text-xs">
+            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
               <li><b>Line Spacing:</b> <Kbd>Ctrl+1</Kbd> (Single), <Kbd>Ctrl+5</Kbd> (1.5), <Kbd>Ctrl+2</Kbd> (Double)। Default = <b>1.15</b>।</li>
               <li><b>Hanging Indent (<Kbd>Ctrl+T</Kbd>):</b> पहली लाइन वहीं रहती है, बाकी सभी लाइनें अंदर खिसकती हैं।</li>
               <li><b>Tab Stops (5 प्रकार):</b> Left, Center, Right, Decimal (दशमलव के लिए), Bar। Default = <b>0.5 inch</b>।</li>
@@ -391,7 +391,7 @@ export default function MSWordStudyView() {
 
           {/* 10 */}
           <ChapterCard id="s10" num={10} title="Insert Tab – Table, Photo, Header/Footer जोड़ना">
-            <ul className="list-disc pl-5 space-y-1 text-xs">
+            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
               <li><b>Table:</b> Row व Column का मिलन = <b>Cell</b>। अंतिम Cell में <Kbd>Tab</Kbd> दबाने पर नई Row जुड़ती है। <b>Merge Cells</b> = कई सेल जोड़ना; <b>Split Cells</b> = सेल बाँटना।</li>
               <li><b>Pictures &amp; Shapes:</b> चित्र के चारों ओर टेक्स्ट बहाने के लिए <b>Text Wrapping</b> (Tight, Square, Behind Text)।</li>
               <li><b>SmartArt:</b> प्रोसेस या ट्री डायग्राम (Hierarchy) बनाने के लिए। <b>WordArt:</b> सजावटी टेक्स्ट।</li>
@@ -403,7 +403,7 @@ export default function MSWordStudyView() {
 
           {/* 11 */}
           <ChapterCard id="s11" num={11} title="Design & Layout Tab – पेज की पूरी सेटिंग">
-            <ul className="list-disc pl-5 space-y-1 text-xs">
+            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
               <li><b>Orientation:</b> <b>Portrait</b> (खड़ा पेज, Default) या <b>Landscape</b> (आड़ा/चौड़ा पेज)।</li>
               <li><b>Margins:</b> पेज के चारों तरफ़ की खाली जगह (Normal = <b>1 inch</b>)। <b>Gutter Margin</b> = बाइंडिंग के लिए अतिरिक्त जगह।</li>
               <li><b>Page Size:</b> <b>A4 (8.27 × 11.69 inch / 210 × 297 mm)</b>, Letter (8.5×11), Legal (8.5×14)।</li>
@@ -418,7 +418,7 @@ export default function MSWordStudyView() {
               • <b>Footnote (<Kbd>Ctrl+Alt+F</Kbd>):</b> किसी शब्द का अर्थ <b>उसी पेज के नीचे</b> लिखना।<br />
               • <b>Endnote (<Kbd>Ctrl+Alt+D</Kbd>):</b> संदर्भ <b>पूरे डॉक्युमेंट के सबसे अंत</b> में लिखना।
             </SimpleBox>
-            <ul className="list-disc pl-5 space-y-1 text-xs">
+            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
               <li><b>Table of Contents (TOC):</b> किताब के शुरू की विषय-सूची; <Kbd>F9</Kbd> दबाकर Update होती है।</li>
               <li><b>Mark Entry &amp; Index:</b> किताब के अंत में शब्दों की पेज-नंबर सहित सूची।</li>
             </ul>
@@ -429,7 +429,7 @@ export default function MSWordStudyView() {
             <SimpleBox title="Mail Merge क्या है? (आसान उदाहरण):">
               मान लीजिए आपको 100 लोगों को शादी का कार्ड या जॉइनिंग लेटर भेजना है। मैटर एक ही है, बस नाम और पता अलग है। <b>Mail Merge</b> 1 मिनट में 100 अलग-अलग नामों वाले पत्र बना देता है!
             </SimpleBox>
-            <ul className="list-disc pl-5 space-y-1 text-xs">
+            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
               <li><b>दो मुख्य भाग:</b> (1) <b>Main Document</b> (साझा पत्र) + (2) <b>Data Source</b> (नाम-पते की Excel/Access सूची)।</li>
               <li><b>क्या-क्या बन सकता है?</b> Letters, E-mail, Envelopes, Labels, Directory। (Spreadsheet नहीं बनती!)</li>
             </ul>
@@ -437,7 +437,7 @@ export default function MSWordStudyView() {
 
           {/* 14 */}
           <ChapterCard id="s14" num={14} title="Review Tab – Spelling, Comment और Track Changes">
-            <ul className="list-disc pl-5 space-y-1 text-xs">
+            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
               <li><b>Spelling &amp; Grammar (<Kbd>F7</Kbd>):</b> लाल लहरदार रेखा = वर्तनी (Spelling) की संभावित गलती।</li>
               <li><b>Thesaurus (<Kbd>Shift+F7</Kbd>):</b> शब्दों के पर्यायवाची (Synonyms) और विलोम शब्द देखना।</li>
               <li><b>Track Changes (<Kbd>Ctrl+Shift+E</Kbd>):</b> डॉक्युमेंट में किए गए हर बदलाव को रिकॉर्ड करना, ताकि बाद में Accept या Reject किया जा सके।</li>
@@ -447,7 +447,7 @@ export default function MSWordStudyView() {
 
           {/* 15 */}
           <ChapterCard id="s15" num={15} title="View Tab – पेज देखने के 5 तरीके और Zoom">
-            <ul className="list-disc pl-5 space-y-1 text-xs">
+            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
               <li><b>Print Layout (Default):</b> जैसा प्रिंट होगा वैसा दिखता है।</li>
               <li><b>Read Mode:</b> किताब की तरह पढ़ने के लिए (Word 2013 से)।</li>
               <li><b>Web Layout:</b> वेबसाइट के पेज जैसा। <b>Outline:</b> हेडिंग सेट करने के लिए। <b>Draft:</b> बहुत तेज़ टाइपिंग (Header/Footer नहीं दिखते)।</li>
@@ -458,7 +458,7 @@ export default function MSWordStudyView() {
 
           {/* 16 */}
           <ChapterCard id="s16" num={16} title="Printing (कागज़ पर छपाई की सेटिंग)">
-            <ul className="list-disc pl-5 space-y-1 text-xs">
+            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
               <li><Kbd>Ctrl+P</Kbd> (या <Kbd>Ctrl+F2</Kbd> Print Preview) से प्रिंट स्क्रीन खुलती है।</li>
               <li><b>Pages Box में <code className="text-amber-300">1-3, 5</code>:</b> इसका मतलब है पेज 1, 2, 3 और 5 प्रिंट होंगे (पेज 4 नहीं)।</li>
               <li><b>Collate:</b> अगर 2 कॉपी निकालनी हैं तो पहले पूरा सेट (1,2,3) फिर दूसरा सेट (1,2,3) छपेगा।</li>
@@ -468,7 +468,7 @@ export default function MSWordStudyView() {
 
           {/* 17 */}
           <ChapterCard id="s17" num={17} title="Security, Password और Macro (VBA)">
-            <ul className="list-disc pl-5 space-y-1 text-xs">
+            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
               <li><b>Password लगाना:</b> File → Info → Protect Document → Encrypt with Password।</li>
               <li><b>Document Inspector:</b> फाइल भेजने से पहले छिपा डेटा (लेखक का नाम, कमेंट्स) हटाने के लिए।</li>
               <li><b>Macro (<Kbd>Alt+F8</Kbd>):</b> बार-बार होने वाले काम को रिकॉर्ड करके एक क्लिक में चलाना। भाषा: <b>VBA (Visual Basic for Applications)</b>।</li>
@@ -499,7 +499,7 @@ export default function MSWordStudyView() {
 
           {/* 20 */}
           <ChapterCard id="s20" num={20} title="परीक्षा के लिए Quick Revision (One-Liners)">
-            <ul className="list-disc pl-5 space-y-1 text-xs">
+            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
               <li>Default extension: <b>.docx</b> (2003 तक <b>.doc</b>) | Template: <b>Normal.dotm</b> (.dotx)।</li>
               <li><b>Ribbon</b> = Word 2007 | <b>Backstage</b> = 2010 | <b>Read Mode</b> = 2013 | <b>Tell Me</b> = 2016।</li>
               <li>Default View: <b>Print Layout</b> | Orientation: <b>Portrait</b> | Font: <b>Calibri 11 pt</b> (365 में Aptos)।</li>
@@ -510,7 +510,7 @@ export default function MSWordStudyView() {
 
           {/* 21 */}
           <ChapterCard id="s21" num={21} title="खास Terms और Extra Shortcuts">
-            <ul className="list-disc pl-5 space-y-1 text-xs">
+            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px] leading-relaxed">
               <li><b>Widow / Orphan:</b> पैराग्राफ की अंतिम लाइन अगले पेज पर अकेली = <b>Widow</b>; पहली लाइन पेज के नीचे अकेली = <b>Orphan</b>।</li>
               <li><b>Compatibility Mode:</b> पुरानी <code className="text-amber-300">.doc</code> फाइल खोलने पर टाइटल बार में दिखता है।</li>
               <li><b>ScreenTip:</b> माउस ले जाने पर दिखने वाला छोटा विवरण | <b>Dialog Box Launcher:</b> ग्रुप के कोने का तीर।</li>
