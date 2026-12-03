@@ -6,6 +6,7 @@ import { useSearchParams, useRouter } from 'next/navigation'
 import { Icons } from '@/components/admin/Icons'
 import { CardsGridSkeleton } from '@/app/components/Shimmer'
 import OperatingSystemStudyView from '@/components/study/OperatingSystemStudyView'
+import MSWordStudyView from '@/components/study/MSWordStudyView'
 import { encryptUrlPayload, decryptUrlPayload } from '@/lib/urlCrypto'
 
 interface Subject {
@@ -92,6 +93,15 @@ function StudyPortalContent() {
     if (selectedTopicId === 540) return true
     const topicObj = topics.find((t) => t.id === selectedTopicId)
     if (topicObj && (topicObj.parent_id === 540 || topicObj.name.toLowerCase().includes('operating system'))) {
+      return true
+    }
+    return false
+  }, [selectedTopicId, topics])
+
+  const isMSWordModule = useMemo(() => {
+    if (selectedTopicId === 586) return true
+    const topicObj = topics.find((t) => t.id === selectedTopicId)
+    if (topicObj && topicObj.name.toLowerCase().includes('ms word')) {
       return true
     }
     return false
@@ -213,6 +223,8 @@ function StudyPortalContent() {
                   filteredTopics.map((topic) => {
                     const isSelected = topic.id === selectedTopicId
                     const isOperatingSystem = topic.id === 540 || topic.parent_id === 540
+                    const isMSWord = topic.id === 586 || topic.name.toLowerCase().includes('ms word')
+                    const hasNotes = isOperatingSystem || isMSWord
                     const isRoot = topic.parent_id === null
 
                     return (
@@ -234,7 +246,7 @@ function StudyPortalContent() {
                           </span>
                         </div>
 
-                        {isOperatingSystem && (
+                        {hasNotes && (
                           <span className="px-1.5 py-0.5 rounded text-[9px] font-mono font-bold bg-blue-950/70 text-blue-300 border border-blue-800/50 shrink-0">
                             Notes
                           </span>
@@ -267,6 +279,8 @@ function StudyPortalContent() {
           <div className="lg:col-span-8 space-y-4">
             {isOperatingSystemModule ? (
               <OperatingSystemStudyView isAdmin={false} />
+            ) : isMSWordModule ? (
+              <MSWordStudyView />
             ) : (
               <div className="bg-[#121212] rounded-2xl border border-[#262626] p-8 sm:p-12 text-center space-y-4">
                 <div className="w-14 h-14 rounded-2xl bg-[#1C1C1C] border border-[#2C2C2C] flex items-center justify-center mx-auto text-[#71717A]">
@@ -284,15 +298,19 @@ function StudyPortalContent() {
                 <div className="flex items-center justify-center gap-3 pt-2 flex-wrap">
                   <button
                     type="button"
-                    onClick={() => {
-                      setSelectedSubjectId(1)
-                      setSelectedTopicId(540)
-                      router.replace('/study?subject=1&topic=540')
-                    }}
+                    onClick={() => handleSelectTopic(540)}
                     className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition-colors flex items-center gap-2"
                   >
                     <Icons.BookOpen size={14} />
                     <span>View Operating System Notes (5 Units)</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => handleSelectTopic(586)}
+                    className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold transition-colors flex items-center gap-2"
+                  >
+                    <Icons.BookOpen size={14} />
+                    <span>View MS Word Guide (22 Chapters)</span>
                   </button>
                   <Link
                     href="/practice"
