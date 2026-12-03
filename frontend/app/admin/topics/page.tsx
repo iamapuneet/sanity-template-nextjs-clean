@@ -5,6 +5,7 @@ import Link from 'next/link'
 import Modal from '@/components/admin/Modal'
 import { Icons } from '@/components/admin/Icons'
 import { CardsGridSkeleton } from '@/app/components/Shimmer'
+import AdminPagination from '@/components/admin/AdminPagination'
 
 export default function TopicsPage() {
   const [subjects, setSubjects] = useState<any[]>([])
@@ -14,6 +15,8 @@ export default function TopicsPage() {
   const [search, setSearch] = useState('')
   const [completionTab, setCompletionTab] = useState<'all' | 'completed' | 'pending'>('all')
   const [togglingId, setTogglingId] = useState<number | null>(null)
+  const [currentPage, setCurrentPage] = useState(1)
+  const [pageSize, setPageSize] = useState(20)
 
   // Modal states
   const [isModalOpen, setIsModalOpen] = useState(false)
@@ -525,8 +528,9 @@ export default function TopicsPage() {
             )}
           </div>
         ) : (
+          <>
           <div className="divide-y divide-[#1F1F1F]">
-            {displayedTree.map((node) => {
+            {displayedTree.slice((currentPage - 1) * pageSize, currentPage * pageSize).map((node) => {
               const indentPadding = completionTab === 'all' ? Math.min(node.depth * 28, 140) : 0
               const hasChildren = (childCountMap.get(node.id) || 0) > 0
               const breadcrumb = breadcrumbMap.get(node.id)
@@ -704,6 +708,18 @@ export default function TopicsPage() {
               )
             })}
           </div>
+          <AdminPagination
+            totalItems={displayedTree.length}
+            currentPage={currentPage}
+            pageSize={pageSize}
+            onPageChange={(p) => {
+              setCurrentPage(p)
+              window.scrollTo({ top: 0, behavior: 'smooth' })
+            }}
+            onPageSizeChange={setPageSize}
+            itemLabel="topics"
+          />
+          </>
         )}
       </div>
 

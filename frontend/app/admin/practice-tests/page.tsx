@@ -6,6 +6,7 @@ import Link from 'next/link'
 import Modal from '@/components/admin/Modal'
 import { Icons } from '@/components/admin/Icons'
 import { TableSkeleton } from '@/app/components/Shimmer'
+import AdminPagination from '@/components/admin/AdminPagination'
 
 interface MockTest {
   id: number
@@ -66,6 +67,8 @@ function PracticeTestsContent() {
   const [filterDifficulty, setFilterDifficulty] = useState<string>('all')
   const [viewMode, setViewMode] = useState<'grouped' | 'grid'>('grouped')
   const [collapsedTopics, setCollapsedTopics] = useState<Record<string, boolean>>({})
+  const [currentPage, setCurrentPage] = useState(1)
+  const [pageSize, setPageSize] = useState(12)
 
   // Builder Modal (Create)
   const [isBuilderOpen, setIsBuilderOpen] = useState(false)
@@ -762,8 +765,9 @@ function PracticeTestsContent() {
         </div>
       ) : (
         /* FLAT GRID VIEW */
+        <>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-          {filteredTests.map((test) => (
+          {filteredTests.slice((currentPage - 1) * pageSize, currentPage * pageSize).map((test) => (
             <MockTestCard
               key={test.id}
               test={test}
@@ -772,6 +776,18 @@ function PracticeTestsContent() {
             />
           ))}
         </div>
+        <div className="rounded-2xl overflow-hidden border border-[#262626] mt-4">
+          <AdminPagination
+            totalItems={filteredTests.length}
+            currentPage={currentPage}
+            pageSize={pageSize}
+            onPageChange={setCurrentPage}
+            onPageSizeChange={setPageSize}
+            pageSizeOptions={[12, 24, 48, 96]}
+            itemLabel="tests"
+          />
+        </div>
+        </>
       )}
 
       {/* Edit Mock Test Modal */}

@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import db from '@/lib/db'
-import { requireAdmin } from '@/lib/auth'
+import { requireAdmin, verifyPassword, logAudit } from '@/lib/auth'
 
 export async function GET(req: NextRequest) {
   const auth = await requireAdmin(req)
@@ -188,19 +188,22 @@ export async function GET(req: NextRequest) {
       whereParams
     )
 
-    // Speed Distribution
-    const [[speedRow]]: any = await db.query(`
-      SELECT 
-        COALESCE(SUM(CASE WHEN time_spent_seconds > 0 AND time_spent_seconds < 20 THEN 1 ELSE 0 END), 0) as fast_count,
-        COALESCE(SUM(CASE WHEN time_spent_seconds >= 20 AND time_spent_seconds <= 45 THEN 1 ELSE 0 END), 0) as moderate_count,
-        COALESCE(SUM(CASE WHEN time_spent_seconds > 45 THEN 1 ELSE 0 END), 0) as heavy_count,
-        COALESCE(AVG(time_spent_seconds), 0) as avg_time_per_question
-      FROM attempt_answers
-    `)
+    // Speed Distribution (scoped to submitted attempts and optional student filter)
+    const [[speedRow]]: any = await db.query(
+      `SELECT 
+        COALESCE(SUM(CASE WHEN aa.time_spent_seconds > 0 AND aa.time_spent_seconds < 20 THEN 1 ELSE 0 END), 0) as fast_count,
+        COALESCE(SUM(CASE WHEN aa.time_spent_seconds >= 20 AND aa.time_spent_seconds <= 45 THEN 1 ELSE 0 END), 0) as moderate_count,
+        COALESCE(SUM(CASE WHEN aa.time_spent_seconds > 45 THEN 1 ELSE 0 END), 0) as heavy_count,
+        COALESCE(AVG(aa.time_spent_seconds), 0) as avg_time_per_question
+      FROM attempt_answers aa
+      JOIN assessment_attempts att ON aa.attempt_id = att.id
+      WHERE att.status = 'submitted' ${studentCondition}`,
+      whereParams
+    )
 
-    // Topic-wise Performance Bars
-    const [topicPerformance]: any = await db.query(`
-      SELECT 
+    // Topic-wise Performance Bars (scoped to submitted attempts and optional student filter)
+    const [topicPerformance]: any = await db.query(
+      `SELECT 
         t.name as topic_name,
         sub.name as subject_name,
         COUNT(aa.id) as total_attempts,
@@ -208,14 +211,17 @@ export async function GET(req: NextRequest) {
         ROUND((COALESCE(SUM(CASE WHEN aa.is_correct = 1 THEN 1 ELSE 0 END), 0)::numeric / NULLIF(COUNT(aa.id), 0)::numeric) * 100) as accuracy_pct,
         ROUND(AVG(aa.time_spent_seconds)) as avg_seconds
       FROM attempt_answers aa
+      JOIN assessment_attempts att ON aa.attempt_id = att.id
       JOIN assessment_attempt_questions aaq ON aa.attempt_question_id = aaq.id
       JOIN questions q ON aaq.question_id = q.id
       LEFT JOIN topics t ON q.topic_id = t.id
       LEFT JOIN subjects sub ON q.subject_id = sub.id
+      WHERE att.status = 'submitted' ${studentCondition}
       GROUP BY t.id, t.name, sub.name
       ORDER BY total_attempts DESC
-      LIMIT 8
-    `)
+      LIMIT 8`,
+      whereParams
+    )
 
     return NextResponse.json({
       success: true,
@@ -250,9 +256,43 @@ export async function DELETE(req: NextRequest) {
   try {
     const { searchParams } = new URL(req.url)
     const attemptId = searchParams.get('attempt_id')
+    const body = await req.json().catch(() => ({}))
+    const studentPassword = body?.student_password
 
     if (!attemptId) {
       return NextResponse.json({ success: false, error: 'Attempt ID is required' }, { status: 400 })
+    }
+
+    if (!studentPassword || typeof studentPassword !== 'string') {
+      return NextResponse.json(
+        { success: false, error: 'Student password is required to delete this attempt.' },
+        { status: 400 }
+      )
+    }
+
+    // Look up attempt & student credentials
+    const [[attemptRow]]: any = await db.query(
+      `SELECT att.id, att.student_id, s.password_hash, s.password_salt
+       FROM assessment_attempts att
+       JOIN students s ON att.student_id = s.id
+       WHERE att.id = ?`,
+      [attemptId]
+    )
+
+    if (!attemptRow) {
+      return NextResponse.json({ success: false, error: 'Attempt not found' }, { status: 404 })
+    }
+
+    const isPasswordValid = verifyPassword(
+      studentPassword,
+      attemptRow.password_hash,
+      attemptRow.password_salt
+    )
+    if (!isPasswordValid) {
+      return NextResponse.json(
+        { success: false, error: 'Incorrect student password. Deletion denied.' },
+        { status: 403 }
+      )
     }
 
     await db.query('DELETE FROM attempt_answers WHERE attempt_id = ?', [attemptId])
@@ -260,7 +300,18 @@ export async function DELETE(req: NextRequest) {
     await db.query('DELETE FROM assessment_attempt_questions WHERE attempt_id = ?', [attemptId])
     await db.query('DELETE FROM assessment_attempts WHERE id = ?', [attemptId])
 
-    return NextResponse.json({ success: true, message: 'Attempt removed successfully' })
+    await logAudit({
+      actorId: auth.user.id,
+      actorRole: 'admin',
+      action: 'ATTEMPT_DELETED_WITH_STUDENT_PASSWORD',
+      affectedStudentId: Number(attemptRow.student_id),
+      targetId: Number(attemptId),
+      targetType: 'attempt',
+      ipAddress: req.headers.get('x-forwarded-for') || null,
+      userAgent: req.headers.get('user-agent') || null,
+    })
+
+    return NextResponse.json({ success: true, message: 'Attempt and chart data removed successfully' })
   } catch (error: any) {
     return NextResponse.json({ success: false, error: error.message }, { status: 500 })
   }

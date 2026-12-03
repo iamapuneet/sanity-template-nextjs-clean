@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react'
 import Modal from '@/components/admin/Modal'
 import { Icons } from '@/components/admin/Icons'
 import { TableSkeleton } from '@/app/components/Shimmer'
+import AdminPagination from '@/components/admin/AdminPagination'
 
 export default function ResultsAnalyticsPage() {
   const [attempts, setAttempts] = useState<any[]>([])
@@ -28,8 +29,15 @@ export default function ResultsAnalyticsPage() {
   const [drilldownLoading, setDrilldownLoading] = useState(false)
   const [drilldownData, setDrilldownData] = useState<any>(null)
 
-  // Delete confirmation
+  // Delete confirmation (requires student password)
   const [deleteAttemptId, setDeleteAttemptId] = useState<number | null>(null)
+  const [deletePassword, setDeletePassword] = useState('')
+  const [deleteError, setDeleteError] = useState<string | null>(null)
+  const [deleting, setDeleting] = useState(false)
+
+  // Pagination
+  const [currentPage, setCurrentPage] = useState(1)
+  const [pageSize, setPageSize] = useState(10)
 
   const fetchResults = async (studentId: string = selectedStudentId) => {
     try {
@@ -80,18 +88,33 @@ export default function ResultsAnalyticsPage() {
   }
 
   const handleDeleteAttempt = async (id: number) => {
+    if (!deletePassword.trim()) {
+      setDeleteError('Please enter the student password to confirm deletion.')
+      return
+    }
     try {
-      const res = await fetch(`/api/admin/results?attempt_id=${id}`, { method: 'DELETE' })
+      setDeleting(true)
+      setDeleteError(null)
+      const res = await fetch(`/api/admin/results?attempt_id=${id}`, {
+        method: 'DELETE',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ student_password: deletePassword }),
+      })
       const json = await res.json()
       if (json.success) {
         setDeleteAttemptId(null)
+        setDeletePassword('')
+        setDeleteError(null)
         if (selectedAttemptId === id) setSelectedAttemptId(null)
-        fetchResults()
+        await fetchResults()
       } else {
-        alert(json.error || 'Failed to delete attempt')
+        setDeleteError(json.error || 'Failed to delete attempt')
       }
     } catch (err) {
       console.error(err)
+      setDeleteError('Network error while deleting attempt')
+    } finally {
+      setDeleting(false)
     }
   }
 
@@ -423,6 +446,7 @@ export default function ResultsAnalyticsPage() {
             No submissions matching filter. Take a test in the Student Portal to generate analytics.
           </div>
         ) : (
+          <>
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse">
               <thead>
@@ -438,7 +462,7 @@ export default function ResultsAnalyticsPage() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-[#1F1F1F] text-xs text-[#FAFAFA]">
-                {filteredAttempts.map((att) => (
+                {filteredAttempts.slice((currentPage - 1) * pageSize, currentPage * pageSize).map((att) => (
                   <tr key={att.id} className="hover:bg-[#151515]/60 transition-colors">
                     <td className="py-3 px-4 font-mono font-bold text-[#FAFAFA]">
                       #{att.id}
@@ -504,7 +528,11 @@ export default function ResultsAnalyticsPage() {
                         </button>
                         <button
                           type="button"
-                          onClick={() => setDeleteAttemptId(att.id)}
+                          onClick={() => {
+                            setDeleteAttemptId(att.id)
+                            setDeletePassword('')
+                            setDeleteError(null)
+                          }}
                           className="p-1.5 rounded-lg text-[#71717A] hover:text-red-400 hover:bg-red-950/30 transition-colors cursor-pointer"
                           title="Delete Attempt Record"
                         >
@@ -517,6 +545,15 @@ export default function ResultsAnalyticsPage() {
               </tbody>
             </table>
           </div>
+          <AdminPagination
+            totalItems={filteredAttempts.length}
+            currentPage={currentPage}
+            pageSize={pageSize}
+            onPageChange={setCurrentPage}
+            onPageSizeChange={setPageSize}
+            itemLabel="attempts"
+          />
+          </>
         )}
       </div>
 
@@ -663,32 +700,61 @@ export default function ResultsAnalyticsPage() {
         )}
       </Modal>
 
-      {/* Delete Confirmation Modal */}
+      {/* Delete Confirmation Modal (Requires Student Password) */}
       <Modal
         isOpen={deleteAttemptId !== null}
-        onClose={() => setDeleteAttemptId(null)}
+        onClose={() => {
+          setDeleteAttemptId(null)
+          setDeletePassword('')
+          setDeleteError(null)
+        }}
         title="Delete Test Attempt Record"
-        subtitle="Confirm removal of candidate test submission"
+        subtitle="Enter the student's password to delete this attempt & its chart/bar data"
         maxWidth="sm"
       >
         <div className="space-y-4">
           <p className="text-xs text-[#A1A1AA] leading-relaxed">
-            Are you sure you want to delete this test attempt? All associated question time logs and score records will be permanently removed.
+            Deleting this attempt will permanently remove its score, question logs, and update all accuracy, speed, and topic bar charts.
           </p>
+
+          <div className="space-y-1.5">
+            <label className="text-[11px] font-mono uppercase text-[#A1A1AA] block">
+              Student Password Required
+            </label>
+            <input
+              type="password"
+              value={deletePassword}
+              onChange={(e) => {
+                setDeletePassword(e.target.value)
+                setDeleteError(null)
+              }}
+              placeholder="Enter student password..."
+              className="w-full px-3 py-2 rounded-xl bg-[#161616] border border-[#2C2C2C] text-xs text-white focus:outline-hidden focus:border-red-500"
+            />
+            {deleteError && (
+              <p className="text-[11px] text-red-400 font-medium">{deleteError}</p>
+            )}
+          </div>
+
           <div className="flex items-center justify-end gap-2 pt-2">
             <button
               type="button"
-              onClick={() => setDeleteAttemptId(null)}
-              className="px-4 py-2 rounded-xl text-xs font-medium text-[#A1A1AA] hover:bg-[#202020] hover:text-[#FAFAFA] transition-colors"
+              onClick={() => {
+                setDeleteAttemptId(null)
+                setDeletePassword('')
+                setDeleteError(null)
+              }}
+              className="px-4 py-2 rounded-xl text-xs font-medium text-[#A1A1AA] hover:bg-[#202020] hover:text-[#FAFAFA] transition-colors cursor-pointer"
             >
               Cancel
             </button>
             <button
               type="button"
+              disabled={deleting}
               onClick={() => deleteAttemptId && handleDeleteAttempt(deleteAttemptId)}
-              className="px-4 py-2 rounded-xl bg-red-950/40 text-red-400 border border-red-900/40 hover:bg-red-900/50 hover:text-red-300 text-xs font-medium transition-colors"
+              className="px-4 py-2 rounded-xl bg-red-950/60 text-red-300 border border-red-800/60 hover:bg-red-900/60 text-xs font-semibold transition-colors cursor-pointer disabled:opacity-50"
             >
-              Confirm Delete
+              {deleting ? 'Deleting...' : 'Confirm Delete'}
             </button>
           </div>
         </div>

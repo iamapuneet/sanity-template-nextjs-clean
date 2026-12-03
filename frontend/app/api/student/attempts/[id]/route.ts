@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import db from '@/lib/db'
-import { authenticateUser } from '@/lib/auth'
+import { authenticateUser, checkAccountStatus, verifyPassword } from '@/lib/auth'
 
 export async function GET(req: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   try {
@@ -121,6 +121,77 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ id: 
       attempt,
       answers,
     })
+  } catch (error: any) {
+    return NextResponse.json({ success: false, error: error.message }, { status: 500 })
+  }
+}
+
+export async function DELETE(req: NextRequest, { params }: { params: Promise<{ id: string }> }) {
+  try {
+    const user = await authenticateUser(req)
+    if (!user) {
+      return NextResponse.json(
+        { success: false, error: 'Unauthorized: Authentication required', code: 'UNAUTHENTICATED' },
+        { status: 401 }
+      )
+    }
+
+    const { active, reason } = await checkAccountStatus(user.id, user.role)
+    if (!active) {
+      return NextResponse.json(
+        { success: false, error: reason || 'Account is inactive', code: 'ACCOUNT_INACTIVE' },
+        { status: 403 }
+      )
+    }
+
+    const { id } = await params
+    const body = await req.json().catch(() => ({}))
+    const studentPassword = body?.student_password
+
+    if (!studentPassword || typeof studentPassword !== 'string') {
+      return NextResponse.json(
+        { success: false, error: 'Student password is required to delete this attempt.' },
+        { status: 400 }
+      )
+    }
+
+    const [[attemptRow]]: any = await db.query(
+      `SELECT att.id, att.student_id, s.password_hash, s.password_salt
+       FROM assessment_attempts att
+       JOIN students s ON att.student_id = s.id
+       WHERE att.id = ?`,
+      [id]
+    )
+
+    if (!attemptRow) {
+      return NextResponse.json({ success: false, error: 'Attempt not found' }, { status: 404 })
+    }
+
+    if (user.role === 'student' && Number(attemptRow.student_id) !== user.id) {
+      return NextResponse.json(
+        { success: false, error: 'Forbidden: You can only delete your own attempts' },
+        { status: 403 }
+      )
+    }
+
+    const isPasswordValid = verifyPassword(
+      studentPassword,
+      attemptRow.password_hash,
+      attemptRow.password_salt
+    )
+    if (!isPasswordValid) {
+      return NextResponse.json(
+        { success: false, error: 'Incorrect student password. Deletion denied.' },
+        { status: 403 }
+      )
+    }
+
+    await db.query('DELETE FROM attempt_answers WHERE attempt_id = ?', [id])
+    await db.query('DELETE FROM attempt_results WHERE attempt_id = ?', [id])
+    await db.query('DELETE FROM assessment_attempt_questions WHERE attempt_id = ?', [id])
+    await db.query('DELETE FROM assessment_attempts WHERE id = ?', [id])
+
+    return NextResponse.json({ success: true, message: 'Test attempt deleted successfully' })
   } catch (error: any) {
     return NextResponse.json({ success: false, error: error.message }, { status: 500 })
   }

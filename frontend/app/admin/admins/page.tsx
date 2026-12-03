@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react'
 import Modal from '@/components/admin/Modal'
 import { Icons } from '@/components/admin/Icons'
 import { TableSkeleton } from '@/app/components/Shimmer'
+import AdminPagination from '@/components/admin/AdminPagination'
 
 export default function AdminsManagementPage() {
   const [admins, setAdmins] = useState<any[]>([])
@@ -12,6 +13,8 @@ export default function AdminsManagementPage() {
 
   const [modalOpen, setModalOpen] = useState(false)
   const [deleteConfirmId, setDeleteConfirmId] = useState<number | null>(null)
+  const [currentPage, setCurrentPage] = useState(1)
+  const [pageSize, setPageSize] = useState(10)
 
   const [form, setForm] = useState({
     full_name: '',
@@ -122,6 +125,7 @@ export default function AdminsManagementPage() {
         {loading ? (
           <TableSkeleton cols={4} rows={3} />
         ) : (
+          <>
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse">
               <thead>
@@ -134,7 +138,7 @@ export default function AdminsManagementPage() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-[#1F1F1F] text-xs">
-                {admins.map((u) => (
+                {admins.slice((currentPage - 1) * pageSize, currentPage * pageSize).map((u) => (
                   <tr key={u.id} className="hover:bg-[#151515]/60 transition-colors">
                     <td className="py-3 px-4">
                       <div className="flex items-center gap-3">
@@ -183,6 +187,15 @@ export default function AdminsManagementPage() {
               </tbody>
             </table>
           </div>
+          <AdminPagination
+            totalItems={admins.length}
+            currentPage={currentPage}
+            pageSize={pageSize}
+            onPageChange={setCurrentPage}
+            onPageSizeChange={setPageSize}
+            itemLabel="admins"
+          />
+          </>
         )}
       </div>
 

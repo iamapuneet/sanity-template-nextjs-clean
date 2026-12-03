@@ -5,6 +5,7 @@ import { useSearchParams } from 'next/navigation'
 import Modal from '@/components/admin/Modal'
 import { Icons } from '@/components/admin/Icons'
 import { QuestionBankSkeleton } from '@/app/components/Shimmer'
+import AdminPagination from '@/components/admin/AdminPagination'
 
 function QuestionsContent() {
   const searchParams = useSearchParams()
@@ -24,6 +25,8 @@ function QuestionsContent() {
 
   // Expanded question for detailed view
   const [expandedId, setExpandedId] = useState<number | null>(null)
+  const [currentPage, setCurrentPage] = useState(1)
+  const [pageSize, setPageSize] = useState(20)
 
   // Modal states
   const [isModalOpen, setIsModalOpen] = useState(false)
@@ -88,6 +91,7 @@ function QuestionsContent() {
   }, [])
 
   useEffect(() => {
+    setCurrentPage(1)
     fetchQuestions()
   }, [selectedSubject, selectedTopic, selectedDifficulty, selectedStatus, selectedLanguage])
 
@@ -396,7 +400,7 @@ function QuestionsContent() {
         </div>
       ) : (
         <div className="space-y-4">
-          {questions.map((q) => {
+          {questions.slice((currentPage - 1) * pageSize, currentPage * pageSize).map((q) => {
             const isExpanded = expandedId === q.id
             const isApproved = q.status === 'approved'
 
@@ -536,6 +540,19 @@ function QuestionsContent() {
               </div>
             )
           })}
+          <div className="rounded-2xl overflow-hidden border border-[#262626]">
+            <AdminPagination
+              totalItems={questions.length}
+              currentPage={currentPage}
+              pageSize={pageSize}
+              onPageChange={(p) => {
+                setCurrentPage(p)
+                window.scrollTo({ top: 0, behavior: 'smooth' })
+              }}
+              onPageSizeChange={setPageSize}
+              itemLabel="questions"
+            />
+          </div>
         </div>
       )}
 

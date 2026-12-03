@@ -3,6 +3,7 @@
 import React, { useEffect, useState, useMemo } from 'react'
 import { Icons } from '@/components/admin/Icons'
 import Modal from '@/components/admin/Modal'
+import AdminPagination from '@/components/admin/AdminPagination'
 import { toast } from 'sonner'
 
 interface Student {
@@ -55,6 +56,8 @@ export default function MockTestAssignmentsPage() {
   const [statusFilter, setStatusFilter] = useState<'all' | 'assigned' | 'revoked' | 'completed'>('all')
   const [filterTestId, setFilterTestId] = useState<string>('all')
   const [filterStudentId, setFilterStudentId] = useState<string>('all')
+  const [currentPage, setCurrentPage] = useState(1)
+  const [pageSize, setPageSize] = useState(15)
 
   // Modal for new bulk/individual assignment
   const [showAssignModal, setShowAssignModal] = useState(false)
@@ -321,7 +324,7 @@ export default function MockTestAssignmentsPage() {
                   </td>
                 </tr>
               ) : (
-                filteredAssignments.map((a) => (
+                filteredAssignments.slice((currentPage - 1) * pageSize, currentPage * pageSize).map((a) => (
                   <tr key={a.id} className="hover:bg-[#171717]/50 transition-colors">
                     <td className="py-3 px-4">
                       <div className="font-medium text-[#FAFAFA]">{a.student_name}</div>
@@ -387,6 +390,14 @@ export default function MockTestAssignmentsPage() {
             </tbody>
           </table>
         </div>
+        <AdminPagination
+          totalItems={filteredAssignments.length}
+          currentPage={currentPage}
+          pageSize={pageSize}
+          onPageChange={setCurrentPage}
+          onPageSizeChange={setPageSize}
+          itemLabel="assignments"
+        />
       </div>
 
       {/* Assign Modal (Select Multiple Students & Multiple Mock Tests) */}

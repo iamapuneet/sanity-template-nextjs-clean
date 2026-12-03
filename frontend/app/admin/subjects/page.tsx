@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react'
 import Modal from '@/components/admin/Modal'
 import { Icons } from '@/components/admin/Icons'
 import { CardsGridSkeleton } from '@/app/components/Shimmer'
+import AdminPagination from '@/components/admin/AdminPagination'
 
 export default function SubjectsPage() {
   const [subjects, setSubjects] = useState<any[]>([])
@@ -12,6 +13,8 @@ export default function SubjectsPage() {
   const [isModalOpen, setIsModalOpen] = useState(false)
   const [editingSubject, setEditingSubject] = useState<any>(null)
   const [deleteConfirmId, setDeleteConfirmId] = useState<number | null>(null)
+  const [currentPage, setCurrentPage] = useState(1)
+  const [pageSize, setPageSize] = useState(12)
 
   // Form state
   const [name, setName] = useState('')
@@ -151,8 +154,9 @@ export default function SubjectsPage() {
       {loading ? (
         <CardsGridSkeleton count={6} />
       ) : (
+        <>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
-          {filteredSubjects.map((sub) => (
+          {filteredSubjects.slice((currentPage - 1) * pageSize, currentPage * pageSize).map((sub) => (
             <div
               key={sub.id}
               className="bg-[#111111] rounded-2xl border border-[#262626] p-5 hover:border-[#3F3F46] transition-all flex flex-col justify-between group"
@@ -216,6 +220,18 @@ export default function SubjectsPage() {
             </div>
           ))}
         </div>
+        <div className="rounded-2xl overflow-hidden border border-[#262626] mt-4">
+          <AdminPagination
+            totalItems={filteredSubjects.length}
+            currentPage={currentPage}
+            pageSize={pageSize}
+            onPageChange={setCurrentPage}
+            onPageSizeChange={setPageSize}
+            pageSizeOptions={[12, 24, 48]}
+            itemLabel="subjects"
+          />
+        </div>
+        </>
       )}
 
       {/* Add / Edit Subject Modal */}

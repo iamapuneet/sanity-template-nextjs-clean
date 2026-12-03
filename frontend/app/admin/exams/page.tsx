@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from 'react'
 import { Icons } from '@/components/admin/Icons'
 import { TableSkeleton } from '@/app/components/Shimmer'
+import AdminPagination from '@/components/admin/AdminPagination'
 
 export default function ExamsManagementPage() {
   const [exams, setExams] = useState<any[]>([])
@@ -10,6 +11,8 @@ export default function ExamsManagementPage() {
   const [loading, setLoading] = useState(true)
   const [modalOpen, setModalOpen] = useState(false)
   const [editingExam, setEditingExam] = useState<any>(null)
+  const [currentPage, setCurrentPage] = useState(1)
+  const [pageSize, setPageSize] = useState(12)
 
   const [form, setForm] = useState({
     name: '',
@@ -144,8 +147,9 @@ export default function ExamsManagementPage() {
           No exams found. Click "Create Exam" to add one.
         </div>
       ) : (
+        <>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
-          {exams.map((exam) => (
+          {exams.slice((currentPage - 1) * pageSize, currentPage * pageSize).map((exam) => (
             <div
               key={exam.id}
               className="p-5 rounded-2xl bg-[#111111] border border-[#262626] hover:border-[#3F3F46] transition-all flex flex-col justify-between group"
@@ -200,6 +204,18 @@ export default function ExamsManagementPage() {
             </div>
           ))}
         </div>
+        <div className="rounded-2xl overflow-hidden border border-[#262626] mt-4">
+          <AdminPagination
+            totalItems={exams.length}
+            currentPage={currentPage}
+            pageSize={pageSize}
+            onPageChange={setCurrentPage}
+            onPageSizeChange={setPageSize}
+            pageSizeOptions={[12, 24, 48]}
+            itemLabel="exams"
+          />
+        </div>
+        </>
       )}
 
       {/* Create / Edit Modal */}

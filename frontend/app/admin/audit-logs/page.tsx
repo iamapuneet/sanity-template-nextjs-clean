@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from 'react'
 import { Icons } from '@/components/admin/Icons'
+import AdminPagination from '@/components/admin/AdminPagination'
 import { toast } from 'sonner'
 
 interface AuditLogItem {
@@ -23,6 +24,8 @@ export default function AuditLogsPage() {
   const [logs, setLogs] = useState<AuditLogItem[]>([])
   const [loading, setLoading] = useState(true)
   const [actionFilter, setActionFilter] = useState('all')
+  const [currentPage, setCurrentPage] = useState(1)
+  const [pageSize, setPageSize] = useState(20)
 
   const fetchLogs = async () => {
     try {
@@ -132,7 +135,7 @@ export default function AuditLogsPage() {
                   </td>
                 </tr>
               ) : (
-                logs.map((log) => (
+                logs.slice((currentPage - 1) * pageSize, currentPage * pageSize).map((log) => (
                   <tr key={log.id} className="hover:bg-[#171717]/50 transition-colors">
                     <td className="py-3 px-4 text-[#737373] whitespace-nowrap font-mono text-[11px]">
                       {new Date(log.created_at).toLocaleString()}
@@ -178,6 +181,14 @@ export default function AuditLogsPage() {
             </tbody>
           </table>
         </div>
+        <AdminPagination
+          totalItems={logs.length}
+          currentPage={currentPage}
+          pageSize={pageSize}
+          onPageChange={setCurrentPage}
+          onPageSizeChange={setPageSize}
+          itemLabel="audit logs"
+        />
       </div>
     </div>
   )

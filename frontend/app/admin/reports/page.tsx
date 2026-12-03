@@ -3,11 +3,14 @@
 import React, { useEffect, useState } from 'react'
 import { Icons } from '@/components/admin/Icons'
 import { TableSkeleton } from '@/app/components/Shimmer'
+import AdminPagination from '@/components/admin/AdminPagination'
 
 export default function ReportsManagementPage() {
   const [reports, setReports] = useState<any[]>([])
   const [loading, setLoading] = useState(true)
   const [statusFilter, setStatusFilter] = useState('all')
+  const [currentPage, setCurrentPage] = useState(1)
+  const [pageSize, setPageSize] = useState(10)
 
   const fetchReports = async () => {
     try {
@@ -88,7 +91,7 @@ export default function ReportsManagementPage() {
         </div>
       ) : (
         <div className="space-y-4">
-          {reports.map((rep) => (
+          {reports.slice((currentPage - 1) * pageSize, currentPage * pageSize).map((rep) => (
             <div
               key={rep.id}
               className="p-5 rounded-2xl bg-[#111111] border border-[#262626] hover:border-[#3F3F46] transition-all space-y-3"
@@ -171,6 +174,16 @@ export default function ReportsManagementPage() {
               </div>
             </div>
           ))}
+          <div className="rounded-2xl overflow-hidden border border-[#262626]">
+            <AdminPagination
+              totalItems={reports.length}
+              currentPage={currentPage}
+              pageSize={pageSize}
+              onPageChange={setCurrentPage}
+              onPageSizeChange={setPageSize}
+              itemLabel="reports"
+            />
+          </div>
         </div>
       )}
     </div>

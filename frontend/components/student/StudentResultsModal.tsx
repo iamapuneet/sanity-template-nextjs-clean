@@ -46,6 +46,38 @@ export default function StudentResultsModal({
   const [loading, setLoading] = useState<boolean>(true)
   const [error, setError] = useState<string | null>(null)
   const [searchQuery, setSearchQuery] = useState('')
+  const [deleteAttemptId, setDeleteAttemptId] = useState<number | null>(null)
+  const [deletePassword, setDeletePassword] = useState('')
+  const [deleteError, setDeleteError] = useState<string | null>(null)
+  const [deleting, setDeleting] = useState(false)
+
+  const handleDeleteAttempt = async (attemptId: number) => {
+    if (!deletePassword.trim()) {
+      setDeleteError('Please enter your student password to delete this attempt.')
+      return
+    }
+    try {
+      setDeleting(true)
+      setDeleteError(null)
+      const res = await fetch(`/api/student/attempts/${attemptId}`, {
+        method: 'DELETE',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ student_password: deletePassword }),
+      })
+      const json = await res.json()
+      if (json.success) {
+        setAttempts((prev) => prev.filter((a) => a.id !== attemptId))
+        setDeleteAttemptId(null)
+        setDeletePassword('')
+      } else {
+        setDeleteError(json.error || 'Failed to delete attempt')
+      }
+    } catch (err) {
+      setDeleteError('Network error while deleting attempt')
+    } finally {
+      setDeleting(false)
+    }
+  }
 
   useEffect(() => {
     if (!isOpen || !studentId) return
@@ -288,11 +320,67 @@ export default function StudentResultsModal({
                     <span>Full Report</span>
                     <Icons.ExternalLink size={12} />
                   </Link>
+
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setDeleteAttemptId(att.id)
+                      setDeletePassword('')
+                      setDeleteError(null)
+                    }}
+                    className="p-2 rounded-xl bg-[#1A1A1A] hover:bg-red-950/50 text-[#A1A1AA] hover:text-red-400 border border-[#2B2B2B] hover:border-red-800/60 transition-colors cursor-pointer"
+                    title="Delete Attempt (Requires Student Password)"
+                  >
+                    <Icons.Trash size={14} />
+                  </button>
                 </div>
               </div>
             ))
           )}
         </div>
+
+        {/* Student Password Prompt for Attempt Deletion */}
+        {deleteAttemptId !== null && (
+          <div className="px-6 py-4 bg-[#171111] border-t border-red-900/40 space-y-2.5">
+            <div className="text-xs font-bold text-red-300">
+              Confirm Attempt Deletion — Enter Student Password
+            </div>
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+              <input
+                type="password"
+                value={deletePassword}
+                onChange={(e) => {
+                  setDeletePassword(e.target.value)
+                  setDeleteError(null)
+                }}
+                placeholder="Enter your student password..."
+                className="flex-1 px-3 py-1.5 rounded-xl bg-[#111111] border border-[#333] text-xs text-white focus:outline-hidden focus:border-red-500"
+              />
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setDeleteAttemptId(null)
+                    setDeletePassword('')
+                    setDeleteError(null)
+                  }}
+                  className="px-3 py-1.5 rounded-xl bg-[#202020] text-[#A1A1AA] hover:text-white text-xs font-semibold cursor-pointer"
+                >
+                  Cancel
+                </button>
+                <button
+                  type="button"
+                  disabled={deleting}
+                  onClick={() => handleDeleteAttempt(deleteAttemptId)}
+                  className="px-3.5 py-1.5 rounded-xl bg-red-600 hover:bg-red-500 text-white text-xs font-bold cursor-pointer disabled:opacity-50"
+                >
+                  {deleting ? 'Deleting...' : 'Confirm Delete'}
+                </button>
+              </div>
+            </div>
+            {deleteError && <p className="text-[11px] text-red-400">{deleteError}</p>}
+          </div>
+        )}
 
         {/* Footer */}
         <div className="px-6 py-3 bg-[#111111] border-t border-[#202020] flex items-center justify-between text-xs text-[#71717A]">

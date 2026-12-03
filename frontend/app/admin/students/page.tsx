@@ -5,6 +5,7 @@ import Link from 'next/link'
 import Modal from '@/components/admin/Modal'
 import { Icons } from '@/components/admin/Icons'
 import { TableSkeleton } from '@/app/components/Shimmer'
+import AdminPagination from '@/components/admin/AdminPagination'
 import { toast } from 'sonner'
 
 export default function StudentsManagementPage() {
@@ -13,6 +14,8 @@ export default function StudentsManagementPage() {
   const [search, setSearch] = useState('')
   const [statusFilter, setStatusFilter] = useState('all')
   const [includeDeleted, setIncludeDeleted] = useState(false)
+  const [currentPage, setCurrentPage] = useState(1)
+  const [pageSize, setPageSize] = useState(10)
 
   const [modalOpen, setModalOpen] = useState(false)
   const [editingStudent, setEditingStudent] = useState<any>(null)
@@ -237,6 +240,7 @@ export default function StudentsManagementPage() {
         ) : students.length === 0 ? (
           <div className="py-16 text-center text-xs text-[#71717A]">No candidates found.</div>
         ) : (
+          <>
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse">
               <thead>
@@ -251,7 +255,7 @@ export default function StudentsManagementPage() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-[#1F1F1F] text-xs text-[#FAFAFA]">
-                {students.map((st) => {
+                {students.slice((currentPage - 1) * pageSize, currentPage * pageSize).map((st) => {
                   const isDeleted = st.account_status === 'deleted' || Boolean(st.deleted_at)
 
                   return (
@@ -355,6 +359,15 @@ export default function StudentsManagementPage() {
               </tbody>
             </table>
           </div>
+          <AdminPagination
+            totalItems={students.length}
+            currentPage={currentPage}
+            pageSize={pageSize}
+            onPageChange={setCurrentPage}
+            onPageSizeChange={setPageSize}
+            itemLabel="students"
+          />
+          </>
         )}
       </div>
 
