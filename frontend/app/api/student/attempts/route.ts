@@ -45,10 +45,19 @@ export async function GET(req: NextRequest) {
         s.full_name as student_name,
         s.email as student_email,
         asm.title as assessment_title,
-        asm.duration_minutes
+        asm.duration_minutes,
+        asm.subject_id,
+        COALESCE(sub.name, 'General') as subject_name,
+        COALESCE(sub.code, 'GEN') as subject_code,
+        asm.topic_id,
+        top.name as topic_name,
+        COALESCE(asm.difficulty_level, 'medium') as difficulty_level,
+        COALESCE(asm.assessment_type, 'mock') as assessment_type
       FROM assessment_attempts att
       JOIN students s ON att.student_id = s.id
       JOIN assessments asm ON att.assessment_id = asm.id
+      LEFT JOIN subjects sub ON asm.subject_id = sub.id
+      LEFT JOIN topics top ON asm.topic_id = top.id
       WHERE att.student_id = ? AND att.status = 'submitted'
       ORDER BY att.id DESC`,
       [studentId]

@@ -731,15 +731,14 @@ function PracticePortalContent() {
           {/* Right Header Navigation */}
           <div className="flex items-center gap-2 sm:gap-2.5">
             {currentStudent && (
-              <button
-                type="button"
-                onClick={() => setShowResultsModal(true)}
+              <Link
+                href="/my-results"
                 className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#1C1C1C] hover:bg-[#252525] border border-[#303030] text-xs font-semibold text-[#FAFAFA] transition-colors cursor-pointer group"
-                title="View your completed test submissions & reports"
+                title="View your performance analytics, monthly graphs & test reports"
               >
                 <span className="text-xs">📊</span>
                 <span className="hidden sm:inline">My Results</span>
-              </button>
+              </Link>
             )}
 
             {currentStudent && (
