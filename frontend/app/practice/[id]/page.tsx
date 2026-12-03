@@ -470,7 +470,7 @@ export default function ExamLiveInterface({ params }: { params: Promise<{ id: st
       })
 
       const json = await res.json()
-      if (json.success) {
+      if (json.success && attemptId) {
         router.push(`/practice/result/${encodeUrlId(attemptId)}`)
       } else {
         alert(json.error || 'Submission failed.')
