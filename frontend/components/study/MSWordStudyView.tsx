@@ -3,29 +3,7 @@
 import React, { useState, useEffect, useMemo } from 'react'
 import Link from 'next/link'
 import { Icons } from '@/components/admin/Icons'
-
-interface QuestionOption {
-  key: string
-  text: string
-  text_hi?: string | null
-  is_correct: boolean
-}
-
-interface StudyQuestion {
-  id: number
-  order: number
-  question_text: string
-  question_text_hi?: string | null
-  explanation?: string | null
-  explanation_hi?: string | null
-  options: QuestionOption[]
-}
-
-interface QuestionSet {
-  id: number
-  title: string
-  questions: StudyQuestion[]
-}
+import MSWordConceptNotes from './MSWordConceptNotes'
 
 const SECTION_META = [
   { id: 's1', num: 1, title: 'MS Word क्या है? (Introduction)', keywords: 'ms word परिचय introduction wysiwyg docx doc' },
@@ -49,7 +27,6 @@ const SECTION_META = [
   { id: 's19', num: 19, title: 'Shortcut Cheat Sheet (एक नज़र में)', keywords: 'shortcut cheat sheet ctrl alt shift f1 f5 f7 f9 f12' },
   { id: 's20', num: 20, title: 'परीक्षा के लिए Quick Revision', keywords: 'quick revision exam points default font zoom extension' },
   { id: 's21', num: 21, title: 'अतिरिक्त Shortcuts और Important Terms', keywords: 'widow orphan collate hyphenation mark entry content controls compatibility mode' },
-  { id: 's22', num: 22, title: 'प्रश्न बैंक – सभी Mock Test प्रश्न उत्तर सहित', keywords: 'question bank mock test quiz mcq answers' },
 ]
 
 const Kbd = ({ children }: { children: React.ReactNode }) => (
@@ -71,13 +48,9 @@ const NoteBox = ({ children }: { children: React.ReactNode }) => (
 )
 
 export default function MSWordStudyView() {
+  const [activeTab, setActiveTab] = useState<'guide' | 'concepts'>('guide')
   const [searchQuery, setSearchQuery] = useState('')
   const [completed, setCompleted] = useState<Record<string, boolean>>({})
-  const [questionSets, setQuestionSets] = useState<QuestionSet[]>([])
-  const [loadingQuestions, setLoadingQuestions] = useState(true)
-  const [quizMode, setQuizMode] = useState(false)
-  const [quizAnswers, setQuizAnswers] = useState<Record<string, string>>({})
-  const [openSets, setOpenSets] = useState<Record<number, boolean>>({})
 
   useEffect(() => {
     try {
@@ -85,31 +58,6 @@ export default function MSWordStudyView() {
       if (saved) setCompleted(JSON.parse(saved))
     } catch {
       // ignore
-    }
-  }, [])
-
-  useEffect(() => {
-    let cancelled = false
-    async function loadQuestions() {
-      try {
-        setLoadingQuestions(true)
-        const res = await fetch('/api/student/study-questions?topic_id=586')
-        const data = await res.json()
-        if (!cancelled && data.success && Array.isArray(data.sets)) {
-          setQuestionSets(data.sets)
-          if (data.sets.length > 0) {
-            setOpenSets({ [data.sets[0].id]: true })
-          }
-        }
-      } catch {
-        // ignore
-      } finally {
-        if (!cancelled) setLoadingQuestions(false)
-      }
-    }
-    loadQuestions()
-    return () => {
-      cancelled = true
     }
   }, [])
 
@@ -122,11 +70,6 @@ export default function MSWordStudyView() {
       // ignore
     }
   }
-
-  const totalQuestions = useMemo(
-    () => questionSets.reduce((acc, s) => acc + s.questions.length, 0),
-    [questionSets]
-  )
 
   const completedCount = useMemo(
     () => SECTION_META.filter((s) => completed[s.id]).length,
@@ -141,37 +84,8 @@ export default function MSWordStudyView() {
     if (!qLower) return true
     const meta = SECTION_META.find((s) => s.id === id)
     if (!meta) return true
-    if (meta.title.toLowerCase().includes(qLower) || meta.keywords.toLowerCase().includes(qLower)) {
-      return true
-    }
-    if (id === 's22') {
-      return questionSets.some((s) =>
-        s.questions.some(
-          (q) =>
-            q.question_text.toLowerCase().includes(qLower) ||
-            (q.question_text_hi && q.question_text_hi.toLowerCase().includes(qLower))
-        )
-      )
-    }
-    return false
+    return meta.title.toLowerCase().includes(qLower) || meta.keywords.toLowerCase().includes(qLower)
   }
-
-  const quizScore = useMemo(() => {
-    let correct = 0
-    let answered = 0
-    for (const set of questionSets) {
-      for (const q of set.questions) {
-        const key = `${set.id}-${q.id}`
-        const picked = quizAnswers[key]
-        if (picked) {
-          answered++
-          const right = q.options.find((o) => o.is_correct)
-          if (right && right.key === picked) correct++
-        }
-      }
-    }
-    return { correct, answered }
-  }, [questionSets, quizAnswers])
 
   const SectionHeader = ({ id, num, title, en }: { id: string; num: number; title: string; en?: string }) => (
     <div className="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-[#262626]">
@@ -205,7 +119,7 @@ export default function MSWordStudyView() {
               Microsoft Word – पूरी गाइड (Beginner → Exam Ready)
             </h2>
             <p className="text-xs sm:text-sm text-blue-100/80 mt-1">
-              इतिहास, हर वर्ज़न का नया फीचर, 2007 से पहले और बाद की तुलना, Ribbon के सभी Tabs, Tables, Mail Merge, Shortcuts और {totalQuestions || 323} अभ्यास प्रश्न।
+              इतिहास, हर वर्ज़न का नया फीचर, 2007 से पहले और बाद की तुलना, Ribbon के सभी Tabs, Tables, Mail Merge और Shortcuts।
             </p>
           </div>
           <Link
@@ -219,7 +133,7 @@ export default function MSWordStudyView() {
         <div className="flex flex-wrap gap-2 text-[11px]">
           <span className="px-2.5 py-1 rounded-full bg-white/10 text-blue-100">राजस्थान · UP · बिहार · SSC लेवल</span>
           <span className="px-2.5 py-1 rounded-full bg-white/10 text-blue-100">हिंदी + English शब्द</span>
-          <span className="px-2.5 py-1 rounded-full bg-white/10 text-blue-100">22 अध्याय + {totalQuestions || 323} प्रश्न</span>
+          <span className="px-2.5 py-1 rounded-full bg-white/10 text-blue-100">21 अध्याय (Complete Guide)</span>
         </div>
 
         {/* Progress */}
@@ -237,7 +151,37 @@ export default function MSWordStudyView() {
         </div>
       </div>
 
-      {/* Search & Quick Jump */}
+      {/* Mode Tabs: Complete Guide vs Concept Notes */}
+      <div className="flex flex-wrap items-center gap-2 bg-[#121212] rounded-2xl border border-[#262626] p-2">
+        <button
+          type="button"
+          onClick={() => setActiveTab('guide')}
+          className={`flex-1 min-w-[180px] px-4 py-2.5 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
+            activeTab === 'guide'
+              ? 'bg-blue-600 text-white shadow-xs'
+              : 'bg-[#181818] text-[#A1A1AA] hover:text-white'
+          }`}
+        >
+          📘 Complete Student Guide (21 Chapters)
+        </button>
+        <button
+          type="button"
+          onClick={() => setActiveTab('concepts')}
+          className={`flex-1 min-w-[180px] px-4 py-2.5 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
+            activeTab === 'concepts'
+              ? 'bg-emerald-600 text-white shadow-xs'
+              : 'bg-[#181818] text-[#A1A1AA] hover:text-white'
+          }`}
+        >
+          ⚡ Concept Notes – MCQ Revision (27 Topics)
+        </button>
+      </div>
+
+      {activeTab === 'concepts' ? (
+        <MSWordConceptNotes />
+      ) : (
+        <>
+          {/* Search & Quick Jump */}
       <div className="bg-[#121212] rounded-2xl border border-[#262626] p-4 space-y-3">
         <div className="relative">
           <Icons.Search size={14} className="absolute left-3 top-1/2 -translate-y-1/2 text-[#71717A]" />
@@ -679,153 +623,7 @@ export default function MSWordStudyView() {
           </div>
         </section>
       )}
-
-      {/* Section 22: Question Bank + Interactive Quiz */}
-      {matchesSection('s22') && (
-        <section id="s22" className="bg-[#121212] rounded-2xl border border-[#262626] p-5 space-y-4">
-          <SectionHeader id="s22" num={22} title={`प्रश्न बैंक – सभी Mock Test प्रश्न उत्तर सहित (${totalQuestions} प्रश्न)`} />
-
-          <div className="flex flex-wrap items-center justify-between gap-3 bg-[#181818] border border-[#262626] rounded-xl p-3">
-            <div className="text-xs text-[#A1A1AA]">
-              {quizMode ? (
-                <span>
-                  Quiz Mode चालू है — Score:{' '}
-                  <strong className="text-emerald-400">{quizScore.correct}</strong> / {quizScore.answered} हल किए
-                </span>
-              ) : (
-                <span>सभी उत्तर हरे रंग (✔) में चिह्नित हैं। खुद को परखने के लिए Quiz Mode चालू करें।</span>
-              )}
-            </div>
-            <div className="flex items-center gap-2">
-              {quizMode && (
-                <button
-                  type="button"
-                  onClick={() => setQuizAnswers({})}
-                  className="px-2.5 py-1 rounded-lg bg-[#222] text-xs text-[#D4D4D8] hover:text-white border border-[#333]"
-                >
-                  Reset Quiz
-                </button>
-              )}
-              <button
-                type="button"
-                onClick={() => setQuizMode((v) => !v)}
-                className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors ${
-                  quizMode
-                    ? 'bg-amber-600 hover:bg-amber-500 text-white'
-                    : 'bg-blue-600 hover:bg-blue-500 text-white'
-                }`}
-              >
-                {quizMode ? '📖 Answer View देखें' : '🎯 Interactive Quiz Mode'}
-              </button>
-            </div>
-          </div>
-
-          {loadingQuestions ? (
-            <div className="py-8 text-center text-xs text-[#71717A]">Loading {323} MS Word questions...</div>
-          ) : questionSets.length === 0 ? (
-            <div className="py-6 text-center text-xs text-[#71717A]">No questions found for MS Word.</div>
-          ) : (
-            <div className="space-y-3">
-              {questionSets.map((set) => {
-                const filteredQs = qLower
-                  ? set.questions.filter(
-                      (q) =>
-                        q.question_text.toLowerCase().includes(qLower) ||
-                        (q.question_text_hi && q.question_text_hi.toLowerCase().includes(qLower))
-                    )
-                  : set.questions
-                if (qLower && filteredQs.length === 0) return null
-                const isOpen = Boolean(openSets[set.id] || qLower)
-
-                return (
-                  <div key={set.id} className="border border-[#2A2A2A] rounded-xl bg-[#161616] overflow-hidden">
-                    <button
-                      type="button"
-                      onClick={() => setOpenSets((prev) => ({ ...prev, [set.id]: !prev[set.id] }))}
-                      className="w-full px-4 py-3 flex items-center justify-between text-left bg-[#1A1A1A] hover:bg-[#202020] transition-colors"
-                    >
-                      <span className="text-xs sm:text-sm font-semibold text-blue-300">
-                        {isOpen ? '▾' : '▸'} {set.title}
-                      </span>
-                      <span className="text-[11px] text-[#A1A1AA] font-mono shrink-0">
-                        {filteredQs.length} प्रश्न
-                      </span>
-                    </button>
-
-                    {isOpen && (
-                      <div className="p-3 sm:p-4 space-y-3">
-                        {filteredQs.map((q) => {
-                          const ansKey = `${set.id}-${q.id}`
-                          const picked = quizAnswers[ansKey]
-                          const showSolution = !quizMode || Boolean(picked)
-
-                          return (
-                            <div key={q.id} className="p-3.5 rounded-xl bg-[#121212] border border-[#262626] space-y-2">
-                              <div className="text-xs sm:text-sm font-semibold text-[#FAFAFA]">
-                                {q.order}. {q.question_text_hi || q.question_text}
-                                {q.question_text_hi && (
-                                  <div className="text-[11px] font-normal text-[#8E8E93] mt-0.5">{q.question_text}</div>
-                                )}
-                              </div>
-
-                              <div className="space-y-1.5">
-                                {q.options.map((opt) => {
-                                  const isPicked = picked === opt.key
-                                  const isCorrect = opt.is_correct
-
-                                  let cls = 'bg-[#181818] border-[#2A2A2A] text-[#D4D4D8]'
-                                  if (showSolution && isCorrect) {
-                                    cls = 'bg-emerald-950/60 border-emerald-600/60 text-emerald-200 font-semibold'
-                                  } else if (quizMode && isPicked && !isCorrect) {
-                                    cls = 'bg-red-950/60 border-red-600/60 text-red-200'
-                                  }
-
-                                  if (quizMode) {
-                                    return (
-                                      <button
-                                        key={opt.key}
-                                        type="button"
-                                        disabled={Boolean(picked)}
-                                        onClick={() => setQuizAnswers((prev) => ({ ...prev, [ansKey]: opt.key }))}
-                                        className={`w-full text-left px-3 py-1.5 rounded-lg border text-xs transition-colors ${cls}`}
-                                      >
-                                        {showSolution && isCorrect ? '✔ ' : ''}
-                                        {opt.key}) {opt.text_hi || opt.text}
-                                        {opt.text_hi && opt.text_hi !== opt.text && (
-                                          <span className="text-[#8E8E93]"> ({opt.text})</span>
-                                        )}
-                                      </button>
-                                    )
-                                  }
-
-                                  return (
-                                    <div key={opt.key} className={`px-3 py-1.5 rounded-lg border text-xs ${cls}`}>
-                                      {isCorrect ? '✔ ' : ''}
-                                      {opt.key}) {opt.text_hi || opt.text}
-                                      {opt.text_hi && opt.text_hi !== opt.text && (
-                                        <span className="text-[#8E8E93]"> ({opt.text})</span>
-                                      )}
-                                    </div>
-                                  )
-                                })}
-                              </div>
-
-                              {showSolution && (q.explanation_hi || q.explanation) && (
-                                <div className="text-[11px] text-[#A1A1AA] bg-[#171717] rounded-lg px-3 py-2 border border-[#242424]">
-                                  💡 {q.explanation_hi || q.explanation}
-                                </div>
-                              )}
-                            </div>
-                          )
-                        })}
-                      </div>
-                    )}
-                  </div>
-                )
-              })}
-            </div>
-          )}
-        </section>
+        </>
       )}
     </div>
   )

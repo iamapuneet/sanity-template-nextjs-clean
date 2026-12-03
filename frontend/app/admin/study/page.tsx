@@ -266,6 +266,43 @@ function AdminStudyContent() {
               })}
             </div>
           </div>
+
+          {/* Direct Study Module Quick Select */}
+          <div className="flex flex-wrap items-center gap-2 bg-[#111111] rounded-2xl border border-[#262626] p-3">
+            <span className="text-[11px] font-mono uppercase tracking-wider text-[#71717A] mr-1">
+              Available Guides:
+            </span>
+            <button
+              type="button"
+              onClick={() => {
+                setSelectedSubjectId(1)
+                setSelectedTopicId(540)
+                router.replace('/admin/study?subject=1&topic=540')
+              }}
+              className={`px-3.5 py-2 rounded-xl text-xs font-semibold border transition-all cursor-pointer flex items-center gap-2 ${
+                isOperatingSystemModule
+                  ? 'bg-blue-600 text-white border-blue-500 shadow-xs'
+                  : 'bg-[#181818] text-[#D4D4D8] border-[#2C2C2C] hover:text-white hover:bg-[#202020]'
+              }`}
+            >
+              <span>💻 Operating System (5 Units + Simulators)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setSelectedSubjectId(1)
+                setSelectedTopicId(586)
+                router.replace('/admin/study?subject=1&topic=586')
+              }}
+              className={`px-3.5 py-2 rounded-xl text-xs font-semibold border transition-all cursor-pointer flex items-center gap-2 ${
+                isMSWordModule
+                  ? 'bg-emerald-600 text-white border-emerald-500 shadow-xs'
+                  : 'bg-[#181818] text-[#D4D4D8] border-[#2C2C2C] hover:text-white hover:bg-[#202020]'
+              }`}
+            >
+              <span>📝 MS Word (21 Chapters + 27 Concept Notes)</span>
+            </button>
+          </div>
         </>
       )}
 
@@ -398,7 +435,7 @@ function AdminStudyContent() {
                   className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold transition-colors flex items-center gap-2"
                 >
                   <Icons.BookOpen size={14} />
-                  <span>View MS Word Guide (22 Chapters)</span>
+                  <span>View MS Word Guide (21 Chapters)</span>
                 </button>
                 <Link
                   href="/admin/practice-tests"
