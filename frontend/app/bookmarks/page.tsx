@@ -273,30 +273,31 @@ function BookmarksPageContent() {
   const endItem = Math.min(safePage * pageSize, totalItems)
 
   return (
-    <div className="min-h-screen bg-[#0D0D0D] text-[#FAFAFA] flex flex-col font-sans">
-      {/* Top Bar */}
-      <header className="sticky top-0 z-30 bg-[#121212]/95 backdrop-blur-md border-b border-[#262626] px-4 sm:px-6 py-3.5 shadow-sm">
-        <div className="max-w-6xl mx-auto flex items-center justify-between gap-3">
-          <div className="flex items-center gap-3">
-            <Link href="/practice" className="flex items-center gap-2.5 group">
-              <ExamForgeLogo variant="badge" size={20} className="w-9 h-9 rounded-xl" />
-              <div>
-                <h1 className="text-base sm:text-lg font-extrabold tracking-tight text-white leading-tight flex items-center gap-2">
-                  <span>Saved Bookmarks</span>
-                  <span className="px-2 py-0.5 rounded-full bg-white text-black text-[11px] font-mono font-black">
-                    {bookmarks.length}
-                  </span>
-                </h1>
-                <p className="text-[11px] text-[#737373] font-mono hidden sm:block">
-                  Subject-wise Revision Vault (सहेजे गए प्रश्न)
-                </p>
-              </div>
-            </Link>
+    <div className="min-h-screen bg-[#0D0D0D] text-[#FAFAFA] flex flex-col font-sans pt-20">
+      {/* Main Content */}
+      <main className="max-w-6xl mx-auto w-full px-4 sm:px-6 py-6 sm:py-8 space-y-6 flex-1">
+        {/* Page Title & Controls */}
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#262626] pb-5">
+          <div>
+            <div className="flex items-center gap-2 text-xs font-mono text-[#71717A] mb-1">
+              <Link href="/practice" className="hover:text-white transition-colors">Practice Hub</Link>
+              <span>/</span>
+              <span className="text-[#FAFAFA]">Saved Bookmarks</span>
+            </div>
+            <h1 className="text-xl sm:text-2xl font-extrabold tracking-tight text-white leading-tight flex items-center gap-2.5">
+              <span>🔖 Saved Bookmarks</span>
+              <span className="px-2.5 py-0.5 rounded-full bg-white text-black text-xs font-mono font-black">
+                {bookmarks.length}
+              </span>
+            </h1>
+            <p className="text-xs text-[#737373] font-mono mt-0.5">
+              Subject-wise Revision Vault (सहेजे गए प्रश्न)
+            </p>
           </div>
 
-          <div className="flex items-center gap-2.5">
+          <div className="flex items-center gap-2.5 flex-wrap">
             {/* Language Switch */}
-            <div className="hidden md:flex items-center rounded-xl bg-[#1C1C1C] p-0.5 border border-[#303030]">
+            <div className="flex items-center rounded-xl bg-[#1C1C1C] p-0.5 border border-[#303030]">
               <button
                 type="button"
                 onClick={() => setLangMode('both')}
@@ -334,10 +335,6 @@ function BookmarksPageContent() {
             </Link>
           </div>
         </div>
-      </header>
-
-      {/* Main Content */}
-      <main className="max-w-6xl mx-auto w-full px-4 sm:px-6 py-6 sm:py-8 space-y-6 flex-1">
         {/* Subject-Wise Summary Cards */}
         <section className="space-y-3">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
