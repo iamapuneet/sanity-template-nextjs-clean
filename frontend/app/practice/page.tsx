@@ -698,9 +698,8 @@ function PracticePortalContent() {
             )}
 
             {currentStudent && (
-              <button
-                type="button"
-                onClick={() => setShowBookmarksModal(true)}
+              <Link
+                href="/bookmarks"
                 className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#1C1C1C] hover:bg-[#252525] border border-[#303030] text-xs font-semibold text-[#FAFAFA] transition-colors cursor-pointer group"
                 title="View your saved question bookmarks"
               >
@@ -709,7 +708,7 @@ function PracticePortalContent() {
                 <span className="px-1.5 py-0.2 rounded-full bg-white text-black font-mono font-black text-[10px]">
                   {bookmarkCount}
                 </span>
-              </button>
+              </Link>
             )}
 
             {currentStudent && (

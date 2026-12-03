@@ -1,6 +1,7 @@
 'use client'
 
 import React, { useState, useEffect, useMemo } from 'react'
+import Link from 'next/link'
 import { Icons } from '@/components/admin/Icons'
 
 interface Option {
@@ -206,6 +207,15 @@ export default function BookmarkModal({
           </div>
 
           <div className="flex items-center gap-3">
+            <Link
+              href="/bookmarks"
+              onClick={onClose}
+              className="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-[#202020] hover:bg-[#2A2A2A] border border-[#333] text-xs font-bold text-white transition-colors"
+            >
+              <span>Full Screen</span>
+              <span>↗</span>
+            </Link>
+
             {/* Language switch */}
             <div className="hidden sm:flex items-center rounded-xl bg-[#202020] p-0.5 border border-[#303030]">
               <button

@@ -286,11 +286,10 @@ export default function ExamResultPage({ params }: { params: Promise<{ attemptId
             <span className="hidden sm:inline">Print / PDF</span>
           </button>
 
-          {/* Bookmarks Modal Button */}
-          <button
-            type="button"
-            onClick={() => setShowBookmarksModal(true)}
-            className="px-3 py-1.5 rounded-xl bg-[#141414] border border-[#262626] hover:bg-[#1E1E1E] text-[#A1A1AA] hover:text-white font-semibold text-xs transition-colors flex items-center gap-1.5 cursor-pointer"
+          {/* Bookmarks Page Link */}
+          <Link
+            href="/bookmarks"
+            className="px-3 py-1.5 rounded-xl bg-[#141414] border border-[#262626] hover:bg-[#1E1E1E] text-[#A1A1AA] hover:text-white font-semibold text-xs transition-colors flex items-center gap-1.5"
           >
             <Icons.BookmarkFilled
               size={13}
@@ -300,7 +299,7 @@ export default function ExamResultPage({ params }: { params: Promise<{ attemptId
             <span className="px-1.5 py-0.2 rounded-full bg-[#222222] text-white font-mono font-bold text-[10px]">
               {bookmarkedQIds.size}
             </span>
-          </button>
+          </Link>
 
           <Link
             href="/practice"
