@@ -389,12 +389,17 @@ function PracticePortalContent() {
     return null
   }, [searchParams])
 
+  const initialMode = useMemo<'practice' | 'pyq'>(() => {
+    return searchParams.get('mode') === 'pyq' ? 'pyq' : 'practice'
+  }, [searchParams])
+
   const [assessments, setAssessments] = useState<AssessmentItem[]>([])
   const [subjects, setSubjects] = useState<SubjectItem[]>([])
   const [currentStudent, setCurrentStudent] = useState<any>(null)
   const [loading, setLoading] = useState(true)
 
   // Guided Flow States
+  const [studyMode, setStudyMode] = useState<'practice' | 'pyq'>(initialMode)
   const [currentStep, setCurrentStep] = useState<1 | 2 | 3 | 4>(initialStep)
   const [selectedSubjectId, setSelectedSubjectId] = useState<string>(initialSubject)
   const [selectedTopic, setSelectedTopic] = useState<string>(initialTopic)
@@ -408,11 +413,12 @@ function PracticePortalContent() {
 
   // Sync state if browser back/forward buttons change searchParams
   useEffect(() => {
+    setStudyMode(initialMode)
     setCurrentStep(initialStep)
     setSelectedSubjectId(initialSubject)
     setSelectedTopic(initialTopic)
     setSelectedDifficulty(initialDiff)
-  }, [initialStep, initialSubject, initialTopic, initialDiff])
+  }, [initialMode, initialStep, initialSubject, initialTopic, initialDiff])
 
   // Fetch bookmarks count
   useEffect(() => {
@@ -471,15 +477,40 @@ function PracticePortalContent() {
     step: 1 | 2 | 3 | 4,
     subId: string,
     topicName: string,
-    diff: string | null
+    diff: string | null,
+    modeOverride?: 'practice' | 'pyq'
   ) => {
     const params = new URLSearchParams()
+    const activeMode = modeOverride || studyMode
+    if (activeMode === 'pyq') params.set('mode', 'pyq')
     params.set('step', String(step))
     if (subId && subId !== 'all') params.set('subject', subId)
     if (topicName && topicName !== 'all') params.set('topic', topicName)
     if (diff) params.set('diff', diff)
     const newUrl = `${window.location.pathname}?${params.toString()}`
-    window.history.pushState({ step, subId, topicName, diff }, '', newUrl)
+    window.history.pushState({ mode: activeMode, step, subId, topicName, diff }, '', newUrl)
+  }
+
+  // Assessments scoped to selected Mode (Practice Questions vs Previous Papers)
+  const modeCounts = useMemo(() => {
+    const pyqCount = assessments.filter((t) => t.assessment_type === 'pyq').length
+    const practiceCount = assessments.length - pyqCount
+    return { practice: practiceCount, pyq: pyqCount }
+  }, [assessments])
+
+  const modeAssessments = useMemo(() => {
+    return assessments.filter((t) =>
+      studyMode === 'pyq' ? t.assessment_type === 'pyq' : t.assessment_type !== 'pyq'
+    )
+  }, [assessments, studyMode])
+
+  const handleSelectMode = (mode: 'practice' | 'pyq') => {
+    setStudyMode(mode)
+    setSelectedSubjectId('all')
+    setSelectedTopic('all')
+    setSelectedDifficulty(null)
+    setCurrentStep(1)
+    updateUrlParams(1, 'all', 'all', null, mode)
   }
 
   // Normalizer helper: maps difficulty to 'easy', 'medium', or 'hard'
@@ -498,7 +529,7 @@ function PracticePortalContent() {
   // Subject test counts
   const subjectTestCounts = useMemo(() => {
     const map: Record<string, number> = {
-      all: assessments.length,
+      all: modeAssessments.length,
       '1': 0,
       '2': 0,
       '3': 0,
@@ -506,7 +537,7 @@ function PracticePortalContent() {
       full_mock: 0,
     }
 
-    assessments.forEach((t) => {
+    modeAssessments.forEach((t) => {
       if (t.subject_id === null) {
         map['full_mock'] = (map['full_mock'] || 0) + 1
       } else {
@@ -516,7 +547,7 @@ function PracticePortalContent() {
     })
 
     return map
-  }, [assessments])
+  }, [modeAssessments])
 
   // Topics available for the selected subject
   const availableTopics = useMemo<TopicItem[]>(() => {
@@ -535,7 +566,7 @@ function PracticePortalContent() {
   const topicTestCounts = useMemo(() => {
     const counts: Record<string, number> = {}
     // Scoped tests for this subject
-    const scoped = assessments.filter((t) => {
+    const scoped = modeAssessments.filter((t) => {
       if (selectedSubjectId === 'full_mock') return t.subject_id === null
       if (selectedSubjectId !== 'all') return String(t.subject_id) === String(selectedSubjectId)
       return true
@@ -550,11 +581,11 @@ function PracticePortalContent() {
     }
 
     return counts
-  }, [assessments, selectedSubjectId])
+  }, [modeAssessments, selectedSubjectId])
 
   // Count tests in currently selected subject & topic for each difficulty level
   const difficultyCounts = useMemo(() => {
-    const scoped = assessments.filter((t) => {
+    const scoped = modeAssessments.filter((t) => {
       // 1. Subject match
       if (selectedSubjectId === 'full_mock') {
         if (t.subject_id !== null) return false
@@ -579,11 +610,11 @@ function PracticePortalContent() {
       medium: scoped.filter((t) => normalizeDiff(t.difficulty_level) === 'medium').length,
       hard: scoped.filter((t) => normalizeDiff(t.difficulty_level) === 'hard').length,
     }
-  }, [assessments, selectedSubjectId, selectedTopic])
+  }, [modeAssessments, selectedSubjectId, selectedTopic])
 
   // Final Filtered Assessments for Step 4
   const finalFilteredAssessments = useMemo(() => {
-    return assessments.filter((test) => {
+    return modeAssessments.filter((test) => {
       // 1. Subject match
       if (selectedSubjectId === 'full_mock') {
         if (test.subject_id !== null) return false
@@ -620,7 +651,7 @@ function PracticePortalContent() {
 
       return true
     })
-  }, [assessments, selectedSubjectId, selectedTopic, selectedDifficulty, searchQuery])
+  }, [modeAssessments, selectedSubjectId, selectedTopic, selectedDifficulty, searchQuery])
 
   // Navigation handlers
   const handleProceedToStep2 = (subId?: string) => {
@@ -808,6 +839,93 @@ function PracticePortalContent() {
             </p>
           </div>
         )}
+
+        {/* Mode Selector: Practice Questions vs Previous Papers (PYQs) */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <button
+            type="button"
+            onClick={() => handleSelectMode('practice')}
+            className={`text-left p-4 sm:p-5 rounded-2xl border transition-all cursor-pointer flex items-center justify-between gap-4 ${
+              studyMode === 'practice'
+                ? 'bg-white text-black border-white shadow-lg'
+                : 'bg-[#171717] text-[#FAFAFA] border-[#303030] hover:border-[#52525B] hover:bg-[#1C1C1C]'
+            }`}
+          >
+            <div className="flex items-center gap-3.5">
+              <div
+                className={`w-11 h-11 rounded-xl flex items-center justify-center text-xl shrink-0 ${
+                  studyMode === 'practice' ? 'bg-black text-white' : 'bg-[#222222] text-white'
+                }`}
+              >
+                📝
+              </div>
+              <div>
+                <div className="text-sm sm:text-base font-extrabold tracking-tight">
+                  Practice Questions
+                </div>
+                <div
+                  className={`text-xs ${
+                    studyMode === 'practice' ? 'text-black/70 font-medium' : 'text-[#A3A3A3]'
+                  }`}
+                >
+                  Topic-wise Drills &amp; Mock Tests (अभ्यास प्रश्न)
+                </div>
+              </div>
+            </div>
+            <span
+              className={`px-2.5 py-1 rounded-full text-xs font-mono font-black shrink-0 ${
+                studyMode === 'practice'
+                  ? 'bg-black text-white'
+                  : 'bg-[#242424] text-emerald-400 border border-[#333]'
+              }`}
+            >
+              {modeCounts.practice} Tests
+            </span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => handleSelectMode('pyq')}
+            className={`text-left p-4 sm:p-5 rounded-2xl border transition-all cursor-pointer flex items-center justify-between gap-4 ${
+              studyMode === 'pyq'
+                ? 'bg-amber-400 text-black border-amber-300 shadow-lg'
+                : 'bg-[#171717] text-[#FAFAFA] border-[#303030] hover:border-amber-500/50 hover:bg-[#1C1C1C]'
+            }`}
+          >
+            <div className="flex items-center gap-3.5">
+              <div
+                className={`w-11 h-11 rounded-xl flex items-center justify-center text-xl shrink-0 ${
+                  studyMode === 'pyq'
+                    ? 'bg-black text-amber-300'
+                    : 'bg-amber-950/60 text-amber-300 border border-amber-800/40'
+                }`}
+              >
+                🏛️
+              </div>
+              <div>
+                <div className="text-sm sm:text-base font-extrabold tracking-tight">
+                  Previous Papers &amp; PYQs
+                </div>
+                <div
+                  className={`text-xs ${
+                    studyMode === 'pyq' ? 'text-black/75 font-medium' : 'text-[#A3A3A3]'
+                  }`}
+                >
+                  Old Exam Questions with Year Tags (पिछले प्रश्न-पत्र)
+                </div>
+              </div>
+            </div>
+            <span
+              className={`px-2.5 py-1 rounded-full text-xs font-mono font-black shrink-0 ${
+                studyMode === 'pyq'
+                  ? 'bg-black text-amber-300'
+                  : 'bg-amber-950/60 text-amber-300 border border-amber-800/40'
+              }`}
+            >
+              {modeCounts.pyq} Papers
+            </span>
+          </button>
+        </div>
 
         {/* Top Breadcrumb & Status Bar */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 bg-[#171717] border border-[#303030] p-3 rounded-2xl">
