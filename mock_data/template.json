@@ -1,0 +1,30 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "Sample Mock Test Title",
+  "description": "Brief description of subjects and topics covered.",
+  "source": "Computech Coaching",
+  "assessment_type": "mock",
+  "difficulty_level": "medium",
+  "duration_minutes": 60,
+  "passing_percentage": 40.0,
+  "marks_per_question": 1.0,
+  "negative_marks_per_question": 0.25,
+  "main_topic_name": "Operating System (OS)",
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_name": "Operating System (OS)",
+      "question_text": "Sample English question text?",
+      "question_text_hi": "नमूना हिंदी प्रश्न?",
+      "options": {
+        "A": { "text": "Option A", "text_hi": "विकल्प A", "is_correct": true },
+        "B": { "text": "Option B", "text_hi": "विकल्प B", "is_correct": false },
+        "C": { "text": "Option C", "text_hi": "विकल्प C", "is_correct": false },
+        "D": { "text": "Option D", "text_hi": "विकल्प D", "is_correct": false }
+      },
+      "explanation": "English explanation.",
+      "explanation_hi": "हिंदी व्याख्या।"
+    }
+  ]
+}

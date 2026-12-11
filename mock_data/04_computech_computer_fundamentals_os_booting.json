@@ -3,6 +3,7 @@
   "title": "Informatics Assistant Mock Test – Computer Fundamentals, OS and Booting",
   "description": "A 50-question bilingual practice test based on the supplied notes covering computer fundamentals, hardware, software, operating systems, kernel, system calls, booting, firmware, BIOS/UEFI and memory.",
   "source": "Computech Coaching",
+  "main_topic_name": "Operating System (OS)",
   "difficulty_level": "medium",
   "duration_minutes": 60,
   "passing_percentage": 40.0,
