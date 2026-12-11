@@ -32,6 +32,7 @@ interface MockTestImportPayload {
   exam_name?: string
   title: string
   description?: string
+  source?: string
   assessment_type?: string
   difficulty_level?: 'easy' | 'medium' | 'hard'
   duration_minutes?: number
@@ -324,10 +325,11 @@ export async function POST(req: NextRequest) {
       .replace(/(^-|-$)+/g, '')}-${Date.now()}`
 
     // 1. Insert Assessment
+    const sourceName = payload.source?.trim() || 'json_mock_importer'
     const insertAssessmentQuery = `
       INSERT INTO assessments 
-      (title, slug, description, exam_id, assessment_type, difficulty_level, duration_minutes, total_questions, total_marks, passing_percentage, status, created_at)
-      VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, 'published', NOW())
+      (title, slug, description, exam_id, assessment_type, difficulty_level, duration_minutes, total_questions, total_marks, passing_percentage, status, source, created_at)
+      VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, 'published', $11, NOW())
       RETURNING id
     `
     const assessmentRes = await client.query(insertAssessmentQuery, [
@@ -341,6 +343,7 @@ export async function POST(req: NextRequest) {
       totalQuestions,
       totalMarks,
       payload.passing_percentage || 40.0,
+      payload.source?.trim() || null,
     ])
 
     const assessmentId = assessmentRes.rows[0].id
@@ -365,7 +368,7 @@ export async function POST(req: NextRequest) {
       const insertQQuery = `
         INSERT INTO questions 
         (subject_id, topic_id, question_text, question_text_hi, question_type, difficulty, status, explanation, explanation_hi, last_asked_in, last_asked_date, default_marks, default_negative_marks, language_code, source, created_at)
-        VALUES ($1, $2, $3, $4, 'single_choice', $5, 'active', $6, $7, $8, $9, $10, $11, 'both', 'json_mock_importer', NOW())
+        VALUES ($1, $2, $3, $4, 'single_choice', $5, 'approved', $6, $7, $8, $9, $10, $11, 'both', $12, NOW())
         RETURNING id
       `
       const qRes = await client.query(insertQQuery, [
@@ -380,6 +383,7 @@ export async function POST(req: NextRequest) {
         q.last_asked_date ? String(q.last_asked_date).trim() : null,
         questionMarks,
         questionNegMarks,
+        sourceName,
       ])
 
       const questionId = qRes.rows[0].id

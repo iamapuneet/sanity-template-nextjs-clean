@@ -22,6 +22,8 @@ function QuestionsContent() {
   const [selectedDifficulty, setSelectedDifficulty] = useState<string>('all')
   const [selectedStatus, setSelectedStatus] = useState<string>('all')
   const [selectedLanguage, setSelectedLanguage] = useState<string>('all')
+  const [selectedSource, setSelectedSource] = useState<string>('all')
+  const [availableSources, setAvailableSources] = useState<{ source: string; cnt: number }[]>([])
 
   // Expanded question for detailed view
   const [expandedId, setExpandedId] = useState<number | null>(null)
@@ -59,12 +61,16 @@ function QuestionsContent() {
       if (selectedDifficulty !== 'all') params.append('difficulty', selectedDifficulty)
       if (selectedStatus !== 'all') params.append('status', selectedStatus)
       if (selectedLanguage !== 'all') params.append('language', selectedLanguage)
+      if (selectedSource !== 'all') params.append('source', selectedSource)
       if (search.trim()) params.append('search', search.trim())
 
       const res = await fetch(`/api/admin/questions?${params.toString()}`)
       const json = await res.json()
       if (json.success) {
         setQuestions(json.questions)
+        if (Array.isArray(json.sources)) {
+          setAvailableSources(json.sources)
+        }
       }
     } catch (err) {
       console.error(err)
@@ -93,7 +99,7 @@ function QuestionsContent() {
   useEffect(() => {
     setCurrentPage(1)
     fetchQuestions()
-  }, [selectedSubject, selectedTopic, selectedDifficulty, selectedStatus, selectedLanguage])
+  }, [selectedSubject, selectedTopic, selectedDifficulty, selectedStatus, selectedLanguage, selectedSource])
 
   // Trigger modal if ?action=new is in query string
   useEffect(() => {
@@ -281,7 +287,7 @@ function QuestionsContent() {
 
       {/* Filters Bar */}
       <div className="bg-[#111111] rounded-2xl border border-[#262626] p-4 space-y-3">
-        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-6 gap-3">
+        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-7 gap-3">
           {/* Search */}
           <div className="lg:col-span-2 relative">
             <Icons.Search
@@ -357,6 +363,26 @@ function QuestionsContent() {
               <option value="all" className="bg-[#151515] text-[#FAFAFA]">All Languages</option>
               <option value="hi" className="bg-[#151515] text-[#FAFAFA]">Hindi (हिंदी)</option>
               <option value="en" className="bg-[#151515] text-[#FAFAFA]">English</option>
+              <option value="both" className="bg-[#151515] text-[#FAFAFA]">Bilingual</option>
+            </select>
+          </div>
+
+          {/* Coaching / Source Filter */}
+          <div>
+            <select
+              value={selectedSource}
+              onChange={(e) => setSelectedSource(e.target.value)}
+              className="w-full px-3 py-2 rounded-xl border border-[#262626] text-xs bg-[#151515] text-[#FAFAFA] focus:outline-none focus:border-[#52525B]"
+            >
+              <option value="all" className="bg-[#151515] text-[#FAFAFA]">All Coaching / Sources</option>
+              <option value="Computech Coaching" className="bg-[#151515] text-[#FAFAFA]">🏫 Computech Coaching</option>
+              {availableSources
+                .filter((s) => s.source && s.source !== 'Computech Coaching')
+                .map((s) => (
+                  <option key={s.source} value={s.source} className="bg-[#151515] text-[#FAFAFA]">
+                    {s.source} ({s.cnt})
+                  </option>
+                ))}
             </select>
           </div>
         </div>
@@ -419,9 +445,21 @@ function QuestionsContent() {
                     <span className="text-xs text-[#71717A]">{q.topic_name}</span>
                   </div>
 
-                  <div className="flex items-center gap-1.5">
+                  <div className="flex items-center gap-1.5 flex-wrap">
+                    {q.source && (
+                      <span
+                        className={`text-[10px] font-bold px-2 py-0.5 rounded border ${
+                          q.source === 'Computech Coaching'
+                            ? 'bg-emerald-950/50 text-emerald-300 border-emerald-700/50'
+                            : 'bg-[#151515] text-[#A1A1AA] border-[#262626]'
+                        }`}
+                      >
+                        {q.source === 'Computech Coaching' ? '🏫 ' : ''}
+                        {q.source}
+                      </span>
+                    )}
                     <span className="text-[10px] uppercase font-mono font-bold px-2 py-0.5 rounded bg-[#151515] text-[#A1A1AA] border border-[#262626]">
-                      {q.language_code === 'hi' ? 'हिंदी (HI)' : 'ENG (EN)'}
+                      {q.language_code === 'hi' ? 'हिंदी (HI)' : q.language_code === 'both' ? 'BILINGUAL' : 'ENG (EN)'}
                     </span>
                     <span className="text-[10px] uppercase font-mono font-bold px-2 py-0.5 rounded bg-[#151515] text-[#71717A] border border-[#262626]">
                       {q.difficulty}

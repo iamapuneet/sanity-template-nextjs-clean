@@ -1,0 +1,763 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "Informatics Assistant Mock Test – Computer Fundamentals, OS and Booting",
+  "description": "A 50-question bilingual practice test based on the supplied notes covering computer fundamentals, hardware, software, operating systems, kernel, system calls, booting, firmware, BIOS/UEFI and memory.",
+  "source": "Computech Coaching",
+  "difficulty_level": "medium",
+  "duration_minutes": 60,
+  "passing_percentage": 40.0,
+  "marks_per_question": 1.0,
+  "negative_marks_per_question": 0.25,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_name": "Computer Fundamentals",
+      "question_text": "Which sequence correctly represents the basic IPO cycle of a computer?",
+      "question_text_hi": "कंप्यूटर के मूल IPO चक्र को कौन-सा क्रम सही दर्शाता है?",
+      "options": {
+        "A": { "text": "Input → Processing → Output", "text_hi": "इनपुट → प्रोसेसिंग → आउटपुट", "is_correct": true },
+        "B": { "text": "Processing → Input → Output", "text_hi": "प्रोसेसिंग → इनपुट → आउटपुट", "is_correct": false },
+        "C": { "text": "Output → Input → Processing", "text_hi": "आउटपुट → इनपुट → प्रोसेसिंग", "is_correct": false },
+        "D": { "text": "Input → Output → Processing", "text_hi": "इनपुट → आउटपुट → प्रोसेसिंग", "is_correct": false }
+      },
+      "explanation": "The IPO cycle describes how a computer accepts data, processes it according to instructions, and produces a result. Therefore, the correct order is Input, Processing, and Output.",
+      "explanation_hi": "IPO चक्र बताता है कि कंप्यूटर पहले डेटा स्वीकार करता है, फिर निर्देशों के अनुसार उसका प्रसंस्करण करता है और अंत में परिणाम देता है। इसलिए सही क्रम इनपुट, प्रोसेसिंग और आउटपुट है।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_name": "Hardware",
+      "question_text": "Which of the following is a physical component of a computer?",
+      "question_text_hi": "निम्नलिखित में से कौन कंप्यूटर का भौतिक घटक है?",
+      "options": {
+        "A": { "text": "Operating system", "text_hi": "ऑपरेटिंग सिस्टम", "is_correct": false },
+        "B": { "text": "Keyboard", "text_hi": "कीबोर्ड", "is_correct": true },
+        "C": { "text": "Application program", "text_hi": "एप्लिकेशन प्रोग्राम", "is_correct": false },
+        "D": { "text": "Compiler", "text_hi": "कंपाइलर", "is_correct": false }
+      },
+      "explanation": "Hardware consists of physical components that can be seen and touched. A keyboard is a physical input device, whereas the other choices are software or programs.",
+      "explanation_hi": "हार्डवेयर में कंप्यूटर के वे भौतिक भाग आते हैं जिन्हें देखा और छुआ जा सकता है। कीबोर्ड एक भौतिक इनपुट उपकरण है, जबकि अन्य विकल्प सॉफ्टवेयर या प्रोग्राम हैं।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which statement best describes computer software?",
+      "question_text_hi": "कंप्यूटर सॉफ्टवेयर का सबसे उपयुक्त वर्णन कौन-सा है?",
+      "options": {
+        "A": { "text": "A collection of programs and instructions", "text_hi": "प्रोग्रामों और निर्देशों का समूह", "is_correct": true },
+        "B": { "text": "A physical storage device", "text_hi": "भौतिक भंडारण उपकरण", "is_correct": false },
+        "C": { "text": "An electronic circuit only", "text_hi": "केवल एक इलेक्ट्रॉनिक परिपथ", "is_correct": false },
+        "D": { "text": "A type of output device", "text_hi": "आउटपुट उपकरण का एक प्रकार", "is_correct": false }
+      },
+      "explanation": "Software is the collection of programs and instructions that tells a computer what tasks to perform. It is not a physical component.",
+      "explanation_hi": "सॉफ्टवेयर प्रोग्रामों और निर्देशों का समूह है, जो कंप्यूटर को बताता है कि कौन-से कार्य करने हैं। यह कोई भौतिक घटक नहीं है।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which of the following is system software?",
+      "question_text_hi": "निम्नलिखित में से कौन सिस्टम सॉफ्टवेयर है?",
+      "options": {
+        "A": { "text": "MS Word", "text_hi": "एमएस वर्ड", "is_correct": false },
+        "B": { "text": "VLC Media Player", "text_hi": "वीएलसी मीडिया प्लेयर", "is_correct": false },
+        "C": { "text": "Linux", "text_hi": "लिनक्स", "is_correct": true },
+        "D": { "text": "MS PowerPoint", "text_hi": "एमएस पावरपॉइंट", "is_correct": false }
+      },
+      "explanation": "Linux is an operating system and therefore belongs to system software. The other options are application software used for specific user tasks.",
+      "explanation_hi": "लिनक्स एक ऑपरेटिंग सिस्टम है, इसलिए यह सिस्टम सॉफ्टवेयर की श्रेणी में आता है। अन्य विकल्प विशेष उपयोगकर्ता कार्यों के लिए बनाए गए एप्लिकेशन सॉफ्टवेयर हैं।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Disk Cleanup is classified under which category?",
+      "question_text_hi": "डिस्क क्लीनअप किस श्रेणी में आता है?",
+      "options": {
+        "A": { "text": "Application software", "text_hi": "एप्लिकेशन सॉफ्टवेयर", "is_correct": false },
+        "B": { "text": "Utility software", "text_hi": "यूटिलिटी सॉफ्टवेयर", "is_correct": true },
+        "C": { "text": "Device driver", "text_hi": "डिवाइस ड्राइवर", "is_correct": false },
+        "D": { "text": "Language translator", "text_hi": "भाषा अनुवादक", "is_correct": false }
+      },
+      "explanation": "Disk Cleanup is a utility that helps maintain the computer system by removing unnecessary files. Utility software is a type of system software.",
+      "explanation_hi": "डिस्क क्लीनअप एक यूटिलिटी है, जो अनावश्यक फाइलें हटाकर कंप्यूटर सिस्टम के रखरखाव में सहायता करती है। यूटिलिटी सॉफ्टवेयर, सिस्टम सॉफ्टवेयर का एक प्रकार है।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which software is primarily used to create and edit documents?",
+      "question_text_hi": "दस्तावेज़ बनाने और संपादित करने के लिए मुख्यतः किस सॉफ्टवेयर का उपयोग किया जाता है?",
+      "options": {
+        "A": { "text": "MS Excel", "text_hi": "एमएस एक्सेल", "is_correct": false },
+        "B": { "text": "MS Word", "text_hi": "एमएस वर्ड", "is_correct": true },
+        "C": { "text": "VLC", "text_hi": "वीएलसी", "is_correct": false },
+        "D": { "text": "Device Manager", "text_hi": "डिवाइस मैनेजर", "is_correct": false }
+      },
+      "explanation": "MS Word is a word-processing application designed for creating, formatting, and editing documents.",
+      "explanation_hi": "एमएस वर्ड एक वर्ड-प्रोसेसिंग एप्लिकेशन है, जिसका उपयोग दस्तावेज़ बनाने, उनका प्रारूप बदलने और संपादन करने के लिए किया जाता है।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which application is commonly used for spreadsheets and calculations?",
+      "question_text_hi": "स्प्रेडशीट और गणनाओं के लिए सामान्यतः किस एप्लिकेशन का उपयोग किया जाता है?",
+      "options": {
+        "A": { "text": "MS Excel", "text_hi": "एमएस एक्सेल", "is_correct": true },
+        "B": { "text": "MS Word", "text_hi": "एमएस वर्ड", "is_correct": false },
+        "C": { "text": "PowerPoint", "text_hi": "पावरपॉइंट", "is_correct": false },
+        "D": { "text": "Bash", "text_hi": "बैश", "is_correct": false }
+      },
+      "explanation": "MS Excel is spreadsheet application software. It organizes data in rows and columns and supports calculations using formulas and functions.",
+      "explanation_hi": "एमएस एक्सेल स्प्रेडशीट एप्लिकेशन सॉफ्टवेयर है। यह डेटा को पंक्तियों और स्तंभों में व्यवस्थित करता है तथा सूत्रों और फंक्शनों से गणना करने देता है।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which software is mainly used to create presentations?",
+      "question_text_hi": "प्रस्तुतियाँ बनाने के लिए मुख्यतः किस सॉफ्टवेयर का उपयोग किया जाता है?",
+      "options": {
+        "A": { "text": "MS Word", "text_hi": "एमएस वर्ड", "is_correct": false },
+        "B": { "text": "MS PowerPoint", "text_hi": "एमएस पावरपॉइंट", "is_correct": true },
+        "C": { "text": "Disk Cleanup", "text_hi": "डिस्क क्लीनअप", "is_correct": false },
+        "D": { "text": "Printer driver", "text_hi": "प्रिंटर ड्राइवर", "is_correct": false }
+      },
+      "explanation": "MS PowerPoint is application software used to prepare slide-based presentations containing text, images, charts, and other content.",
+      "explanation_hi": "एमएस पावरपॉइंट स्लाइड आधारित प्रस्तुतियाँ बनाने वाला एप्लिकेशन सॉफ्टवेयर है। इसमें पाठ, चित्र, चार्ट और अन्य सामग्री जोड़ी जा सकती है।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which of the following is an example of a device driver?",
+      "question_text_hi": "निम्नलिखित में से कौन डिवाइस ड्राइवर का उदाहरण है?",
+      "options": {
+        "A": { "text": "Printer driver", "text_hi": "प्रिंटर ड्राइवर", "is_correct": true },
+        "B": { "text": "MS Word", "text_hi": "एमएस वर्ड", "is_correct": false },
+        "C": { "text": "VLC Media Player", "text_hi": "वीएलसी मीडिया प्लेयर", "is_correct": false },
+        "D": { "text": "Disk Cleanup", "text_hi": "डिस्क क्लीनअप", "is_correct": false }
+      },
+      "explanation": "A printer driver is system software that allows the operating system and applications to communicate with a printer.",
+      "explanation_hi": "प्रिंटर ड्राइवर सिस्टम सॉफ्टवेयर है, जो ऑपरेटिंग सिस्टम और एप्लिकेशन को प्रिंटर के साथ संचार करने में सहायता करता है।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which set contains only language translators?",
+      "question_text_hi": "किस समूह में केवल भाषा अनुवादक शामिल हैं?",
+      "options": {
+        "A": { "text": "Compiler, interpreter, assembler", "text_hi": "कंपाइलर, इंटरप्रेटर, असेंबलर", "is_correct": true },
+        "B": { "text": "Windows, Linux, Android", "text_hi": "विंडोज़, लिनक्स, एंड्रॉइड", "is_correct": false },
+        "C": { "text": "Word, Excel, PowerPoint", "text_hi": "वर्ड, एक्सेल, पावरपॉइंट", "is_correct": false },
+        "D": { "text": "Antivirus, backup, Disk Cleanup", "text_hi": "एंटीवायरस, बैकअप, डिस्क क्लीनअप", "is_correct": false }
+      },
+      "explanation": "Compiler, interpreter, and assembler translate programs from one language or representation into another form that can be executed or processed.",
+      "explanation_hi": "कंपाइलर, इंटरप्रेटर और असेंबलर प्रोग्रामों को एक भाषा या निरूपण से दूसरे ऐसे रूप में अनुवादित करते हैं, जिसे निष्पादित या संसाधित किया जा सके।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_name": "Computer Fundamentals",
+      "question_text": "What does the processing stage in the IPO cycle involve?",
+      "question_text_hi": "IPO चक्र के प्रोसेसिंग चरण में क्या होता है?",
+      "options": {
+        "A": { "text": "Displaying the final result", "text_hi": "अंतिम परिणाम प्रदर्शित करना", "is_correct": false },
+        "B": { "text": "Accepting data from the user", "text_hi": "उपयोगकर्ता से डेटा स्वीकार करना", "is_correct": false },
+        "C": { "text": "Performing operations on data according to instructions", "text_hi": "निर्देशों के अनुसार डेटा पर क्रियाएँ करना", "is_correct": true },
+        "D": { "text": "Saving only the monitor settings", "text_hi": "केवल मॉनिटर की सेटिंग सहेजना", "is_correct": false }
+      },
+      "explanation": "During processing, the computer performs operations on input data according to predefined instructions. For example, it may add two numbers.",
+      "explanation_hi": "प्रोसेसिंग के दौरान कंप्यूटर पूर्वनिर्धारित निर्देशों के अनुसार इनपुट डेटा पर क्रियाएँ करता है। उदाहरण के लिए, वह दो संख्याओं को जोड़ सकता है।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_name": "Hardware",
+      "question_text": "Which computer component executes instructions?",
+      "question_text_hi": "कंप्यूटर का कौन-सा घटक निर्देशों को निष्पादित करता है?",
+      "options": {
+        "A": { "text": "Monitor", "text_hi": "मॉनिटर", "is_correct": false },
+        "B": { "text": "CPU", "text_hi": "सीपीयू", "is_correct": true },
+        "C": { "text": "Keyboard", "text_hi": "कीबोर्ड", "is_correct": false },
+        "D": { "text": "Printer", "text_hi": "प्रिंटर", "is_correct": false }
+      },
+      "explanation": "The CPU, or processor, executes program instructions and performs processing operations.",
+      "explanation_hi": "सीपीयू अर्थात प्रोसेसर प्रोग्राम के निर्देशों को निष्पादित करता है और प्रसंस्करण संबंधी कार्य करता है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_name": "Hardware",
+      "question_text": "Which of the following is an input device?",
+      "question_text_hi": "निम्नलिखित में से कौन इनपुट उपकरण है?",
+      "options": {
+        "A": { "text": "Monitor", "text_hi": "मॉनिटर", "is_correct": false },
+        "B": { "text": "Printer", "text_hi": "प्रिंटर", "is_correct": false },
+        "C": { "text": "Keyboard", "text_hi": "कीबोर्ड", "is_correct": true },
+        "D": { "text": "Speaker", "text_hi": "स्पीकर", "is_correct": false }
+      },
+      "explanation": "An input device is used to enter data into a computer. A keyboard allows users to enter text and commands.",
+      "explanation_hi": "इनपुट उपकरण का उपयोग कंप्यूटर में डेटा दर्ज करने के लिए किया जाता है। कीबोर्ड से उपयोगकर्ता पाठ और कमांड दर्ज करते हैं।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_name": "Hardware",
+      "question_text": "Which of the following is an output device?",
+      "question_text_hi": "निम्नलिखित में से कौन आउटपुट उपकरण है?",
+      "options": {
+        "A": { "text": "Mouse", "text_hi": "माउस", "is_correct": false },
+        "B": { "text": "Scanner", "text_hi": "स्कैनर", "is_correct": false },
+        "C": { "text": "Monitor", "text_hi": "मॉनिटर", "is_correct": true },
+        "D": { "text": "Keyboard", "text_hi": "कीबोर्ड", "is_correct": false }
+      },
+      "explanation": "A monitor presents processed information visually, so it is an output device.",
+      "explanation_hi": "मॉनिटर संसाधित जानकारी को दृश्य रूप में प्रदर्शित करता है, इसलिए यह आउटपुट उपकरण है।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_name": "Hardware",
+      "question_text": "Which component stores data and instructions for immediate use by running programs?",
+      "question_text_hi": "चल रहे प्रोग्रामों द्वारा तत्काल उपयोग के लिए डेटा और निर्देश किस घटक में रखे जाते हैं?",
+      "options": {
+        "A": { "text": "RAM", "text_hi": "रैम", "is_correct": true },
+        "B": { "text": "Printer", "text_hi": "प्रिंटर", "is_correct": false },
+        "C": { "text": "Monitor", "text_hi": "मॉनिटर", "is_correct": false },
+        "D": { "text": "Keyboard", "text_hi": "कीबोर्ड", "is_correct": false }
+      },
+      "explanation": "RAM provides temporary working storage for programs and data currently being used by the computer. It is generally volatile.",
+      "explanation_hi": "रैम उन प्रोग्रामों और डेटा के लिए अस्थायी कार्यशील भंडारण प्रदान करती है, जिनका कंप्यूटर वर्तमान में उपयोग कर रहा होता है। यह सामान्यतः अस्थिर स्मृति होती है।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_name": "Hardware",
+      "question_text": "Which memory is generally non-volatile?",
+      "question_text_hi": "कौन-सी स्मृति सामान्यतः गैर-अस्थिर होती है?",
+      "options": {
+        "A": { "text": "RAM", "text_hi": "रैम", "is_correct": false },
+        "B": { "text": "CPU cache", "text_hi": "सीपीयू कैश", "is_correct": false },
+        "C": { "text": "ROM", "text_hi": "रोम", "is_correct": true },
+        "D": { "text": "Register", "text_hi": "रजिस्टर", "is_correct": false }
+      },
+      "explanation": "ROM is non-volatile memory, meaning that its stored contents generally remain available when power is switched off.",
+      "explanation_hi": "रोम गैर-अस्थिर स्मृति है। इसका अर्थ है कि बिजली बंद होने पर भी इसमें संग्रहीत सामग्री सामान्यतः सुरक्षित रहती है।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_name": "Hardware",
+      "question_text": "What happens to the data stored in volatile memory when power is switched off?",
+      "question_text_hi": "बिजली बंद होने पर अस्थिर स्मृति में संग्रहीत डेटा का क्या होता है?",
+      "options": {
+        "A": { "text": "It is permanently archived", "text_hi": "वह स्थायी रूप से संग्रहित हो जाता है", "is_correct": false },
+        "B": { "text": "It is generally lost", "text_hi": "वह सामान्यतः मिट जाता है", "is_correct": true },
+        "C": { "text": "It is printed automatically", "text_hi": "वह स्वतः मुद्रित हो जाता है", "is_correct": false },
+        "D": { "text": "It moves to the monitor", "text_hi": "वह मॉनिटर में चला जाता है", "is_correct": false }
+      },
+      "explanation": "Volatile memory requires power to retain its contents. RAM is a common example, and its stored data is generally lost when power is removed.",
+      "explanation_hi": "अस्थिर स्मृति में सामग्री बनाए रखने के लिए बिजली आवश्यक होती है। रैम इसका सामान्य उदाहरण है और बिजली हटने पर इसमें मौजूद डेटा सामान्यतः मिट जाता है।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_name": "Hardware",
+      "question_text": "Which of the following is secondary storage?",
+      "question_text_hi": "निम्नलिखित में से कौन द्वितीयक भंडारण है?",
+      "options": {
+        "A": { "text": "CPU register", "text_hi": "सीपीयू रजिस्टर", "is_correct": false },
+        "B": { "text": "RAM", "text_hi": "रैम", "is_correct": false },
+        "C": { "text": "SSD", "text_hi": "एसएसडी", "is_correct": true },
+        "D": { "text": "CPU cache", "text_hi": "सीपीयू कैश", "is_correct": false }
+      },
+      "explanation": "An SSD is non-volatile secondary storage used to retain operating systems, applications, and user files even when the computer is powered off.",
+      "explanation_hi": "एसएसडी गैर-अस्थिर द्वितीयक भंडारण है। इसमें ऑपरेटिंग सिस्टम, एप्लिकेशन और उपयोगकर्ता की फाइलें बिजली बंद होने पर भी सुरक्षित रहती हैं।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_name": "Hardware",
+      "question_text": "Which pair consists entirely of non-volatile storage examples?",
+      "question_text_hi": "कौन-सा युग्म पूरी तरह गैर-अस्थिर भंडारण के उदाहरणों से बना है?",
+      "options": {
+        "A": { "text": "RAM and cache", "text_hi": "रैम और कैश", "is_correct": false },
+        "B": { "text": "ROM and SSD", "text_hi": "रोम और एसएसडी", "is_correct": true },
+        "C": { "text": "RAM and ROM", "text_hi": "रैम और रोम", "is_correct": false },
+        "D": { "text": "Cache and registers", "text_hi": "कैश और रजिस्टर", "is_correct": false }
+      },
+      "explanation": "ROM and SSD retain stored information without continuous power. RAM, cache, and registers are volatile forms of memory.",
+      "explanation_hi": "रोम और एसएसडी बिना लगातार बिजली के भी संग्रहीत जानकारी सुरक्षित रखते हैं। रैम, कैश और रजिस्टर अस्थिर स्मृति के रूप हैं।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_name": "Hardware",
+      "question_text": "What is the primary role of memory in a computer?",
+      "question_text_hi": "कंप्यूटर में स्मृति की प्राथमिक भूमिका क्या है?",
+      "options": {
+        "A": { "text": "To display images", "text_hi": "चित्र प्रदर्शित करना", "is_correct": false },
+        "B": { "text": "To store data and instructions", "text_hi": "डेटा और निर्देश संग्रहीत करना", "is_correct": true },
+        "C": { "text": "To print documents", "text_hi": "दस्तावेज़ मुद्रित करना", "is_correct": false },
+        "D": { "text": "To supply network signals", "text_hi": "नेटवर्क संकेत देना", "is_correct": false }
+      },
+      "explanation": "Computer memory stores data and instructions needed for processing. Different types of memory serve temporary or long-term storage purposes.",
+      "explanation_hi": "कंप्यूटर स्मृति प्रसंस्करण के लिए आवश्यक डेटा और निर्देश संग्रहीत करती है। स्मृति के अलग-अलग प्रकार अस्थायी या दीर्घकालीन भंडारण का कार्य करते हैं।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_name": "Computer Fundamentals",
+      "question_text": "Which statement about a computer is correct?",
+      "question_text_hi": "कंप्यूटर के संबंध में कौन-सा कथन सही है?",
+      "options": {
+        "A": { "text": "It accepts data, processes it, and produces output", "text_hi": "यह डेटा स्वीकार करता है, उसका प्रसंस्करण करता है और परिणाम देता है", "is_correct": true },
+        "B": { "text": "It only stores electricity", "text_hi": "यह केवल बिजली संग्रहीत करता है", "is_correct": false },
+        "C": { "text": "It works without instructions in every task", "text_hi": "यह प्रत्येक कार्य में बिना निर्देशों के काम करता है", "is_correct": false },
+        "D": { "text": "It is only an output device", "text_hi": "यह केवल आउटपुट उपकरण है", "is_correct": false }
+      },
+      "explanation": "A computer is an electronic device that accepts input data, processes it according to instructions, and produces meaningful output.",
+      "explanation_hi": "कंप्यूटर एक इलेक्ट्रॉनिक उपकरण है, जो इनपुट डेटा स्वीकार करता है, निर्देशों के अनुसार उसका प्रसंस्करण करता है और अर्थपूर्ण परिणाम देता है।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which of the following is application software?",
+      "question_text_hi": "निम्नलिखित में से कौन एप्लिकेशन सॉफ्टवेयर है?",
+      "options": {
+        "A": { "text": "Linux kernel", "text_hi": "लिनक्स कर्नेल", "is_correct": false },
+        "B": { "text": "Printer driver", "text_hi": "प्रिंटर ड्राइवर", "is_correct": false },
+        "C": { "text": "VLC Media Player", "text_hi": "वीएलसी मीडिया प्लेयर", "is_correct": true },
+        "D": { "text": "UEFI firmware", "text_hi": "यूईएफआई फर्मवेयर", "is_correct": false }
+      },
+      "explanation": "VLC is an application used to play audio and video. The other options are system-level components or firmware.",
+      "explanation_hi": "वीएलसी ऑडियो और वीडियो चलाने के लिए उपयोग किया जाने वाला एप्लिकेशन है। अन्य विकल्प सिस्टम स्तर के घटक या फर्मवेयर हैं।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which category of software provides a platform for applications and manages hardware resources?",
+      "question_text_hi": "कौन-सी सॉफ्टवेयर श्रेणी एप्लिकेशन को चलने का मंच देती है और हार्डवेयर संसाधनों का प्रबंधन करती है?",
+      "options": {
+        "A": { "text": "Application software", "text_hi": "एप्लिकेशन सॉफ्टवेयर", "is_correct": false },
+        "B": { "text": "System software", "text_hi": "सिस्टम सॉफ्टवेयर", "is_correct": true },
+        "C": { "text": "Presentation software", "text_hi": "प्रेजेंटेशन सॉफ्टवेयर", "is_correct": false },
+        "D": { "text": "Entertainment software", "text_hi": "मनोरंजन सॉफ्टवेयर", "is_correct": false }
+      },
+      "explanation": "System software manages computer hardware and provides the environment or platform in which application software runs.",
+      "explanation_hi": "सिस्टम सॉफ्टवेयर कंप्यूटर हार्डवेयर का प्रबंधन करता है और वह वातावरण या मंच प्रदान करता है जिसमें एप्लिकेशन सॉफ्टवेयर चलता है।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which of the following is an operating system?",
+      "question_text_hi": "निम्नलिखित में से कौन ऑपरेटिंग सिस्टम है?",
+      "options": {
+        "A": { "text": "Android", "text_hi": "एंड्रॉइड", "is_correct": true },
+        "B": { "text": "MS Excel", "text_hi": "एमएस एक्सेल", "is_correct": false },
+        "C": { "text": "VLC", "text_hi": "वीएलसी", "is_correct": false },
+        "D": { "text": "GRUB", "text_hi": "ग्रब", "is_correct": false }
+      },
+      "explanation": "Android is an operating system. MS Excel and VLC are applications, while GRUB is a boot loader.",
+      "explanation_hi": "एंड्रॉइड एक ऑपरेटिंग सिस्टम है। एमएस एक्सेल और वीएलसी एप्लिकेशन हैं, जबकि ग्रब एक बूट लोडर है।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which software is designed to detect and help remove malicious programs?",
+      "question_text_hi": "हानिकारक प्रोग्रामों का पता लगाने और उन्हें हटाने में सहायता के लिए कौन-सा सॉफ्टवेयर बनाया जाता है?",
+      "options": {
+        "A": { "text": "Antivirus utility", "text_hi": "एंटीवायरस यूटिलिटी", "is_correct": true },
+        "B": { "text": "Spreadsheet software", "text_hi": "स्प्रेडशीट सॉफ्टवेयर", "is_correct": false },
+        "C": { "text": "Presentation software", "text_hi": "प्रेजेंटेशन सॉफ्टवेयर", "is_correct": false },
+        "D": { "text": "Boot loader", "text_hi": "बूट लोडर", "is_correct": false }
+      },
+      "explanation": "Antivirus is utility software that helps identify, block, and remove malicious software. It is generally classified as system utility software.",
+      "explanation_hi": "एंटीवायरस एक यूटिलिटी सॉफ्टवेयर है, जो हानिकारक सॉफ्टवेयर की पहचान करने, उसे रोकने और हटाने में सहायता करता है। इसे सामान्यतः सिस्टम यूटिलिटी सॉफ्टवेयर माना जाता है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_name": "Computer Fundamentals",
+      "question_text": "In the example of adding 10 and 20, what is the output?",
+      "question_text_hi": "10 और 20 को जोड़ने के उदाहरण में आउटपुट क्या होगा?",
+      "options": {
+        "A": { "text": "10", "text_hi": "10", "is_correct": false },
+        "B": { "text": "20", "text_hi": "20", "is_correct": false },
+        "C": { "text": "30", "text_hi": "30", "is_correct": true },
+        "D": { "text": "200", "text_hi": "200", "is_correct": false }
+      },
+      "explanation": "The computer receives 10 and 20 as input, adds them during processing, and produces 30 as output.",
+      "explanation_hi": "कंप्यूटर 10 और 20 को इनपुट के रूप में प्राप्त करता है, प्रोसेसिंग के दौरान उन्हें जोड़ता है और 30 आउटपुट देता है।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which software acts as an interface between the user and computer hardware?",
+      "question_text_hi": "कौन-सा सॉफ्टवेयर उपयोगकर्ता और कंप्यूटर हार्डवेयर के बीच इंटरफेस का कार्य करता है?",
+      "options": {
+        "A": { "text": "Operating system", "text_hi": "ऑपरेटिंग सिस्टम", "is_correct": true },
+        "B": { "text": "Spreadsheet", "text_hi": "स्प्रेडशीट", "is_correct": false },
+        "C": { "text": "Media player", "text_hi": "मीडिया प्लेयर", "is_correct": false },
+        "D": { "text": "Assembler", "text_hi": "असेंबलर", "is_correct": false }
+      },
+      "explanation": "The operating system provides an interface between users or applications and the hardware, while also managing system resources.",
+      "explanation_hi": "ऑपरेटिंग सिस्टम उपयोगकर्ता या एप्लिकेशन और हार्डवेयर के बीच इंटरफेस प्रदान करता है तथा सिस्टम संसाधनों का प्रबंधन भी करता है।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which operating system function allocates and releases RAM for processes?",
+      "question_text_hi": "कौन-सा ऑपरेटिंग सिस्टम कार्य प्रक्रियाओं के लिए रैम आवंटित और मुक्त करता है?",
+      "options": {
+        "A": { "text": "File management", "text_hi": "फाइल प्रबंधन", "is_correct": false },
+        "B": { "text": "Memory management", "text_hi": "स्मृति प्रबंधन", "is_correct": true },
+        "C": { "text": "Device management", "text_hi": "उपकरण प्रबंधन", "is_correct": false },
+        "D": { "text": "User interface management", "text_hi": "उपयोगकर्ता इंटरफेस प्रबंधन", "is_correct": false }
+      },
+      "explanation": "Memory management tracks memory usage and allocates or deallocates RAM as processes require it.",
+      "explanation_hi": "स्मृति प्रबंधन मेमोरी के उपयोग पर नज़र रखता है और प्रक्रियाओं की आवश्यकता के अनुसार रैम आवंटित या मुक्त करता है।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which operating system function is responsible for scheduling processes?",
+      "question_text_hi": "प्रक्रियाओं की शेड्यूलिंग के लिए कौन-सा ऑपरेटिंग सिस्टम कार्य उत्तरदायी है?",
+      "options": {
+        "A": { "text": "Process management", "text_hi": "प्रक्रिया प्रबंधन", "is_correct": true },
+        "B": { "text": "File management", "text_hi": "फाइल प्रबंधन", "is_correct": false },
+        "C": { "text": "Printing", "text_hi": "मुद्रण", "is_correct": false },
+        "D": { "text": "Presentation management", "text_hi": "प्रस्तुति प्रबंधन", "is_correct": false }
+      },
+      "explanation": "Process management handles process creation, scheduling, execution coordination, and termination.",
+      "explanation_hi": "प्रक्रिया प्रबंधन प्रक्रियाओं का निर्माण, शेड्यूलिंग, निष्पादन का समन्वय और समाप्ति संभालता है।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Managing files and folders is the responsibility of which OS function?",
+      "question_text_hi": "फाइलों और फ़ोल्डरों का प्रबंधन ऑपरेटिंग सिस्टम के किस कार्य की जिम्मेदारी है?",
+      "options": {
+        "A": { "text": "Memory management", "text_hi": "स्मृति प्रबंधन", "is_correct": false },
+        "B": { "text": "File management", "text_hi": "फाइल प्रबंधन", "is_correct": true },
+        "C": { "text": "Process scheduling", "text_hi": "प्रक्रिया शेड्यूलिंग", "is_correct": false },
+        "D": { "text": "Power management only", "text_hi": "केवल विद्युत प्रबंधन", "is_correct": false }
+      },
+      "explanation": "File management organizes, stores, retrieves, and manages files and directories in a computer system.",
+      "explanation_hi": "फाइल प्रबंधन कंप्यूटर सिस्टम में फाइलों और डायरेक्टरी को व्यवस्थित करने, संग्रहीत करने, प्राप्त करने और संभालने का कार्य करता है।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which OS function controls input and output devices?",
+      "question_text_hi": "कौन-सा ऑपरेटिंग सिस्टम कार्य इनपुट और आउटपुट उपकरणों को नियंत्रित करता है?",
+      "options": {
+        "A": { "text": "Device management", "text_hi": "उपकरण प्रबंधन", "is_correct": true },
+        "B": { "text": "Document formatting", "text_hi": "दस्तावेज़ प्रारूपण", "is_correct": false },
+        "C": { "text": "Application designing", "text_hi": "एप्लिकेशन डिजाइन", "is_correct": false },
+        "D": { "text": "Data entry", "text_hi": "डेटा प्रविष्टि", "is_correct": false }
+      },
+      "explanation": "Device management coordinates access to input/output hardware and works with device drivers to control devices.",
+      "explanation_hi": "उपकरण प्रबंधन इनपुट/आउटपुट हार्डवेयर तक पहुँच का समन्वय करता है और उपकरणों को नियंत्रित करने के लिए डिवाइस ड्राइवरों के साथ काम करता है।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Authentication and access control are mainly associated with which OS function?",
+      "question_text_hi": "प्रमाणीकरण और पहुँच नियंत्रण मुख्यतः ऑपरेटिंग सिस्टम के किस कार्य से संबंधित हैं?",
+      "options": {
+        "A": { "text": "Security management", "text_hi": "सुरक्षा प्रबंधन", "is_correct": true },
+        "B": { "text": "Spreadsheet calculation", "text_hi": "स्प्रेडशीट गणना", "is_correct": false },
+        "C": { "text": "Boot device selection", "text_hi": "बूट उपकरण चयन", "is_correct": false },
+        "D": { "text": "Image rendering", "text_hi": "चित्र रेंडरिंग", "is_correct": false }
+      },
+      "explanation": "Security management protects system resources by verifying users and controlling which resources they are allowed to access.",
+      "explanation_hi": "सुरक्षा प्रबंधन उपयोगकर्ताओं की पहचान सत्यापित करके और उन्हें किन संसाधनों तक पहुँच की अनुमति है, यह नियंत्रित करके सिस्टम संसाधनों की रक्षा करता है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which of the following is an example of an operating system?",
+      "question_text_hi": "निम्नलिखित में से कौन ऑपरेटिंग सिस्टम का उदाहरण है?",
+      "options": {
+        "A": { "text": "Windows", "text_hi": "विंडोज़", "is_correct": true },
+        "B": { "text": "MS Word", "text_hi": "एमएस वर्ड", "is_correct": false },
+        "C": { "text": "PowerPoint", "text_hi": "पावरपॉइंट", "is_correct": false },
+        "D": { "text": "Disk Cleanup", "text_hi": "डिस्क क्लीनअप", "is_correct": false }
+      },
+      "explanation": "Windows is an operating system that manages hardware resources and provides services for applications.",
+      "explanation_hi": "विंडोज़ एक ऑपरेटिंग सिस्टम है, जो हार्डवेयर संसाधनों का प्रबंधन करता है और एप्लिकेशन को सेवाएँ प्रदान करता है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "What is the main purpose of a user interface in an operating system?",
+      "question_text_hi": "ऑपरेटिंग सिस्टम में उपयोगकर्ता इंटरफेस का मुख्य उद्देश्य क्या है?",
+      "options": {
+        "A": { "text": "To allow users to interact with the computer", "text_hi": "उपयोगकर्ताओं को कंप्यूटर के साथ संवाद करने की सुविधा देना", "is_correct": true },
+        "B": { "text": "To manufacture the CPU", "text_hi": "सीपीयू का निर्माण करना", "is_correct": false },
+        "C": { "text": "To store firmware permanently", "text_hi": "फर्मवेयर को स्थायी रूप से संग्रहीत करना", "is_correct": false },
+        "D": { "text": "To replace RAM", "text_hi": "रैम को बदलना", "is_correct": false }
+      },
+      "explanation": "A user interface provides a way for users to interact with the operating system and perform tasks.",
+      "explanation_hi": "उपयोगकर्ता इंटरफेस उपयोगकर्ताओं को ऑपरेटिंग सिस्टम के साथ संवाद करने और कार्य करने का माध्यम प्रदान करता है।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "What is the kernel in an operating system?",
+      "question_text_hi": "ऑपरेटिंग सिस्टम में कर्नेल क्या होता है?",
+      "options": {
+        "A": { "text": "The core component of the operating system", "text_hi": "ऑपरेटिंग सिस्टम का मुख्य घटक", "is_correct": true },
+        "B": { "text": "A word-processing application", "text_hi": "वर्ड-प्रोसेसिंग एप्लिकेशन", "is_correct": false },
+        "C": { "text": "A physical output device", "text_hi": "भौतिक आउटपुट उपकरण", "is_correct": false },
+        "D": { "text": "A type of printer", "text_hi": "प्रिंटर का एक प्रकार", "is_correct": false }
+      },
+      "explanation": "The kernel is the core part of an operating system. It manages essential resources such as CPU, memory, processes, and I/O devices.",
+      "explanation_hi": "कर्नेल ऑपरेटिंग सिस्टम का मुख्य भाग है। यह सीपीयू, स्मृति, प्रक्रियाओं और इनपुट/आउटपुट उपकरणों जैसे आवश्यक संसाधनों का प्रबंधन करता है।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which component is commonly described as the core or brain of an operating system?",
+      "question_text_hi": "ऑपरेटिंग सिस्टम के मुख्य भाग या मस्तिष्क के रूप में सामान्यतः किस घटक का वर्णन किया जाता है?",
+      "options": {
+        "A": { "text": "Shell", "text_hi": "शेल", "is_correct": false },
+        "B": { "text": "Kernel", "text_hi": "कर्नेल", "is_correct": true },
+        "C": { "text": "Application", "text_hi": "एप्लिकेशन", "is_correct": false },
+        "D": { "text": "Boot menu", "text_hi": "बूट मेन्यू", "is_correct": false }
+      },
+      "explanation": "The kernel is the central component responsible for core operating-system functions and resource management.",
+      "explanation_hi": "कर्नेल केंद्रीय घटक है, जो ऑपरेटिंग सिस्टम के मूल कार्यों और संसाधन प्रबंधन के लिए उत्तरदायी होता है।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which of the following is a responsibility of the kernel?",
+      "question_text_hi": "निम्नलिखित में से कौन कर्नेल की जिम्मेदारी है?",
+      "options": {
+        "A": { "text": "Process scheduling", "text_hi": "प्रक्रिया शेड्यूलिंग", "is_correct": true },
+        "B": { "text": "Creating presentation slides", "text_hi": "प्रेजेंटेशन स्लाइड बनाना", "is_correct": false },
+        "C": { "text": "Editing photographs", "text_hi": "फोटोग्राफ संपादित करना", "is_correct": false },
+        "D": { "text": "Formatting a word document", "text_hi": "वर्ड दस्तावेज़ का प्रारूपण", "is_correct": false }
+      },
+      "explanation": "The kernel schedules processes so that CPU time is distributed among tasks. It also manages memory and I/O operations.",
+      "explanation_hi": "कर्नेल प्रक्रियाओं की शेड्यूलिंग करता है, ताकि विभिन्न कार्यों के बीच सीपीयू समय वितरित हो सके। यह स्मृति और इनपुट/आउटपुट कार्यों का प्रबंधन भी करता है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which statement correctly distinguishes a shell from a kernel?",
+      "question_text_hi": "कौन-सा कथन शेल और कर्नेल के बीच सही अंतर बताता है?",
+      "options": {
+        "A": { "text": "The shell is the core, while the kernel is only an interface", "text_hi": "शेल मुख्य भाग है, जबकि कर्नेल केवल इंटरफेस है", "is_correct": false },
+        "B": { "text": "The shell provides an interface, while the kernel manages core system resources", "text_hi": "शेल इंटरफेस देता है, जबकि कर्नेल मुख्य सिस्टम संसाधनों का प्रबंधन करता है", "is_correct": true },
+        "C": { "text": "Both are application programs", "text_hi": "दोनों एप्लिकेशन प्रोग्राम हैं", "is_correct": false },
+        "D": { "text": "Both are hardware devices", "text_hi": "दोनों हार्डवेयर उपकरण हैं", "is_correct": false }
+      },
+      "explanation": "A shell provides a user-facing way to interact with the operating system. The kernel is the core component that manages hardware and system resources.",
+      "explanation_hi": "शेल उपयोगकर्ता को ऑपरेटिंग सिस्टम से संवाद करने का माध्यम देता है। कर्नेल मुख्य घटक है, जो हार्डवेयर और सिस्टम संसाधनों का प्रबंधन करता है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which of the following is an example of a shell?",
+      "question_text_hi": "निम्नलिखित में से कौन शेल का उदाहरण है?",
+      "options": {
+        "A": { "text": "Bash", "text_hi": "बैश", "is_correct": true },
+        "B": { "text": "Linux kernel", "text_hi": "लिनक्स कर्नेल", "is_correct": false },
+        "C": { "text": "MS Word", "text_hi": "एमएस वर्ड", "is_correct": false },
+        "D": { "text": "RAM", "text_hi": "रैम", "is_correct": false }
+      },
+      "explanation": "Bash is a command-line shell that allows users to interact with an operating system by entering commands.",
+      "explanation_hi": "बैश एक कमांड-लाइन शेल है, जो उपयोगकर्ताओं को कमांड दर्ज करके ऑपरेटिंग सिस्टम से संवाद करने देता है।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "What is a system call?",
+      "question_text_hi": "सिस्टम कॉल क्या है?",
+      "options": {
+        "A": { "text": "A request by a user program for an operating-system kernel service", "text_hi": "किसी उपयोगकर्ता प्रोग्राम द्वारा ऑपरेटिंग सिस्टम की कर्नेल सेवा के लिए किया गया अनुरोध", "is_correct": true },
+        "B": { "text": "A hardware power button", "text_hi": "हार्डवेयर का पावर बटन", "is_correct": false },
+        "C": { "text": "A type of spreadsheet formula", "text_hi": "स्प्रेडशीट सूत्र का एक प्रकार", "is_correct": false },
+        "D": { "text": "A firmware update file", "text_hi": "फर्मवेयर अद्यतन फाइल", "is_correct": false }
+      },
+      "explanation": "A system call is the mechanism through which a user program requests a service from the operating-system kernel.",
+      "explanation_hi": "सिस्टम कॉल वह माध्यम है जिसके द्वारा उपयोगकर्ता प्रोग्राम ऑपरेटिंग सिस्टम के कर्नेल से किसी सेवा का अनुरोध करता है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which of the following is a standard library function rather than a system call itself?",
+      "question_text_hi": "निम्नलिखित में से कौन स्वयं सिस्टम कॉल के बजाय एक मानक लाइब्रेरी फंक्शन है?",
+      "options": {
+        "A": { "text": "read()", "text_hi": "रीड()", "is_correct": false },
+        "B": { "text": "write()", "text_hi": "राइट()", "is_correct": false },
+        "C": { "text": "printf()", "text_hi": "प्रिंटएफ()", "is_correct": true },
+        "D": { "text": "open()", "text_hi": "ओपन()", "is_correct": false }
+      },
+      "explanation": "printf() is a standard library function. It may use a system call such as write() internally to send output.",
+      "explanation_hi": "प्रिंटएफ() एक मानक लाइब्रेरी फंक्शन है। यह आउटपुट भेजने के लिए आंतरिक रूप से राइट() जैसे सिस्टम कॉल का उपयोग कर सकता है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which system call is commonly used to read data?",
+      "question_text_hi": "डेटा पढ़ने के लिए सामान्यतः किस सिस्टम कॉल का उपयोग किया जाता है?",
+      "options": {
+        "A": { "text": "write()", "text_hi": "राइट()", "is_correct": false },
+        "B": { "text": "read()", "text_hi": "रीड()", "is_correct": true },
+        "C": { "text": "fork()", "text_hi": "फोर्क()", "is_correct": false },
+        "D": { "text": "exit()", "text_hi": "एग्जिट()", "is_correct": false }
+      },
+      "explanation": "The read() system call requests data to be read from a file descriptor or another input source.",
+      "explanation_hi": "रीड() सिस्टम कॉल किसी फाइल डिस्क्रिप्टर या अन्य इनपुट स्रोत से डेटा पढ़ने का अनुरोध करता है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which system call is commonly used to write data?",
+      "question_text_hi": "डेटा लिखने के लिए सामान्यतः किस सिस्टम कॉल का उपयोग किया जाता है?",
+      "options": {
+        "A": { "text": "read()", "text_hi": "रीड()", "is_correct": false },
+        "B": { "text": "close()", "text_hi": "क्लोज()", "is_correct": false },
+        "C": { "text": "write()", "text_hi": "राइट()", "is_correct": true },
+        "D": { "text": "getpid()", "text_hi": "गेटपीआईडी()", "is_correct": false }
+      },
+      "explanation": "The write() system call requests that data be written to a file descriptor or another output destination.",
+      "explanation_hi": "राइट() सिस्टम कॉल किसी फाइल डिस्क्रिप्टर या अन्य आउटपुट गंतव्य पर डेटा लिखने का अनुरोध करता है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "In Unix/Linux, which system call creates a new process?",
+      "question_text_hi": "यूनिक्स/लिनक्स में कौन-सा सिस्टम कॉल नई प्रक्रिया बनाता है?",
+      "options": {
+        "A": { "text": "fork()", "text_hi": "फोर्क()", "is_correct": true },
+        "B": { "text": "open()", "text_hi": "ओपन()", "is_correct": false },
+        "C": { "text": "close()", "text_hi": "क्लोज()", "is_correct": false },
+        "D": { "text": "time()", "text_hi": "टाइम()", "is_correct": false }
+      },
+      "explanation": "fork() creates a new process by duplicating the calling process. The new process is commonly called the child process.",
+      "explanation_hi": "फोर्क() कॉल करने वाली प्रक्रिया की प्रतिलिपि बनाकर एक नई प्रक्रिया बनाता है। नई प्रक्रिया को सामान्यतः चाइल्ड प्रोसेस कहा जाता है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which system call family is used to execute a new program in Unix/Linux?",
+      "question_text_hi": "यूनिक्स/लिनक्स में नया प्रोग्राम निष्पादित करने के लिए किस सिस्टम कॉल परिवार का उपयोग किया जाता है?",
+      "options": {
+        "A": { "text": "read() family", "text_hi": "रीड() परिवार", "is_correct": false },
+        "B": { "text": "exec() family", "text_hi": "एक्ज़ेक() परिवार", "is_correct": true },
+        "C": { "text": "close() family", "text_hi": "क्लोज() परिवार", "is_correct": false },
+        "D": { "text": "getpid() family", "text_hi": "गेटपीआईडी() परिवार", "is_correct": false }
+      },
+      "explanation": "The exec() family replaces the current process image with a new program. It is commonly used after fork() in process creation workflows.",
+      "explanation_hi": "एक्ज़ेक() परिवार वर्तमान प्रक्रिया की मेमोरी छवि को नए प्रोग्राम से बदल देता है। प्रक्रिया निर्माण की सामान्य कार्यप्रणाली में इसका उपयोग अक्सर फोर्क() के बाद किया जाता है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which category includes fork(), exec(), and exit()?",
+      "question_text_hi": "फोर्क(), एक्ज़ेक() और एग्जिट() किस श्रेणी में आते हैं?",
+      "options": {
+        "A": { "text": "File management", "text_hi": "फाइल प्रबंधन", "is_correct": false },
+        "B": { "text": "Process control", "text_hi": "प्रक्रिया नियंत्रण", "is_correct": true },
+        "C": { "text": "Device management", "text_hi": "उपकरण प्रबंधन", "is_correct": false },
+        "D": { "text": "Communication", "text_hi": "संचार", "is_correct": false }
+      },
+      "explanation": "fork(), exec(), and exit() are associated with process control because they create, execute, or terminate processes.",
+      "explanation_hi": "फोर्क(), एक्ज़ेक() और एग्जिट() प्रक्रिया नियंत्रण से संबंधित हैं, क्योंकि ये प्रक्रियाएँ बनाते, निष्पादित करते या समाप्त करते हैं।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which of the following is associated with file management system calls?",
+      "question_text_hi": "निम्नलिखित में से कौन फाइल प्रबंधन सिस्टम कॉल से संबंधित है?",
+      "options": {
+        "A": { "text": "open()", "text_hi": "ओपन()", "is_correct": true },
+        "B": { "text": "fork()", "text_hi": "फोर्क()", "is_correct": false },
+        "C": { "text": "getpid()", "text_hi": "गेटपीआईडी()", "is_correct": false },
+        "D": { "text": "pipe()", "text_hi": "पाइप()", "is_correct": false }
+      },
+      "explanation": "open() is used to open a file and obtain a file descriptor. It belongs to the file-management group of system calls.",
+      "explanation_hi": "ओपन() का उपयोग फाइल खोलने और फाइल डिस्क्रिप्टर प्राप्त करने के लिए किया जाता है। यह सिस्टम कॉल की फाइल-प्रबंधन श्रेणी में आता है।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_name": "Software",
+      "question_text": "Which system call can be used to obtain the current process ID in Unix/Linux?",
+      "question_text_hi": "यूनिक्स/लिनक्स में वर्तमान प्रक्रिया की पहचान संख्या प्राप्त करने के लिए किस सिस्टम कॉल का उपयोग किया जा सकता है?",
+      "options": {
+        "A": { "text": "getpid()", "text_hi": "गेटपीआईडी()", "is_correct": true },
+        "B": { "text": "fork()", "text_hi": "फोर्क()", "is_correct": false },
+        "C": { "text": "write()", "text_hi": "राइट()", "is_correct": false },
+        "D": { "text": "close()", "text_hi": "क्लोज()", "is_correct": false }
+      },
+      "explanation": "getpid() returns the process ID of the calling process and is an example of an information-maintenance system call.",
+      "explanation_hi": "गेटपीआईडी() कॉल करने वाली प्रक्रिया की प्रक्रिया पहचान संख्या लौटाता है और यह सूचना-रखरखाव सिस्टम कॉल का उदाहरण है।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_name": "Computer Fundamentals",
+      "question_text": "What is booting?",
+      "question_text_hi": "बूटिंग क्या है?",
+      "options": {
+        "A": { "text": "The process of starting a computer and loading the operating-system kernel", "text_hi": "कंप्यूटर शुरू करने और ऑपरेटिंग सिस्टम के कर्नेल को लोड करने की प्रक्रिया", "is_correct": true },
+        "B": { "text": "The process of deleting all files", "text_hi": "सभी फाइलें हटाने की प्रक्रिया", "is_correct": false },
+        "C": { "text": "The process of printing a document", "text_hi": "दस्तावेज़ मुद्रित करने की प्रक्रिया", "is_correct": false },
+        "D": { "text": "The process of installing an application only", "text_hi": "केवल एप्लिकेशन स्थापित करने की प्रक्रिया", "is_correct": false }
+      },
+      "explanation": "Booting is the startup process in which firmware initializes the system and a boot loader helps load the operating-system kernel into main memory.",
+      "explanation_hi": "बूटिंग वह प्रारंभिक प्रक्रिया है जिसमें फर्मवेयर सिस्टम को आरंभ करता है और बूट लोडर ऑपरेटिंग सिस्टम के कर्नेल को मुख्य स्मृति में लोड करने में सहायता करता है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_name": "Computer Fundamentals",
+      "question_text": "What is the full form of POST?",
+      "question_text_hi": "POST का पूरा नाम क्या है?",
+      "options": {
+        "A": { "text": "Power-On Self-Test", "text_hi": "पावर-ऑन सेल्फ-टेस्ट", "is_correct": true },
+        "B": { "text": "Program Operating System Tool", "text_hi": "प्रोग्राम ऑपरेटिंग सिस्टम टूल", "is_correct": false },
+        "C": { "text": "Power Output System Test", "text_hi": "पावर आउटपुट सिस्टम टेस्ट", "is_correct": false },
+        "D": { "text": "Primary Operating Setup Test", "text_hi": "प्राइमरी ऑपरेटिंग सेटअप टेस्ट", "is_correct": false }
+      },
+      "explanation": "POST stands for Power-On Self-Test. Firmware performs startup checks and initializes required hardware components.",
+      "explanation_hi": "POST का पूरा नाम पावर-ऑन सेल्फ-टेस्ट है। फर्मवेयर स्टार्टअप के समय आवश्यक हार्डवेयर घटकों की जाँच और प्रारंभिक व्यवस्था करता है।"
+    }
+  ]
+}

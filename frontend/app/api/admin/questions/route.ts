@@ -13,6 +13,7 @@ export async function GET(req: NextRequest) {
     const difficulty = searchParams.get('difficulty')
     const status = searchParams.get('status')
     const language = searchParams.get('language')
+    const source = searchParams.get('source')
     const search = searchParams.get('search')
     const page = parseInt(searchParams.get('page') || '1')
     const limit = parseInt(searchParams.get('limit') || '50')
@@ -26,8 +27,8 @@ export async function GET(req: NextRequest) {
       params.push(subjectId)
     }
     if (topicId && topicId !== 'all') {
-      whereClauses.push('q.topic_id = ?')
-      params.push(topicId)
+      whereClauses.push('(q.topic_id = ? OR t.parent_id = ? OR p1.parent_id = ?)')
+      params.push(topicId, topicId, topicId)
     }
     if (difficulty && difficulty !== 'all') {
       whereClauses.push('q.difficulty = ?')
@@ -41,16 +42,24 @@ export async function GET(req: NextRequest) {
       whereClauses.push('q.language_code = ?')
       params.push(language)
     }
+    if (source && source !== 'all') {
+      whereClauses.push('LOWER(COALESCE(q.source, \'\')) = LOWER(?)')
+      params.push(source.trim())
+    }
     if (search && search.trim()) {
-      whereClauses.push('(q.question_text LIKE ? OR q.explanation LIKE ?)')
-      params.push(`%${search.trim()}%`, `%${search.trim()}%`)
+      whereClauses.push('(q.question_text LIKE ? OR COALESCE(q.question_text_hi, \'\') LIKE ? OR q.explanation LIKE ? OR COALESCE(q.source, \'\') LIKE ?)')
+      params.push(`%${search.trim()}%`, `%${search.trim()}%`, `%${search.trim()}%`, `%${search.trim()}%`)
     }
 
     const whereSql = whereClauses.length > 0 ? `WHERE ${whereClauses.join(' AND ')}` : ''
 
     // Total count
     const [[countRow]]: any = await db.query(
-      `SELECT COUNT(*) as total FROM questions q ${whereSql}`,
+      `SELECT COUNT(DISTINCT q.id) as total
+       FROM questions q
+       JOIN topics t ON q.topic_id = t.id
+       LEFT JOIN topics p1 ON t.parent_id = p1.id
+       ${whereSql}`,
       params
     )
 
@@ -61,10 +70,12 @@ export async function GET(req: NextRequest) {
         q.subject_id,
         q.topic_id,
         q.question_text,
+        q.question_text_hi,
         q.question_type,
         q.difficulty,
         q.status,
         q.explanation,
+        q.explanation_hi,
         q.default_marks,
         q.default_negative_marks,
         q.language_code,
@@ -76,9 +87,10 @@ export async function GET(req: NextRequest) {
       FROM questions q
       JOIN subjects s ON q.subject_id = s.id
       JOIN topics t ON q.topic_id = t.id
+      LEFT JOIN topics p1 ON t.parent_id = p1.id
       LEFT JOIN student_question_reports r ON q.id = r.question_id AND r.status = 'pending'
       ${whereSql}
-      GROUP BY q.id, q.subject_id, q.topic_id, q.question_text, q.question_type, q.difficulty, q.status, q.explanation, q.default_marks, q.default_negative_marks, q.language_code, q.source, q.created_at, s.name, t.name
+      GROUP BY q.id, q.subject_id, q.topic_id, q.question_text, q.question_text_hi, q.question_type, q.difficulty, q.status, q.explanation, q.explanation_hi, q.default_marks, q.default_negative_marks, q.language_code, q.source, q.created_at, s.name, t.name
       ORDER BY q.id DESC
       LIMIT ? OFFSET ?`,
       [...params, limit, offset]
@@ -112,9 +124,15 @@ export async function GET(req: NextRequest) {
       }
     }
 
+    // Distinct non-empty sources for filter dropdown
+    const [sourceRows]: any = await db.query(
+      `SELECT DISTINCT source, COUNT(*) as cnt FROM questions WHERE source IS NOT NULL AND TRIM(source) != '' GROUP BY source ORDER BY cnt DESC`
+    )
+
     return NextResponse.json({
       success: true,
       questions,
+      sources: sourceRows || [],
       pagination: {
         total: Number(countRow?.total || 0),
         page,

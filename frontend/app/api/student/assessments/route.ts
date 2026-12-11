@@ -18,6 +18,7 @@ export async function GET(req: NextRequest) {
     const mainTopicId = searchParams.get('main_topic_id')
     const type = searchParams.get('type')
     const difficulty = searchParams.get('difficulty')
+    const source = searchParams.get('source')
 
     let query: string
     const params: any[] = []
@@ -36,6 +37,7 @@ export async function GET(req: NextRequest) {
           a.total_marks,
           a.passing_percentage,
           COALESCE(a.difficulty_level, 'medium') as difficulty_level,
+          COALESCE(NULLIF(TRIM(a.source), ''), 'ExamForge Standard') as source,
           a.subject_id,
           a.topic_id,
           s.name as subject_name,
@@ -74,6 +76,7 @@ export async function GET(req: NextRequest) {
           a.total_marks,
           a.passing_percentage,
           COALESCE(a.difficulty_level, 'medium') as difficulty_level,
+          COALESCE(NULLIF(TRIM(a.source), ''), 'ExamForge Standard') as source,
           a.subject_id,
           a.topic_id,
           s.name as subject_name,
@@ -150,6 +153,15 @@ export async function GET(req: NextRequest) {
         query += ` AND (LOWER(a.difficulty_level) = 'high' OR LOWER(a.difficulty_level) = 'hard')`
       } else {
         query += ` AND (LOWER(a.difficulty_level) = 'medium' OR LOWER(a.difficulty_level) = 'moderate')`
+      }
+    }
+
+    if (source && source !== 'all') {
+      if (source === 'ExamForge Standard') {
+        query += ` AND (a.source IS NULL OR TRIM(a.source) = '' OR LOWER(a.source) = 'examforge standard')`
+      } else {
+        query += ` AND LOWER(COALESCE(a.source, '')) = LOWER(?)`
+        params.push(source.trim())
       }
     }
 

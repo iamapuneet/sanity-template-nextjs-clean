@@ -32,6 +32,7 @@ interface AssessmentItem {
   total_marks: number
   passing_percentage: number
   difficulty_level: string
+  source?: string | null
   subject_id: number | null
   topic_id?: number | null
   subject_name: string | null
@@ -372,6 +373,7 @@ function PracticePortalContent() {
       subject?: string
       topic?: string
       diff?: 'easy' | 'medium' | 'hard' | null
+      source?: string
     }>(token)
   }, [searchParams])
 
@@ -406,6 +408,11 @@ function PracticePortalContent() {
     return m === 'pyq' ? 'pyq' : 'practice'
   }, [decryptedUrlState, searchParams])
 
+  const initialSource = useMemo<string>(() => {
+    const src = decryptedUrlState?.source ?? searchParams.get('source')
+    return src || 'all'
+  }, [decryptedUrlState, searchParams])
+
   const [assessments, setAssessments] = useState<AssessmentItem[]>([])
   const [subjects, setSubjects] = useState<SubjectItem[]>([])
   const [currentStudent, setCurrentStudent] = useState<any>(null)
@@ -417,6 +424,7 @@ function PracticePortalContent() {
   const [selectedSubjectId, setSelectedSubjectId] = useState<string>(initialSubject)
   const [selectedTopic, setSelectedTopic] = useState<string>(initialTopic)
   const [selectedDifficulty, setSelectedDifficulty] = useState<'easy' | 'medium' | 'hard' | null>(initialDiff)
+  const [selectedSource, setSelectedSource] = useState<string>(initialSource)
   const [searchQuery, setSearchQuery] = useState('')
 
   // Modals
@@ -431,7 +439,8 @@ function PracticePortalContent() {
     setSelectedSubjectId(initialSubject)
     setSelectedTopic(initialTopic)
     setSelectedDifficulty(initialDiff)
-  }, [initialMode, initialStep, initialSubject, initialTopic, initialDiff])
+    setSelectedSource(initialSource)
+  }, [initialMode, initialStep, initialSubject, initialTopic, initialDiff, initialSource])
 
   // Fetch bookmarks count
   useEffect(() => {
@@ -491,32 +500,63 @@ function PracticePortalContent() {
     subId: string,
     topicName: string,
     diff: string | null,
-    modeOverride?: 'practice' | 'pyq'
+    modeOverride?: 'practice' | 'pyq',
+    sourceOverride?: string
   ) => {
     const activeMode = modeOverride || studyMode
+    const activeSource = sourceOverride !== undefined ? sourceOverride : selectedSource
     const token = encryptUrlPayload({
       mode: activeMode,
       step,
       subject: subId || 'all',
       topic: topicName || 'all',
       diff: diff || null,
+      source: activeSource || 'all',
     })
     const newUrl = `${window.location.pathname}?p=${encodeURIComponent(token)}`
-    window.history.pushState({ mode: activeMode, step, subId, topicName, diff }, '', newUrl)
+    window.history.pushState({ mode: activeMode, step, subId, topicName, diff, source: activeSource }, '', newUrl)
   }
 
-  // Assessments scoped to selected Mode (Practice Questions vs Previous Papers)
-  const modeCounts = useMemo(() => {
-    const pyqCount = assessments.filter((t) => t.assessment_type === 'pyq').length
-    const practiceCount = assessments.length - pyqCount
-    return { practice: practiceCount, pyq: pyqCount }
+  // Distinct Coaching / Source options with counts
+  const availableSources = useMemo(() => {
+    const counts: Record<string, number> = {}
+    assessments.forEach((t) => {
+      const src = (t.source || 'ExamForge Standard').trim() || 'ExamForge Standard'
+      counts[src] = (counts[src] || 0) + 1
+    })
+    // Ensure Computech Coaching always appears prominently
+    if (!counts['Computech Coaching']) counts['Computech Coaching'] = 0
+    return Object.entries(counts)
+      .map(([name, count]) => ({ name, count }))
+      .sort((a, b) => {
+        if (a.name === 'Computech Coaching') return -1
+        if (b.name === 'Computech Coaching') return 1
+        return b.count - a.count
+      })
   }, [assessments])
 
+  const sourceAssessments = useMemo(() => {
+    if (selectedSource === 'all') return assessments
+    return assessments.filter((t) => ((t.source || 'ExamForge Standard').trim() || 'ExamForge Standard') === selectedSource)
+  }, [assessments, selectedSource])
+
+  // Assessments scoped to selected Mode (Practice Questions vs Previous Papers) & Source
+  const modeCounts = useMemo(() => {
+    const pyqCount = sourceAssessments.filter((t) => t.assessment_type === 'pyq').length
+    const practiceCount = sourceAssessments.length - pyqCount
+    return { practice: practiceCount, pyq: pyqCount }
+  }, [sourceAssessments])
+
   const modeAssessments = useMemo(() => {
-    return assessments.filter((t) =>
+    return sourceAssessments.filter((t) =>
       studyMode === 'pyq' ? t.assessment_type === 'pyq' : t.assessment_type !== 'pyq'
     )
-  }, [assessments, studyMode])
+  }, [sourceAssessments, studyMode])
+
+  const handleSelectSource = (src: string) => {
+    setSelectedSource(src)
+    updateUrlParams(currentStep, selectedSubjectId, selectedTopic, selectedDifficulty, studyMode, src)
+  }
 
   const handleSelectMode = (mode: 'practice' | 'pyq') => {
     setStudyMode(mode)
@@ -938,6 +978,74 @@ function PracticePortalContent() {
               {modeCounts.pyq} Papers
             </span>
           </button>
+        </div>
+
+        {/* Coaching / Institute Source Filter Bar */}
+        <div className="bg-[#171717] border border-[#303030] p-3 rounded-2xl flex flex-wrap items-center justify-between gap-2.5">
+          <div className="flex items-center gap-2 flex-wrap">
+            <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#A3A3A3] px-1">
+              🏫 Coaching / Source Filter:
+            </span>
+            <button
+              type="button"
+              onClick={() => handleSelectSource('all')}
+              className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5 ${
+                selectedSource === 'all'
+                  ? 'bg-white text-black shadow-sm'
+                  : 'bg-[#111111] text-[#A3A3A3] border border-[#2C2C2C] hover:text-white hover:border-[#444]'
+              }`}
+            >
+              <span>All Sources</span>
+              <span className={`px-1.5 py-0.2 rounded-full text-[10px] font-mono ${selectedSource === 'all' ? 'bg-black text-white' : 'bg-[#222] text-[#A3A3A3]'}`}>
+                {assessments.length}
+              </span>
+            </button>
+
+            {availableSources.map((src) => {
+              const isSelected = selectedSource === src.name
+              const isComputech = src.name === 'Computech Coaching'
+              return (
+                <button
+                  key={src.name}
+                  type="button"
+                  onClick={() => handleSelectSource(src.name)}
+                  className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5 ${
+                    isSelected
+                      ? isComputech
+                        ? 'bg-emerald-400 text-black shadow-md'
+                        : 'bg-white text-black shadow-sm'
+                      : isComputech
+                      ? 'bg-emerald-950/40 text-emerald-300 border border-emerald-700/50 hover:bg-emerald-900/50'
+                      : 'bg-[#111111] text-[#A3A3A3] border border-[#2C2C2C] hover:text-white hover:border-[#444]'
+                  }`}
+                >
+                  {isComputech && <span>🏫</span>}
+                  <span>{src.name}</span>
+                  <span
+                    className={`px-1.5 py-0.2 rounded-full text-[10px] font-mono font-black ${
+                      isSelected
+                        ? 'bg-black text-white'
+                        : isComputech
+                        ? 'bg-emerald-900/60 text-emerald-200'
+                        : 'bg-[#222] text-[#A3A3A3]'
+                    }`}
+                  >
+                    {src.count}
+                  </span>
+                </button>
+              )
+            })}
+          </div>
+
+          {selectedSource !== 'all' && (
+            <button
+              type="button"
+              onClick={() => handleSelectSource('all')}
+              className="text-[11px] font-mono text-amber-300 hover:underline px-2 cursor-pointer"
+            >
+              Clear Source Filter ✕
+            </button>
+          )}
         </div>
 
         {/* Top Breadcrumb & Status Bar */}
@@ -1544,6 +1652,11 @@ function PracticePortalContent() {
                           <span className="text-[10px] font-mono font-bold uppercase px-2 py-0.5 rounded bg-[#1C1C1C] text-[#FAFAFA] border border-[#2E2E2E]">
                             {test.assessment_type}
                           </span>
+                          {test.source && test.source !== 'ExamForge Standard' && (
+                            <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-950/50 text-emerald-300 border border-emerald-700/50">
+                              🏫 {test.source}
+                            </span>
+                          )}
                           {test.subject_name && (
                             <span className="text-[10px] font-medium px-2 py-0.5 rounded bg-[#1C1C1C] text-[#A1A1AA] border border-[#262626]">
                               {test.subject_name}

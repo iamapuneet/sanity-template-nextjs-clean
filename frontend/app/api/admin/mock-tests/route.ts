@@ -15,6 +15,7 @@ export async function GET(req: NextRequest) {
     const subjectId = searchParams.get('subject_id')
     const topicId = searchParams.get('topic_id')
     const mainTopicId = searchParams.get('main_topic_id')
+    const source = searchParams.get('source')
 
     let whereClauses: string[] = []
     let params: any[] = []
@@ -44,8 +45,16 @@ export async function GET(req: NextRequest) {
       params.push(Number(mainTopicId), Number(mainTopicId), Number(mainTopicId))
     }
     if (search && search.trim()) {
-      whereClauses.push('(a.title LIKE ? OR a.description LIKE ? OR t.name LIKE ? OR s.name LIKE ?)')
-      params.push(`%${search.trim()}%`, `%${search.trim()}%`, `%${search.trim()}%`, `%${search.trim()}%`)
+      whereClauses.push('(a.title LIKE ? OR a.description LIKE ? OR t.name LIKE ? OR s.name LIKE ? OR COALESCE(a.source, \'\') LIKE ?)')
+      params.push(`%${search.trim()}%`, `%${search.trim()}%`, `%${search.trim()}%`, `%${search.trim()}%`, `%${search.trim()}%`)
+    }
+    if (source && source !== 'all') {
+      if (source === 'ExamForge Standard') {
+        whereClauses.push("(a.source IS NULL OR TRIM(a.source) = '' OR LOWER(a.source) = 'examforge standard')")
+      } else {
+        whereClauses.push('LOWER(COALESCE(a.source, \'\')) = LOWER(?)')
+        params.push(source.trim())
+      }
     }
 
     const whereSql = whereClauses.length > 0 ? `WHERE ${whereClauses.join(' AND ')}` : ''
@@ -65,6 +74,7 @@ export async function GET(req: NextRequest) {
         a.total_marks,
         a.passing_percentage,
         COALESCE(a.difficulty_level, 'medium') as difficulty_level,
+        COALESCE(NULLIF(TRIM(a.source), ''), 'ExamForge Standard') as source,
         a.status,
         a.created_at,
         e.name as exam_name,
@@ -94,7 +104,7 @@ export async function GET(req: NextRequest) {
       LEFT JOIN assessment_attempts att ON a.id = att.assessment_id
       LEFT JOIN mock_test_assignments mta ON a.id = mta.mock_test_id AND mta.assignment_status = 'assigned'
       ${whereSql}
-      GROUP BY a.id, a.title, a.slug, a.description, a.exam_id, a.subject_id, a.topic_id, a.assessment_type, a.duration_minutes, a.total_questions, a.total_marks, a.passing_percentage, a.difficulty_level, a.status, a.created_at, e.name, s.id, s.name, s.code, t.name, t.id, t.level, p1.id, p1.name, p1.level, p2.id, p2.name
+      GROUP BY a.id, a.title, a.slug, a.description, a.exam_id, a.subject_id, a.topic_id, a.assessment_type, a.duration_minutes, a.total_questions, a.total_marks, a.passing_percentage, a.difficulty_level, a.source, a.status, a.created_at, e.name, s.id, s.name, s.code, t.name, t.id, t.level, p1.id, p1.name, p1.level, p2.id, p2.name
       ORDER BY s.id ASC, main_topic_name ASC, a.id DESC`,
       params
     )
@@ -125,6 +135,7 @@ export async function POST(req: NextRequest) {
       selected_question_ids = [],
       marks_per_question = 1.0,
       negative_marks_per_question = 0.25,
+      source = null,
     } = body
 
     if (!title) {
@@ -137,8 +148,8 @@ export async function POST(req: NextRequest) {
 
     const [res]: any = await db.query(
       `INSERT INTO assessments 
-       (title, slug, description, exam_id, subject_id, topic_id, assessment_type, difficulty_level, duration_minutes, total_questions, total_marks, passing_percentage, status, created_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())`,
+       (title, slug, description, exam_id, subject_id, topic_id, assessment_type, difficulty_level, duration_minutes, total_questions, total_marks, passing_percentage, status, source, created_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())`,
       [
         title,
         slug,
@@ -153,6 +164,7 @@ export async function POST(req: NextRequest) {
         total_marks,
         passing_percentage,
         status,
+        source ? String(source).trim() : null,
       ]
     )
 
@@ -209,6 +221,7 @@ export async function PUT(req: NextRequest) {
       duration_minutes,
       passing_percentage,
       status,
+      source,
     } = body
 
     if (!id) {
@@ -226,6 +239,7 @@ export async function PUT(req: NextRequest) {
            duration_minutes = COALESCE(?, duration_minutes),
            passing_percentage = COALESCE(?, passing_percentage),
            status = COALESCE(?, status),
+           source = COALESCE(?, source),
            updated_at = NOW()
        WHERE id = ?`,
       [
@@ -238,6 +252,7 @@ export async function PUT(req: NextRequest) {
         duration_minutes ? Number(duration_minutes) : null,
         passing_percentage ? Number(passing_percentage) : null,
         status || null,
+        source !== undefined ? (source ? String(source).trim() : null) : null,
         Number(id),
       ]
     )

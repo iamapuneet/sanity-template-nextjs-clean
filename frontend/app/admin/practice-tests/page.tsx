@@ -22,6 +22,7 @@ interface MockTest {
   total_marks: number
   passing_percentage: number
   difficulty_level: 'low' | 'medium' | 'high'
+  source?: string | null
   status: string
   created_at: string
   exam_name?: string
@@ -65,6 +66,7 @@ function PracticeTestsContent() {
   const [selectedMainTopic, setSelectedMainTopic] = useState<string>('all')
   const [searchQuery, setSearchQuery] = useState('')
   const [filterDifficulty, setFilterDifficulty] = useState<string>('all')
+  const [filterSource, setFilterSource] = useState<string>('all')
   const [viewMode, setViewMode] = useState<'grouped' | 'grid'>('grouped')
   const [collapsedTopics, setCollapsedTopics] = useState<Record<string, boolean>>({})
   const [currentPage, setCurrentPage] = useState(1)
@@ -94,6 +96,7 @@ function PracticeTestsContent() {
   const [editDuration, setEditDuration] = useState<number>(60)
   const [editPassingPct, setEditPassingPct] = useState<number>(40)
   const [editDifficulty, setEditDifficulty] = useState<'low' | 'medium' | 'high'>('medium')
+  const [editSource, setEditSource] = useState<string>('')
   const [editStatus, setEditStatus] = useState<string>('published')
   const [isSavingEdit, setIsSavingEdit] = useState(false)
 
@@ -209,6 +212,11 @@ function PracticeTestsContent() {
       if (filterDifficulty !== 'all' && test.difficulty_level !== filterDifficulty) {
         return false
       }
+      // Coaching / Source filter
+      if (filterSource !== 'all') {
+        const testSrc = (test.source || 'ExamForge Standard').trim() || 'ExamForge Standard'
+        if (testSrc !== filterSource) return false
+      }
       // Search query
       if (searchQuery.trim()) {
         const q = searchQuery.toLowerCase().trim()
@@ -217,13 +225,14 @@ function PracticeTestsContent() {
         const matchTopic = (test.topic_name || '').toLowerCase().includes(q)
         const matchMain = (test.main_topic_name || '').toLowerCase().includes(q)
         const matchDesc = (test.description || '').toLowerCase().includes(q)
-        if (!matchTitle && !matchSub && !matchTopic && !matchMain && !matchDesc) {
+        const matchSource = (test.source || '').toLowerCase().includes(q)
+        if (!matchTitle && !matchSub && !matchTopic && !matchMain && !matchDesc && !matchSource) {
           return false
         }
       }
       return true
     })
-  }, [tests, selectedSubjectId, selectedMainTopic, filterDifficulty, searchQuery])
+  }, [tests, selectedSubjectId, selectedMainTopic, filterDifficulty, filterSource, searchQuery])
 
   // Group tests by Subject -> Main Topic
   const testsGroupedBySubjectAndTopic = useMemo(() => {
@@ -358,6 +367,7 @@ function PracticeTestsContent() {
     setEditDuration(test.duration_minutes || 60)
     setEditPassingPct(test.passing_percentage || 40)
     setEditDifficulty(test.difficulty_level || 'medium')
+    setEditSource(test.source && test.source !== 'ExamForge Standard' ? test.source : '')
     setEditStatus(test.status || 'published')
     setIsEditOpen(true)
   }
@@ -377,6 +387,7 @@ function PracticeTestsContent() {
         duration_minutes: Number(editDuration),
         passing_percentage: Number(editPassingPct),
         difficulty_level: editDifficulty,
+        source: editSource.trim() || null,
         status: editStatus,
       }
 
@@ -614,6 +625,27 @@ function PracticeTestsContent() {
             <option value="medium">Medium (मध्यम)</option>
             <option value="high">High (कठिन)</option>
           </select>
+
+          <select
+            value={filterSource}
+            onChange={(e) => setFilterSource(e.target.value)}
+            className="px-3 py-2 rounded-xl border border-[#262626] bg-[#161616] text-xs text-[#FAFAFA] focus:outline-none focus:border-[#52525B]"
+          >
+            <option value="all">All Coaching / Sources</option>
+            <option value="Computech Coaching">🏫 Computech Coaching</option>
+            <option value="ExamForge Standard">ExamForge Standard</option>
+            {Array.from(
+              new Set(
+                tests
+                  .map((t) => (t.source || '').trim())
+                  .filter((s) => s && s !== 'Computech Coaching' && s !== 'ExamForge Standard')
+              )
+            ).map((src) => (
+              <option key={src} value={src}>
+                {src}
+              </option>
+            ))}
+          </select>
         </div>
 
         <div className="flex items-center gap-2">
@@ -660,6 +692,7 @@ function PracticeTestsContent() {
               setSelectedMainTopic('all')
               setSearchQuery('')
               setFilterDifficulty('all')
+              setFilterSource('all')
             }}
             className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#202020] text-white text-xs font-medium hover:bg-[#2A2A2A]"
           >
@@ -908,6 +941,19 @@ function PracticeTestsContent() {
                 <option value="high">High (कठिन)</option>
               </select>
             </div>
+          </div>
+
+          <div>
+            <label className="block text-[11px] font-mono font-medium text-[#71717A] uppercase mb-1">
+              Coaching / Source Tag
+            </label>
+            <input
+              type="text"
+              placeholder="e.g. Computech Coaching"
+              value={editSource}
+              onChange={(e) => setEditSource(e.target.value)}
+              className="w-full px-3.5 py-2.5 rounded-xl border border-[#262626] bg-[#151515] text-[#FAFAFA] text-xs placeholder-[#71717A] focus:outline-none focus:border-[#52525B]"
+            />
           </div>
 
           <div>
@@ -1265,6 +1311,11 @@ function MockTestCard({
           {test.topic_name && (
             <span className="text-[10px] font-medium px-2 py-0.5 rounded-md bg-amber-400/10 text-amber-300 border border-amber-400/20 truncate max-w-[180px]">
               {test.topic_name}
+            </span>
+          )}
+          {test.source && test.source !== 'ExamForge Standard' && (
+            <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-emerald-950/50 text-emerald-300 border border-emerald-700/50">
+              🏫 {test.source}
             </span>
           )}
         </div>
