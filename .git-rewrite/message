@@ -1,8 +1,0 @@
-Add dismissible notification banner
-
-Introduces a configurable notification banner system driven by
-sanity-template.json. The banner persists dismissal in localStorage
-and supports basic markdown (bold, links).
-
-Initial message promotes Agent Context for building AI features
-powered by Sanity content.
