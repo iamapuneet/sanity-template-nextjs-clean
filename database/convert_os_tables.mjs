@@ -1,6 +1,9 @@
 // Converts OS questions that embed process data inline ("P1 (AT 0, BT 5), P2 (AT 1, BT 3), ...") into
 // a proper table (questions.question_media). Usage: node database/convert_os_tables.mjs [--apply]
+import fs from 'fs'
+import path from 'path'
 import { pool } from './db.mjs'
+const OV = path.resolve('mock_data/src_os/media/overrides.json')
 const APPLY = process.argv.includes('--apply')
 const RUN = /P\w+ \((?:AT|Arrival)[^()]*\)(?:,? ?(?:और )?P\w+ \((?:AT|Arrival)[^()]*\))+/
 const ENT = /(P\w+) \(([^()]*)\)/g
@@ -52,6 +55,9 @@ if (APPLY) {
     await pool.query('update questions set question_text=$1, question_media=$2, updated_at=NOW() where id=$3', [p.text, JSON.stringify({ table: { caption: p.caption, ...p.table } }), p.id])
     n++
   }
-  console.log('converted', n)
+  const ov = fs.existsSync(OV) ? JSON.parse(fs.readFileSync(OV, 'utf8')) : {}
+  for (const p of plan) ov[p.old] = { text: p.text, table: { caption: p.caption, ...p.table } }
+  fs.mkdirSync(path.dirname(OV), { recursive: true }); fs.writeFileSync(OV, JSON.stringify(ov, null, 1))
+  console.log('converted', n, '- overrides saved to', OV)
 }
 process.exit(0)

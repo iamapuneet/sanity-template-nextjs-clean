@@ -1,0 +1,6665 @@
+{
+ "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8) हैं। P3 का Completion Time कितना होगा?": {
+  "text": "FCFS में तालिका में दिए गए processes हैं। P3 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "8"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8) हैं। P2 का Waiting Time कितना है?": {
+  "text": "FCFS में तालिका में दिए गए processes हैं। P2 का Waiting Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "8"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8) हैं। औसत Turnaround Time लगभग कितना है?": {
+  "text": "FCFS में तालिका में दिए गए processes हैं। औसत Turnaround Time लगभग कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "8"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8) हैं। औसत Waiting Time लगभग कितना है?": {
+  "text": "FCFS में तालिका में दिए गए processes हैं। औसत Waiting Time लगभग कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "8"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 4), P2 (AT 1, BT 3), P3 (AT 2, BT 1), P4 (AT 3, BT 2)। P4 का Completion Time कितना है?": {
+  "text": "FCFS में तालिका में दिए गए processes। P4 का Completion Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "1"
+    ],
+    [
+     "P4",
+     "3",
+     "2"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 4), P2 (AT 1, BT 3), P3 (AT 2, BT 1), P4 (AT 3, BT 2)। औसत Waiting Time कितना है?": {
+  "text": "FCFS में तालिका में दिए गए processes। औसत Waiting Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "1"
+    ],
+    [
+     "P4",
+     "3",
+     "2"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 4), P2 (AT 1, BT 3), P3 (AT 2, BT 1), P4 (AT 3, BT 2)। औसत Turnaround Time कितना है?": {
+  "text": "FCFS में तालिका में दिए गए processes। औसत Turnaround Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "1"
+    ],
+    [
+     "P4",
+     "3",
+     "2"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 2, BT 4), P2 (AT 0, BT 3), P3 (AT 1, BT 2) हैं। निष्पादन का क्रम क्या होगा?": {
+  "text": "FCFS में तालिका में दिए गए processes हैं। निष्पादन का क्रम क्या होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "2",
+     "4"
+    ],
+    [
+     "P2",
+     "0",
+     "3"
+    ],
+    [
+     "P3",
+     "1",
+     "2"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 2, BT 4), P2 (AT 0, BT 3), P3 (AT 1, BT 2) के लिए P1 का Waiting Time कितना है?": {
+  "text": "FCFS में तालिका में दिए गए processes के लिए P1 का Waiting Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "2",
+     "4"
+    ],
+    [
+     "P2",
+     "0",
+     "3"
+    ],
+    [
+     "P3",
+     "1",
+     "2"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 7), P2 (AT 2, BT 4), P3 (AT 4, BT 1), P4 (AT 5, BT 4) हैं। औसत Turnaround Time कितना है?": {
+  "text": "FCFS में तालिका-1 में दिए गए processes हैं। औसत Turnaround Time कितना है?",
+  "table": {
+   "caption": "तालिका-1",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "7"
+    ],
+    [
+     "P2",
+     "2",
+     "4"
+    ],
+    [
+     "P3",
+     "4",
+     "1"
+    ],
+    [
+     "P4",
+     "5",
+     "4"
+    ]
+   ]
+  }
+ },
+ "उसी तरह के FCFS में P1 (AT 0, BT 7), P2 (AT 2, BT 4), P3 (AT 4, BT 1), P4 (AT 5, BT 4) का औसत Waiting Time कितना है?": {
+  "text": "उसी तरह के FCFS में तालिका में दिए गए processes का औसत Waiting Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "7"
+    ],
+    [
+     "P2",
+     "2",
+     "4"
+    ],
+    [
+     "P3",
+     "4",
+     "1"
+    ],
+    [
+     "P4",
+     "5",
+     "4"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 3), P2 (AT 2, BT 6), P3 (AT 4, BT 4), P4 (AT 6, BT 5), P5 (AT 8, BT 2) हैं। P5 का Waiting Time कितना है?": {
+  "text": "FCFS में तालिका में दिए गए processes हैं। P5 का Waiting Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "2",
+     "6"
+    ],
+    [
+     "P3",
+     "4",
+     "4"
+    ],
+    [
+     "P4",
+     "6",
+     "5"
+    ],
+    [
+     "P5",
+     "8",
+     "2"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 3), P2 (AT 2, BT 6), P3 (AT 4, BT 4), P4 (AT 6, BT 5), P5 (AT 8, BT 2) हैं। औसत Turnaround Time कितना है?": {
+  "text": "FCFS में तालिका-1 में दिए गए processes हैं। औसत Turnaround Time कितना है?",
+  "table": {
+   "caption": "तालिका-1",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "7"
+    ],
+    [
+     "P2",
+     "2",
+     "4"
+    ],
+    [
+     "P3",
+     "4",
+     "1"
+    ],
+    [
+     "P4",
+     "5",
+     "4"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 3), P2 (AT 2, BT 6), P3 (AT 4, BT 4), P4 (AT 6, BT 5), P5 (AT 8, BT 2) हैं। औसत Waiting Time कितना है?": {
+  "text": "FCFS में तालिका-2 में दिए गए processes हैं। औसत Waiting Time कितना है?",
+  "table": {
+   "caption": "तालिका-2",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "2",
+     "6"
+    ],
+    [
+     "P3",
+     "4",
+     "4"
+    ],
+    [
+     "P4",
+     "6",
+     "5"
+    ],
+    [
+     "P5",
+     "8",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8) FCFS में हैं। P3 का Response Time कितना है?": {
+  "text": "तालिका में दिए गए processes FCFS में हैं। P3 का Response Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "8"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4), P2 (AT 1, BT 3), P3 (AT 2, BT 1), P4 (AT 3, BT 2) FCFS में हैं। सबसे अधिक Waiting Time किसका है?": {
+  "text": "तालिका में दिए गए processes FCFS में हैं। सबसे अधिक Waiting Time किसका है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "1"
+    ],
+    [
+     "P4",
+     "3",
+     "2"
+    ]
+   ]
+  }
+ },
+ "तीन processes P1 (AT 0, BT 24), P2 (AT 0, BT 3), P3 (AT 0, BT 3) हैं। FCFS में (क्रम P1, P2, P3) औसत Waiting Time कितना है?": {
+  "text": "तीन processes तालिका में दिए गए processes हैं। FCFS में (क्रम P1, P2, P3) औसत Waiting Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "24"
+    ],
+    [
+     "P2",
+     "0",
+     "3"
+    ],
+    [
+     "P3",
+     "0",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8) FCFS में Throughput (कुल 16 इकाई समय में) कितना होगा?": {
+  "text": "तालिका में दिए गए processes FCFS में Throughput (कुल 16 इकाई समय में) कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "8"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। P4 का Completion Time कितना है?": {
+  "text": "FCFS में तालिका में दिए गए processes हैं। P4 का Completion Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "8"
+    ],
+    [
+     "P4",
+     "3",
+     "6"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। P4 का Turnaround Time कितना है?": {
+  "text": "FCFS में तालिका में दिए गए processes हैं। P4 का Turnaround Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "8"
+    ],
+    [
+     "P4",
+     "3",
+     "6"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। P4 का Waiting Time कितना है?": {
+  "text": "FCFS में तालिका में दिए गए processes हैं। P4 का Waiting Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "8"
+    ],
+    [
+     "P4",
+     "3",
+     "6"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। औसत Turnaround Time कितना है?": {
+  "text": "FCFS में तालिका-1 में दिए गए processes हैं। औसत Turnaround Time कितना है?",
+  "table": {
+   "caption": "तालिका-1",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "7"
+    ],
+    [
+     "P2",
+     "2",
+     "4"
+    ],
+    [
+     "P3",
+     "4",
+     "1"
+    ],
+    [
+     "P4",
+     "5",
+     "4"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। औसत Waiting Time कितना है?": {
+  "text": "FCFS में तालिका-2 में दिए गए processes हैं। औसत Waiting Time कितना है?",
+  "table": {
+   "caption": "तालिका-2",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "2",
+     "6"
+    ],
+    [
+     "P3",
+     "4",
+     "4"
+    ],
+    [
+     "P4",
+     "6",
+     "5"
+    ],
+    [
+     "P5",
+     "8",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 10), P2 (AT 0, BT 1), P3 (AT 0, BT 2), P4 (AT 0, BT 1) FCFS में हैं। औसत Waiting Time कितना है?": {
+  "text": "तालिका-4 में दिए गए processes FCFS में हैं। औसत Waiting Time कितना है?",
+  "table": {
+   "caption": "तालिका-4",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "10"
+    ],
+    [
+     "P2",
+     "0",
+     "1"
+    ],
+    [
+     "P3",
+     "0",
+     "2"
+    ],
+    [
+     "P4",
+     "0",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 20), P2 (AT 1, BT 2), P3 (AT 2, BT 2) FCFS में हैं। औसत Waiting Time कितना है?": {
+  "text": "तालिका-4 में दिए गए processes FCFS में हैं। औसत Waiting Time कितना है?",
+  "table": {
+   "caption": "तालिका-4",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "10"
+    ],
+    [
+     "P2",
+     "0",
+     "1"
+    ],
+    [
+     "P3",
+     "0",
+     "2"
+    ],
+    [
+     "P4",
+     "0",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 20), P2 (AT 1, BT 2), P3 (AT 2, BT 2) में P2 का Waiting Time कितना है?": {
+  "text": "तालिका में दिए गए processes में P2 का Waiting Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "20"
+    ],
+    [
+     "P2",
+     "1",
+     "2"
+    ],
+    [
+     "P3",
+     "2",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 8), P2 (AT 1, BT 4), P3 (AT 2, BT 9), P4 (AT 3, BT 5) FCFS में हैं। P3 का Waiting Time कितना है?": {
+  "text": "तालिका-6 में दिए गए processes FCFS में हैं। P3 का Waiting Time कितना है?",
+  "table": {
+   "caption": "तालिका-6",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "8"
+    ],
+    [
+     "P2",
+     "1",
+     "4"
+    ],
+    [
+     "P3",
+     "2",
+     "9"
+    ],
+    [
+     "P4",
+     "3",
+     "5"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 8), P2 (AT 1, BT 4), P3 (AT 2, BT 9), P4 (AT 3, BT 5) FCFS में हैं। औसत Waiting Time कितना है?": {
+  "text": "तालिका-4 में दिए गए processes FCFS में हैं। औसत Waiting Time कितना है?",
+  "table": {
+   "caption": "तालिका-4",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "10"
+    ],
+    [
+     "P2",
+     "0",
+     "1"
+    ],
+    [
+     "P3",
+     "0",
+     "2"
+    ],
+    [
+     "P4",
+     "0",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 8), P2 (AT 1, BT 4), P3 (AT 2, BT 9), P4 (AT 3, BT 5) FCFS में हैं। औसत Turnaround Time कितना है?": {
+  "text": "तालिका-6 में दिए गए processes FCFS में हैं। औसत Turnaround Time कितना है?",
+  "table": {
+   "caption": "तालिका-6",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "8"
+    ],
+    [
+     "P2",
+     "1",
+     "4"
+    ],
+    [
+     "P3",
+     "2",
+     "9"
+    ],
+    [
+     "P4",
+     "3",
+     "5"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3), P2 (AT 10, BT 4), P3 (AT 11, BT 2) FCFS में हैं। CPU कितनी देर idle रहेगा?": {
+  "text": "तालिका में दिए गए processes FCFS में हैं। CPU कितनी देर idle रहेगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "10",
+     "4"
+    ],
+    [
+     "P3",
+     "11",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3), P2 (AT 10, BT 4), P3 (AT 11, BT 2) FCFS में हैं। P3 का Waiting Time कितना है?": {
+  "text": "तालिका-6 में दिए गए processes FCFS में हैं। P3 का Waiting Time कितना है?",
+  "table": {
+   "caption": "तालिका-6",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "8"
+    ],
+    [
+     "P2",
+     "1",
+     "4"
+    ],
+    [
+     "P3",
+     "2",
+     "9"
+    ],
+    [
+     "P4",
+     "3",
+     "5"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3), P2 (AT 10, BT 4), P3 (AT 11, BT 2) FCFS में हैं। कुल CPU utilization लगभग कितना है?": {
+  "text": "तालिका में दिए गए processes FCFS में हैं। कुल CPU utilization लगभग कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "10",
+     "4"
+    ],
+    [
+     "P3",
+     "11",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 1, BT 3), P2 (AT 2, BT 5), P3 (AT 3, BT 2) FCFS में हैं। P1 को CPU कब मिलेगा?": {
+  "text": "तालिका में दिए गए processes FCFS में हैं। P1 को CPU कब मिलेगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "1",
+     "3"
+    ],
+    [
+     "P2",
+     "2",
+     "5"
+    ],
+    [
+     "P3",
+     "3",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 1, BT 3), P2 (AT 2, BT 5), P3 (AT 3, BT 2) FCFS में हैं। औसत Waiting Time लगभग कितना है?": {
+  "text": "तालिका में दिए गए processes FCFS में हैं। औसत Waiting Time लगभग कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "1",
+     "3"
+    ],
+    [
+     "P2",
+     "2",
+     "5"
+    ],
+    [
+     "P3",
+     "3",
+     "2"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 4), P2 (AT 1, BT 2), P3 (AT 2, BT 1), P4 (AT 3, BT 3) हैं। औसत Turnaround Time कितना है?": {
+  "text": "FCFS में तालिका-1 में दिए गए processes हैं। औसत Turnaround Time कितना है?",
+  "table": {
+   "caption": "तालिका-1",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "7"
+    ],
+    [
+     "P2",
+     "2",
+     "4"
+    ],
+    [
+     "P3",
+     "4",
+     "1"
+    ],
+    [
+     "P4",
+     "5",
+     "4"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 4), P2 (AT 1, BT 2), P3 (AT 2, BT 1), P4 (AT 3, BT 3) हैं। औसत Waiting Time कितना है?": {
+  "text": "FCFS में तालिका-2 में दिए गए processes हैं। औसत Waiting Time कितना है?",
+  "table": {
+   "caption": "तालिका-2",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "2",
+     "6"
+    ],
+    [
+     "P3",
+     "4",
+     "4"
+    ],
+    [
+     "P4",
+     "6",
+     "5"
+    ],
+    [
+     "P5",
+     "8",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 24), P2 (AT 0, BT 3), P3 (AT 0, BT 3) FCFS में हैं। औसत Turnaround Time कितना है?": {
+  "text": "तालिका-6 में दिए गए processes FCFS में हैं। औसत Turnaround Time कितना है?",
+  "table": {
+   "caption": "तालिका-6",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "8"
+    ],
+    [
+     "P2",
+     "1",
+     "4"
+    ],
+    [
+     "P3",
+     "2",
+     "9"
+    ],
+    [
+     "P4",
+     "3",
+     "5"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 20), P2 (AT 1, BT 2), P3 (AT 2, BT 2) में औसत Turnaround Time कितना है?": {
+  "text": "तालिका में दिए गए processes में औसत Turnaround Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "20"
+    ],
+    [
+     "P2",
+     "1",
+     "2"
+    ],
+    [
+     "P3",
+     "2",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 1, BT 3), P2 (AT 2, BT 5), P3 (AT 3, BT 2) FCFS में हैं। CPU utilization (0 से अंत तक) कितना है?": {
+  "text": "तालिका में दिए गए processes FCFS में हैं। CPU utilization (0 से अंत तक) कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "1",
+     "3"
+    ],
+    [
+     "P2",
+     "2",
+     "5"
+    ],
+    [
+     "P3",
+     "3",
+     "2"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8) में सबसे अधिक Turnaround Time किसका है और कितना?": {
+  "text": "FCFS में तालिका में दिए गए processes में सबसे अधिक Turnaround Time किसका है और कितना?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "8"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 3), P2 (AT 1, BT 100) और P3 (AT 2, BT 1) हैं। P3 का Turnaround Time कितना है?": {
+  "text": "FCFS में तालिका में दिए गए processes हैं। P3 का Turnaround Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "1",
+     "100"
+    ],
+    [
+     "P3",
+     "2",
+     "1"
+    ]
+   ]
+  }
+ },
+ "किसी सिस्टम में P1 (AT 0, BT 6), P2 (AT 2, BT 2), P3 (AT 4, BT 4) है। FCFS में सही Gantt chart कौन सा है?": {
+  "text": "किसी सिस्टम में तालिका में दिए गए processes है। FCFS में सही Gantt chart कौन सा है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6"
+    ],
+    [
+     "P2",
+     "2",
+     "2"
+    ],
+    [
+     "P3",
+     "4",
+     "4"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 6), P2 (AT 2, BT 2) और P3 (AT 4, BT 4) हैं। औसत Waiting Time कितना है?": {
+  "text": "FCFS में तालिका-2 में दिए गए processes हैं। औसत Waiting Time कितना है?",
+  "table": {
+   "caption": "तालिका-2",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "2",
+     "6"
+    ],
+    [
+     "P3",
+     "4",
+     "4"
+    ],
+    [
+     "P4",
+     "6",
+     "5"
+    ],
+    [
+     "P5",
+     "8",
+     "2"
+    ]
+   ]
+  }
+ },
+ "FCFS में P1 (AT 0, BT 3), P2 (AT 10, BT 4), P3 (AT 11, BT 2) का औसत Turnaround Time कितना है?": {
+  "text": "FCFS में तालिका में दिए गए processes का औसत Turnaround Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "10",
+     "4"
+    ],
+    [
+     "P3",
+     "11",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4), P2 (AT 2, BT 2), P3 (AT 0, BT 5) हैं। SJF (non-preemptive) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-11 में दिए गए processes हैं। SJF (non-preemptive) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-11",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "2",
+     "2"
+    ],
+    [
+     "P3",
+     "0",
+     "5"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 0, BT 1), P3 (AT 0, BT 2) हैं। SRTF में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-12 में दिए गए processes हैं। SRTF में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-12",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "0",
+     "1"
+    ],
+    [
+     "P3",
+     "0",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 0, BT 4), P3 (AT 0, BT 3) हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-13 में दिए गए processes हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-13",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "0",
+     "4"
+    ],
+    [
+     "P3",
+     "0",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6), P2 (AT 0, BT 2), P3 (AT 1, BT 1) हैं। SRTF में P2 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-14 में दिए गए processes हैं। SRTF में P2 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-14",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6"
+    ],
+    [
+     "P2",
+     "0",
+     "2"
+    ],
+    [
+     "P3",
+     "1",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 4, BT 1), P3 (AT 0, BT 2) हैं। Round Robin (time quantum = 3) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-15 में दिए गए processes हैं। Round Robin (time quantum = 3) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-15",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "4",
+     "1"
+    ],
+    [
+     "P3",
+     "0",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6), P2 (AT 0, BT 2), P3 (AT 1, BT 4) हैं। SJF (non-preemptive) में P3 का Completion Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। SJF (non-preemptive) में P3 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6"
+    ],
+    [
+     "P2",
+     "0",
+     "2"
+    ],
+    [
+     "P3",
+     "1",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2), P2 (AT 0, BT 1), P3 (AT 1, BT 3) हैं। SJF (non-preemptive) में P3 का Waiting Time कितना होगा?": {
+  "text": "तालिका-16 में दिए गए processes हैं। SJF (non-preemptive) में P3 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-16",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "0",
+     "1"
+    ],
+    [
+     "P3",
+     "1",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 0, BT 1), P3 (AT 3, BT 3) हैं। SRTF में P1 का Waiting Time कितना होगा?": {
+  "text": "तालिका-3 में दिए गए processes हैं। SRTF में P1 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-3",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "8"
+    ],
+    [
+     "P4",
+     "3",
+     "6"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 0, BT 4), P3 (AT 0, BT 6) हैं। Round Robin (time quantum = 2) में P2 का Waiting Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 2) में P2 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "0",
+     "4"
+    ],
+    [
+     "P3",
+     "0",
+     "6"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6), P2 (AT 1, BT 3), P3 (AT 2, BT 1) हैं। SRTF में P1 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-18 में दिए गए processes हैं। SRTF में P1 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-18",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4), P2 (AT 0, BT 2), P3 (AT 0, BT 4) हैं। Round Robin (time quantum = 3) में P3 का Completion Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 3) में P3 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "0",
+     "2"
+    ],
+    [
+     "P3",
+     "0",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6), P2 (AT 0, BT 3), P3 (AT 1, BT 1) हैं। SJF (non-preemptive) में P2 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-19 में दिए गए processes हैं। SJF (non-preemptive) में P2 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-19",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6"
+    ],
+    [
+     "P2",
+     "0",
+     "3"
+    ],
+    [
+     "P3",
+     "1",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4), P2 (AT 4, BT 5), P3 (AT 4, BT 3) हैं। SJF (non-preemptive) में P2 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-19 में दिए गए processes हैं। SJF (non-preemptive) में P2 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-19",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6"
+    ],
+    [
+     "P2",
+     "0",
+     "3"
+    ],
+    [
+     "P3",
+     "1",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3), P2 (AT 4, BT 1), P3 (AT 0, BT 4) हैं। SRTF में P3 का Waiting Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। SRTF में P3 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "4",
+     "1"
+    ],
+    [
+     "P3",
+     "0",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4), P2 (AT 4, BT 6), P3 (AT 0, BT 2) हैं। Round Robin (time quantum = 2) में P3 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-21 में दिए गए processes हैं। Round Robin (time quantum = 2) में P3 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-21",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "4",
+     "6"
+    ],
+    [
+     "P3",
+     "0",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4), P2 (AT 0, BT 6), P3 (AT 1, BT 1) हैं। SRTF में P2 का Completion Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। SRTF में P2 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "0",
+     "6"
+    ],
+    [
+     "P3",
+     "1",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2), P2 (AT 2, BT 5), P3 (AT 2, BT 2) हैं। Round Robin (time quantum = 3) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-15 में दिए गए processes हैं। Round Robin (time quantum = 3) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-15",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "4",
+     "1"
+    ],
+    [
+     "P3",
+     "0",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2), P2 (AT 3, BT 6), P3 (AT 0, BT 1) हैं। SJF (non-preemptive) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-23 में दिए गए processes हैं। SJF (non-preemptive) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-23",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "3",
+     "6"
+    ],
+    [
+     "P3",
+     "0",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 2, BT 1), P3 (AT 0, BT 2) हैं। SJF (non-preemptive) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-23 में दिए गए processes हैं। SJF (non-preemptive) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-23",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "3",
+     "6"
+    ],
+    [
+     "P3",
+     "0",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 3, BT 5), P3 (AT 4, BT 2) हैं। SRTF में P3 का Completion Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। SRTF में P3 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "1"
+    ],
+    [
+     "P2",
+     "3",
+     "5"
+    ],
+    [
+     "P3",
+     "4",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2), P2 (AT 2, BT 6), P3 (AT 2, BT 3) हैं। Round Robin (time quantum = 2) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-25 में दिए गए processes हैं। Round Robin (time quantum = 2) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-25",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "2",
+     "6"
+    ],
+    [
+     "P3",
+     "2",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4), P2 (AT 4, BT 1), P3 (AT 1, BT 6) हैं। SRTF में P1 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-18 में दिए गए processes हैं। SRTF में P1 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-18",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6), P2 (AT 0, BT 6), P3 (AT 0, BT 1) हैं। Round Robin (time quantum = 3) में P2 का Waiting Time कितना होगा?": {
+  "text": "तालिका-27 में दिए गए processes हैं। Round Robin (time quantum = 3) में P2 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-27",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6"
+    ],
+    [
+     "P2",
+     "0",
+     "6"
+    ],
+    [
+     "P3",
+     "0",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 0, BT 6), P3 (AT 1, BT 5) हैं। SJF (non-preemptive) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-23 में दिए गए processes हैं। SJF (non-preemptive) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-23",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "3",
+     "6"
+    ],
+    [
+     "P3",
+     "0",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 0, BT 6), P3 (AT 4, BT 1) हैं। SJF (non-preemptive) में P3 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-29 में दिए गए processes हैं। SJF (non-preemptive) में P3 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-29",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "0",
+     "6"
+    ],
+    [
+     "P3",
+     "4",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 2, BT 6), P3 (AT 0, BT 1) हैं। SRTF में P2 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-14 में दिए गए processes हैं। SRTF में P2 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-14",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6"
+    ],
+    [
+     "P2",
+     "0",
+     "2"
+    ],
+    [
+     "P3",
+     "1",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। SRTF में P1 का Waiting Time कितना होगा?": {
+  "text": "तालिका-3 में दिए गए processes हैं। SRTF में P1 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-3",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "8"
+    ],
+    [
+     "P4",
+     "3",
+     "6"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6), P2 (AT 6, BT 6), P3 (AT 4, BT 5), P4 (AT 5, BT 3), P5 (AT 6, BT 1) हैं। Round Robin (time quantum = 3) में P4 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-31 में दिए गए processes हैं। Round Robin (time quantum = 3) में P4 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-31",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6"
+    ],
+    [
+     "P2",
+     "6",
+     "6"
+    ],
+    [
+     "P3",
+     "4",
+     "5"
+    ],
+    [
+     "P4",
+     "5",
+     "3"
+    ],
+    [
+     "P5",
+     "6",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 7), P2 (AT 1, BT 5), P3 (AT 3, BT 6), P4 (AT 2, BT 2) हैं। SJF (non-preemptive) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-23 में दिए गए processes हैं। SJF (non-preemptive) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-23",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "3",
+     "6"
+    ],
+    [
+     "P3",
+     "0",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 1, BT 6), P3 (AT 6, BT 7), P4 (AT 6, BT 4) हैं। Round Robin (time quantum = 2) में औसत Response Time कितना होगा?": {
+  "text": "तालिका-33 में दिए गए processes हैं। Round Robin (time quantum = 2) में औसत Response Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-33",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "1"
+    ],
+    [
+     "P2",
+     "1",
+     "6"
+    ],
+    [
+     "P3",
+     "6",
+     "7"
+    ],
+    [
+     "P4",
+     "6",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2), P2 (AT 1, BT 8), P3 (AT 5, BT 9), P4 (AT 6, BT 6), P5 (AT 1, BT 4) हैं। SRTF में P2 का Waiting Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। SRTF में P2 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "1",
+     "8"
+    ],
+    [
+     "P3",
+     "5",
+     "9"
+    ],
+    [
+     "P4",
+     "6",
+     "6"
+    ],
+    [
+     "P5",
+     "1",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 0, BT 6), P3 (AT 1, BT 4), P4 (AT 1, BT 9) हैं। Round Robin (time quantum = 4) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-34 में दिए गए processes हैं। Round Robin (time quantum = 4) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-34",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "1"
+    ],
+    [
+     "P2",
+     "0",
+     "6"
+    ],
+    [
+     "P3",
+     "1",
+     "4"
+    ],
+    [
+     "P4",
+     "1",
+     "9"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 9), P2 (AT 1, BT 3), P3 (AT 0, BT 8), P4 (AT 4, BT 2), P5 (AT 3, BT 1) हैं। SRTF में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-12 में दिए गए processes हैं। SRTF में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-12",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "0",
+     "1"
+    ],
+    [
+     "P3",
+     "0",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3), P2 (AT 1, BT 6), P3 (AT 0, BT 2), P4 (AT 4, BT 1), P5 (AT 1, BT 4) हैं। Round Robin (time quantum = 3) में औसत Response Time कितना होगा?": {
+  "text": "तालिका-36 में दिए गए processes हैं। Round Robin (time quantum = 3) में औसत Response Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-36",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "1",
+     "6"
+    ],
+    [
+     "P3",
+     "0",
+     "2"
+    ],
+    [
+     "P4",
+     "4",
+     "1"
+    ],
+    [
+     "P5",
+     "1",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 8), P2 (AT 1, BT 6), P3 (AT 3, BT 1), P4 (AT 0, BT 9), P5 (AT 5, BT 2) हैं। SJF (non-preemptive) में P5 का Turnaround Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। SJF (non-preemptive) में P5 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "8"
+    ],
+    [
+     "P2",
+     "1",
+     "6"
+    ],
+    [
+     "P3",
+     "3",
+     "1"
+    ],
+    [
+     "P4",
+     "0",
+     "9"
+    ],
+    [
+     "P5",
+     "5",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 6, BT 5), P3 (AT 6, BT 7), P4 (AT 6, BT 4), P5 (AT 4, BT 1) हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-13 में दिए गए processes हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-13",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "0",
+     "4"
+    ],
+    [
+     "P3",
+     "0",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6), P2 (AT 1, BT 5), P3 (AT 7, BT 1), P4 (AT 0, BT 9), P5 (AT 3, BT 2) हैं। SRTF में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-12 में दिए गए processes हैं। SRTF में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-12",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "0",
+     "1"
+    ],
+    [
+     "P3",
+     "0",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 7), P2 (AT 6, BT 8), P3 (AT 6, BT 8), P4 (AT 5, BT 8), P5 (AT 7, BT 9) हैं। Round Robin (time quantum = 4) में P4 का Turnaround Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 4) में P4 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "7"
+    ],
+    [
+     "P2",
+     "6",
+     "8"
+    ],
+    [
+     "P3",
+     "6",
+     "8"
+    ],
+    [
+     "P4",
+     "5",
+     "8"
+    ],
+    [
+     "P5",
+     "7",
+     "9"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 6, BT 4), P3 (AT 4, BT 9), P4 (AT 4, BT 8) हैं। SRTF में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-39 में दिए गए processes हैं। SRTF में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-39",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "1"
+    ],
+    [
+     "P2",
+     "6",
+     "4"
+    ],
+    [
+     "P3",
+     "4",
+     "9"
+    ],
+    [
+     "P4",
+     "4",
+     "8"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3), P2 (AT 5, BT 3), P3 (AT 5, BT 4), P4 (AT 7, BT 5) हैं। Round Robin (time quantum = 3) में P3 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-40 में दिए गए processes हैं। Round Robin (time quantum = 3) में P3 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-40",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "5",
+     "3"
+    ],
+    [
+     "P3",
+     "5",
+     "4"
+    ],
+    [
+     "P4",
+     "7",
+     "5"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 6, BT 3), P3 (AT 0, BT 7), P4 (AT 1, BT 2) हैं। SJF (non-preemptive) में P3 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-29 में दिए गए processes हैं। SJF (non-preemptive) में P3 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-29",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "0",
+     "6"
+    ],
+    [
+     "P3",
+     "4",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6), P2 (AT 5, BT 2), P3 (AT 6, BT 6), P4 (AT 6, BT 2), P5 (AT 7, BT 8) हैं। Round Robin (time quantum = 2) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-25 में दिए गए processes हैं। Round Robin (time quantum = 2) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-25",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "2",
+     "6"
+    ],
+    [
+     "P3",
+     "2",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4), P2 (AT 0, BT 9), P3 (AT 7, BT 5), P4 (AT 7, BT 1), P5 (AT 3, BT 7) हैं। SRTF में औसत Response Time कितना होगा?": {
+  "text": "तालिका-43 में दिए गए processes हैं। SRTF में औसत Response Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-43",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "0",
+     "9"
+    ],
+    [
+     "P3",
+     "7",
+     "5"
+    ],
+    [
+     "P4",
+     "7",
+     "1"
+    ],
+    [
+     "P5",
+     "3",
+     "7"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3), P2 (AT 4, BT 6), P3 (AT 5, BT 8), P4 (AT 1, BT 3), P5 (AT 1, BT 4) हैं। Round Robin (time quantum = 4) में P2 का Waiting Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 4) में P2 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "4",
+     "6"
+    ],
+    [
+     "P3",
+     "5",
+     "8"
+    ],
+    [
+     "P4",
+     "1",
+     "3"
+    ],
+    [
+     "P5",
+     "1",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 0, BT 4), P3 (AT 1, BT 8), P4 (AT 3, BT 3), P5 (AT 5, BT 5) हैं। SRTF में P5 का Completion Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। SRTF में P5 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "1"
+    ],
+    [
+     "P2",
+     "0",
+     "4"
+    ],
+    [
+     "P3",
+     "1",
+     "8"
+    ],
+    [
+     "P4",
+     "3",
+     "3"
+    ],
+    [
+     "P5",
+     "5",
+     "5"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2), P2 (AT 6, BT 1), P3 (AT 7, BT 6), P4 (AT 6, BT 9), P5 (AT 2, BT 4) हैं। Round Robin (time quantum = 3) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-44 में दिए गए processes हैं। Round Robin (time quantum = 3) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-44",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "6",
+     "1"
+    ],
+    [
+     "P3",
+     "7",
+     "6"
+    ],
+    [
+     "P4",
+     "6",
+     "9"
+    ],
+    [
+     "P5",
+     "2",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2), P2 (AT 4, BT 5), P3 (AT 2, BT 6), P4 (AT 1, BT 7), P5 (AT 2, BT 1) हैं। SJF (non-preemptive) में औसत Response Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। SJF (non-preemptive) में औसत Response Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "4",
+     "5"
+    ],
+    [
+     "P3",
+     "2",
+     "6"
+    ],
+    [
+     "P4",
+     "1",
+     "7"
+    ],
+    [
+     "P5",
+     "2",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 6, BT 5), P3 (AT 5, BT 2), P4 (AT 7, BT 6), P5 (AT 5, BT 9) हैं। Round Robin (time quantum = 2) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-25 में दिए गए processes हैं। Round Robin (time quantum = 2) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-25",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "2",
+     "6"
+    ],
+    [
+     "P3",
+     "2",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 9), P2 (AT 5, BT 7), P3 (AT 4, BT 6), P4 (AT 5, BT 5) हैं। SRTF में P4 का Waiting Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। SRTF में P4 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "9"
+    ],
+    [
+     "P2",
+     "5",
+     "7"
+    ],
+    [
+     "P3",
+     "4",
+     "6"
+    ],
+    [
+     "P4",
+     "5",
+     "5"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3), P2 (AT 2, BT 3), P3 (AT 3, BT 5), P4 (AT 5, BT 9) हैं। Round Robin (time quantum = 4) में P3 का Waiting Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 4) में P3 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "2",
+     "3"
+    ],
+    [
+     "P3",
+     "3",
+     "5"
+    ],
+    [
+     "P4",
+     "5",
+     "9"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6), P2 (AT 6, BT 3), P3 (AT 2, BT 2), P4 (AT 0, BT 5) हैं। SRTF में औसत Response Time कितना होगा?": {
+  "text": "तालिका-43 में दिए गए processes हैं। SRTF में औसत Response Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-43",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "0",
+     "9"
+    ],
+    [
+     "P3",
+     "7",
+     "5"
+    ],
+    [
+     "P4",
+     "7",
+     "1"
+    ],
+    [
+     "P5",
+     "3",
+     "7"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 7), P2 (AT 7, BT 2), P3 (AT 0, BT 1), P4 (AT 0, BT 3) हैं। Round Robin (time quantum = 3) में P2 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-47 में दिए गए processes हैं। Round Robin (time quantum = 3) में P2 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-47",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "7"
+    ],
+    [
+     "P2",
+     "7",
+     "2"
+    ],
+    [
+     "P3",
+     "0",
+     "1"
+    ],
+    [
+     "P4",
+     "0",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 9), P2 (AT 5, BT 2), P3 (AT 1, BT 6), P4 (AT 1, BT 5) हैं। SJF (non-preemptive) में P3 का Waiting Time कितना होगा?": {
+  "text": "तालिका-16 में दिए गए processes हैं। SJF (non-preemptive) में P3 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-16",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "0",
+     "1"
+    ],
+    [
+     "P3",
+     "1",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6), P2 (AT 0, BT 8), P3 (AT 0, BT 2), P4 (AT 6, BT 5) हैं। Round Robin (time quantum = 2) में P3 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-21 में दिए गए processes हैं। Round Robin (time quantum = 2) में P3 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-21",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "4",
+     "6"
+    ],
+    [
+     "P3",
+     "0",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 7, BT 2), P3 (AT 0, BT 6), P4 (AT 1, BT 9) हैं। SRTF में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-39 में दिए गए processes हैं। SRTF में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-39",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "1"
+    ],
+    [
+     "P2",
+     "6",
+     "4"
+    ],
+    [
+     "P3",
+     "4",
+     "9"
+    ],
+    [
+     "P4",
+     "4",
+     "8"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 4, BT 3), P3 (AT 7, BT 9), P4 (AT 7, BT 7) हैं। Round Robin (time quantum = 4) में P1 का Completion Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 4) में P1 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "1"
+    ],
+    [
+     "P2",
+     "4",
+     "3"
+    ],
+    [
+     "P3",
+     "7",
+     "9"
+    ],
+    [
+     "P4",
+     "7",
+     "7"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 5, BT 7), P3 (AT 3, BT 9), P4 (AT 0, BT 1) हैं। SRTF में P2 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-14 में दिए गए processes हैं। SRTF में P2 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-14",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6"
+    ],
+    [
+     "P2",
+     "0",
+     "2"
+    ],
+    [
+     "P3",
+     "1",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2), P2 (AT 3, BT 6), P3 (AT 0, BT 3), P4 (AT 3, BT 3), P5 (AT 5, BT 5) हैं। Round Robin (time quantum = 3) में P3 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-40 में दिए गए processes हैं। Round Robin (time quantum = 3) में P3 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-40",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "5",
+     "3"
+    ],
+    [
+     "P3",
+     "5",
+     "4"
+    ],
+    [
+     "P4",
+     "7",
+     "5"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 8), P2 (AT 3, BT 1), P3 (AT 5, BT 7), P4 (AT 1, BT 9), P5 (AT 7, BT 5) हैं। SJF (non-preemptive) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-11 में दिए गए processes हैं। SJF (non-preemptive) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-11",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "2",
+     "2"
+    ],
+    [
+     "P3",
+     "0",
+     "5"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 0, BT 2), P3 (AT 7, BT 5), P4 (AT 4, BT 2), P5 (AT 7, BT 4) हैं। Round Robin (time quantum = 2) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-25 में दिए गए processes हैं। Round Robin (time quantum = 2) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-25",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "2",
+     "6"
+    ],
+    [
+     "P3",
+     "2",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 4, BT 6), P3 (AT 7, BT 2), P4 (AT 3, BT 7), P5 (AT 4, BT 9) हैं। SRTF में P2 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-14 में दिए गए processes हैं। SRTF में P2 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-14",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6"
+    ],
+    [
+     "P2",
+     "0",
+     "2"
+    ],
+    [
+     "P3",
+     "1",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3), P2 (AT 3, BT 8), P3 (AT 4, BT 4), P4 (AT 2, BT 3), P5 (AT 1, BT 4) हैं। Round Robin (time quantum = 4) में औसत Response Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 4) में औसत Response Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "3",
+     "8"
+    ],
+    [
+     "P3",
+     "4",
+     "4"
+    ],
+    [
+     "P4",
+     "2",
+     "3"
+    ],
+    [
+     "P5",
+     "1",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 5, BT 3), P3 (AT 7, BT 4), P4 (AT 6, BT 9) हैं। SRTF में P4 का Turnaround Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। SRTF में P4 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "1"
+    ],
+    [
+     "P2",
+     "5",
+     "3"
+    ],
+    [
+     "P3",
+     "7",
+     "4"
+    ],
+    [
+     "P4",
+     "6",
+     "9"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3), P2 (AT 7, BT 3), P3 (AT 0, BT 6), P4 (AT 2, BT 3) हैं। Round Robin (time quantum = 3) में औसत Response Time कितना होगा?": {
+  "text": "तालिका-36 में दिए गए processes हैं। Round Robin (time quantum = 3) में औसत Response Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-36",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "1",
+     "6"
+    ],
+    [
+     "P3",
+     "0",
+     "2"
+    ],
+    [
+     "P4",
+     "4",
+     "1"
+    ],
+    [
+     "P5",
+     "1",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 9), P2 (AT 4, BT 1), P3 (AT 7, BT 5), P4 (AT 1, BT 3) हैं। SJF (non-preemptive) में P4 का Completion Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। SJF (non-preemptive) में P4 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "9"
+    ],
+    [
+     "P2",
+     "4",
+     "1"
+    ],
+    [
+     "P3",
+     "7",
+     "5"
+    ],
+    [
+     "P4",
+     "1",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2), P2 (AT 0, BT 4), P3 (AT 1, BT 4), P4 (AT 0, BT 6) हैं। Round Robin (time quantum = 2) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-57 में दिए गए processes हैं। Round Robin (time quantum = 2) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-57",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "0",
+     "4"
+    ],
+    [
+     "P3",
+     "1",
+     "4"
+    ],
+    [
+     "P4",
+     "0",
+     "6"
+    ]
+   ]
+  }
+ },
+ "SJF में P1 (AT 0, BT 4), P2 (AT 1, BT 2), P3 (AT 2, BT 1)। क्रम क्या होगा?": {
+  "text": "SJF में तालिका में दिए गए processes। क्रम क्या होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "1",
+     "2"
+    ],
+    [
+     "P3",
+     "2",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5, Priority 3), P2 (AT 1, BT 3, Priority 1), P3 (AT 2, BT 8, Priority 4), P4 (AT 3, BT 6, Priority 2) हैं। Priority (non-preemptive) में P3 का Completion Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Priority (non-preemptive) में P3 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5",
+     "3"
+    ],
+    [
+     "P2",
+     "1",
+     "3",
+     "1"
+    ],
+    [
+     "P3",
+     "2",
+     "8",
+     "4"
+    ],
+    [
+     "P4",
+     "3",
+     "6",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5, Priority 3), P2 (AT 1, BT 3, Priority 1), P3 (AT 2, BT 8, Priority 4), P4 (AT 3, BT 6, Priority 2) हैं। Priority (preemptive) में P1 का Waiting Time कितना होगा?": {
+  "text": "तालिका-58 में दिए गए processes हैं। Priority (preemptive) में P1 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-58",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5",
+     "3"
+    ],
+    [
+     "P2",
+     "1",
+     "3",
+     "1"
+    ],
+    [
+     "P3",
+     "2",
+     "8",
+     "4"
+    ],
+    [
+     "P4",
+     "3",
+     "6",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5, Priority 4), P2 (AT 0, BT 4, Priority 2), P3 (AT 0, BT 6, Priority 3) हैं। Round Robin (time quantum = 3) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-15 में दिए गए processes हैं। Round Robin (time quantum = 3) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-15",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "4",
+     "1"
+    ],
+    [
+     "P3",
+     "0",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3, Priority 1), P2 (AT 4, BT 3, Priority 4), P3 (AT 4, BT 3, Priority 2) हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-13 में दिए गए processes हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-13",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "0",
+     "4"
+    ],
+    [
+     "P3",
+     "0",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6, Priority 3), P2 (AT 1, BT 6, Priority 1), P3 (AT 2, BT 4, Priority 4) हैं। Priority (preemptive) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-61 में दिए गए processes हैं। Priority (preemptive) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-61",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6",
+     "3"
+    ],
+    [
+     "P2",
+     "1",
+     "6",
+     "1"
+    ],
+    [
+     "P3",
+     "2",
+     "4",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2, Priority 4), P2 (AT 0, BT 6, Priority 3), P3 (AT 0, BT 4, Priority 2) हैं। Priority (non-preemptive) में P1 का Waiting Time कितना होगा?": {
+  "text": "तालिका-62 में दिए गए processes हैं। Priority (non-preemptive) में P1 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-62",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2",
+     "4"
+    ],
+    [
+     "P2",
+     "0",
+     "6",
+     "3"
+    ],
+    [
+     "P3",
+     "0",
+     "4",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4, Priority 4), P2 (AT 4, BT 2, Priority 2), P3 (AT 4, BT 4, Priority 1) हैं। Priority (non-preemptive) में P3 का Turnaround Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Priority (non-preemptive) में P3 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4",
+     "4"
+    ],
+    [
+     "P2",
+     "4",
+     "2",
+     "2"
+    ],
+    [
+     "P3",
+     "4",
+     "4",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4, Priority 4), P2 (AT 3, BT 2, Priority 2), P3 (AT 0, BT 4, Priority 3) हैं। Priority (preemptive) में P1 का Completion Time कितना होगा?": {
+  "text": "तालिका-63 में दिए गए processes हैं। Priority (preemptive) में P1 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-63",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4",
+     "4"
+    ],
+    [
+     "P2",
+     "3",
+     "2",
+     "2"
+    ],
+    [
+     "P3",
+     "0",
+     "4",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3, Priority 1), P2 (AT 2, BT 5, Priority 2), P3 (AT 2, BT 4, Priority 4) हैं। Round Robin (time quantum = 3) में P3 का Waiting Time कितना होगा?": {
+  "text": "तालिका-64 में दिए गए processes हैं। Round Robin (time quantum = 3) में P3 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-64",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3",
+     "1"
+    ],
+    [
+     "P2",
+     "2",
+     "5",
+     "2"
+    ],
+    [
+     "P3",
+     "2",
+     "4",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4, Priority 2), P2 (AT 3, BT 3, Priority 3), P3 (AT 3, BT 6, Priority 1) हैं। Round Robin (time quantum = 2) में P1 का Completion Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 2) में P1 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4",
+     "2"
+    ],
+    [
+     "P2",
+     "3",
+     "3",
+     "3"
+    ],
+    [
+     "P3",
+     "3",
+     "6",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5, Priority 2), P2 (AT 3, BT 2, Priority 1), P3 (AT 1, BT 5, Priority 4) हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-65 में दिए गए processes हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-65",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5",
+     "2"
+    ],
+    [
+     "P2",
+     "3",
+     "2",
+     "1"
+    ],
+    [
+     "P3",
+     "1",
+     "5",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3, Priority 3), P2 (AT 1, BT 4, Priority 2), P3 (AT 0, BT 1, Priority 4) हैं। Priority (non-preemptive) में P2 का Completion Time कितना होगा?": {
+  "text": "तालिका-66 में दिए गए processes हैं। Priority (non-preemptive) में P2 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-66",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3",
+     "3"
+    ],
+    [
+     "P2",
+     "1",
+     "4",
+     "2"
+    ],
+    [
+     "P3",
+     "0",
+     "1",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4, Priority 3), P2 (AT 0, BT 4, Priority 1), P3 (AT 4, BT 5, Priority 4) हैं। Priority (non-preemptive) में P1 का Waiting Time कितना होगा?": {
+  "text": "तालिका-62 में दिए गए processes हैं। Priority (non-preemptive) में P1 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-62",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2",
+     "4"
+    ],
+    [
+     "P2",
+     "0",
+     "6",
+     "3"
+    ],
+    [
+     "P3",
+     "0",
+     "4",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3, Priority 1), P2 (AT 1, BT 6, Priority 4), P3 (AT 2, BT 3, Priority 2) हैं। Priority (preemptive) में P3 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-58 में दिए गए processes हैं। Priority (preemptive) में P3 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-58",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5",
+     "3"
+    ],
+    [
+     "P2",
+     "1",
+     "3",
+     "1"
+    ],
+    [
+     "P3",
+     "2",
+     "8",
+     "4"
+    ],
+    [
+     "P4",
+     "3",
+     "6",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3, Priority 1), P2 (AT 2, BT 5, Priority 4), P3 (AT 2, BT 5, Priority 3) हैं। Round Robin (time quantum = 3) में P3 का Waiting Time कितना होगा?": {
+  "text": "तालिका-64 में दिए गए processes हैं। Round Robin (time quantum = 3) में P3 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-64",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3",
+     "1"
+    ],
+    [
+     "P2",
+     "2",
+     "5",
+     "2"
+    ],
+    [
+     "P3",
+     "2",
+     "4",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3, Priority 1), P2 (AT 0, BT 1, Priority 3), P3 (AT 0, BT 3, Priority 4) हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-13 में दिए गए processes हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-13",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "0",
+     "4"
+    ],
+    [
+     "P3",
+     "0",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1, Priority 4), P2 (AT 1, BT 5, Priority 1), P3 (AT 0, BT 6, Priority 3) हैं। Priority (preemptive) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-61 में दिए गए processes हैं। Priority (preemptive) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-61",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6",
+     "3"
+    ],
+    [
+     "P2",
+     "1",
+     "6",
+     "1"
+    ],
+    [
+     "P3",
+     "2",
+     "4",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6, Priority 1), P2 (AT 3, BT 6, Priority 3), P3 (AT 0, BT 3, Priority 4) हैं। Priority (non-preemptive) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-72 में दिए गए processes हैं। Priority (non-preemptive) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-72",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6",
+     "1"
+    ],
+    [
+     "P2",
+     "3",
+     "6",
+     "3"
+    ],
+    [
+     "P3",
+     "0",
+     "3",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5, Priority 2), P2 (AT 1, BT 3, Priority 4), P3 (AT 2, BT 5, Priority 1) हैं। Priority (non-preemptive) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-73 में दिए गए processes हैं। Priority (non-preemptive) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-73",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5",
+     "2"
+    ],
+    [
+     "P2",
+     "1",
+     "3",
+     "4"
+    ],
+    [
+     "P3",
+     "2",
+     "5",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2, Priority 3), P2 (AT 1, BT 6, Priority 2), P3 (AT 0, BT 6, Priority 4) हैं। Priority (preemptive) में P1 का Waiting Time कितना होगा?": {
+  "text": "तालिका-58 में दिए गए processes हैं। Priority (preemptive) में P1 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-58",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5",
+     "3"
+    ],
+    [
+     "P2",
+     "1",
+     "3",
+     "1"
+    ],
+    [
+     "P3",
+     "2",
+     "8",
+     "4"
+    ],
+    [
+     "P4",
+     "3",
+     "6",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2, Priority 1), P2 (AT 3, BT 4, Priority 4), P3 (AT 3, BT 3, Priority 2) हैं। Round Robin (time quantum = 3) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-44 में दिए गए processes हैं। Round Robin (time quantum = 3) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-44",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "6",
+     "1"
+    ],
+    [
+     "P3",
+     "7",
+     "6"
+    ],
+    [
+     "P4",
+     "6",
+     "9"
+    ],
+    [
+     "P5",
+     "2",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2, Priority 1), P2 (AT 1, BT 2, Priority 4), P3 (AT 0, BT 4, Priority 3) हैं। Round Robin (time quantum = 2) में P3 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-21 में दिए गए processes हैं। Round Robin (time quantum = 2) में P3 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-21",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "4",
+     "6"
+    ],
+    [
+     "P3",
+     "0",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3, Priority 1), P2 (AT 4, BT 4, Priority 2), P3 (AT 2, BT 4, Priority 3) हैं। Priority (preemptive) में P1 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-77 में दिए गए processes हैं। Priority (preemptive) में P1 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-77",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3",
+     "1"
+    ],
+    [
+     "P2",
+     "4",
+     "4",
+     "2"
+    ],
+    [
+     "P3",
+     "2",
+     "4",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6, Priority 3), P2 (AT 0, BT 6, Priority 2), P3 (AT 3, BT 4, Priority 1) हैं। Priority (non-preemptive) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-73 में दिए गए processes हैं। Priority (non-preemptive) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-73",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5",
+     "2"
+    ],
+    [
+     "P2",
+     "1",
+     "3",
+     "4"
+    ],
+    [
+     "P3",
+     "2",
+     "5",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5, Priority 4), P2 (AT 0, BT 3, Priority 2), P3 (AT 1, BT 5, Priority 3) हैं। Priority (non-preemptive) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-72 में दिए गए processes हैं। Priority (non-preemptive) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-72",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6",
+     "1"
+    ],
+    [
+     "P2",
+     "3",
+     "6",
+     "3"
+    ],
+    [
+     "P3",
+     "0",
+     "3",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6, Priority 2), P2 (AT 0, BT 6, Priority 3), P3 (AT 3, BT 3, Priority 1) हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-65 में दिए गए processes हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-65",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5",
+     "2"
+    ],
+    [
+     "P2",
+     "3",
+     "2",
+     "1"
+    ],
+    [
+     "P3",
+     "1",
+     "5",
+     "4"
+    ]
+   ]
+  }
+ },
+ "Preemptive priority में 3 processes: P1 (AT 0, BT 4, pr 3), P2 (AT 1, BT 2, pr 1), P3 (AT 2, BT 1, pr 2) हैं। (1 = सबसे ऊँची)। P3 का Completion Time कितना है?": {
+  "text": "Preemptive priority में 3 processes: तालिका में दिए गए processes हैं। (1 = सबसे ऊँची)। P3 का Completion Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "1",
+     "2"
+    ],
+    [
+     "P3",
+     "2",
+     "1"
+    ]
+   ]
+  }
+ },
+ "Preemptive priority में P1 (AT 0, BT 4, pr 3), P2 (AT 1, BT 2, pr 1), P3 (AT 2, BT 1, pr 2) हैं। P1 का Waiting Time कितना है?": {
+  "text": "Preemptive priority में तालिका में दिए गए processes हैं। P1 का Waiting Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "1",
+     "2"
+    ],
+    [
+     "P3",
+     "2",
+     "1"
+    ]
+   ]
+  }
+ },
+ "Non-preemptive priority में P1 (AT 0, BT 4, pr 3), P2 (AT 1, BT 2, pr 1), P3 (AT 2, BT 1, pr 2) हैं (1 = सबसे ऊँची)। P2 का Waiting Time कितना है?": {
+  "text": "Non-preemptive priority में तालिका में दिए गए processes हैं (1 = सबसे ऊँची)। P2 का Waiting Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "1",
+     "2"
+    ],
+    [
+     "P3",
+     "2",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5, Priority 3), P2 (AT 1, BT 3, Priority 1), P3 (AT 2, BT 8, Priority 4), P4 (AT 3, BT 6, Priority 2) हैं। Priority (preemptive) में P3 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-58 में दिए गए processes हैं। Priority (preemptive) में P3 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-58",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5",
+     "3"
+    ],
+    [
+     "P2",
+     "1",
+     "3",
+     "1"
+    ],
+    [
+     "P3",
+     "2",
+     "8",
+     "4"
+    ],
+    [
+     "P4",
+     "3",
+     "6",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1, Priority 2), P2 (AT 1, BT 4, Priority 4), P3 (AT 3, BT 6, Priority 3), P4 (AT 0, BT 2, Priority 1) हैं। Round Robin (time quantum = 3) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-15 में दिए गए processes हैं। Round Robin (time quantum = 3) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-15",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "4",
+     "1"
+    ],
+    [
+     "P3",
+     "0",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 9, Priority 5), P2 (AT 3, BT 7, Priority 1), P3 (AT 1, BT 7, Priority 3), P4 (AT 3, BT 2, Priority 2) हैं। Priority (non-preemptive) में P2 का Completion Time कितना होगा?": {
+  "text": "तालिका-66 में दिए गए processes हैं। Priority (non-preemptive) में P2 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-66",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3",
+     "3"
+    ],
+    [
+     "P2",
+     "1",
+     "4",
+     "2"
+    ],
+    [
+     "P3",
+     "0",
+     "1",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 8, Priority 1), P2 (AT 0, BT 1, Priority 4), P3 (AT 5, BT 4, Priority 2), P4 (AT 7, BT 4, Priority 5) हैं। Round Robin (time quantum = 4) में P4 का Waiting Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 4) में P4 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "8",
+     "1"
+    ],
+    [
+     "P2",
+     "0",
+     "1",
+     "4"
+    ],
+    [
+     "P3",
+     "5",
+     "4",
+     "2"
+    ],
+    [
+     "P4",
+     "7",
+     "4",
+     "5"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 7, Priority 1), P2 (AT 6, BT 2, Priority 5), P3 (AT 1, BT 4, Priority 3), P4 (AT 0, BT 3, Priority 4) हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-65 में दिए गए processes हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-65",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5",
+     "2"
+    ],
+    [
+     "P2",
+     "3",
+     "2",
+     "1"
+    ],
+    [
+     "P3",
+     "1",
+     "5",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1, Priority 2), P2 (AT 1, BT 2, Priority 5), P3 (AT 1, BT 6, Priority 1), P4 (AT 1, BT 1, Priority 3) हैं। Round Robin (time quantum = 2) में P2 का Turnaround Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 2) में P2 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "1",
+     "2"
+    ],
+    [
+     "P2",
+     "1",
+     "2",
+     "5"
+    ],
+    [
+     "P3",
+     "1",
+     "6",
+     "1"
+    ],
+    [
+     "P4",
+     "1",
+     "1",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3, Priority 5), P2 (AT 4, BT 1, Priority 2), P3 (AT 2, BT 6, Priority 1), P4 (AT 6, BT 1, Priority 3), P5 (AT 4, BT 2, Priority 6) हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-65 में दिए गए processes हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-65",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5",
+     "2"
+    ],
+    [
+     "P2",
+     "3",
+     "2",
+     "1"
+    ],
+    [
+     "P3",
+     "1",
+     "5",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3, Priority 3), P2 (AT 5, BT 3, Priority 2), P3 (AT 5, BT 1, Priority 4), P4 (AT 4, BT 6, Priority 5), P5 (AT 0, BT 3, Priority 1) हैं। Round Robin (time quantum = 3) में औसत Response Time कितना होगा?": {
+  "text": "तालिका-36 में दिए गए processes हैं। Round Robin (time quantum = 3) में औसत Response Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-36",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "1",
+     "6"
+    ],
+    [
+     "P3",
+     "0",
+     "2"
+    ],
+    [
+     "P4",
+     "4",
+     "1"
+    ],
+    [
+     "P5",
+     "1",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 9, Priority 4), P2 (AT 2, BT 7, Priority 2), P3 (AT 3, BT 9, Priority 5), P4 (AT 3, BT 7, Priority 1) हैं। Priority (non-preemptive) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-72 में दिए गए processes हैं। Priority (non-preemptive) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-72",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6",
+     "1"
+    ],
+    [
+     "P2",
+     "3",
+     "6",
+     "3"
+    ],
+    [
+     "P3",
+     "0",
+     "3",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4, Priority 6), P2 (AT 0, BT 3, Priority 1), P3 (AT 6, BT 5, Priority 3), P4 (AT 5, BT 6, Priority 2), P5 (AT 5, BT 9, Priority 4) हैं। Round Robin (time quantum = 4) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 4) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4",
+     "6"
+    ],
+    [
+     "P2",
+     "0",
+     "3",
+     "1"
+    ],
+    [
+     "P3",
+     "6",
+     "5",
+     "3"
+    ],
+    [
+     "P4",
+     "5",
+     "6",
+     "2"
+    ],
+    [
+     "P5",
+     "5",
+     "9",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4, Priority 2), P2 (AT 0, BT 5, Priority 5), P3 (AT 7, BT 6, Priority 1), P4 (AT 5, BT 9, Priority 3) हैं। Priority (preemptive) में P1 का Completion Time कितना होगा?": {
+  "text": "तालिका-63 में दिए गए processes हैं। Priority (preemptive) में P1 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-63",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4",
+     "4"
+    ],
+    [
+     "P2",
+     "3",
+     "2",
+     "2"
+    ],
+    [
+     "P3",
+     "0",
+     "4",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3, Priority 5), P2 (AT 3, BT 1, Priority 3), P3 (AT 5, BT 2, Priority 4), P4 (AT 0, BT 2, Priority 1) हैं। Round Robin (time quantum = 2) में P2 का Completion Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 2) में P2 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3",
+     "5"
+    ],
+    [
+     "P2",
+     "3",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "5",
+     "2",
+     "4"
+    ],
+    [
+     "P4",
+     "0",
+     "2",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4, Priority 5), P2 (AT 6, BT 6, Priority 1), P3 (AT 1, BT 2, Priority 4), P4 (AT 4, BT 9, Priority 2) हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-65 में दिए गए processes हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-65",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5",
+     "2"
+    ],
+    [
+     "P2",
+     "3",
+     "2",
+     "1"
+    ],
+    [
+     "P3",
+     "1",
+     "5",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2, Priority 1), P2 (AT 6, BT 2, Priority 6), P3 (AT 7, BT 6, Priority 4), P4 (AT 6, BT 4, Priority 3), P5 (AT 7, BT 4, Priority 5) हैं। Round Robin (time quantum = 3) में P3 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-40 में दिए गए processes हैं। Round Robin (time quantum = 3) में P3 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-40",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "5",
+     "3"
+    ],
+    [
+     "P3",
+     "5",
+     "4"
+    ],
+    [
+     "P4",
+     "7",
+     "5"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2, Priority 5), P2 (AT 2, BT 2, Priority 2), P3 (AT 1, BT 9, Priority 1), P4 (AT 1, BT 8, Priority 3) हैं। Priority (non-preemptive) में P2 का Turnaround Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Priority (non-preemptive) में P2 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2",
+     "5"
+    ],
+    [
+     "P2",
+     "2",
+     "2",
+     "2"
+    ],
+    [
+     "P3",
+     "1",
+     "9",
+     "1"
+    ],
+    [
+     "P4",
+     "1",
+     "8",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6, Priority 4), P2 (AT 6, BT 5, Priority 3), P3 (AT 0, BT 3, Priority 1), P4 (AT 6, BT 1, Priority 2) हैं। Round Robin (time quantum = 4) में P1 का Waiting Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 4) में P1 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6",
+     "4"
+    ],
+    [
+     "P2",
+     "6",
+     "5",
+     "3"
+    ],
+    [
+     "P3",
+     "0",
+     "3",
+     "1"
+    ],
+    [
+     "P4",
+     "6",
+     "1",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 9, Priority 4), P2 (AT 5, BT 3, Priority 3), P3 (AT 7, BT 8, Priority 2), P4 (AT 2, BT 7, Priority 6), P5 (AT 7, BT 8, Priority 1) हैं। Priority (preemptive) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-61 में दिए गए processes हैं। Priority (preemptive) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-61",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6",
+     "3"
+    ],
+    [
+     "P2",
+     "1",
+     "6",
+     "1"
+    ],
+    [
+     "P3",
+     "2",
+     "4",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1, Priority 2), P2 (AT 2, BT 2, Priority 1), P3 (AT 1, BT 1, Priority 6), P4 (AT 3, BT 5, Priority 5), P5 (AT 4, BT 2, Priority 4) हैं। Round Robin (time quantum = 2) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-57 में दिए गए processes हैं। Round Robin (time quantum = 2) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-57",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "0",
+     "4"
+    ],
+    [
+     "P3",
+     "1",
+     "4"
+    ],
+    [
+     "P4",
+     "0",
+     "6"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 9, Priority 5), P2 (AT 0, BT 8, Priority 1), P3 (AT 2, BT 6, Priority 3), P4 (AT 7, BT 6, Priority 2) हैं। Priority (preemptive) में औसत Response Time कितना होगा?": {
+  "text": "तालिका-92 में दिए गए processes हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-92",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "9",
+     "5"
+    ],
+    [
+     "P2",
+     "0",
+     "8",
+     "1"
+    ],
+    [
+     "P3",
+     "2",
+     "6",
+     "3"
+    ],
+    [
+     "P4",
+     "7",
+     "6",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2, Priority 4), P2 (AT 5, BT 6, Priority 5), P3 (AT 3, BT 2, Priority 3), P4 (AT 4, BT 9, Priority 1) हैं। Round Robin (time quantum = 3) में P2 का Waiting Time कितना होगा?": {
+  "text": "तालिका-27 में दिए गए processes हैं। Round Robin (time quantum = 3) में P2 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-27",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6"
+    ],
+    [
+     "P2",
+     "0",
+     "6"
+    ],
+    [
+     "P3",
+     "0",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1, Priority 6), P2 (AT 7, BT 3, Priority 5), P3 (AT 1, BT 5, Priority 2), P4 (AT 2, BT 5, Priority 4), P5 (AT 0, BT 6, Priority 3) हैं। Priority (non-preemptive) में P1 का Completion Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Priority (non-preemptive) में P1 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "1",
+     "6"
+    ],
+    [
+     "P2",
+     "7",
+     "3",
+     "5"
+    ],
+    [
+     "P3",
+     "1",
+     "5",
+     "2"
+    ],
+    [
+     "P4",
+     "2",
+     "5",
+     "4"
+    ],
+    [
+     "P5",
+     "0",
+     "6",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2, Priority 6), P2 (AT 0, BT 2, Priority 2), P3 (AT 2, BT 2, Priority 4), P4 (AT 2, BT 7, Priority 1), P5 (AT 2, BT 9, Priority 5) हैं। Round Robin (time quantum = 4) में P5 का Waiting Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 4) में P5 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2",
+     "6"
+    ],
+    [
+     "P2",
+     "0",
+     "2",
+     "2"
+    ],
+    [
+     "P3",
+     "2",
+     "2",
+     "4"
+    ],
+    [
+     "P4",
+     "2",
+     "7",
+     "1"
+    ],
+    [
+     "P5",
+     "2",
+     "9",
+     "5"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4, Priority 2), P2 (AT 6, BT 2, Priority 5), P3 (AT 0, BT 2, Priority 3), P4 (AT 0, BT 5, Priority 1), P5 (AT 0, BT 6, Priority 6) हैं। Priority (preemptive) में औसत Response Time कितना होगा?": {
+  "text": "तालिका-92 में दिए गए processes हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-92",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "9",
+     "5"
+    ],
+    [
+     "P2",
+     "0",
+     "8",
+     "1"
+    ],
+    [
+     "P3",
+     "2",
+     "6",
+     "3"
+    ],
+    [
+     "P4",
+     "7",
+     "6",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6, Priority 5), P2 (AT 5, BT 3, Priority 3), P3 (AT 5, BT 1, Priority 1), P4 (AT 5, BT 4, Priority 4) हैं। Round Robin (time quantum = 2) में औसत Response Time कितना होगा?": {
+  "text": "तालिका-33 में दिए गए processes हैं। Round Robin (time quantum = 2) में औसत Response Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-33",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "1"
+    ],
+    [
+     "P2",
+     "1",
+     "6"
+    ],
+    [
+     "P3",
+     "6",
+     "7"
+    ],
+    [
+     "P4",
+     "6",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1, Priority 4), P2 (AT 7, BT 4, Priority 3), P3 (AT 4, BT 7, Priority 2), P4 (AT 6, BT 9, Priority 1) हैं। Priority (preemptive) में औसत Response Time कितना होगा?": {
+  "text": "तालिका-92 में दिए गए processes हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-92",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "9",
+     "5"
+    ],
+    [
+     "P2",
+     "0",
+     "8",
+     "1"
+    ],
+    [
+     "P3",
+     "2",
+     "6",
+     "3"
+    ],
+    [
+     "P4",
+     "7",
+     "6",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3, Priority 3), P2 (AT 1, BT 9, Priority 5), P3 (AT 1, BT 5, Priority 1), P4 (AT 0, BT 5, Priority 2), P5 (AT 1, BT 1, Priority 4) हैं। Round Robin (time quantum = 3) में P4 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-31 में दिए गए processes हैं। Round Robin (time quantum = 3) में P4 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-31",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6"
+    ],
+    [
+     "P2",
+     "6",
+     "6"
+    ],
+    [
+     "P3",
+     "4",
+     "5"
+    ],
+    [
+     "P4",
+     "5",
+     "3"
+    ],
+    [
+     "P5",
+     "6",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5, Priority 1), P2 (AT 7, BT 8, Priority 5), P3 (AT 2, BT 8, Priority 4), P4 (AT 4, BT 5, Priority 2) हैं। Priority (non-preemptive) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-72 में दिए गए processes हैं। Priority (non-preemptive) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-72",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6",
+     "1"
+    ],
+    [
+     "P2",
+     "3",
+     "6",
+     "3"
+    ],
+    [
+     "P3",
+     "0",
+     "3",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3, Priority 3), P2 (AT 3, BT 8, Priority 5), P3 (AT 1, BT 4, Priority 4), P4 (AT 1, BT 9, Priority 2) हैं। Round Robin (time quantum = 4) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-34 में दिए गए processes हैं। Round Robin (time quantum = 4) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-34",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "1"
+    ],
+    [
+     "P2",
+     "0",
+     "6"
+    ],
+    [
+     "P3",
+     "1",
+     "4"
+    ],
+    [
+     "P4",
+     "1",
+     "9"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 7, Priority 3), P2 (AT 6, BT 1, Priority 2), P3 (AT 4, BT 6, Priority 1), P4 (AT 1, BT 5, Priority 5) हैं। Priority (preemptive) में P4 का Turnaround Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Priority (preemptive) में P4 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "7",
+     "3"
+    ],
+    [
+     "P2",
+     "6",
+     "1",
+     "2"
+    ],
+    [
+     "P3",
+     "4",
+     "6",
+     "1"
+    ],
+    [
+     "P4",
+     "1",
+     "5",
+     "5"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4, Priority 1), P2 (AT 4, BT 1, Priority 3), P3 (AT 5, BT 2, Priority 5), P4 (AT 0, BT 1, Priority 2) हैं। Round Robin (time quantum = 2) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-57 में दिए गए processes हैं। Round Robin (time quantum = 2) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-57",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "0",
+     "4"
+    ],
+    [
+     "P3",
+     "1",
+     "4"
+    ],
+    [
+     "P4",
+     "0",
+     "6"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3, Priority 4), P2 (AT 1, BT 1, Priority 3), P3 (AT 5, BT 5, Priority 2), P4 (AT 6, BT 4, Priority 6), P5 (AT 6, BT 9, Priority 5) हैं। Priority (preemptive) में P1 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-77 में दिए गए processes हैं। Priority (preemptive) में P1 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-77",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3",
+     "1"
+    ],
+    [
+     "P2",
+     "4",
+     "4",
+     "2"
+    ],
+    [
+     "P3",
+     "2",
+     "4",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1, Priority 5), P2 (AT 3, BT 7, Priority 2), P3 (AT 2, BT 3, Priority 3), P4 (AT 7, BT 4, Priority 4), P5 (AT 2, BT 3, Priority 1) हैं। Round Robin (time quantum = 3) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-44 में दिए गए processes हैं। Round Robin (time quantum = 3) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-44",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "2"
+    ],
+    [
+     "P2",
+     "6",
+     "1"
+    ],
+    [
+     "P3",
+     "7",
+     "6"
+    ],
+    [
+     "P4",
+     "6",
+     "9"
+    ],
+    [
+     "P5",
+     "2",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5, Priority 1), P2 (AT 0, BT 9, Priority 3), P3 (AT 1, BT 6, Priority 2), P4 (AT 3, BT 1, Priority 4) हैं। Priority (non-preemptive) में P2 का Waiting Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। Priority (non-preemptive) में P2 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5",
+     "1"
+    ],
+    [
+     "P2",
+     "0",
+     "9",
+     "3"
+    ],
+    [
+     "P3",
+     "1",
+     "6",
+     "2"
+    ],
+    [
+     "P4",
+     "3",
+     "1",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4, Priority 1), P2 (AT 0, BT 8, Priority 4), P3 (AT 0, BT 7, Priority 5), P4 (AT 1, BT 5, Priority 6), P5 (AT 3, BT 1, Priority 3) हैं। Round Robin (time quantum = 4) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-34 में दिए गए processes हैं। Round Robin (time quantum = 4) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-34",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "1"
+    ],
+    [
+     "P2",
+     "0",
+     "6"
+    ],
+    [
+     "P3",
+     "1",
+     "4"
+    ],
+    [
+     "P4",
+     "1",
+     "9"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1, Priority 4), P2 (AT 0, BT 8, Priority 3), P3 (AT 2, BT 6, Priority 6), P4 (AT 0, BT 8, Priority 2), P5 (AT 2, BT 5, Priority 1) हैं। Priority (preemptive) में औसत Response Time कितना होगा?": {
+  "text": "तालिका-92 में दिए गए processes हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-92",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "9",
+     "5"
+    ],
+    [
+     "P2",
+     "0",
+     "8",
+     "1"
+    ],
+    [
+     "P3",
+     "2",
+     "6",
+     "3"
+    ],
+    [
+     "P4",
+     "7",
+     "6",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2, Priority 3), P2 (AT 7, BT 7, Priority 2), P3 (AT 0, BT 4, Priority 1), P4 (AT 7, BT 9, Priority 4), P5 (AT 2, BT 8, Priority 6) हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-13 में दिए गए processes हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-13",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "0",
+     "4"
+    ],
+    [
+     "P3",
+     "0",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4, Priority 5), P2 (AT 3, BT 9, Priority 1), P3 (AT 0, BT 4, Priority 4), P4 (AT 2, BT 8, Priority 3) हैं। Priority (preemptive) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-61 में दिए गए processes हैं। Priority (preemptive) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-61",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)",
+    "Priority"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6",
+     "3"
+    ],
+    [
+     "P2",
+     "1",
+     "6",
+     "1"
+    ],
+    [
+     "P3",
+     "2",
+     "4",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3, Priority 5), P2 (AT 3, BT 3, Priority 4), P3 (AT 5, BT 6, Priority 6), P4 (AT 6, BT 6, Priority 1), P5 (AT 6, BT 6, Priority 3) हैं। Round Robin (time quantum = 3) में P2 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-47 में दिए गए processes हैं। Round Robin (time quantum = 3) में P2 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-47",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "7"
+    ],
+    [
+     "P2",
+     "7",
+     "2"
+    ],
+    [
+     "P3",
+     "0",
+     "1"
+    ],
+    [
+     "P4",
+     "0",
+     "3"
+    ]
+   ]
+  }
+ },
+ "Non-preemptive priority में P1 (AT 0, BT 3, pr 2), P2 (AT 1, BT 2, pr 1), P3 (AT 2, BT 4, pr 3) हैं (1 = सबसे ऊँची)। औसत Waiting Time कितना है?": {
+  "text": "Non-preemptive priority में तालिका में दिए गए processes हैं (1 = सबसे ऊँची)। औसत Waiting Time कितना है?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "1",
+     "2"
+    ],
+    [
+     "P3",
+     "2",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3), P2 (AT 4, BT 2), P3 (AT 1, BT 6) हैं। HRRN में P3 का Completion Time कितना होगा?": {
+  "text": "तालिका-108 में दिए गए processes हैं। HRRN में P3 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-108",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "4",
+     "2"
+    ],
+    [
+     "P3",
+     "1",
+     "6"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4), P2 (AT 1, BT 2), P3 (AT 1, BT 5) हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?": {
+  "text": "तालिका-109 में दिए गए processes हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-109",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "1",
+     "2"
+    ],
+    [
+     "P3",
+     "1",
+     "5"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 2, BT 4), P3 (AT 4, BT 6) हैं। HRRN में P3 का Completion Time कितना होगा?": {
+  "text": "तालिका-108 में दिए गए processes हैं। HRRN में P3 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-108",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "4",
+     "2"
+    ],
+    [
+     "P3",
+     "1",
+     "6"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 1, BT 4), P3 (AT 1, BT 3) हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?": {
+  "text": "तालिका-109 में दिए गए processes हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-109",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "1",
+     "2"
+    ],
+    [
+     "P3",
+     "1",
+     "5"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 4, BT 6), P3 (AT 1, BT 1) हैं। HRRN में P2 का Waiting Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। HRRN में P2 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "4",
+     "6"
+    ],
+    [
+     "P3",
+     "1",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4), P2 (AT 0, BT 1), P3 (AT 4, BT 6) हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-112 में दिए गए processes हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-112",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "0",
+     "1"
+    ],
+    [
+     "P3",
+     "4",
+     "6"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6), P2 (AT 1, BT 4), P3 (AT 1, BT 1) हैं। HRRN में P3 का Waiting Time कितना होगा?": {
+  "text": "तालिका-113 में दिए गए processes हैं। HRRN में P3 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-113",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6"
+    ],
+    [
+     "P2",
+     "1",
+     "4"
+    ],
+    [
+     "P3",
+     "1",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 3, BT 3), P3 (AT 1, BT 1) हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-114 में दिए गए processes हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-114",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "3",
+     "3"
+    ],
+    [
+     "P3",
+     "1",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 2, BT 4), P3 (AT 2, BT 6) हैं। HRRN में P2 का Completion Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। HRRN में P2 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "2",
+     "4"
+    ],
+    [
+     "P3",
+     "2",
+     "6"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 3, BT 1), P3 (AT 3, BT 2) हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-112 में दिए गए processes हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-112",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "0",
+     "1"
+    ],
+    [
+     "P3",
+     "4",
+     "6"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। HRRN में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-3 में दिए गए processes हैं। HRRN में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-3",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "8"
+    ],
+    [
+     "P4",
+     "3",
+     "6"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 9), P2 (AT 5, BT 5), P3 (AT 2, BT 2), P4 (AT 4, BT 4) हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-114 में दिए गए processes हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-114",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "3",
+     "3"
+    ],
+    [
+     "P3",
+     "1",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3), P2 (AT 3, BT 8), P3 (AT 4, BT 2), P4 (AT 4, BT 1) हैं। HRRN में P3 का Waiting Time कितना होगा?": {
+  "text": "तालिका-113 में दिए गए processes हैं। HRRN में P3 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-113",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "6"
+    ],
+    [
+     "P2",
+     "1",
+     "4"
+    ],
+    [
+     "P3",
+     "1",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 7), P2 (AT 6, BT 5), P3 (AT 6, BT 8), P4 (AT 2, BT 4) हैं। LJF (Longest Job First) में P3 का Waiting Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। LJF (Longest Job First) में P3 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "7"
+    ],
+    [
+     "P2",
+     "6",
+     "5"
+    ],
+    [
+     "P3",
+     "6",
+     "8"
+    ],
+    [
+     "P4",
+     "2",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4), P2 (AT 1, BT 7), P3 (AT 3, BT 8), P4 (AT 4, BT 3) हैं। HRRN में P4 का Waiting Time कितना होगा?": {
+  "text": "तालिका-118 में दिए गए processes हैं। HRRN में P4 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-118",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "1",
+     "7"
+    ],
+    [
+     "P3",
+     "3",
+     "8"
+    ],
+    [
+     "P4",
+     "4",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 9), P2 (AT 3, BT 6), P3 (AT 1, BT 1), P4 (AT 3, BT 5), P5 (AT 3, BT 2) हैं। LJF (Longest Job First) में P2 का Waiting Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। LJF (Longest Job First) में P2 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "9"
+    ],
+    [
+     "P2",
+     "3",
+     "6"
+    ],
+    [
+     "P3",
+     "1",
+     "1"
+    ],
+    [
+     "P4",
+     "3",
+     "5"
+    ],
+    [
+     "P5",
+     "3",
+     "2"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6), P2 (AT 2, BT 7), P3 (AT 1, BT 5), P4 (AT 3, BT 8), P5 (AT 4, BT 3) हैं। HRRN में P4 का Waiting Time कितना होगा?": {
+  "text": "तालिका-118 में दिए गए processes हैं। HRRN में P4 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-118",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "1",
+     "7"
+    ],
+    [
+     "P3",
+     "3",
+     "8"
+    ],
+    [
+     "P4",
+     "4",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 1, BT 8), P3 (AT 3, BT 7), P4 (AT 3, BT 2), P5 (AT 0, BT 1) हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-114 में दिए गए processes हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-114",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "3",
+     "3"
+    ],
+    [
+     "P3",
+     "1",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 9), P2 (AT 4, BT 7), P3 (AT 3, BT 8), P4 (AT 3, BT 4) हैं। HRRN में P4 का Turnaround Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। HRRN में P4 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "9"
+    ],
+    [
+     "P2",
+     "4",
+     "7"
+    ],
+    [
+     "P3",
+     "3",
+     "8"
+    ],
+    [
+     "P4",
+     "3",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 4, BT 5), P3 (AT 3, BT 9), P4 (AT 3, BT 4) हैं। LJF (Longest Job First) में P3 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-121 में दिए गए processes हैं। LJF (Longest Job First) में P3 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-121",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "1"
+    ],
+    [
+     "P2",
+     "4",
+     "5"
+    ],
+    [
+     "P3",
+     "3",
+     "9"
+    ],
+    [
+     "P4",
+     "3",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 5, BT 7), P3 (AT 7, BT 2), P4 (AT 4, BT 4) हैं। HRRN में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-122 में दिए गए processes हैं। HRRN में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-122",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "5",
+     "7"
+    ],
+    [
+     "P3",
+     "7",
+     "2"
+    ],
+    [
+     "P4",
+     "4",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 3), P2 (AT 4, BT 1), P3 (AT 2, BT 8), P4 (AT 7, BT 7), P5 (AT 6, BT 4) हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-114 में दिए गए processes हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-114",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "3",
+     "3"
+    ],
+    [
+     "P3",
+     "1",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 4), P2 (AT 2, BT 6), P3 (AT 7, BT 9), P4 (AT 7, BT 1) हैं। HRRN में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-122 में दिए गए processes हैं। HRRN में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-122",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "5",
+     "7"
+    ],
+    [
+     "P3",
+     "7",
+     "2"
+    ],
+    [
+     "P4",
+     "4",
+     "4"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 2), P2 (AT 7, BT 9), P3 (AT 4, BT 3), P4 (AT 0, BT 6) हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-114 में दिए गए processes हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-114",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "3",
+     "3"
+    ],
+    [
+     "P3",
+     "1",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 5, BT 2), P3 (AT 1, BT 9), P4 (AT 7, BT 7) हैं। HRRN में औसत Turnaround Time कितना होगा?": {
+  "text": "तालिका-3 में दिए गए processes हैं। HRRN में औसत Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-3",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "1",
+     "3"
+    ],
+    [
+     "P3",
+     "2",
+     "8"
+    ],
+    [
+     "P4",
+     "3",
+     "6"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 1), P2 (AT 5, BT 9), P3 (AT 7, BT 5), P4 (AT 7, BT 8) हैं। LJF (Longest Job First) में P2 का Turnaround Time कितना होगा?": {
+  "text": "तालिका में दिए गए processes हैं। LJF (Longest Job First) में P2 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "Processes",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "1"
+    ],
+    [
+     "P2",
+     "5",
+     "9"
+    ],
+    [
+     "P3",
+     "7",
+     "5"
+    ],
+    [
+     "P4",
+     "7",
+     "8"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 6), P2 (AT 4, BT 8), P3 (AT 6, BT 1), P4 (AT 4, BT 3), P5 (AT 7, BT 9) हैं। HRRN में P3 का Completion Time कितना होगा?": {
+  "text": "तालिका-108 में दिए गए processes हैं। HRRN में P3 का Completion Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-108",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "3"
+    ],
+    [
+     "P2",
+     "4",
+     "2"
+    ],
+    [
+     "P3",
+     "1",
+     "6"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 7), P2 (AT 4, BT 1), P3 (AT 3, BT 3), P4 (AT 1, BT 4) हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?": {
+  "text": "तालिका-114 में दिए गए processes हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-114",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "5"
+    ],
+    [
+     "P2",
+     "3",
+     "3"
+    ],
+    [
+     "P3",
+     "1",
+     "1"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 5), P2 (AT 7, BT 9), P3 (AT 1, BT 7), P4 (AT 2, BT 3) हैं। HRRN में P4 का Waiting Time कितना होगा?": {
+  "text": "तालिका-118 में दिए गए processes हैं। HRRN में P4 का Waiting Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-118",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "4"
+    ],
+    [
+     "P2",
+     "1",
+     "7"
+    ],
+    [
+     "P3",
+     "3",
+     "8"
+    ],
+    [
+     "P4",
+     "4",
+     "3"
+    ]
+   ]
+  }
+ },
+ "P1 (AT 0, BT 8), P2 (AT 6, BT 6), P3 (AT 2, BT 9), P4 (AT 3, BT 2) हैं। LJF (Longest Job First) में P3 का Turnaround Time कितना होगा?": {
+  "text": "तालिका-121 में दिए गए processes हैं। LJF (Longest Job First) में P3 का Turnaround Time कितना होगा?",
+  "table": {
+   "caption": "तालिका-121",
+   "headers": [
+    "Process",
+    "AT (Arrival)",
+    "BT (Burst)"
+   ],
+   "rows": [
+    [
+     "P1",
+     "0",
+     "1"
+    ],
+    [
+     "P2",
+     "4",
+     "5"
+    ],
+    [
+     "P3",
+     "3",
+     "9"
+    ],
+    [
+     "P4",
+     "3",
+     "4"
+    ]
+   ]
+  }
+ }
+}

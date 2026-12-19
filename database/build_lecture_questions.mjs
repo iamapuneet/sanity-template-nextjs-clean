@@ -8,6 +8,9 @@ import path from 'path'
 import { pool } from './db.mjs'
 import { OS_LECTURES } from './seed_os_lecture_topics.mjs'
 
+const OVERRIDES_FILE = path.join(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1')), '..', 'mock_data', 'src_os', 'media', 'overrides.json')
+const OVERRIDES = fs.existsSync(OVERRIDES_FILE) ? JSON.parse(fs.readFileSync(OVERRIDES_FILE, 'utf8')) : {}
+
 const SRC = path.resolve('mock_data/src_os')
 const OUT = path.resolve('mock_data')
 const DIFF = { E: ['easy', 'Easy'], M: ['medium', 'Medium'], H: ['hard', 'Hard'] }
@@ -64,7 +67,12 @@ async function build(n, check) {
       const keys = ['A', 'B', 'C', 'D']
       const options = {}
       order.forEach((src, pos) => { options[keys[pos]] = { text: texts[src], text_hi: texts[src], is_correct: src === 0 } })
-      return { question_number: i + 1, subject_code: 'CIT', topic_id: Number(topicId), difficulty: DIFF[d][0], question_text: x.q, question_text_hi: x.q, options, explanation: x.ex, explanation_hi: x.ex }
+      // Optional table / image overrides: mock_data/src_os/media/overrides.json  { "<stem in lecNN.txt>": { text?, table?, image?, image_caption?, explanation_table?, explanation_image? } }
+      const ov = OVERRIDES[x.q] || {}
+      const stem = ov.text || x.q
+      const media = {}
+      for (const k of ['table', 'image', 'image_caption', 'explanation_table', 'explanation_image', 'explanation_image_caption']) if (ov[k]) media[k] = ov[k]
+      return { question_number: i + 1, subject_code: 'CIT', topic_id: Number(topicId), difficulty: DIFF[d][0], question_text: stem, question_text_hi: stem, options, explanation: x.ex, explanation_hi: x.ex, ...media }
     })
     const title = `OS Lec ${n}: ${lec[1]} – ${DIFF[d][1]} Practice (${qs.length} प्रश्न)`
     const payload = {
