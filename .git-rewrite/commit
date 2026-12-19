@@ -1,6 +1,12 @@
-tree ea624d99874ce47b91ccf2a6dd7414d2647ff9fa
-parent ce3b4b81fde18f3f76d0931c7a631a278208eec1
-author Johnny Povolny <johnny.povolny@sanity.io> 1753991845 -0700
-committer Johnny Povolny <johnny.povolny@sanity.io> 1753991845 -0700
+tree 17cffdb85bcf7575bc74c321102097606e3d4ba5
+parent 03cbe2479287a5769ce0f454a7bc2ad8b14c867f
+author Herman Wikner <wiknerherman@gmail.com> 1774352353 +0100
+committer Herman Wikner <wiknerherman@gmail.com> 1774352353 +0100
+gpgsig -----BEGIN SSH SIGNATURE-----
+ U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgNZ2TXlsk3Bedg0AdNxUM3Dc7+6
+ FIOr47Q6SPysjS8hEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5
+ AAAAQBX0VW4rxDIpU5LO5HaEvDz8xOTAOosb+P5aVmafi0jPH2KtDa9HkGKqLwcJYt07Y5
+ WrjQLkT5l8UF5kcauKEAM=
+ -----END SSH SIGNATURE-----
 
-Shared utils
+test: template
