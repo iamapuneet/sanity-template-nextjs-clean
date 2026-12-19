@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 6: PCB, Dispatcher, FCFS और Convoy Effect – Medium Practice (50 प्रश्न)",
+  "slug": "os-lec-06-pcb-dispatcher-fcfs-medium",
+  "description": "PCB, Dispatcher, FCFS और Convoy Effect पर Medium स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "medium",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1108,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। P4 का Completion Time कितना है?",
+      "question_text_hi": "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। P4 का Completion Time कितना है?",
+      "options": {
+        "A": {
+          "text": "19",
+          "text_hi": "19",
+          "is_correct": false
+        },
+        "B": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "C": {
+          "text": "22",
+          "text_hi": "22",
+          "is_correct": true
+        },
+        "D": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": false
+        }
+      },
+      "explanation": "क्रम P1 0–5, P2 5–8, P3 8–16, P4 16–22; इसलिए P4 का CT = 22।",
+      "explanation_hi": "क्रम P1 0–5, P2 5–8, P3 8–16, P4 16–22; इसलिए P4 का CT = 22।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। P4 का Turnaround Time कितना है?",
+      "question_text_hi": "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। P4 का Turnaround Time कितना है?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "19",
+          "text_hi": "19",
+          "is_correct": true
+        },
+        "C": {
+          "text": "22",
+          "text_hi": "22",
+          "is_correct": false
+        },
+        "D": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": false
+        }
+      },
+      "explanation": "TAT = CT − AT = 22 − 3 = 19।",
+      "explanation_hi": "TAT = CT − AT = 22 − 3 = 19।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। P4 का Waiting Time कितना है?",
+      "question_text_hi": "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। P4 का Waiting Time कितना है?",
+      "options": {
+        "A": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": true
+        },
+        "B": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "19",
+          "text_hi": "19",
+          "is_correct": false
+        }
+      },
+      "explanation": "WT = TAT − BT = 19 − 6 = 13।",
+      "explanation_hi": "WT = TAT − BT = 19 − 6 = 13।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। औसत Turnaround Time कितना है?",
+      "question_text_hi": "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। औसत Turnaround Time कितना है?",
+      "options": {
+        "A": {
+          "text": "12.75",
+          "text_hi": "12.75",
+          "is_correct": false
+        },
+        "B": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "C": {
+          "text": "9.5",
+          "text_hi": "9.5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "11.25",
+          "text_hi": "11.25",
+          "is_correct": true
+        }
+      },
+      "explanation": "TAT = 5, 7, 14, 19; योग 45; औसत 45/4 = 11.25।",
+      "explanation_hi": "TAT = 5, 7, 14, 19; योग 45; औसत 45/4 = 11.25।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। औसत Waiting Time कितना है?",
+      "question_text_hi": "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। औसत Waiting Time कितना है?",
+      "options": {
+        "A": {
+          "text": "4.5",
+          "text_hi": "4.5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "7.25",
+          "text_hi": "7.25",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6.5",
+          "text_hi": "6.5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5.75",
+          "text_hi": "5.75",
+          "is_correct": true
+        }
+      },
+      "explanation": "WT = 0, 4, 6, 13; योग 23; औसत 23/4 = 5.75।",
+      "explanation_hi": "WT = 0, 4, 6, 13; योग 23; औसत 23/4 = 5.75।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "चार processes के BT क्रमशः 5, 3, 8, 6 हैं और AT नहीं दिया गया (सभी AT = 0 मानें)। FCFS में P4 का Completion Time कितना है?",
+      "question_text_hi": "चार processes के BT क्रमशः 5, 3, 8, 6 हैं और AT नहीं दिया गया (सभी AT = 0 मानें)। FCFS में P4 का Completion Time कितना है?",
+      "options": {
+        "A": {
+          "text": "22",
+          "text_hi": "22",
+          "is_correct": true
+        },
+        "B": {
+          "text": "19",
+          "text_hi": "19",
+          "is_correct": false
+        },
+        "C": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "D": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": false
+        }
+      },
+      "explanation": "सभी AT = 0 मानने पर क्रम P1→P4: CT = 5, 8, 16, 22; P4 का CT = 22।",
+      "explanation_hi": "सभी AT = 0 मानने पर क्रम P1→P4: CT = 5, 8, 16, 22; P4 का CT = 22।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "BT 5, 3, 8, 6 वाले चार processes (AT न दिया गया, सभी AT = 0) का FCFS में औसत Waiting Time कितना है?",
+      "question_text_hi": "BT 5, 3, 8, 6 वाले चार processes (AT न दिया गया, सभी AT = 0) का FCFS में औसत Waiting Time कितना है?",
+      "options": {
+        "A": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "B": {
+          "text": "7.25",
+          "text_hi": "7.25",
+          "is_correct": true
+        },
+        "C": {
+          "text": "5.75",
+          "text_hi": "5.75",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        }
+      },
+      "explanation": "WT = 0, 5, 8, 16; योग 29; औसत 29/4 = 7.25।",
+      "explanation_hi": "WT = 0, 5, 8, 16; योग 29; औसत 29/4 = 7.25।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "BT 5, 3, 8, 6 वाले चार processes (सभी AT = 0) का FCFS में औसत Turnaround Time कितना है?",
+      "question_text_hi": "BT 5, 3, 8, 6 वाले चार processes (सभी AT = 0) का FCFS में औसत Turnaround Time कितना है?",
+      "options": {
+        "A": {
+          "text": "11.25",
+          "text_hi": "11.25",
+          "is_correct": false
+        },
+        "B": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": false
+        },
+        "C": {
+          "text": "12.75",
+          "text_hi": "12.75",
+          "is_correct": true
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        }
+      },
+      "explanation": "CT = 5, 8, 16, 22; TAT = CT (क्योंकि AT = 0); योग 51; औसत 51/4 = 12.75।",
+      "explanation_hi": "CT = 5, 8, 16, 22; TAT = CT (क्योंकि AT = 0); योग 51; औसत 51/4 = 12.75।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "तीन processes P1 (BT 24), P2 (BT 3), P3 (BT 3) सभी AT = 0 पर हैं। FCFS में (क्रम P1, P2, P3) औसत Waiting Time कितना है?",
+      "question_text_hi": "तीन processes P1 (BT 24), P2 (BT 3), P3 (BT 3) सभी AT = 0 पर हैं। FCFS में (क्रम P1, P2, P3) औसत Waiting Time कितना है?",
+      "options": {
+        "A": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": false
+        },
+        "B": {
+          "text": "17",
+          "text_hi": "17",
+          "is_correct": true
+        },
+        "C": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "WT = 0, 24, 27; औसत 51/3 = 17।",
+      "explanation_hi": "WT = 0, 24, 27; औसत 51/3 = 17।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "P1 (BT 24), P2 (BT 3), P3 (BT 3), सभी AT = 0। यदि क्रम P2, P3, P1 कर दिया जाए, तो औसत Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (BT 24), P2 (BT 3), P3 (BT 3), सभी AT = 0। यदि क्रम P2, P3, P1 कर दिया जाए, तो औसत Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "C": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "D": {
+          "text": "17",
+          "text_hi": "17",
+          "is_correct": false
+        }
+      },
+      "explanation": "WT = 0, 3, 6; औसत 9/3 = 3।",
+      "explanation_hi": "WT = 0, 3, 6; औसत 9/3 = 3।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 10), P2 (AT 0, BT 1), P3 (AT 0, BT 2), P4 (AT 0, BT 1) FCFS में हैं। औसत Waiting Time कितना है?",
+      "question_text_hi": "P1 (AT 0, BT 10), P2 (AT 0, BT 1), P3 (AT 0, BT 2), P4 (AT 0, BT 1) FCFS में हैं। औसत Waiting Time कितना है?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "B": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8.5",
+          "text_hi": "8.5",
+          "is_correct": true
+        },
+        "D": {
+          "text": "1.75",
+          "text_hi": "1.75",
+          "is_correct": false
+        }
+      },
+      "explanation": "WT = 0, 10, 11, 13; योग 34; औसत 34/4 = 8.5।",
+      "explanation_hi": "WT = 0, 10, 11, 13; योग 34; औसत 34/4 = 8.5।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "BT 10, 1, 2, 1 वाले चार processes (सभी AT = 0) को यदि सबसे छोटा BT पहले चलाएँ, तो औसत Waiting Time कितना होगा?",
+      "question_text_hi": "BT 10, 1, 2, 1 वाले चार processes (सभी AT = 0) को यदि सबसे छोटा BT पहले चलाएँ, तो औसत Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "4.25",
+          "text_hi": "4.25",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8.5",
+          "text_hi": "8.5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1.75",
+          "text_hi": "1.75",
+          "is_correct": true
+        }
+      },
+      "explanation": "क्रम 1, 1, 2, 10: WT = 0, 1, 2, 4; औसत 7/4 = 1.75।",
+      "explanation_hi": "क्रम 1, 1, 2, 10: WT = 0, 1, 2, 4; औसत 7/4 = 1.75।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 20), P2 (AT 1, BT 2), P3 (AT 2, BT 2) FCFS में हैं। औसत Waiting Time कितना है?",
+      "question_text_hi": "P1 (AT 0, BT 20), P2 (AT 1, BT 2), P3 (AT 2, BT 2) FCFS में हैं। औसत Waiting Time कितना है?",
+      "options": {
+        "A": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "B": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "C": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": false
+        },
+        "D": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": true
+        }
+      },
+      "explanation": "P1: 0–20, P2: 20–22, P3: 22–24; WT = 0, 19, 20; औसत 39/3 = 13।",
+      "explanation_hi": "P1: 0–20, P2: 20–22, P3: 22–24; WT = 0, 19, 20; औसत 39/3 = 13।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 20), P2 (AT 1, BT 2), P3 (AT 2, BT 2) में P2 का Waiting Time कितना है?",
+      "question_text_hi": "P1 (AT 0, BT 20), P2 (AT 1, BT 2), P3 (AT 2, BT 2) में P2 का Waiting Time कितना है?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": false
+        },
+        "C": {
+          "text": "19",
+          "text_hi": "19",
+          "is_correct": true
+        },
+        "D": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        }
+      },
+      "explanation": "P2 को समय 20 पर CPU मिलता है, इसलिए WT = 20 − 1 = 19।",
+      "explanation_hi": "P2 को समय 20 पर CPU मिलता है, इसलिए WT = 20 − 1 = 19।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 8), P2 (AT 1, BT 4), P3 (AT 2, BT 9), P4 (AT 3, BT 5) FCFS में हैं। P3 का Waiting Time कितना है?",
+      "question_text_hi": "P1 (AT 0, BT 8), P2 (AT 1, BT 4), P3 (AT 2, BT 9), P4 (AT 3, BT 5) FCFS में हैं। P3 का Waiting Time कितना है?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": true
+        },
+        "B": {
+          "text": "19",
+          "text_hi": "19",
+          "is_correct": false
+        },
+        "C": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "D": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        }
+      },
+      "explanation": "P3 को CPU समय 12 पर मिलता है; WT = 12 − 2 = 10।",
+      "explanation_hi": "P3 को CPU समय 12 पर मिलता है; WT = 12 − 2 = 10।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 8), P2 (AT 1, BT 4), P3 (AT 2, BT 9), P4 (AT 3, BT 5) FCFS में हैं। औसत Waiting Time कितना है?",
+      "question_text_hi": "P1 (AT 0, BT 8), P2 (AT 1, BT 4), P3 (AT 2, BT 9), P4 (AT 3, BT 5) FCFS में हैं। औसत Waiting Time कितना है?",
+      "options": {
+        "A": {
+          "text": "6.5",
+          "text_hi": "6.5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8.75",
+          "text_hi": "8.75",
+          "is_correct": true
+        },
+        "C": {
+          "text": "7.75",
+          "text_hi": "7.75",
+          "is_correct": false
+        },
+        "D": {
+          "text": "10.25",
+          "text_hi": "10.25",
+          "is_correct": false
+        }
+      },
+      "explanation": "WT = 0, 7, 10, 18; योग 35; औसत 35/4 = 8.75।",
+      "explanation_hi": "WT = 0, 7, 10, 18; योग 35; औसत 35/4 = 8.75।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 8), P2 (AT 1, BT 4), P3 (AT 2, BT 9), P4 (AT 3, BT 5) FCFS में हैं। औसत Turnaround Time कितना है?",
+      "question_text_hi": "P1 (AT 0, BT 8), P2 (AT 1, BT 4), P3 (AT 2, BT 9), P4 (AT 3, BT 5) FCFS में हैं। औसत Turnaround Time कितना है?",
+      "options": {
+        "A": {
+          "text": "15.25",
+          "text_hi": "15.25",
+          "is_correct": true
+        },
+        "B": {
+          "text": "17",
+          "text_hi": "17",
+          "is_correct": false
+        },
+        "C": {
+          "text": "13.5",
+          "text_hi": "13.5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        }
+      },
+      "explanation": "CT = 8, 12, 21, 26; TAT = 8, 11, 19, 23; योग 61; औसत 15.25।",
+      "explanation_hi": "CT = 8, 12, 21, 26; TAT = 8, 11, 19, 23; योग 61; औसत 15.25।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 3), P2 (AT 10, BT 4), P3 (AT 11, BT 2) FCFS में हैं। CPU कितनी देर idle रहेगा?",
+      "question_text_hi": "P1 (AT 0, BT 3), P2 (AT 10, BT 4), P3 (AT 11, BT 2) FCFS में हैं। CPU कितनी देर idle रहेगा?",
+      "options": {
+        "A": {
+          "text": "3 इकाई",
+          "text_hi": "3 इकाई",
+          "is_correct": false
+        },
+        "B": {
+          "text": "7 इकाई",
+          "text_hi": "7 इकाई",
+          "is_correct": true
+        },
+        "C": {
+          "text": "10 इकाई",
+          "text_hi": "10 इकाई",
+          "is_correct": false
+        },
+        "D": {
+          "text": "0 इकाई",
+          "text_hi": "0 इकाई",
+          "is_correct": false
+        }
+      },
+      "explanation": "P1 समय 3 पर समाप्त होता है और P2 समय 10 पर आता है, इसलिए 7 इकाई idle।",
+      "explanation_hi": "P1 समय 3 पर समाप्त होता है और P2 समय 10 पर आता है, इसलिए 7 इकाई idle।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 3), P2 (AT 10, BT 4), P3 (AT 11, BT 2) FCFS में हैं। P3 का Waiting Time कितना है?",
+      "question_text_hi": "P1 (AT 0, BT 3), P2 (AT 10, BT 4), P3 (AT 11, BT 2) FCFS में हैं। P3 का Waiting Time कितना है?",
+      "options": {
+        "A": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "B": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        }
+      },
+      "explanation": "P2: 10–14, P3: 14–16; P3 का TAT = 16 − 11 = 5, WT = 5 − 2 = 3।",
+      "explanation_hi": "P2: 10–14, P3: 14–16; P3 का TAT = 16 − 11 = 5, WT = 5 − 2 = 3।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 3), P2 (AT 10, BT 4), P3 (AT 11, BT 2) FCFS में हैं। कुल CPU utilization लगभग कितना है?",
+      "question_text_hi": "P1 (AT 0, BT 3), P2 (AT 10, BT 4), P3 (AT 11, BT 2) FCFS में हैं। कुल CPU utilization लगभग कितना है?",
+      "options": {
+        "A": {
+          "text": "43.75%",
+          "text_hi": "43.75%",
+          "is_correct": false
+        },
+        "B": {
+          "text": "100%",
+          "text_hi": "100%",
+          "is_correct": false
+        },
+        "C": {
+          "text": "56.25%",
+          "text_hi": "56.25%",
+          "is_correct": true
+        },
+        "D": {
+          "text": "70%",
+          "text_hi": "70%",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल समय 16 में से व्यस्त 3 + 4 + 2 = 9 इकाई; 9/16 = 56.25%।",
+      "explanation_hi": "कुल समय 16 में से व्यस्त 3 + 4 + 2 = 9 इकाई; 9/16 = 56.25%।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 1, BT 3), P2 (AT 2, BT 5), P3 (AT 3, BT 2) FCFS में हैं। P1 को CPU कब मिलेगा?",
+      "question_text_hi": "P1 (AT 1, BT 3), P2 (AT 2, BT 5), P3 (AT 3, BT 2) FCFS में हैं। P1 को CPU कब मिलेगा?",
+      "options": {
+        "A": {
+          "text": "समय 3 पर",
+          "text_hi": "समय 3 पर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "समय 1 पर",
+          "text_hi": "समय 1 पर",
+          "is_correct": true
+        },
+        "C": {
+          "text": "समय 2 पर",
+          "text_hi": "समय 2 पर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "समय 0 पर",
+          "text_hi": "समय 0 पर",
+          "is_correct": false
+        }
+      },
+      "explanation": "सबसे पहले आने वाला P1 समय 1 पर आता है और तुरंत CPU पाता है (0–1 CPU idle)।",
+      "explanation_hi": "सबसे पहले आने वाला P1 समय 1 पर आता है और तुरंत CPU पाता है (0–1 CPU idle)।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 1, BT 3), P2 (AT 2, BT 5), P3 (AT 3, BT 2) FCFS में हैं। औसत Waiting Time लगभग कितना है?",
+      "question_text_hi": "P1 (AT 1, BT 3), P2 (AT 2, BT 5), P3 (AT 3, BT 2) FCFS में हैं। औसत Waiting Time लगभग कितना है?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3.5",
+          "text_hi": "3.5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2.67",
+          "text_hi": "2.67",
+          "is_correct": true
+        },
+        "D": {
+          "text": "1.5",
+          "text_hi": "1.5",
+          "is_correct": false
+        }
+      },
+      "explanation": "P1: 1–4, P2: 4–9, P3: 9–11; WT = 0, 2, 6; औसत 8/3 ≈ 2.67।",
+      "explanation_hi": "P1: 1–4, P2: 4–9, P3: 9–11; WT = 0, 2, 6; औसत 8/3 ≈ 2.67।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "चार समान processes (सभी AT = 0, BT = 4) FCFS में हैं। औसत Waiting Time कितना है?",
+      "question_text_hi": "चार समान processes (सभी AT = 0, BT = 4) FCFS में हैं। औसत Waiting Time कितना है?",
+      "options": {
+        "A": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        }
+      },
+      "explanation": "WT = 0, 4, 8, 12; औसत 24/4 = 6।",
+      "explanation_hi": "WT = 0, 4, 8, 12; औसत 24/4 = 6।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "चार समान processes (सभी AT = 0, BT = 4) FCFS में हैं। औसत Turnaround Time कितना है?",
+      "question_text_hi": "चार समान processes (सभी AT = 0, BT = 4) FCFS में हैं। औसत Turnaround Time कितना है?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": true
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        }
+      },
+      "explanation": "TAT = 4, 8, 12, 16; औसत 40/4 = 10।",
+      "explanation_hi": "TAT = 4, 8, 12, 16; औसत 40/4 = 10।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "Context switch में PCB का उपयोग क्यों होता है?",
+      "question_text_hi": "Context switch में PCB का उपयोग क्यों होता है?",
+      "options": {
+        "A": {
+          "text": "Process की state सुरक्षित रखने और वापस लाने के लिए",
+          "text_hi": "Process की state सुरक्षित रखने और वापस लाने के लिए",
+          "is_correct": true
+        },
+        "B": {
+          "text": "CPU को ठंडा रखने के लिए",
+          "text_hi": "CPU को ठंडा रखने के लिए",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नेटवर्क के लिए",
+          "text_hi": "नेटवर्क के लिए",
+          "is_correct": false
+        },
+        "D": {
+          "text": "BIOS लिखने के लिए",
+          "text_hi": "BIOS लिखने के लिए",
+          "is_correct": false
+        }
+      },
+      "explanation": "PCB में सहेजी स्थिति से process बाद में वहीं से जारी रहता है।",
+      "explanation_hi": "PCB में सहेजी स्थिति से process बाद में वहीं से जारी रहता है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "एक सिस्टम में 50 processes हैं और हर PCB 2 KB का है। सभी PCB के लिए कुल कितनी मेमोरी चाहिए?",
+      "question_text_hi": "एक सिस्टम में 50 processes हैं और हर PCB 2 KB का है। सभी PCB के लिए कुल कितनी मेमोरी चाहिए?",
+      "options": {
+        "A": {
+          "text": "1000 KB",
+          "text_hi": "1000 KB",
+          "is_correct": false
+        },
+        "B": {
+          "text": "25 KB",
+          "text_hi": "25 KB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "52 KB",
+          "text_hi": "52 KB",
+          "is_correct": false
+        },
+        "D": {
+          "text": "100 KB",
+          "text_hi": "100 KB",
+          "is_correct": true
+        }
+      },
+      "explanation": "कुल मेमोरी = processes की संख्या × प्रति PCB आकार = 50 × 2 KB = 100 KB।",
+      "explanation_hi": "कुल मेमोरी = processes की संख्या × प्रति PCB आकार = 50 × 2 KB = 100 KB।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "कौन सा कथन PCB के बारे में सही है?",
+      "question_text_hi": "कौन सा कथन PCB के बारे में सही है?",
+      "options": {
+        "A": {
+          "text": "PCB में यूजर की फोटो रहती है",
+          "text_hi": "PCB में यूजर की फोटो रहती है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "PCB में BIOS का कोड रहता है",
+          "text_hi": "PCB में BIOS का कोड रहता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "PCB में process का program counter और registers की स्थिति रहती है",
+          "text_hi": "PCB में process का program counter और registers की स्थिति रहती है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "PCB केवल disk पर रहता है",
+          "text_hi": "PCB केवल disk पर रहता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "PCB process की निष्पादन-स्थिति सहेजता है।",
+      "explanation_hi": "PCB process की निष्पादन-स्थिति सहेजता है।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "Dispatcher और scheduler में से बार-बार तेज़ी से चलना किसके लिए अधिक आवश्यक है?",
+      "question_text_hi": "Dispatcher और scheduler में से बार-बार तेज़ी से चलना किसके लिए अधिक आवश्यक है?",
+      "options": {
+        "A": {
+          "text": "केवल long-term scheduler",
+          "text_hi": "केवल long-term scheduler",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दोनों के लिए (हर context switch पर चलते हैं)",
+          "text_hi": "दोनों के लिए (हर context switch पर चलते हैं)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "किसी के लिए नहीं",
+          "text_hi": "किसी के लिए नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल medium-term scheduler",
+          "text_hi": "केवल medium-term scheduler",
+          "is_correct": false
+        }
+      },
+      "explanation": "Dispatcher हर बार process बदलने पर चलता है, इसलिए उसका latency कम होना चाहिए।",
+      "explanation_hi": "Dispatcher हर बार process बदलने पर चलता है, इसलिए उसका latency कम होना चाहिए।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "Dispatch latency अधिक होने से क्या होगा?",
+      "question_text_hi": "Dispatch latency अधिक होने से क्या होगा?",
+      "options": {
+        "A": {
+          "text": "Throughput बढ़ेगा",
+          "text_hi": "Throughput बढ़ेगा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU का उपयोगी समय घटेगा",
+          "text_hi": "CPU का उपयोगी समय घटेगा",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Memory बढ़ेगी",
+          "text_hi": "Memory बढ़ेगी",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU तेज़ होगा",
+          "text_hi": "CPU तेज़ होगा",
+          "is_correct": false
+        }
+      },
+      "explanation": "अधिक dispatch latency ओवरहेड बढ़ाकर उपयोगी CPU समय घटाती है।",
+      "explanation_hi": "अधिक dispatch latency ओवरहेड बढ़ाकर उपयोगी CPU समय घटाती है।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "FCFS में starvation क्यों नहीं होता?",
+      "question_text_hi": "FCFS में starvation क्यों नहीं होता?",
+      "options": {
+        "A": {
+          "text": "क्योंकि preemption होता है",
+          "text_hi": "क्योंकि preemption होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "क्योंकि CPU तेज़ है",
+          "text_hi": "क्योंकि CPU तेज़ है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "क्योंकि हर process अंततः अपनी बारी पाता है",
+          "text_hi": "क्योंकि हर process अंततः अपनी बारी पाता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "क्योंकि process बहुत कम होते हैं",
+          "text_hi": "क्योंकि process बहुत कम होते हैं",
+          "is_correct": false
+        }
+      },
+      "explanation": "क्रम से सेवा मिलने के कारण कोई process अनिश्चित काल तक नहीं रुकता।",
+      "explanation_hi": "क्रम से सेवा मिलने के कारण कोई process अनिश्चित काल तक नहीं रुकता।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "Convoy effect में किसका उपयोग (utilization) प्रभावित होता है?",
+      "question_text_hi": "Convoy effect में किसका उपयोग (utilization) प्रभावित होता है?",
+      "options": {
+        "A": {
+          "text": "कीबोर्ड",
+          "text_hi": "कीबोर्ड",
+          "is_correct": false
+        },
+        "B": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        },
+        "C": {
+          "text": "मॉनिटर",
+          "text_hi": "मॉनिटर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU और I/O devices का संतुलन बिगड़ जाता है",
+          "text_hi": "CPU और I/O devices का संतुलन बिगड़ जाता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "एक लंबे CPU-bound process के आगे होने पर छोटे I/O-bound processes रुक जाते हैं और devices खाली रह सकते हैं।",
+      "explanation_hi": "एक लंबे CPU-bound process के आगे होने पर छोटे I/O-bound processes रुक जाते हैं और devices खाली रह सकते हैं।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "FCFS के लिए कौन सा कथन सही है?",
+      "question_text_hi": "FCFS के लिए कौन सा कथन सही है?",
+      "options": {
+        "A": {
+          "text": "यह interactive सिस्टम के लिए उपयुक्त नहीं माना जाता",
+          "text_hi": "यह interactive सिस्टम के लिए उपयुक्त नहीं माना जाता",
+          "is_correct": true
+        },
+        "B": {
+          "text": "इसमें response time हमेशा सर्वश्रेष्ठ होता है",
+          "text_hi": "इसमें response time हमेशा सर्वश्रेष्ठ होता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "यह real-time के लिए सर्वोत्तम है",
+          "text_hi": "यह real-time के लिए सर्वोत्तम है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "इसमें preemption होता है",
+          "text_hi": "इसमें preemption होता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "FCFS में अधिक इंतजार संभव है, इसलिए interactive उपयोग के लिए यह अनुपयुक्त माना जाता है।",
+      "explanation_hi": "FCFS में अधिक इंतजार संभव है, इसलिए interactive उपयोग के लिए यह अनुपयुक्त माना जाता है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "FCFS में Waiting Time पर सबसे अधिक असर किसका पड़ता है?",
+      "question_text_hi": "FCFS में Waiting Time पर सबसे अधिक असर किसका पड़ता है?",
+      "options": {
+        "A": {
+          "text": "मेमोरी के आकार का",
+          "text_hi": "मेमोरी के आकार का",
+          "is_correct": false
+        },
+        "B": {
+          "text": "पीछे के processes के BT का",
+          "text_hi": "पीछे के processes के BT का",
+          "is_correct": false
+        },
+        "C": {
+          "text": "आगे के processes के Burst Time का",
+          "text_hi": "आगे के processes के Burst Time का",
+          "is_correct": true
+        },
+        "D": {
+          "text": "CPU की कीमत का",
+          "text_hi": "CPU की कीमत का",
+          "is_correct": false
+        }
+      },
+      "explanation": "आगे वाले processes जितना अधिक चलेंगे, पीछे वालों का इंतजार उतना बढ़ेगा।",
+      "explanation_hi": "आगे वाले processes जितना अधिक चलेंगे, पीछे वालों का इंतजार उतना बढ़ेगा।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "अगर सभी processes का BT समान हो और AT = 0, तो FCFS में आखिरी process का Waiting Time क्या होगा (n processes, BT = b)?",
+      "question_text_hi": "अगर सभी processes का BT समान हो और AT = 0, तो FCFS में आखिरी process का Waiting Time क्या होगा (n processes, BT = b)?",
+      "options": {
+        "A": {
+          "text": "(n − 1) × b",
+          "text_hi": "(n − 1) × b",
+          "is_correct": true
+        },
+        "B": {
+          "text": "n × b",
+          "text_hi": "n × b",
+          "is_correct": false
+        },
+        "C": {
+          "text": "b",
+          "text_hi": "b",
+          "is_correct": false
+        },
+        "D": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        }
+      },
+      "explanation": "आखिरी process से पहले (n − 1) processes चल चुके होते हैं, इसलिए WT = (n − 1)b।",
+      "explanation_hi": "आखिरी process से पहले (n − 1) processes चल चुके होते हैं, इसलिए WT = (n − 1)b।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "3 processes हैं जिनके BT 6, 2, 4 हैं (सभी AT = 0)। FCFS में क्रम P1, P2, P3 हो तो P3 का Completion Time कितना है?",
+      "question_text_hi": "3 processes हैं जिनके BT 6, 2, 4 हैं (सभी AT = 0)। FCFS में क्रम P1, P2, P3 हो तो P3 का Completion Time कितना है?",
+      "options": {
+        "A": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "B": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": true
+        }
+      },
+      "explanation": "CT = 6, 8, 12; P3 का CT = 12।",
+      "explanation_hi": "CT = 6, 8, 12; P3 का CT = 12।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "PCB में 'I/O status information' का एक उदाहरण क्या है?",
+      "question_text_hi": "PCB में 'I/O status information' का एक उदाहरण क्या है?",
+      "options": {
+        "A": {
+          "text": "प्रोग्राम का स्रोत कोड",
+          "text_hi": "प्रोग्राम का स्रोत कोड",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Process को दी गई I/O devices की सूची",
+          "text_hi": "Process को दी गई I/O devices की सूची",
+          "is_correct": true
+        },
+        "C": {
+          "text": "यूजर की उम्र",
+          "text_hi": "यूजर की उम्र",
+          "is_correct": false
+        },
+        "D": {
+          "text": "मॉनिटर की चमक",
+          "text_hi": "मॉनिटर की चमक",
+          "is_correct": false
+        }
+      },
+      "explanation": "I/O status में आवंटित devices और खुली फाइलों की सूची होती है।",
+      "explanation_hi": "I/O status में आवंटित devices और खुली फाइलों की सूची होती है।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "Process और PCB में सही संबंध क्या है?",
+      "question_text_hi": "Process और PCB में सही संबंध क्या है?",
+      "options": {
+        "A": {
+          "text": "PCB केवल user बनाता है",
+          "text_hi": "PCB केवल user बनाता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कई process एक PCB साझा करते हैं",
+          "text_hi": "कई process एक PCB साझा करते हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "PCB के बिना process चल सकता है",
+          "text_hi": "PCB के बिना process चल सकता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "हर process का अपना PCB होता है",
+          "text_hi": "हर process का अपना PCB होता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "OS हर process के लिए अलग PCB रखता है।",
+      "explanation_hi": "OS हर process के लिए अलग PCB रखता है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "यदि दो processes के PID समान हों तो क्या समस्या होगी?",
+      "question_text_hi": "यदि दो processes के PID समान हों तो क्या समस्या होगी?",
+      "options": {
+        "A": {
+          "text": "कोई समस्या नहीं",
+          "text_hi": "कोई समस्या नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "OS उन्हें अलग पहचान नहीं पाएगा",
+          "text_hi": "OS उन्हें अलग पहचान नहीं पाएगा",
+          "is_correct": true
+        },
+        "C": {
+          "text": "CPU तेज़ होगा",
+          "text_hi": "CPU तेज़ होगा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "मेमोरी बढ़ेगी",
+          "text_hi": "मेमोरी बढ़ेगी",
+          "is_correct": false
+        }
+      },
+      "explanation": "PID अद्वितीय पहचान है; समान होने पर पहचान में भ्रम होगा।",
+      "explanation_hi": "PID अद्वितीय पहचान है; समान होने पर पहचान में भ्रम होगा।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "कौन सा क्रम सही है (Context switch के चरण)?",
+      "question_text_hi": "कौन सा क्रम सही है (Context switch के चरण)?",
+      "options": {
+        "A": {
+          "text": "पुराने process की state PCB में सहेजना, फिर नए process की state PCB से लोड करना",
+          "text_hi": "पुराने process की state PCB में सहेजना, फिर नए process की state PCB से लोड करना",
+          "is_correct": true
+        },
+        "B": {
+          "text": "दोनों को मिटाना",
+          "text_hi": "दोनों को मिटाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई क्रम नहीं",
+          "text_hi": "कोई क्रम नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नए की state लोड करना, फिर पुराने की मिटाना",
+          "text_hi": "नए की state लोड करना, फिर पुराने की मिटाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "पहले चल रहे process की स्थिति सहेजी जाती है और फिर नए की लोड होती है।",
+      "explanation_hi": "पहले चल रहे process की स्थिति सहेजी जाती है और फिर नए की लोड होती है।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "कौन सा कथन dispatch latency के संदर्भ में सही है?",
+      "question_text_hi": "कौन सा कथन dispatch latency के संदर्भ में सही है?",
+      "options": {
+        "A": {
+          "text": "यह CPU की गति पर निर्भर नहीं करती",
+          "text_hi": "यह CPU की गति पर निर्भर नहीं करती",
+          "is_correct": false
+        },
+        "B": {
+          "text": "इसे जितना अधिक हो उतना अच्छा",
+          "text_hi": "इसे जितना अधिक हो उतना अच्छा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "इसे जितना कम हो उतना अच्छा",
+          "text_hi": "इसे जितना कम हो उतना अच्छा",
+          "is_correct": true
+        },
+        "D": {
+          "text": "यह हमेशा शून्य होती है",
+          "text_hi": "यह हमेशा शून्य होती है",
+          "is_correct": false
+        }
+      },
+      "explanation": "कम dispatch latency से कम ओवरहेड होता है और CPU अधिक उपयोगी काम कर पाता है।",
+      "explanation_hi": "कम dispatch latency से कम ओवरहेड होता है और CPU अधिक उपयोगी काम कर पाता है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "FCFS में 'convoy effect' किस स्थिति में सबसे अधिक देखा जाता है?",
+      "question_text_hi": "FCFS में 'convoy effect' किस स्थिति में सबसे अधिक देखा जाता है?",
+      "options": {
+        "A": {
+          "text": "जब सभी BT समान हों",
+          "text_hi": "जब सभी BT समान हों",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जब CPU बंद हो",
+          "text_hi": "जब CPU बंद हो",
+          "is_correct": false
+        },
+        "C": {
+          "text": "जब कोई process न हो",
+          "text_hi": "जब कोई process न हो",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जब पहला process CPU-bound और लंबा हो तथा पीछे छोटे I/O-bound हों",
+          "text_hi": "जब पहला process CPU-bound और लंबा हो तथा पीछे छोटे I/O-bound हों",
+          "is_correct": true
+        }
+      },
+      "explanation": "लंबे CPU-bound process के पीछे छोटे processes रुकने से convoy effect बनता है।",
+      "explanation_hi": "लंबे CPU-bound process के पीछे छोटे processes रुकने से convoy effect बनता है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "यदि FCFS में BT के अनुसार आने का क्रम बदला जाए (छोटे पहले), तो औसत Waiting Time सामान्यतः क्या होता है?",
+      "question_text_hi": "यदि FCFS में BT के अनुसार आने का क्रम बदला जाए (छोटे पहले), तो औसत Waiting Time सामान्यतः क्या होता है?",
+      "options": {
+        "A": {
+          "text": "अपरिवर्तित",
+          "text_hi": "अपरिवर्तित",
+          "is_correct": false
+        },
+        "B": {
+          "text": "बढ़ता है हमेशा",
+          "text_hi": "बढ़ता है हमेशा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "घट सकता है",
+          "text_hi": "घट सकता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "अनंत",
+          "text_hi": "अनंत",
+          "is_correct": false
+        }
+      },
+      "explanation": "छोटे processes पहले चलने से औसत इंतजार घटता है।",
+      "explanation_hi": "छोटे processes पहले चलने से औसत इंतजार घटता है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "Gantt chart में अंतराल (gap) दिखने का अर्थ क्या है?",
+      "question_text_hi": "Gantt chart में अंतराल (gap) दिखने का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "CPU उस समय idle था",
+          "text_hi": "CPU उस समय idle था",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कोई गलती नहीं",
+          "text_hi": "कोई गलती नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "BIOS चला",
+          "text_hi": "BIOS चला",
+          "is_correct": false
+        },
+        "D": {
+          "text": "process बंद हुआ",
+          "text_hi": "process बंद हुआ",
+          "is_correct": false
+        }
+      },
+      "explanation": "यदि अगला process अभी आया नहीं, तो CPU idle रहता है और gap दिखता है।",
+      "explanation_hi": "यदि अगला process अभी आया नहीं, तो CPU idle रहता है और gap दिखता है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "Scheduling table में CT, TAT, WT निकालने का सही क्रम क्या है?",
+      "question_text_hi": "Scheduling table में CT, TAT, WT निकालने का सही क्रम क्या है?",
+      "options": {
+        "A": {
+          "text": "WT → TAT → CT → Gantt",
+          "text_hi": "WT → TAT → CT → Gantt",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Gantt chart → CT → TAT → WT → औसत",
+          "text_hi": "Gantt chart → CT → TAT → WT → औसत",
+          "is_correct": true
+        },
+        "C": {
+          "text": "औसत → CT → WT",
+          "text_hi": "औसत → CT → WT",
+          "is_correct": false
+        },
+        "D": {
+          "text": "TAT → Gantt → CT",
+          "text_hi": "TAT → Gantt → CT",
+          "is_correct": false
+        }
+      },
+      "explanation": "पहले Gantt chart, फिर CT, TAT = CT − AT, WT = TAT − BT और अंत में औसत।",
+      "explanation_hi": "पहले Gantt chart, फिर CT, TAT = CT − AT, WT = TAT − BT और अंत में औसत।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "एक process का AT = 4, BT = 3 है। FCFS में उसे CPU समय 10 पर मिला। उसका Waiting Time कितना है?",
+      "question_text_hi": "एक process का AT = 4, BT = 3 है। FCFS में उसे CPU समय 10 पर मिला। उसका Waiting Time कितना है?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        },
+        "D": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        }
+      },
+      "explanation": "WT = शुरू होने का समय − AT = 10 − 4 = 6 (non-preemptive में)।",
+      "explanation_hi": "WT = शुरू होने का समय − AT = 10 − 4 = 6 (non-preemptive में)।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "एक process का AT = 4 और BT = 3 है तथा उसे CPU समय 10 पर मिला। उसका Completion Time और Turnaround Time क्या होगा?",
+      "question_text_hi": "एक process का AT = 4 और BT = 3 है तथा उसे CPU समय 10 पर मिला। उसका Completion Time और Turnaround Time क्या होगा?",
+      "options": {
+        "A": {
+          "text": "CT = 10, TAT = 6",
+          "text_hi": "CT = 10, TAT = 6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CT = 13, TAT = 13",
+          "text_hi": "CT = 13, TAT = 13",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CT = 7, TAT = 3",
+          "text_hi": "CT = 7, TAT = 3",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CT = 13, TAT = 9",
+          "text_hi": "CT = 13, TAT = 9",
+          "is_correct": true
+        }
+      },
+      "explanation": "CT = शुरू होने का समय + BT = 10 + 3 = 13 और TAT = CT − AT = 13 − 4 = 9।",
+      "explanation_hi": "CT = शुरू होने का समय + BT = 10 + 3 = 13 और TAT = CT − AT = 13 − 4 = 9।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "PCB में 'memory limits' की जानकारी का क्या लाभ है?",
+      "question_text_hi": "PCB में 'memory limits' की जानकारी का क्या लाभ है?",
+      "options": {
+        "A": {
+          "text": "फाइल मिटाना",
+          "text_hi": "फाइल मिटाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Process को अपनी सीमा से बाहर मेमोरी पढ़ने से रोकना",
+          "text_hi": "Process को अपनी सीमा से बाहर मेमोरी पढ़ने से रोकना",
+          "is_correct": true
+        },
+        "C": {
+          "text": "स्क्रीन बदलना",
+          "text_hi": "स्क्रीन बदलना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU को तेज़ करना",
+          "text_hi": "CPU को तेज़ करना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Base/limit से OS process की मेमोरी सीमा लागू करता है।",
+      "explanation_hi": "Base/limit से OS process की मेमोरी सीमा लागू करता है।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "OS में PCB का स्थान किस मेमोरी क्षेत्र में होता है?",
+      "question_text_hi": "OS में PCB का स्थान किस मेमोरी क्षेत्र में होता है?",
+      "options": {
+        "A": {
+          "text": "Kernel space में",
+          "text_hi": "Kernel space में",
+          "is_correct": true
+        },
+        "B": {
+          "text": "User space में केवल",
+          "text_hi": "User space में केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Cache में केवल",
+          "text_hi": "Cache में केवल",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Registers में केवल",
+          "text_hi": "Registers में केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "PCB जैसी संवेदनशील जानकारी OS के kernel क्षेत्र में रखी जाती है।",
+      "explanation_hi": "PCB जैसी संवेदनशील जानकारी OS के kernel क्षेत्र में रखी जाती है।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "Dispatcher के कार्य में 'context switch' का सीधा संबंध किससे है?",
+      "question_text_hi": "Dispatcher के कार्य में 'context switch' का सीधा संबंध किससे है?",
+      "options": {
+        "A": {
+          "text": "फाइल नाम से",
+          "text_hi": "फाइल नाम से",
+          "is_correct": false
+        },
+        "B": {
+          "text": "मॉनिटर से",
+          "text_hi": "मॉनिटर से",
+          "is_correct": false
+        },
+        "C": {
+          "text": "PCB से",
+          "text_hi": "PCB से",
+          "is_correct": true
+        },
+        "D": {
+          "text": "BIOS से",
+          "text_hi": "BIOS से",
+          "is_correct": false
+        }
+      },
+      "explanation": "Context switch में PCB से state सहेजी और लोड की जाती है।",
+      "explanation_hi": "Context switch में PCB से state सहेजी और लोड की जाती है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "medium",
+      "question_text": "PCB में process state 'Running' से 'Ready' होने पर क्या बदलता है?",
+      "question_text_hi": "PCB में process state 'Running' से 'Ready' होने पर क्या बदलता है?",
+      "options": {
+        "A": {
+          "text": "PCB हट जाता है",
+          "text_hi": "PCB हट जाता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "PCB डिस्क पर चला जाता है",
+          "text_hi": "PCB डिस्क पर चला जाता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "PCB बन जाता है",
+          "text_hi": "PCB बन जाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "PCB में state का मान अद्यतन होता है",
+          "text_hi": "PCB में state का मान अद्यतन होता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "संक्रमण के समय OS PCB में नई state दर्ज करता है।",
+      "explanation_hi": "संक्रमण के समय OS PCB में नई state दर्ज करता है।"
+    }
+  ]
+}

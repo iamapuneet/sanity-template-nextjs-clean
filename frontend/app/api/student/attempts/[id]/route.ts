@@ -68,6 +68,8 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ id: 
         q.id as question_id,
         q.question_text,
         q.question_text_hi,
+        q.question_media,
+        q.explanation_media,
         q.explanation,
         q.explanation_hi,
         q.difficulty,

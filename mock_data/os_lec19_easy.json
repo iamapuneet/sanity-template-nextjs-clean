@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 19: Virtual Memory और Page Replacement – Easy Practice (50 प्रश्न)",
+  "slug": "os-lec-19-virtual-memory-easy",
+  "description": "Virtual Memory और Page Replacement पर Easy स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "easy",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1121,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Virtual memory में process का क्या हिस्सा RAM में रखा जाता है?",
+      "question_text_hi": "Virtual memory में process का क्या हिस्सा RAM में रखा जाता है?",
+      "options": {
+        "A": {
+          "text": "कोई हिस्सा नहीं",
+          "text_hi": "कोई हिस्सा नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "पूरा process",
+          "text_hi": "पूरा process",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल जरूरी हिस्सा",
+          "text_hi": "केवल जरूरी हिस्सा",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल stack",
+          "text_hi": "केवल stack",
+          "is_correct": false
+        }
+      },
+      "explanation": "Virtual memory में सिर्फ जरूरी हिस्सा RAM में रखा जाता है, बाकी disk पर।",
+      "explanation_hi": "Virtual memory में सिर्फ जरूरी हिस्सा RAM में रखा जाता है, बाकी disk पर।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Virtual memory तकनीक से सबसे बड़ा व्यावहारिक फायदा क्या मिलता है?",
+      "question_text_hi": "Virtual memory तकनीक से सबसे बड़ा व्यावहारिक फायदा क्या मिलता है?",
+      "options": {
+        "A": {
+          "text": "disk छोटी होती है",
+          "text_hi": "disk छोटी होती है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU तेज़ होता है",
+          "text_hi": "CPU तेज़ होता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई लाभ नहीं",
+          "text_hi": "कोई लाभ नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "RAM से बड़ा program भी चल सकता है",
+          "text_hi": "RAM से बड़ा program भी चल सकता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "Process का केवल जरूरी भाग RAM में होने से बड़े programs भी चलाए जा सकते हैं।",
+      "explanation_hi": "Process का केवल जरूरी भाग RAM में होने से बड़े programs भी चलाए जा सकते हैं।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Virtual memory में process का बाकी हिस्सा कहाँ रहता है?",
+      "question_text_hi": "Virtual memory में process का बाकी हिस्सा कहाँ रहता है?",
+      "options": {
+        "A": {
+          "text": "Cache में",
+          "text_hi": "Cache में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Disk पर",
+          "text_hi": "Disk पर",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Register में",
+          "text_hi": "Register में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "ROM में",
+          "text_hi": "ROM में",
+          "is_correct": false
+        }
+      },
+      "explanation": "बाकी pages secondary storage (disk) पर रहते हैं।",
+      "explanation_hi": "बाकी pages secondary storage (disk) पर रहते हैं।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Demand paging में page कब लाया जाता है?",
+      "question_text_hi": "Demand paging में page कब लाया जाता है?",
+      "options": {
+        "A": {
+          "text": "जब उसकी जरूरत पड़े",
+          "text_hi": "जब उसकी जरूरत पड़े",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल shutdown पर",
+          "text_hi": "केवल shutdown पर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "शुरू में ही सारे",
+          "text_hi": "शुरू में ही सारे",
+          "is_correct": false
+        }
+      },
+      "explanation": "Demand paging में page तभी memory में आता है जब उसकी माँग हो।",
+      "explanation_hi": "Demand paging में page तभी memory में आता है जब उसकी माँग हो।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Page fault क्या है?",
+      "question_text_hi": "Page fault क्या है?",
+      "options": {
+        "A": {
+          "text": "CPU ऐसा page माँगे जो RAM में नहीं है",
+          "text_hi": "CPU ऐसा page माँगे जो RAM में नहीं है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "CPU का रुकना",
+          "text_hi": "CPU का रुकना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "disk का भरना",
+          "text_hi": "disk का भरना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "RAM का खराब होना",
+          "text_hi": "RAM का खराब होना",
+          "is_correct": false
+        }
+      },
+      "explanation": "जब आवश्यक page memory में नहीं मिलता, तब page fault होता है।",
+      "explanation_hi": "जब आवश्यक page memory में नहीं मिलता, तब page fault होता है।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Page fault होने पर सबसे पहले क्या होता है?",
+      "question_text_hi": "Page fault होने पर सबसे पहले क्या होता है?",
+      "options": {
+        "A": {
+          "text": "process पूरा होता है",
+          "text_hi": "process पूरा होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Trap (OS को नियंत्रण)",
+          "text_hi": "Trap (OS को नियंत्रण)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "disk मिटती है",
+          "text_hi": "disk मिटती है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Page fault एक trap पैदा करता है और OS जाँच शुरू करता है।",
+      "explanation_hi": "Page fault एक trap पैदा करता है और OS जाँच शुरू करता है।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Page fault संभालने में OS पहले क्या जाँचता है?",
+      "question_text_hi": "Page fault संभालने में OS पहले क्या जाँचता है?",
+      "options": {
+        "A": {
+          "text": "file का नाम",
+          "text_hi": "file का नाम",
+          "is_correct": false
+        },
+        "B": {
+          "text": "पता वैध है या नहीं",
+          "text_hi": "पता वैध है या नहीं",
+          "is_correct": true
+        },
+        "C": {
+          "text": "disk का नाम",
+          "text_hi": "disk का नाम",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU की गति",
+          "text_hi": "CPU की गति",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS देखता है कि माँगा गया address process के लिए वैध है या अवैध।",
+      "explanation_hi": "OS देखता है कि माँगा गया address process के लिए वैध है या अवैध।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Page fault संभालने में disk से क्या लाया जाता है?",
+      "question_text_hi": "Page fault संभालने में disk से क्या लाया जाता है?",
+      "options": {
+        "A": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        },
+        "B": {
+          "text": "OS",
+          "text_hi": "OS",
+          "is_correct": false
+        },
+        "C": {
+          "text": "पूरा process",
+          "text_hi": "पूरा process",
+          "is_correct": false
+        },
+        "D": {
+          "text": "माँगा गया page",
+          "text_hi": "माँगा गया page",
+          "is_correct": true
+        }
+      },
+      "explanation": "OS disk में उस page को ढूँढकर memory में लाता है।",
+      "explanation_hi": "OS disk में उस page को ढूँढकर memory में लाता है।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Page fault में खाली frame न हो तो क्या किया जाता है?",
+      "question_text_hi": "Page fault में खाली frame न हो तो क्या किया जाता है?",
+      "options": {
+        "A": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "process मिटाना",
+          "text_hi": "process मिटाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU रोकना",
+          "text_hi": "CPU रोकना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "किसी page को replace करना",
+          "text_hi": "किसी page को replace करना",
+          "is_correct": true
+        }
+      },
+      "explanation": "खाली frame न होने पर page replacement algorithm से किसी page को हटाया जाता है।",
+      "explanation_hi": "खाली frame न होने पर page replacement algorithm से किसी page को हटाया जाता है।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Page लोड होने के बाद OS क्या करता है?",
+      "question_text_hi": "Page लोड होने के बाद OS क्या करता है?",
+      "options": {
+        "A": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Page table update करता है",
+          "text_hi": "Page table update करता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "disk मिटाता है",
+          "text_hi": "disk मिटाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU बंद करता है",
+          "text_hi": "CPU बंद करता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "नया page-frame mapping page table में लिखा जाता है।",
+      "explanation_hi": "नया page-frame mapping page table में लिखा जाता है।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Page fault संभालने के अंत में instruction का क्या होता है?",
+      "question_text_hi": "Page fault संभालने के अंत में instruction का क्या होता है?",
+      "options": {
+        "A": {
+          "text": "दोबारा चलाया जाता है",
+          "text_hi": "दोबारा चलाया जाता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कभी नहीं चलता",
+          "text_hi": "कभी नहीं चलता",
+          "is_correct": false
+        },
+        "C": {
+          "text": "छोड़ दिया जाता है",
+          "text_hi": "छोड़ दिया जाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "मिटाया जाता है",
+          "text_hi": "मिटाया जाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Page आने के बाद वही instruction फिर से execute किया जाता है।",
+      "explanation_hi": "Page आने के बाद वही instruction फिर से execute किया जाता है।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Thrashing कब होती है?",
+      "question_text_hi": "Thrashing कब होती है?",
+      "options": {
+        "A": {
+          "text": "जब memory खाली हो",
+          "text_hi": "जब memory खाली हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जब CPU तेज़ हो",
+          "text_hi": "जब CPU तेज़ हो",
+          "is_correct": false
+        },
+        "C": {
+          "text": "जब page faults बहुत अधिक हों",
+          "text_hi": "जब page faults बहुत अधिक हों",
+          "is_correct": true
+        },
+        "D": {
+          "text": "जब disk खाली हो",
+          "text_hi": "जब disk खाली हो",
+          "is_correct": false
+        }
+      },
+      "explanation": "अत्यधिक page faults से process का अधिकांश समय paging में चला जाता है।",
+      "explanation_hi": "अत्यधिक page faults से process का अधिकांश समय paging में चला जाता है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Thrashing का परिणाम क्या होता है?",
+      "question_text_hi": "Thrashing का परिणाम क्या होता है?",
+      "options": {
+        "A": {
+          "text": "कोई असर नहीं",
+          "text_hi": "कोई असर नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU utilization बढ़ता है",
+          "text_hi": "CPU utilization बढ़ता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU utilization गिर जाता है",
+          "text_hi": "CPU utilization गिर जाता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "disk खाली होती है",
+          "text_hi": "disk खाली होती है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Thrashing में processes लगातार page fault से निपटते हैं, इसलिए उपयोगी काम घट जाता है।",
+      "explanation_hi": "Thrashing में processes लगातार page fault से निपटते हैं, इसलिए उपयोगी काम घट जाता है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Page replacement algorithm का काम क्या है?",
+      "question_text_hi": "Page replacement algorithm का काम क्या है?",
+      "options": {
+        "A": {
+          "text": "process बनाना",
+          "text_hi": "process बनाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "तय करना कि कौन सा page memory से हटाया जाए",
+          "text_hi": "तय करना कि कौन सा page memory से हटाया जाए",
+          "is_correct": true
+        },
+        "C": {
+          "text": "file मिटाना",
+          "text_hi": "file मिटाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU बदलना",
+          "text_hi": "CPU बदलना",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह victim page का चयन करता है।",
+      "explanation_hi": "यह victim page का चयन करता है।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "FIFO page replacement में कौन सा page हटता है?",
+      "question_text_hi": "FIFO page replacement में कौन सा page हटता है?",
+      "options": {
+        "A": {
+          "text": "सबसे पुराना (सबसे पहले आया)",
+          "text_hi": "सबसे पुराना (सबसे पहले आया)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "सबसे बड़ा",
+          "text_hi": "सबसे बड़ा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सबसे नया",
+          "text_hi": "सबसे नया",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सबसे कम उपयोग वाला",
+          "text_hi": "सबसे कम उपयोग वाला",
+          "is_correct": false
+        }
+      },
+      "explanation": "FIFO में सबसे पहले आया page पहले हटाया जाता है।",
+      "explanation_hi": "FIFO में सबसे पहले आया page पहले हटाया जाता है।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "FIFO का पूरा नाम क्या है?",
+      "question_text_hi": "FIFO का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Fast In Fast Out",
+          "text_hi": "Fast In Fast Out",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Final In Final Out",
+          "text_hi": "Final In Final Out",
+          "is_correct": false
+        },
+        "C": {
+          "text": "First Input First Output",
+          "text_hi": "First Input First Output",
+          "is_correct": false
+        },
+        "D": {
+          "text": "First In First Out",
+          "text_hi": "First In First Out",
+          "is_correct": true
+        }
+      },
+      "explanation": "FIFO = First In First Out।",
+      "explanation_hi": "FIFO = First In First Out।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "FIFO की विशेषता क्या है?",
+      "question_text_hi": "FIFO की विशेषता क्या है?",
+      "options": {
+        "A": {
+          "text": "आसान पर कभी-कभी बुरा चुनाव",
+          "text_hi": "आसान पर कभी-कभी बुरा चुनाव",
+          "is_correct": true
+        },
+        "B": {
+          "text": "बहुत जटिल",
+          "text_hi": "बहुत जटिल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कभी काम नहीं करता",
+          "text_hi": "कभी काम नहीं करता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सबसे कम faults हमेशा",
+          "text_hi": "सबसे कम faults हमेशा",
+          "is_correct": false
+        }
+      },
+      "explanation": "FIFO लागू करना सरल है पर यह उपयोगी pages भी हटा सकता है।",
+      "explanation_hi": "FIFO लागू करना सरल है पर यह उपयोगी pages भी हटा सकता है।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "LRU का पूरा नाम क्या है?",
+      "question_text_hi": "LRU का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Long Recently Used",
+          "text_hi": "Long Recently Used",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Last Run Used",
+          "text_hi": "Last Run Used",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Least Run Unit",
+          "text_hi": "Least Run Unit",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Least Recently Used",
+          "text_hi": "Least Recently Used",
+          "is_correct": true
+        }
+      },
+      "explanation": "LRU = Least Recently Used।",
+      "explanation_hi": "LRU = Least Recently Used।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "LRU में कौन सा page हटता है?",
+      "question_text_hi": "LRU में कौन सा page हटता है?",
+      "options": {
+        "A": {
+          "text": "जो सबसे हाल में उपयोग हुआ",
+          "text_hi": "जो सबसे हाल में उपयोग हुआ",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जो सबसे लंबे समय से उपयोग नहीं हुआ",
+          "text_hi": "जो सबसे लंबे समय से उपयोग नहीं हुआ",
+          "is_correct": true
+        },
+        "C": {
+          "text": "जो सबसे बड़ा है",
+          "text_hi": "जो सबसे बड़ा है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जो सबसे पहले आया",
+          "text_hi": "जो सबसे पहले आया",
+          "is_correct": false
+        }
+      },
+      "explanation": "LRU सबसे अधिक समय से अनुपयोगी page को हटाता है।",
+      "explanation_hi": "LRU सबसे अधिक समय से अनुपयोगी page को हटाता है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Optimal page replacement में कौन सा page हटता है?",
+      "question_text_hi": "Optimal page replacement में कौन सा page हटता है?",
+      "options": {
+        "A": {
+          "text": "जो सबसे छोटा है",
+          "text_hi": "जो सबसे छोटा है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जो सबसे पुराना है",
+          "text_hi": "जो सबसे पुराना है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "जिसकी जरूरत सबसे देर बाद पड़ेगी",
+          "text_hi": "जिसकी जरूरत सबसे देर बाद पड़ेगी",
+          "is_correct": true
+        },
+        "D": {
+          "text": "जो सबसे हाल में उपयोग हुआ",
+          "text_hi": "जो सबसे हाल में उपयोग हुआ",
+          "is_correct": false
+        }
+      },
+      "explanation": "Optimal भविष्य देखकर सबसे दूर में उपयोग होने वाला page हटाता है।",
+      "explanation_hi": "Optimal भविष्य देखकर सबसे दूर में उपयोग होने वाला page हटाता है।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Optimal algorithm की विशेषता क्या है?",
+      "question_text_hi": "Optimal algorithm की विशेषता क्या है?",
+      "options": {
+        "A": {
+          "text": "सबसे अधिक faults",
+          "text_hi": "सबसे अधिक faults",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सबसे कम page faults",
+          "text_hi": "सबसे कम page faults",
+          "is_correct": true
+        },
+        "C": {
+          "text": "सबसे आसान लागू",
+          "text_hi": "सबसे आसान लागू",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कभी fault नहीं",
+          "text_hi": "कभी fault नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Optimal में न्यूनतम संभव page faults होते हैं।",
+      "explanation_hi": "Optimal में न्यूनतम संभव page faults होते हैं।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Optimal algorithm को व्यवहार में लागू क्यों नहीं किया जा सकता?",
+      "question_text_hi": "Optimal algorithm को व्यवहार में लागू क्यों नहीं किया जा सकता?",
+      "options": {
+        "A": {
+          "text": "disk नहीं है",
+          "text_hi": "disk नहीं है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "यह गलत है",
+          "text_hi": "यह गलत है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "यह बहुत धीमा है केवल",
+          "text_hi": "यह बहुत धीमा है केवल",
+          "is_correct": false
+        },
+        "D": {
+          "text": "भविष्य की references जानना असंभव है",
+          "text_hi": "भविष्य की references जानना असंभव है",
+          "is_correct": true
+        }
+      },
+      "explanation": "यह भविष्य की जानकारी माँगता है, जो उपलब्ध नहीं होती।",
+      "explanation_hi": "यह भविष्य की जानकारी माँगता है, जो उपलब्ध नहीं होती।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Optimal algorithm का उपयोग किसलिए होता है?",
+      "question_text_hi": "Optimal algorithm का उपयोग किसलिए होता है?",
+      "options": {
+        "A": {
+          "text": "अन्य algorithms की तुलना के लिए",
+          "text_hi": "अन्य algorithms की तुलना के लिए",
+          "is_correct": true
+        },
+        "B": {
+          "text": "disk के लिए",
+          "text_hi": "disk के लिए",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई उपयोग नहीं",
+          "text_hi": "कोई उपयोग नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "वास्तविक OS चलाने के लिए",
+          "text_hi": "वास्तविक OS चलाने के लिए",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह मानक (benchmark) के रूप में तुलना में काम आता है।",
+      "explanation_hi": "यह मानक (benchmark) के रूप में तुलना में काम आता है।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "MRU का पूरा नाम क्या है?",
+      "question_text_hi": "MRU का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Minimum Recently Used",
+          "text_hi": "Minimum Recently Used",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Most Run Unit",
+          "text_hi": "Most Run Unit",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Most Recently Used",
+          "text_hi": "Most Recently Used",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Maximum Run Used",
+          "text_hi": "Maximum Run Used",
+          "is_correct": false
+        }
+      },
+      "explanation": "MRU = Most Recently Used।",
+      "explanation_hi": "MRU = Most Recently Used।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "MRU में कौन सा page हटता है?",
+      "question_text_hi": "MRU में कौन सा page हटता है?",
+      "options": {
+        "A": {
+          "text": "जो सबसे बड़ा है",
+          "text_hi": "जो सबसे बड़ा है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जो सबसे हाल में उपयोग हुआ",
+          "text_hi": "जो सबसे हाल में उपयोग हुआ",
+          "is_correct": true
+        },
+        "C": {
+          "text": "जो सबसे कम उपयोग हुआ",
+          "text_hi": "जो सबसे कम उपयोग हुआ",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जो सबसे पुराना है",
+          "text_hi": "जो सबसे पुराना है",
+          "is_correct": false
+        }
+      },
+      "explanation": "MRU सबसे हाल में उपयोग हुआ page हटाता है।",
+      "explanation_hi": "MRU सबसे हाल में उपयोग हुआ page हटाता है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Belady's anomaly क्या है?",
+      "question_text_hi": "Belady's anomaly क्या है?",
+      "options": {
+        "A": {
+          "text": "CPU गति बदलना",
+          "text_hi": "CPU गति बदलना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Frames बढ़ाने पर faults घटना",
+          "text_hi": "Frames बढ़ाने पर faults घटना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Frames बढ़ाने पर भी page faults बढ़ जाना",
+          "text_hi": "Frames बढ़ाने पर भी page faults बढ़ जाना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Page size बदलना",
+          "text_hi": "Page size बदलना",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुछ algorithms में अधिक frames देने पर भी faults बढ़ सकते हैं।",
+      "explanation_hi": "कुछ algorithms में अधिक frames देने पर भी faults बढ़ सकते हैं।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Belady's anomaly किस algorithm में हो सकती है?",
+      "question_text_hi": "Belady's anomaly किस algorithm में हो सकती है?",
+      "options": {
+        "A": {
+          "text": "FIFO",
+          "text_hi": "FIFO",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Optimal",
+          "text_hi": "Optimal",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "LRU",
+          "text_hi": "LRU",
+          "is_correct": false
+        }
+      },
+      "explanation": "FIFO में frames बढ़ाने पर faults बढ़ने का उदाहरण मिलता है।",
+      "explanation_hi": "FIFO में frames बढ़ाने पर faults बढ़ने का उदाहरण मिलता है।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Belady's anomaly किन algorithms में नहीं होती?",
+      "question_text_hi": "Belady's anomaly किन algorithms में नहीं होती?",
+      "options": {
+        "A": {
+          "text": "सभी में",
+          "text_hi": "सभी में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "FIFO",
+          "text_hi": "FIFO",
+          "is_correct": false
+        },
+        "D": {
+          "text": "LRU और Optimal",
+          "text_hi": "LRU और Optimal",
+          "is_correct": true
+        }
+      },
+      "explanation": "LRU और Optimal stack algorithms हैं, इसलिए इनमें anomaly नहीं होती।",
+      "explanation_hi": "LRU और Optimal stack algorithms हैं, इसलिए इनमें anomaly नहीं होती।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "LRU और Optimal को किस वर्ग का algorithm कहते हैं?",
+      "question_text_hi": "LRU और Optimal को किस वर्ग का algorithm कहते हैं?",
+      "options": {
+        "A": {
+          "text": "Heap algorithms",
+          "text_hi": "Heap algorithms",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Stack algorithms",
+          "text_hi": "Stack algorithms",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Tree algorithms",
+          "text_hi": "Tree algorithms",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Queue algorithms",
+          "text_hi": "Queue algorithms",
+          "is_correct": false
+        }
+      },
+      "explanation": "इन्हें stack algorithms कहा जाता है।",
+      "explanation_hi": "इन्हें stack algorithms कहा जाता है।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Belady's anomaly का क्लासिक reference string कौन सा है?",
+      "question_text_hi": "Belady's anomaly का क्लासिक reference string कौन सा है?",
+      "options": {
+        "A": {
+          "text": "0,1,0,1",
+          "text_hi": "0,1,0,1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "7,0,1,2,0,3",
+          "text_hi": "7,0,1,2,0,3",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1,1,1,1",
+          "text_hi": "1,1,1,1",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1,2,3,4,1,2,5,1,2,3,4,5",
+          "text_hi": "1,2,3,4,1,2,5,1,2,3,4,5",
+          "is_correct": true
+        }
+      },
+      "explanation": "यह शिक्षक द्वारा बताया गया क्लासिक उदाहरण है।",
+      "explanation_hi": "यह शिक्षक द्वारा बताया गया क्लासिक उदाहरण है।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "1,2,3,4,1,2,5,1,2,3,4,5 पर FIFO से 3 frames में कितने faults होते हैं?",
+      "question_text_hi": "1,2,3,4,1,2,5,1,2,3,4,5 पर FIFO से 3 frames में कितने faults होते हैं?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "B": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "C": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": true
+        },
+        "D": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        }
+      },
+      "explanation": "FIFO में 3 frames पर 9 faults होते हैं।",
+      "explanation_hi": "FIFO में 3 frames पर 9 faults होते हैं।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "1,2,3,4,1,2,5,1,2,3,4,5 पर FIFO से 4 frames में कितने faults होते हैं?",
+      "question_text_hi": "1,2,3,4,1,2,5,1,2,3,4,5 पर FIFO से 4 frames में कितने faults होते हैं?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": true
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        }
+      },
+      "explanation": "FIFO में 4 frames पर 10 faults होते हैं, जो 3 frames से अधिक हैं।",
+      "explanation_hi": "FIFO में 4 frames पर 10 faults होते हैं, जो 3 frames से अधिक हैं।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Page hit ratio का सूत्र क्या है?",
+      "question_text_hi": "Page hit ratio का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "text": "Hits / कुल references",
+          "text_hi": "Hits / कुल references",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Hits × faults",
+          "text_hi": "Hits × faults",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Hits + faults",
+          "text_hi": "Hits + faults",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Faults / कुल references",
+          "text_hi": "Faults / कुल references",
+          "is_correct": false
+        }
+      },
+      "explanation": "Hit ratio = hits ÷ total references।",
+      "explanation_hi": "Hit ratio = hits ÷ total references।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Page fault ratio का सूत्र क्या है?",
+      "question_text_hi": "Page fault ratio का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "text": "Faults − hits",
+          "text_hi": "Faults − hits",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Hits / कुल references",
+          "text_hi": "Hits / कुल references",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Hits + faults",
+          "text_hi": "Hits + faults",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Faults / कुल references",
+          "text_hi": "Faults / कुल references",
+          "is_correct": true
+        }
+      },
+      "explanation": "Fault ratio = faults ÷ total references।",
+      "explanation_hi": "Fault ratio = faults ÷ total references।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Hit ratio और fault ratio का योग कितना होता है?",
+      "question_text_hi": "Hit ratio और fault ratio का योग कितना होता है?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0.5",
+          "text_hi": "0.5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": true
+        },
+        "D": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर reference या तो hit है या fault, इसलिए योग 1।",
+      "explanation_hi": "हर reference या तो hit है या fault, इसलिए योग 1।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "यदि 20 references में 8 faults हों तो hits कितने होंगे?",
+      "question_text_hi": "यदि 20 references में 8 faults हों तो hits कितने होंगे?",
+      "options": {
+        "A": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": false
+        },
+        "B": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": true
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "28",
+          "text_hi": "28",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '12' है। 20 − 8 = 12।",
+      "explanation_hi": "सही उत्तर '12' है। 20 − 8 = 12।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "यदि 20 references में 5 hits हों तो hit ratio क्या होगा?",
+      "question_text_hi": "यदि 20 references में 5 hits हों तो hit ratio क्या होगा?",
+      "options": {
+        "A": {
+          "text": "0.5",
+          "text_hi": "0.5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0.25",
+          "text_hi": "0.25",
+          "is_correct": true
+        },
+        "C": {
+          "text": "0.2",
+          "text_hi": "0.2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '0.25' है। 5/20 = 0.25।",
+      "explanation_hi": "सही उत्तर '0.25' है। 5/20 = 0.25।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Page table में valid-invalid bit का एक उपयोग क्या है?",
+      "question_text_hi": "Page table में valid-invalid bit का एक उपयोग क्या है?",
+      "options": {
+        "A": {
+          "text": "बताना कि page memory में है या नहीं",
+          "text_hi": "बताना कि page memory में है या नहीं",
+          "is_correct": true
+        },
+        "B": {
+          "text": "disk का नाम",
+          "text_hi": "disk का नाम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "process का नाम",
+          "text_hi": "process का नाम",
+          "is_correct": false
+        },
+        "D": {
+          "text": "file का नाम",
+          "text_hi": "file का नाम",
+          "is_correct": false
+        }
+      },
+      "explanation": "Demand paging में bit बताता है कि page memory में उपलब्ध है या नहीं।",
+      "explanation_hi": "Demand paging में bit बताता है कि page memory में उपलब्ध है या नहीं।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Pure demand paging में शुरू में कितने pages memory में लाए जाते हैं?",
+      "question_text_hi": "Pure demand paging में शुरू में कितने pages memory में लाए जाते हैं?",
+      "options": {
+        "A": {
+          "text": "आधे",
+          "text_hi": "आधे",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सभी",
+          "text_hi": "सभी",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई नहीं (केवल माँग पर)",
+          "text_hi": "कोई नहीं (केवल माँग पर)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "एक चौथाई",
+          "text_hi": "एक चौथाई",
+          "is_correct": false
+        }
+      },
+      "explanation": "Pure demand paging में process बिना किसी page के शुरू होता है।",
+      "explanation_hi": "Pure demand paging में process बिना किसी page के शुरू होता है।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Page fault का समय किससे अधिक प्रभावित होता है?",
+      "question_text_hi": "Page fault का समय किससे अधिक प्रभावित होता है?",
+      "options": {
+        "A": {
+          "text": "register से",
+          "text_hi": "register से",
+          "is_correct": false
+        },
+        "B": {
+          "text": "cache से",
+          "text_hi": "cache से",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU गति से",
+          "text_hi": "CPU गति से",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Disk access time से",
+          "text_hi": "Disk access time से",
+          "is_correct": true
+        }
+      },
+      "explanation": "Disk से page लाना सबसे धीमा चरण है।",
+      "explanation_hi": "Disk से page लाना सबसे धीमा चरण है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Page fault rate बढ़ने पर effective access time पर क्या असर होता है?",
+      "question_text_hi": "Page fault rate बढ़ने पर effective access time पर क्या असर होता है?",
+      "options": {
+        "A": {
+          "text": "घटता है",
+          "text_hi": "घटता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "शून्य होता है",
+          "text_hi": "शून्य होता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "बढ़ता है",
+          "text_hi": "बढ़ता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई असर नहीं",
+          "text_hi": "कोई असर नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Page fault में अधिक समय लगने से EAT बढ़ता है।",
+      "explanation_hi": "Page fault में अधिक समय लगने से EAT बढ़ता है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Locality of reference का अर्थ क्या है?",
+      "question_text_hi": "Locality of reference का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "process हर बार नया page माँगता है",
+          "text_hi": "process हर बार नया page माँगता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Process थोड़े समय में कुछ ही pages बार-बार उपयोग करता है",
+          "text_hi": "Process थोड़े समय में कुछ ही pages बार-बार उपयोग करता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "process बंद होता है",
+          "text_hi": "process बंद होता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "process disk पर रहता है",
+          "text_hi": "process disk पर रहता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Locality के कारण virtual memory प्रभावी रहती है।",
+      "explanation_hi": "Locality के कारण virtual memory प्रभावी रहती है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "कौन सा algorithm 'सबसे पुराना' page हटाता है?",
+      "question_text_hi": "कौन सा algorithm 'सबसे पुराना' page हटाता है?",
+      "options": {
+        "A": {
+          "text": "MRU",
+          "text_hi": "MRU",
+          "is_correct": false
+        },
+        "B": {
+          "text": "LRU",
+          "text_hi": "LRU",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Optimal",
+          "text_hi": "Optimal",
+          "is_correct": false
+        },
+        "D": {
+          "text": "FIFO",
+          "text_hi": "FIFO",
+          "is_correct": true
+        }
+      },
+      "explanation": "FIFO आगमन के क्रम पर काम करता है।",
+      "explanation_hi": "FIFO आगमन के क्रम पर काम करता है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "FIFO में hit होने पर page का क्रम क्या होता है?",
+      "question_text_hi": "FIFO में hit होने पर page का क्रम क्या होता है?",
+      "options": {
+        "A": {
+          "text": "नहीं बदलता",
+          "text_hi": "नहीं बदलता",
+          "is_correct": true
+        },
+        "B": {
+          "text": "सबसे आगे आ जाता है",
+          "text_hi": "सबसे आगे आ जाता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "हट जाता है",
+          "text_hi": "हट जाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सबसे पीछे जाता है",
+          "text_hi": "सबसे पीछे जाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "FIFO में hit होने पर queue का क्रम नहीं बदलता।",
+      "explanation_hi": "FIFO में hit होने पर queue का क्रम नहीं बदलता।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "LRU में hit होने पर page का क्या होता है?",
+      "question_text_hi": "LRU में hit होने पर page का क्या होता है?",
+      "options": {
+        "A": {
+          "text": "उसका क्रम नहीं बदलता",
+          "text_hi": "उसका क्रम नहीं बदलता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "वह हट जाता है",
+          "text_hi": "वह हट जाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "उसे सबसे हाल का मान लिया जाता है",
+          "text_hi": "उसे सबसे हाल का मान लिया जाता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "LRU में हर hit पर page 'सबसे हाल में उपयोग हुआ' मान लिया जाता है।",
+      "explanation_hi": "LRU में हर hit पर page 'सबसे हाल में उपयोग हुआ' मान लिया जाता है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "शुरू में खाली frames भरने पर भी page fault गिना जाता है या नहीं?",
+      "question_text_hi": "शुरू में खाली frames भरने पर भी page fault गिना जाता है या नहीं?",
+      "options": {
+        "A": {
+          "text": "हाँ गिना जाता है",
+          "text_hi": "हाँ गिना जाता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "नहीं गिना जाता",
+          "text_hi": "नहीं गिना जाता",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल Optimal में",
+          "text_hi": "केवल Optimal में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कभी-कभी",
+          "text_hi": "कभी-कभी",
+          "is_correct": false
+        }
+      },
+      "explanation": "खाली frame भरने पर भी page memory में नहीं था, इसलिए fault गिना जाता है।",
+      "explanation_hi": "खाली frame भरने पर भी page memory में नहीं था, इसलिए fault गिना जाता है।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "परीक्षा में कौन सा प्रश्न अक्सर पूछा जाता है?",
+      "question_text_hi": "परीक्षा में कौन सा प्रश्न अक्सर पूछा जाता है?",
+      "options": {
+        "A": {
+          "text": "BIOS का नाम",
+          "text_hi": "BIOS का नाम",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Belady's anomaly किसमें होती है (FIFO)",
+          "text_hi": "Belady's anomaly किसमें होती है (FIFO)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "मॉनिटर",
+          "text_hi": "मॉनिटर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU का रंग",
+          "text_hi": "CPU का रंग",
+          "is_correct": false
+        }
+      },
+      "explanation": "शिक्षक के अनुसार यही LRU/Optimal के व्यवहार के साथ पूछा जाता है।",
+      "explanation_hi": "शिक्षक के अनुसार यही LRU/Optimal के व्यवहार के साथ पूछा जाता है।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Page fault की सेवा के लिए OS कितनी बार मेमोरी को सीधे बदलता है?",
+      "question_text_hi": "Page fault की सेवा के लिए OS कितनी बार मेमोरी को सीधे बदलता है?",
+      "options": {
+        "A": {
+          "text": "केवल CPU",
+          "text_hi": "केवल CPU",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Page table और frame दोनों अद्यतन होते हैं",
+          "text_hi": "Page table और frame दोनों अद्यतन होते हैं",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल disk",
+          "text_hi": "केवल disk",
+          "is_correct": false
+        }
+      },
+      "explanation": "Page लोड होने पर frame में डेटा और page table में mapping दोनों अद्यतन होते हैं।",
+      "explanation_hi": "Page लोड होने पर frame में डेटा और page table में mapping दोनों अद्यतन होते हैं।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Virtual address space और physical memory में कौन बड़ा हो सकता है?",
+      "question_text_hi": "Virtual address space और physical memory में कौन बड़ा हो सकता है?",
+      "options": {
+        "A": {
+          "text": "Virtual address space",
+          "text_hi": "Virtual address space",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Physical memory केवल",
+          "text_hi": "Physical memory केवल",
+          "is_correct": false
+        },
+        "D": {
+          "text": "दोनों हमेशा बराबर",
+          "text_hi": "दोनों हमेशा बराबर",
+          "is_correct": false
+        }
+      },
+      "explanation": "Virtual memory में logical space physical से बड़ा हो सकता है।",
+      "explanation_hi": "Virtual memory में logical space physical से बड़ा हो सकता है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1121,
+      "difficulty": "easy",
+      "question_text": "Swapping और demand paging में मुख्य अंतर क्या है?",
+      "question_text_hi": "Swapping और demand paging में मुख्य अंतर क्या है?",
+      "options": {
+        "A": {
+          "text": "Swapping में pages होते हैं",
+          "text_hi": "Swapping में pages होते हैं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Demand paging में केवल जरूरी pages लाए जाते हैं",
+          "text_hi": "Demand paging में केवल जरूरी pages लाए जाते हैं",
+          "is_correct": true
+        },
+        "C": {
+          "text": "दोनों समान",
+          "text_hi": "दोनों समान",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई अंतर नहीं",
+          "text_hi": "कोई अंतर नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Demand paging pages के स्तर पर काम करता है, swapping पूरे process पर।",
+      "explanation_hi": "Demand paging pages के स्तर पर काम करता है, swapping पूरे process पर।"
+    }
+  ]
+}

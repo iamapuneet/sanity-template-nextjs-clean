@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 2: OS के लक्ष्य और कार्य – Hard Practice (50 प्रश्न)",
+  "slug": "os-lec-02-goals-and-functions-hard",
+  "description": "OS के लक्ष्य और कार्य पर Hard स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "hard",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1104,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "कथन: (1) OS संसाधन आवंटक है (2) OS नियंत्रण प्रोग्राम है (3) OS केवल यूजर इंटरफेस है। कौन से कथन सही हैं?",
+      "question_text_hi": "कथन: (1) OS संसाधन आवंटक है (2) OS नियंत्रण प्रोग्राम है (3) OS केवल यूजर इंटरफेस है। कौन से कथन सही हैं?",
+      "options": {
+        "A": {
+          "text": "केवल 1 और 3",
+          "text_hi": "केवल 1 और 3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल 1 और 2",
+          "text_hi": "केवल 1 और 2",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल 3",
+          "text_hi": "केवल 3",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1, 2 और 3",
+          "text_hi": "1, 2 और 3",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS resource allocator और control program दोनों है; वह केवल यूजर इंटरफेस नहीं है।",
+      "explanation_hi": "OS resource allocator और control program दोनों है; वह केवल यूजर इंटरफेस नहीं है।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "मान लें एक सिस्टम में RAM 2 GB है और चलने वाले प्रोग्रामों का कुल आकार 3 GB है। OS किस तकनीक से सभी को चला सकता है?",
+      "question_text_hi": "मान लें एक सिस्टम में RAM 2 GB है और चलने वाले प्रोग्रामों का कुल आकार 3 GB है। OS किस तकनीक से सभी को चला सकता है?",
+      "options": {
+        "A": {
+          "text": "Virtual memory (paging/swapping)",
+          "text_hi": "Virtual memory (paging/swapping)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "BIOS अपडेट",
+          "text_hi": "BIOS अपडेट",
+          "is_correct": false
+        },
+        "C": {
+          "text": "ROM हटाना",
+          "text_hi": "ROM हटाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कैश बढ़ाना",
+          "text_hi": "कैश बढ़ाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल आकार RAM से अधिक होने पर virtual memory के जरिए आवश्यक भाग ही RAM में रखे जाते हैं।",
+      "explanation_hi": "कुल आकार RAM से अधिक होने पर virtual memory के जरिए आवश्यक भाग ही RAM में रखे जाते हैं।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "यदि कैश की जगह सीधे डिस्क से डेटा पढ़ना पड़े, तो सबसे संभावित प्रभाव क्या होगा?",
+      "question_text_hi": "यदि कैश की जगह सीधे डिस्क से डेटा पढ़ना पड़े, तो सबसे संभावित प्रभाव क्या होगा?",
+      "options": {
+        "A": {
+          "text": "गति बढ़ना",
+          "text_hi": "गति बढ़ना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU बंद होना",
+          "text_hi": "CPU बंद होना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "मेमोरी का न्यून होना",
+          "text_hi": "मेमोरी का न्यून होना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "औसत पहुँच समय में भारी वृद्धि",
+          "text_hi": "औसत पहुँच समय में भारी वृद्धि",
+          "is_correct": true
+        }
+      },
+      "explanation": "डिस्क की गति कैश से बहुत कम है, इसलिए औसत access time बढ़ेगा।",
+      "explanation_hi": "डिस्क की गति कैश से बहुत कम है, इसलिए औसत access time बढ़ेगा।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "निम्न में से कौन सी स्थिति OS की 'efficiency' और 'convenience' दोनों को एक साथ दर्शाती है?",
+      "question_text_hi": "निम्न में से कौन सी स्थिति OS की 'efficiency' और 'convenience' दोनों को एक साथ दर्शाती है?",
+      "options": {
+        "A": {
+          "text": "केवल CPU idle रखना",
+          "text_hi": "केवल CPU idle रखना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल GUI देना",
+          "text_hi": "केवल GUI देना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "GUI देना और साथ ही CPU को बेकार न रहने देना",
+          "text_hi": "GUI देना और साथ ही CPU को बेकार न रहने देना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "न GUI न scheduling",
+          "text_hi": "न GUI न scheduling",
+          "is_correct": false
+        }
+      },
+      "explanation": "सुविधाजनक इंटरफेस और संसाधन उपयोग का सुधार — दोनों लक्ष्य एक साथ पूरे होते हैं।",
+      "explanation_hi": "सुविधाजनक इंटरफेस और संसाधन उपयोग का सुधार — दोनों लक्ष्य एक साथ पूरे होते हैं।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "एक OS में फाइल की अनुमति (permission) की जाँच किस चरण में सबसे उपयुक्त होती है?",
+      "question_text_hi": "एक OS में फाइल की अनुमति (permission) की जाँच किस चरण में सबसे उपयुक्त होती है?",
+      "options": {
+        "A": {
+          "text": "BIOS चलने के समय",
+          "text_hi": "BIOS चलने के समय",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कैश भरते समय",
+          "text_hi": "कैश भरते समय",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कंप्यूटर बंद करते समय",
+          "text_hi": "कंप्यूटर बंद करते समय",
+          "is_correct": false
+        },
+        "D": {
+          "text": "फाइल खोलने (open) के समय",
+          "text_hi": "फाइल खोलने (open) के समय",
+          "is_correct": true
+        }
+      },
+      "explanation": "OS फाइल खोलने के अनुरोध पर यूजर के अधिकारों की जाँच करता है।",
+      "explanation_hi": "OS फाइल खोलने के अनुरोध पर यूजर के अधिकारों की जाँच करता है।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "कौन सा कथन memory hierarchy के बारे में गलत है?",
+      "question_text_hi": "कौन सा कथन memory hierarchy के बारे में गलत है?",
+      "options": {
+        "A": {
+          "text": "Cache की क्षमता RAM से अधिक होती है",
+          "text_hi": "Cache की क्षमता RAM से अधिक होती है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Register सबसे तेज़ होते हैं",
+          "text_hi": "Register सबसे तेज़ होते हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Secondary memory की क्षमता प्रायः सबसे अधिक होती है",
+          "text_hi": "Secondary memory की क्षमता प्रायः सबसे अधिक होती है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "RAM, secondary से तेज़ होती है",
+          "text_hi": "RAM, secondary से तेज़ होती है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Cache की क्षमता RAM से बहुत कम होती है; बाकी कथन सही हैं।",
+      "explanation_hi": "Cache की क्षमता RAM से बहुत कम होती है; बाकी कथन सही हैं।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "मान लें एक प्रोसेस बार-बार डिस्क I/O की प्रतीक्षा में है। CPU को व्यस्त रखने के लिए OS क्या कर सकता है?",
+      "question_text_hi": "मान लें एक प्रोसेस बार-बार डिस्क I/O की प्रतीक्षा में है। CPU को व्यस्त रखने के लिए OS क्या कर सकता है?",
+      "options": {
+        "A": {
+          "text": "प्रोसेस को तुरंत समाप्त करना",
+          "text_hi": "प्रोसेस को तुरंत समाप्त करना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "किसी अन्य तैयार प्रोसेस को CPU देना",
+          "text_hi": "किसी अन्य तैयार प्रोसेस को CPU देना",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कैश मिटाना",
+          "text_hi": "कैश मिटाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कंप्यूटर रीबूट करना",
+          "text_hi": "कंप्यूटर रीबूट करना",
+          "is_correct": false
+        }
+      },
+      "explanation": "I/O प्रतीक्षा में CPU idle न रहे, इसलिए OS दूसरे तैयार प्रोसेस को चलाता है।",
+      "explanation_hi": "I/O प्रतीक्षा में CPU idle न रहे, इसलिए OS दूसरे तैयार प्रोसेस को चलाता है।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "'Instruction cycle' के संदर्भ में कौन सा कथन सही है?",
+      "question_text_hi": "'Instruction cycle' के संदर्भ में कौन सा कथन सही है?",
+      "options": {
+        "A": {
+          "text": "Fetch केवल डिस्क से होता है",
+          "text_hi": "Fetch केवल डिस्क से होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Execute पहले होता है",
+          "text_hi": "Execute पहले होता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Fetch में अगली instruction मेमोरी से लाई जाती है",
+          "text_hi": "Fetch में अगली instruction मेमोरी से लाई जाती है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Decode में डेटा मिटाया जाता है",
+          "text_hi": "Decode में डेटा मिटाया जाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Fetch में CPU अगली instruction मेमोरी से लाता है, फिर decode और execute होता है।",
+      "explanation_hi": "Fetch में CPU अगली instruction मेमोरी से लाता है, फिर decode और execute होता है।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "यदि कोई OS user interface तो देता है परंतु memory protection नहीं देता, तो सबसे बड़ा जोखिम क्या है?",
+      "question_text_hi": "यदि कोई OS user interface तो देता है परंतु memory protection नहीं देता, तो सबसे बड़ा जोखिम क्या है?",
+      "options": {
+        "A": {
+          "text": "एक प्रोग्राम दूसरे या OS की मेमोरी बिगाड़ सकता है",
+          "text_hi": "एक प्रोग्राम दूसरे या OS की मेमोरी बिगाड़ सकता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "प्रिंटर धीमा होगा",
+          "text_hi": "प्रिंटर धीमा होगा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "यूजर इंटरफेस छोटा होगा",
+          "text_hi": "यूजर इंटरफेस छोटा होगा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बूट तेज़ होगा",
+          "text_hi": "बूट तेज़ होगा",
+          "is_correct": false
+        }
+      },
+      "explanation": "Memory protection के बिना प्रोग्राम एक-दूसरे की मेमोरी पर असर डाल सकते हैं।",
+      "explanation_hi": "Memory protection के बिना प्रोग्राम एक-दूसरे की मेमोरी पर असर डाल सकते हैं।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "OS के कार्यों के संदर्भ में 'swap space' का संबंध किससे है?",
+      "question_text_hi": "OS के कार्यों के संदर्भ में 'swap space' का संबंध किससे है?",
+      "options": {
+        "A": {
+          "text": "BIOS से",
+          "text_hi": "BIOS से",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Virtual memory से",
+          "text_hi": "Virtual memory से",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Printer से",
+          "text_hi": "Printer से",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Keyboard से",
+          "text_hi": "Keyboard से",
+          "is_correct": false
+        }
+      },
+      "explanation": "Swap space डिस्क का वह भाग है जहाँ RAM से हटाए गए पेज/प्रोसेस रखे जाते हैं।",
+      "explanation_hi": "Swap space डिस्क का वह भाग है जहाँ RAM से हटाए गए पेज/प्रोसेस रखे जाते हैं।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "एक OS में निम्न कार्य हैं: प्रोसेस बनाना, मेमोरी देना, फाइल खोलना, प्रिंटर चलाना। इनमें कितने प्रकार के प्रबंधन दिखते हैं?",
+      "question_text_hi": "एक OS में निम्न कार्य हैं: प्रोसेस बनाना, मेमोरी देना, फाइल खोलना, प्रिंटर चलाना। इनमें कितने प्रकार के प्रबंधन दिखते हैं?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4 (process, memory, file, device)",
+          "text_hi": "4 (process, memory, file, device)",
+          "is_correct": true
+        }
+      },
+      "explanation": "चारों अलग प्रबंधन हैं: process, memory, file और device management।",
+      "explanation_hi": "चारों अलग प्रबंधन हैं: process, memory, file और device management।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "किस स्थिति में 'थ्रैशिंग' की संभावना बढ़ती है?",
+      "question_text_hi": "किस स्थिति में 'थ्रैशिंग' की संभावना बढ़ती है?",
+      "options": {
+        "A": {
+          "text": "CPU बंद होने पर",
+          "text_hi": "CPU बंद होने पर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "RAM बहुत अधिक होने पर",
+          "text_hi": "RAM बहुत अधिक होने पर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "बहुत अधिक प्रोसेस और कम RAM होने पर बार-बार पेजिंग",
+          "text_hi": "बहुत अधिक प्रोसेस और कम RAM होने पर बार-बार पेजिंग",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल एक प्रोसेस होने पर",
+          "text_hi": "केवल एक प्रोसेस होने पर",
+          "is_correct": false
+        }
+      },
+      "explanation": "RAM कम और प्रोसेस अधिक हों तो सिस्टम अधिकतर समय पेजिंग में लगा रहता है।",
+      "explanation_hi": "RAM कम और प्रोसेस अधिक हों तो सिस्टम अधिकतर समय पेजिंग में लगा रहता है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "File system के बिना डिस्क के उपयोग में सबसे बड़ी कठिनाई क्या होगी?",
+      "question_text_hi": "File system के बिना डिस्क के उपयोग में सबसे बड़ी कठिनाई क्या होगी?",
+      "options": {
+        "A": {
+          "text": "RAM का मिटना",
+          "text_hi": "RAM का मिटना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "बूट का तेज़ होना",
+          "text_hi": "बूट का तेज़ होना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "डेटा कहाँ रखा है यह नाम से ढूँढना कठिन",
+          "text_hi": "डेटा कहाँ रखा है यह नाम से ढूँढना कठिन",
+          "is_correct": true
+        },
+        "D": {
+          "text": "CPU का रुक जाना",
+          "text_hi": "CPU का रुक जाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "File system नाम-आधारित व्यवस्थित भंडारण देता है; उसके बिना डेटा खोजना कठिन होता है।",
+      "explanation_hi": "File system नाम-आधारित व्यवस्थित भंडारण देता है; उसके बिना डेटा खोजना कठिन होता है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "कौन सा कार्य OS के 'protection' तंत्र का उदाहरण है?",
+      "question_text_hi": "कौन सा कार्य OS के 'protection' तंत्र का उदाहरण है?",
+      "options": {
+        "A": {
+          "text": "हर प्रोसेस को अपनी सीमा के बाहर की मेमोरी पढ़ने से रोकना",
+          "text_hi": "हर प्रोसेस को अपनी सीमा के बाहर की मेमोरी पढ़ने से रोकना",
+          "is_correct": true
+        },
+        "B": {
+          "text": "नई फाइल बनाना",
+          "text_hi": "नई फाइल बनाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कैश साफ करना",
+          "text_hi": "कैश साफ करना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "फ़ॉन्ट बदलना",
+          "text_hi": "फ़ॉन्ट बदलना",
+          "is_correct": false
+        }
+      },
+      "explanation": "मेमोरी सीमा जाँच (bounds checking) protection का एक रूप है।",
+      "explanation_hi": "मेमोरी सीमा जाँच (bounds checking) protection का एक रूप है।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "OS के संदर्भ में 'fairness' और 'efficiency' में कौन सा टकराव संभव है?",
+      "question_text_hi": "OS के संदर्भ में 'fairness' और 'efficiency' में कौन सा टकराव संभव है?",
+      "options": {
+        "A": {
+          "text": "efficiency से फाइलें मिटती हैं",
+          "text_hi": "efficiency से फाइलें मिटती हैं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दोनों हमेशा समान हैं",
+          "text_hi": "दोनों हमेशा समान हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "fairness से CPU बंद होता है",
+          "text_hi": "fairness से CPU बंद होता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "हर प्रोसेस को बराबर मौका देने पर कुल थ्रूपुट कम हो सकता है",
+          "text_hi": "हर प्रोसेस को बराबर मौका देने पर कुल थ्रूपुट कम हो सकता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "बराबरी का व्यवहार कभी-कभी कुल दक्षता से टकरा सकता है।",
+      "explanation_hi": "बराबरी का व्यवहार कभी-कभी कुल दक्षता से टकरा सकता है।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "निम्न में से किस स्थिति में OS 'accounting' अधिक उपयोगी होगा?",
+      "question_text_hi": "निम्न में से किस स्थिति में OS 'accounting' अधिक उपयोगी होगा?",
+      "options": {
+        "A": {
+          "text": "वॉलपेपर बदलना",
+          "text_hi": "वॉलपेपर बदलना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "क्लाउड सेवा में उपयोग के आधार पर बिल बनाना",
+          "text_hi": "क्लाउड सेवा में उपयोग के आधार पर बिल बनाना",
+          "is_correct": true
+        },
+        "C": {
+          "text": "ईमेल लिखना",
+          "text_hi": "ईमेल लिखना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "गेम खेलना",
+          "text_hi": "गेम खेलना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Accounting संसाधन उपयोग के आधार पर बिलिंग और विश्लेषण में मदद करता है।",
+      "explanation_hi": "Accounting संसाधन उपयोग के आधार पर बिलिंग और विश्लेषण में मदद करता है।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "कर्नल और यूजर प्रोग्राम में से किसे सीधे हार्डवेयर नियंत्रित करने का अधिकार होता है (सामान्यतः)?",
+      "question_text_hi": "कर्नल और यूजर प्रोग्राम में से किसे सीधे हार्डवेयर नियंत्रित करने का अधिकार होता है (सामान्यतः)?",
+      "options": {
+        "A": {
+          "text": "दोनों बराबर",
+          "text_hi": "दोनों बराबर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कर्नल",
+          "text_hi": "कर्नल",
+          "is_correct": true
+        },
+        "D": {
+          "text": "यूजर प्रोग्राम",
+          "text_hi": "यूजर प्रोग्राम",
+          "is_correct": false
+        }
+      },
+      "explanation": "विशेषाधिकार प्राप्त कर्नल हार्डवेयर संभालता है; यूजर प्रोग्राम system call लेते हैं।",
+      "explanation_hi": "विशेषाधिकार प्राप्त कर्नल हार्डवेयर संभालता है; यूजर प्रोग्राम system call लेते हैं।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "कौन सा विकल्प 'OS के मुख्य लक्ष्य' को सबसे उचित रूप से परिभाषित करता है?",
+      "question_text_hi": "कौन सा विकल्प 'OS के मुख्य लक्ष्य' को सबसे उचित रूप से परिभाषित करता है?",
+      "options": {
+        "A": {
+          "text": "कंप्यूटर प्रणाली को सुविधाजनक और संसाधनों का कुशल उपयोग करने योग्य बनाना",
+          "text_hi": "कंप्यूटर प्रणाली को सुविधाजनक और संसाधनों का कुशल उपयोग करने योग्य बनाना",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल गेम चलाना",
+          "text_hi": "केवल गेम चलाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल फाइलें मिटाना",
+          "text_hi": "केवल फाइलें मिटाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल इंटरनेट चलाना",
+          "text_hi": "केवल इंटरनेट चलाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "मूल लक्ष्य: सुविधा और कुशलता।",
+      "explanation_hi": "मूल लक्ष्य: सुविधा और कुशलता।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "मान लें RAM में 4 प्रोसेस हैं और सभी I/O की प्रतीक्षा में हैं। CPU की स्थिति क्या होगी?",
+      "question_text_hi": "मान लें RAM में 4 प्रोसेस हैं और सभी I/O की प्रतीक्षा में हैं। CPU की स्थिति क्या होगी?",
+      "options": {
+        "A": {
+          "text": "CPU 100% व्यस्त",
+          "text_hi": "CPU 100% व्यस्त",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU मिट जाएगा",
+          "text_hi": "CPU मिट जाएगा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU जल जाएगा",
+          "text_hi": "CPU जल जाएगा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU idle रह सकता है",
+          "text_hi": "CPU idle रह सकता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "यदि सभी प्रोसेस I/O पर प्रतीक्षारत हों तो CPU को चलाने के लिए कोई तैयार प्रोसेस नहीं होता।",
+      "explanation_hi": "यदि सभी प्रोसेस I/O पर प्रतीक्षारत हों तो CPU को चलाने के लिए कोई तैयार प्रोसेस नहीं होता।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "एक OS ने मेमोरी का आवंटन तो किया पर उसे मुक्त (deallocate) करना भूल गया। परिणाम क्या होगा?",
+      "question_text_hi": "एक OS ने मेमोरी का आवंटन तो किया पर उसे मुक्त (deallocate) करना भूल गया। परिणाम क्या होगा?",
+      "options": {
+        "A": {
+          "text": "RAM बढ़ेगी",
+          "text_hi": "RAM बढ़ेगी",
+          "is_correct": false
+        },
+        "B": {
+          "text": "मेमोरी धीरे-धीरे समाप्त होकर सिस्टम धीमा/रुका हो सकता है",
+          "text_hi": "मेमोरी धीरे-धीरे समाप्त होकर सिस्टम धीमा/रुका हो सकता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "BIOS बदलेगा",
+          "text_hi": "BIOS बदलेगा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "प्रिंटर चलेगा",
+          "text_hi": "प्रिंटर चलेगा",
+          "is_correct": false
+        }
+      },
+      "explanation": "मेमोरी मुक्त न करने से उपलब्ध मेमोरी घटती जाती है।",
+      "explanation_hi": "मेमोरी मुक्त न करने से उपलब्ध मेमोरी घटती जाती है।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "'Spooling' का संबंध OS के किस कार्य से है?",
+      "question_text_hi": "'Spooling' का संबंध OS के किस कार्य से है?",
+      "options": {
+        "A": {
+          "text": "Memory protection",
+          "text_hi": "Memory protection",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Device/I-O management",
+          "text_hi": "Device/I-O management",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Booting",
+          "text_hi": "Booting",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Compilation",
+          "text_hi": "Compilation",
+          "is_correct": false
+        }
+      },
+      "explanation": "Spooling I/O (जैसे प्रिंटिंग) के लिए जॉब को बफर कर डिवाइस उपयोग का प्रबंधन करता है।",
+      "explanation_hi": "Spooling I/O (जैसे प्रिंटिंग) के लिए जॉब को बफर कर डिवाइस उपयोग का प्रबंधन करता है।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "OS के कार्य और उससे जुड़ी गतिविधि की कौन सी जोड़ी गलत है?",
+      "question_text_hi": "OS के कार्य और उससे जुड़ी गतिविधि की कौन सी जोड़ी गलत है?",
+      "options": {
+        "A": {
+          "text": "File management – CPU scheduling",
+          "text_hi": "File management – CPU scheduling",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Process management – process creation",
+          "text_hi": "Process management – process creation",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Memory management – allocation",
+          "text_hi": "Memory management – allocation",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Device management – drivers",
+          "text_hi": "Device management – drivers",
+          "is_correct": false
+        }
+      },
+      "explanation": "CPU scheduling process management का भाग है, file management का नहीं।",
+      "explanation_hi": "CPU scheduling process management का भाग है, file management का नहीं।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "कौन सा कथन OS और application के संबंध में सबसे सही है?",
+      "question_text_hi": "कौन सा कथन OS और application के संबंध में सबसे सही है?",
+      "options": {
+        "A": {
+          "text": "एप्लीकेशन OS को चलाती है",
+          "text_hi": "एप्लीकेशन OS को चलाती है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "OS एप्लीकेशन के बिना बनता है और चलता नहीं",
+          "text_hi": "OS एप्लीकेशन के बिना बनता है और चलता नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "एप्लीकेशन BIOS बनाती है",
+          "text_hi": "एप्लीकेशन BIOS बनाती है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "एप्लीकेशन संसाधन OS के माध्यम से पाती है",
+          "text_hi": "एप्लीकेशन संसाधन OS के माध्यम से पाती है",
+          "is_correct": true
+        }
+      },
+      "explanation": "एप्लीकेशन OS की सेवाओं (system calls) से संसाधन पाती हैं।",
+      "explanation_hi": "एप्लीकेशन OS की सेवाओं (system calls) से संसाधन पाती हैं।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "यदि OS CPU का बँटवारा न करे और एक प्रोसेस पूरा समय CPU रखे, तो अन्य प्रोसेसों पर क्या असर होगा?",
+      "question_text_hi": "यदि OS CPU का बँटवारा न करे और एक प्रोसेस पूरा समय CPU रखे, तो अन्य प्रोसेसों पर क्या असर होगा?",
+      "options": {
+        "A": {
+          "text": "वे तेज़ चलेंगे",
+          "text_hi": "वे तेज़ चलेंगे",
+          "is_correct": false
+        },
+        "B": {
+          "text": "वे मिट जाएँगे",
+          "text_hi": "वे मिट जाएँगे",
+          "is_correct": false
+        },
+        "C": {
+          "text": "वे प्रतीक्षा करेंगे/भूखे रह सकते हैं",
+          "text_hi": "वे प्रतीक्षा करेंगे/भूखे रह सकते हैं",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई असर नहीं",
+          "text_hi": "कोई असर नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "CPU का बँटवारा न होने पर अन्य प्रोसेस अनिश्चित प्रतीक्षा या starvation झेल सकते हैं।",
+      "explanation_hi": "CPU का बँटवारा न होने पर अन्य प्रोसेस अनिश्चित प्रतीक्षा या starvation झेल सकते हैं।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "कौन सा कथन GUI और CLI के बारे में सही है?",
+      "question_text_hi": "कौन सा कथन GUI और CLI के बारे में सही है?",
+      "options": {
+        "A": {
+          "text": "GUI हार्डवेयर है",
+          "text_hi": "GUI हार्डवेयर है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दोनों कर्नल हैं",
+          "text_hi": "दोनों कर्नल हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोनों OS के user interface के रूप हैं",
+          "text_hi": "दोनों OS के user interface के रूप हैं",
+          "is_correct": true
+        },
+        "D": {
+          "text": "CLI केवल मोबाइल में है",
+          "text_hi": "CLI केवल मोबाइल में है",
+          "is_correct": false
+        }
+      },
+      "explanation": "GUI और CLI दोनों यूजर इंटरफेस के रूप हैं।",
+      "explanation_hi": "GUI और CLI दोनों यूजर इंटरफेस के रूप हैं।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "Cache memory का मुख्य सिद्धांत किस पर आधारित है?",
+      "question_text_hi": "Cache memory का मुख्य सिद्धांत किस पर आधारित है?",
+      "options": {
+        "A": {
+          "text": "Mail merge",
+          "text_hi": "Mail merge",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Locality of reference",
+          "text_hi": "Locality of reference",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Boot sequence",
+          "text_hi": "Boot sequence",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Random deletion",
+          "text_hi": "Random deletion",
+          "is_correct": false
+        }
+      },
+      "explanation": "Cache अक्सर उपयोग होने वाले डेटा (locality) को CPU के पास रखकर गति बढ़ाती है।",
+      "explanation_hi": "Cache अक्सर उपयोग होने वाले डेटा (locality) को CPU के पास रखकर गति बढ़ाती है।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "किसी OS में अगर process management ठीक से काम न करे, तो सबसे अधिक प्रभावित क्या होगा?",
+      "question_text_hi": "किसी OS में अगर process management ठीक से काम न करे, तो सबसे अधिक प्रभावित क्या होगा?",
+      "options": {
+        "A": {
+          "text": "प्रोग्रामों का चलना और CPU का उपयोग",
+          "text_hi": "प्रोग्रामों का चलना और CPU का उपयोग",
+          "is_correct": true
+        },
+        "B": {
+          "text": "मेमोरी का भौतिक आकार",
+          "text_hi": "मेमोरी का भौतिक आकार",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कीबोर्ड का आकार",
+          "text_hi": "कीबोर्ड का आकार",
+          "is_correct": false
+        },
+        "D": {
+          "text": "मॉनिटर का रंग",
+          "text_hi": "मॉनिटर का रंग",
+          "is_correct": false
+        }
+      },
+      "explanation": "Process management निष्पादन और CPU उपयोग को नियंत्रित करता है।",
+      "explanation_hi": "Process management निष्पादन और CPU उपयोग को नियंत्रित करता है।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "कौन सा कथन 'secondary memory' के बारे में सबसे सही है?",
+      "question_text_hi": "कौन सा कथन 'secondary memory' के बारे में सबसे सही है?",
+      "options": {
+        "A": {
+          "text": "यह केवल रजिस्टर है",
+          "text_hi": "यह केवल रजिस्टर है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "यह volatile और सबसे तेज़ है",
+          "text_hi": "यह volatile और सबसे तेज़ है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "यह CPU के भीतर है",
+          "text_hi": "यह CPU के भीतर है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "यह non-volatile और बड़ी क्षमता वाली है",
+          "text_hi": "यह non-volatile और बड़ी क्षमता वाली है",
+          "is_correct": true
+        }
+      },
+      "explanation": "Secondary memory (HDD/SSD) प्रायः non-volatile और बड़ी क्षमता की होती है।",
+      "explanation_hi": "Secondary memory (HDD/SSD) प्रायः non-volatile और बड़ी क्षमता की होती है।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "कंप्यूटर में दो प्रोग्राम एक ही मेमोरी पते पर लिखना चाहें, तो OS का कौन सा कार्य इसे रोकेगा?",
+      "question_text_hi": "कंप्यूटर में दो प्रोग्राम एक ही मेमोरी पते पर लिखना चाहें, तो OS का कौन सा कार्य इसे रोकेगा?",
+      "options": {
+        "A": {
+          "text": "Printing",
+          "text_hi": "Printing",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Compilation",
+          "text_hi": "Compilation",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Booting",
+          "text_hi": "Booting",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Memory management/protection",
+          "text_hi": "Memory management/protection",
+          "is_correct": true
+        }
+      },
+      "explanation": "मेमोरी आवंटन और सुरक्षा प्रोग्रामों की मेमोरी को अलग रखते हैं।",
+      "explanation_hi": "मेमोरी आवंटन और सुरक्षा प्रोग्रामों की मेमोरी को अलग रखते हैं।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "OS की किस सेवा से यूजर बिना हार्डवेयर जाने फाइल सेव कर पाता है?",
+      "question_text_hi": "OS की किस सेवा से यूजर बिना हार्डवेयर जाने फाइल सेव कर पाता है?",
+      "options": {
+        "A": {
+          "text": "File system और device driver द्वारा abstraction",
+          "text_hi": "File system और device driver द्वारा abstraction",
+          "is_correct": true
+        },
+        "B": {
+          "text": "BIOS द्वारा",
+          "text_hi": "BIOS द्वारा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "POST द्वारा",
+          "text_hi": "POST द्वारा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CMOS द्वारा",
+          "text_hi": "CMOS द्वारा",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS file system और driver के माध्यम से हार्डवेयर की जटिलता छिपाता है।",
+      "explanation_hi": "OS file system और driver के माध्यम से हार्डवेयर की जटिलता छिपाता है।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "एक ऐप बार-बार RAM माँगती रहे और कभी लौटाए नहीं (memory leak)। OS की किस सुविधा से अंततः सिस्टम को बचाया जा सकता है?",
+      "question_text_hi": "एक ऐप बार-बार RAM माँगती रहे और कभी लौटाए नहीं (memory leak)। OS की किस सुविधा से अंततः सिस्टम को बचाया जा सकता है?",
+      "options": {
+        "A": {
+          "text": "BIOS रीसेट",
+          "text_hi": "BIOS रीसेट",
+          "is_correct": false
+        },
+        "B": {
+          "text": "प्रिंटर बदलना",
+          "text_hi": "प्रिंटर बदलना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Process को समाप्त करके उसकी मेमोरी वापस लेना",
+          "text_hi": "Process को समाप्त करके उसकी मेमोरी वापस लेना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कैश बढ़ाना",
+          "text_hi": "कैश बढ़ाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS process terminate करके उसके द्वारा लिया गया सारा संसाधन वापस ले लेता है।",
+      "explanation_hi": "OS process terminate करके उसके द्वारा लिया गया सारा संसाधन वापस ले लेता है।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "किस स्थिति में 'convenience' को वरीयता देना अधिक उचित है?",
+      "question_text_hi": "किस स्थिति में 'convenience' को वरीयता देना अधिक उचित है?",
+      "options": {
+        "A": {
+          "text": "केवल बिना यूजर वाले सिस्टम में",
+          "text_hi": "केवल बिना यूजर वाले सिस्टम में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सामान्य उपयोगकर्ताओं के पर्सनल कंप्यूटर में",
+          "text_hi": "सामान्य उपयोगकर्ताओं के पर्सनल कंप्यूटर में",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल बहुत बड़े सुपरकंप्यूटर में हर समय",
+          "text_hi": "केवल बहुत बड़े सुपरकंप्यूटर में हर समय",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "पर्सनल कंप्यूटर में आसान उपयोग प्रायः महत्वपूर्ण लक्ष्य होता है।",
+      "explanation_hi": "पर्सनल कंप्यूटर में आसान उपयोग प्रायः महत्वपूर्ण लक्ष्य होता है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "कौन सा सही है? 'Register, Cache, RAM, Disk' में सबसे अधिक प्रति-बाइट लागत किसकी होगी?",
+      "question_text_hi": "कौन सा सही है? 'Register, Cache, RAM, Disk' में सबसे अधिक प्रति-बाइट लागत किसकी होगी?",
+      "options": {
+        "A": {
+          "text": "Register",
+          "text_hi": "Register",
+          "is_correct": true
+        },
+        "B": {
+          "text": "RAM",
+          "text_hi": "RAM",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Cache से कम",
+          "text_hi": "Cache से कम",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Disk",
+          "text_hi": "Disk",
+          "is_correct": false
+        }
+      },
+      "explanation": "Register सबसे तेज़ और प्रति बाइट सबसे महँगे होते हैं।",
+      "explanation_hi": "Register सबसे तेज़ और प्रति बाइट सबसे महँगे होते हैं।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "RAM 8 GB और प्रोग्राम का आकार 12 GB। बिना virtual memory के क्या होगा?",
+      "question_text_hi": "RAM 8 GB और प्रोग्राम का आकार 12 GB। बिना virtual memory के क्या होगा?",
+      "options": {
+        "A": {
+          "text": "प्रोग्राम तेज़ चलेगा",
+          "text_hi": "प्रोग्राम तेज़ चलेगा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "RAM बढ़ जाएगी",
+          "text_hi": "RAM बढ़ जाएगी",
+          "is_correct": false
+        },
+        "C": {
+          "text": "प्रोग्राम पूरी तरह लोड न होने से सामान्यतः नहीं चल पाएगा",
+          "text_hi": "प्रोग्राम पूरी तरह लोड न होने से सामान्यतः नहीं चल पाएगा",
+          "is_correct": true
+        },
+        "D": {
+          "text": "प्रोग्राम ROM में चलेगा",
+          "text_hi": "प्रोग्राम ROM में चलेगा",
+          "is_correct": false
+        }
+      },
+      "explanation": "बिना virtual memory के पूरा प्रोग्राम main memory में आना आवश्यक होता है।",
+      "explanation_hi": "बिना virtual memory के पूरा प्रोग्राम main memory में आना आवश्यक होता है।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "कौन सा कथन I/O management के बारे में सही है?",
+      "question_text_hi": "कौन सा कथन I/O management के बारे में सही है?",
+      "options": {
+        "A": {
+          "text": "I/O केवल BIOS करता है",
+          "text_hi": "I/O केवल BIOS करता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "OS I/O पर नियंत्रण करके उसे सुरक्षित और व्यवस्थित बनाता है",
+          "text_hi": "OS I/O पर नियंत्रण करके उसे सुरक्षित और व्यवस्थित बनाता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "I/O केवल ब्राउज़र करता है",
+          "text_hi": "I/O केवल ब्राउज़र करता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "I/O में OS की कोई भूमिका नहीं",
+          "text_hi": "I/O में OS की कोई भूमिका नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS driver और buffering/spooling से I/O का प्रबंधन करता है।",
+      "explanation_hi": "OS driver और buffering/spooling से I/O का प्रबंधन करता है।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "OS के 'monitoring' और 'error handling' का एक उदाहरण कौन सा है?",
+      "question_text_hi": "OS के 'monitoring' और 'error handling' का एक उदाहरण कौन सा है?",
+      "options": {
+        "A": {
+          "text": "फ़ॉन्ट बदलना",
+          "text_hi": "फ़ॉन्ट बदलना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नई फाइल बनाना",
+          "text_hi": "नई फाइल बनाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "आइकन बदलना",
+          "text_hi": "आइकन बदलना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "डिस्क पढ़ने की त्रुटि पर संदेश देना या पुनः प्रयास करना",
+          "text_hi": "डिस्क पढ़ने की त्रुटि पर संदेश देना या पुनः प्रयास करना",
+          "is_correct": true
+        }
+      },
+      "explanation": "हार्डवेयर त्रुटियों को पकड़कर उपयुक्त कार्रवाई करना error handling है।",
+      "explanation_hi": "हार्डवेयर त्रुटियों को पकड़कर उपयुक्त कार्रवाई करना error handling है।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "ऑपरेटिंग सिस्टम की प्रकृति के बारे में कौन सा कथन गलत है?",
+      "question_text_hi": "ऑपरेटिंग सिस्टम की प्रकृति के बारे में कौन सा कथन गलत है?",
+      "options": {
+        "A": {
+          "text": "OS संसाधन आवंटित करता है",
+          "text_hi": "OS संसाधन आवंटित करता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "OS केवल एक user program है",
+          "text_hi": "OS केवल एक user program है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "OS सुरक्षा देता है",
+          "text_hi": "OS सुरक्षा देता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "OS हार्डवेयर और यूजर के बीच मध्यस्थ है",
+          "text_hi": "OS हार्डवेयर और यूजर के बीच मध्यस्थ है",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS केवल user program नहीं, विशेषाधिकार प्राप्त सिस्टम सॉफ्टवेयर है।",
+      "explanation_hi": "OS केवल user program नहीं, विशेषाधिकार प्राप्त सिस्टम सॉफ्टवेयर है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "एक OS का लक्ष्य 'ability to evolve' का अर्थ क्या है?",
+      "question_text_hi": "एक OS का लक्ष्य 'ability to evolve' का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "अपने आप मिट जाना",
+          "text_hi": "अपने आप मिट जाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल पुराने हार्डवेयर पर चलना",
+          "text_hi": "केवल पुराने हार्डवेयर पर चलना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नए हार्डवेयर और सुविधाओं को बिना बाधा के जोड़ने योग्य होना",
+          "text_hi": "नए हार्डवेयर और सुविधाओं को बिना बाधा के जोड़ने योग्य होना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "हमेशा एक जैसा रहना",
+          "text_hi": "हमेशा एक जैसा रहना",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS इस प्रकार बनाया जाता है कि नई सुविधाएँ और सुधार जोड़े जा सकें।",
+      "explanation_hi": "OS इस प्रकार बनाया जाता है कि नई सुविधाएँ और सुधार जोड़े जा सकें।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "निम्नलिखित में से किस जोड़ी में दोनों OS के कार्य हैं?",
+      "question_text_hi": "निम्नलिखित में से किस जोड़ी में दोनों OS के कार्य हैं?",
+      "options": {
+        "A": {
+          "text": "Photo editing और mail merge",
+          "text_hi": "Photo editing और mail merge",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Web design और printing design",
+          "text_hi": "Web design और printing design",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Spreadsheet formula और slide show",
+          "text_hi": "Spreadsheet formula और slide show",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Memory allocation और file protection",
+          "text_hi": "Memory allocation और file protection",
+          "is_correct": true
+        }
+      },
+      "explanation": "Memory allocation और file protection दोनों OS के कार्य हैं।",
+      "explanation_hi": "Memory allocation और file protection दोनों OS के कार्य हैं।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "OS में 'resource utilization' बढ़ाने का एक सही उपाय कौन सा है?",
+      "question_text_hi": "OS में 'resource utilization' बढ़ाने का एक सही उपाय कौन सा है?",
+      "options": {
+        "A": {
+          "text": "Multiprogramming द्वारा CPU को व्यस्त रखना",
+          "text_hi": "Multiprogramming द्वारा CPU को व्यस्त रखना",
+          "is_correct": true
+        },
+        "B": {
+          "text": "मेमोरी घटाना",
+          "text_hi": "मेमोरी घटाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU बंद रखना",
+          "text_hi": "CPU बंद रखना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल एक प्रोग्राम रखना",
+          "text_hi": "केवल एक प्रोग्राम रखना",
+          "is_correct": false
+        }
+      },
+      "explanation": "कई प्रोग्राम मेमोरी में रखने से CPU idle समय घटता है और उपयोग बढ़ता है।",
+      "explanation_hi": "कई प्रोग्राम मेमोरी में रखने से CPU idle समय घटता है और उपयोग बढ़ता है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "मान लें एक सिस्टम में 10 प्रोसेस और 1 CPU है। OS का कौन सा कार्य CPU का बँटवारा करता है?",
+      "question_text_hi": "मान लें एक सिस्टम में 10 प्रोसेस और 1 CPU है। OS का कौन सा कार्य CPU का बँटवारा करता है?",
+      "options": {
+        "A": {
+          "text": "CPU scheduler",
+          "text_hi": "CPU scheduler",
+          "is_correct": true
+        },
+        "B": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        },
+        "C": {
+          "text": "File manager",
+          "text_hi": "File manager",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Linker",
+          "text_hi": "Linker",
+          "is_correct": false
+        }
+      },
+      "explanation": "CPU scheduler तय करता है कि किस प्रोसेस को CPU मिलेगा।",
+      "explanation_hi": "CPU scheduler तय करता है कि किस प्रोसेस को CPU मिलेगा।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "यदि फाइलों की सुरक्षा के लिए OS कोई अनुमति-व्यवस्था न रखे, तो सबसे पहले क्या खतरे में पड़ेगा?",
+      "question_text_hi": "यदि फाइलों की सुरक्षा के लिए OS कोई अनुमति-व्यवस्था न रखे, तो सबसे पहले क्या खतरे में पड़ेगा?",
+      "options": {
+        "A": {
+          "text": "कीबोर्ड का आकार",
+          "text_hi": "कीबोर्ड का आकार",
+          "is_correct": false
+        },
+        "B": {
+          "text": "डेटा की गोपनीयता और अखंडता",
+          "text_hi": "डेटा की गोपनीयता और अखंडता",
+          "is_correct": true
+        },
+        "C": {
+          "text": "मॉनिटर का रंग",
+          "text_hi": "मॉनिटर का रंग",
+          "is_correct": false
+        },
+        "D": {
+          "text": "RAM का मॉडल",
+          "text_hi": "RAM का मॉडल",
+          "is_correct": false
+        }
+      },
+      "explanation": "अनुमति-व्यवस्था न हो तो कोई भी यूजर किसी की भी फाइल देख या बदल सकता है।",
+      "explanation_hi": "अनुमति-व्यवस्था न हो तो कोई भी यूजर किसी की भी फाइल देख या बदल सकता है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "OS के कार्यों के संदर्भ में 'Swapping' क्या है?",
+      "question_text_hi": "OS के कार्यों के संदर्भ में 'Swapping' क्या है?",
+      "options": {
+        "A": {
+          "text": "BIOS बदलना",
+          "text_hi": "BIOS बदलना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "फाइल को मिटाना",
+          "text_hi": "फाइल को मिटाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "प्रोसेस को RAM और डिस्क के बीच स्थानांतरित करना",
+          "text_hi": "प्रोसेस को RAM और डिस्क के बीच स्थानांतरित करना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "प्रिंट करना",
+          "text_hi": "प्रिंट करना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Swapping में प्रोसेस को मेमोरी से डिस्क पर और वापस लाया जाता है।",
+      "explanation_hi": "Swapping में प्रोसेस को मेमोरी से डिस्क पर और वापस लाया जाता है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "OS की 'security' में 'authentication' का अर्थ क्या है?",
+      "question_text_hi": "OS की 'security' में 'authentication' का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "CPU तेज़ करना",
+          "text_hi": "CPU तेज़ करना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "RAM बढ़ाना",
+          "text_hi": "RAM बढ़ाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "फाइल को छुपाना",
+          "text_hi": "फाइल को छुपाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "यूजर की पहचान सत्यापित करना",
+          "text_hi": "यूजर की पहचान सत्यापित करना",
+          "is_correct": true
+        }
+      },
+      "explanation": "Authentication यह सत्यापित करता है कि यूजर वही है जो वह होने का दावा करता है।",
+      "explanation_hi": "Authentication यह सत्यापित करता है कि यूजर वही है जो वह होने का दावा करता है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "कर्नल, शेल, ड्राइवर और फाइल सिस्टम में कौन सा समूह OS के आंतरिक घटकों को दर्शाता है?",
+      "question_text_hi": "कर्नल, शेल, ड्राइवर और फाइल सिस्टम में कौन सा समूह OS के आंतरिक घटकों को दर्शाता है?",
+      "options": {
+        "A": {
+          "text": "केवल ड्राइवर",
+          "text_hi": "केवल ड्राइवर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल कर्नल और शेल",
+          "text_hi": "केवल कर्नल और शेल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "चारों OS के घटक हैं",
+          "text_hi": "चारों OS के घटक हैं",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल फाइल सिस्टम",
+          "text_hi": "केवल फाइल सिस्टम",
+          "is_correct": false
+        }
+      },
+      "explanation": "कर्नल, शेल, ड्राइवर और फाइल सिस्टम सभी OS के महत्वपूर्ण घटक हैं।",
+      "explanation_hi": "कर्नल, शेल, ड्राइवर और फाइल सिस्टम सभी OS के महत्वपूर्ण घटक हैं।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "OS के 'convenience' और 'efficiency' के संदर्भ में 'GUI' का मुख्य योगदान क्या है?",
+      "question_text_hi": "OS के 'convenience' और 'efficiency' के संदर्भ में 'GUI' का मुख्य योगदान क्या है?",
+      "options": {
+        "A": {
+          "text": "केवल efficiency",
+          "text_hi": "केवल efficiency",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Convenience",
+          "text_hi": "Convenience",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल booting",
+          "text_hi": "केवल booting",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल security",
+          "text_hi": "केवल security",
+          "is_correct": false
+        }
+      },
+      "explanation": "GUI सुविधा बढ़ाता है, भले ही उसे अतिरिक्त संसाधन लगते हों।",
+      "explanation_hi": "GUI सुविधा बढ़ाता है, भले ही उसे अतिरिक्त संसाधन लगते हों।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "एक सिस्टम में OS का कर्नल केवल 10 प्रतिशत CPU समय उपयोग करता है और शेष यूजर प्रोग्राम। इससे OS के किस लक्ष्य का संकेत मिलता है?",
+      "question_text_hi": "एक सिस्टम में OS का कर्नल केवल 10 प्रतिशत CPU समय उपयोग करता है और शेष यूजर प्रोग्राम। इससे OS के किस लक्ष्य का संकेत मिलता है?",
+      "options": {
+        "A": {
+          "text": "OS का अपना ओवरहेड कम है, यानी efficiency अच्छी है",
+          "text_hi": "OS का अपना ओवरहेड कम है, यानी efficiency अच्छी है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कोई संकेत नहीं",
+          "text_hi": "कोई संकेत नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU बंद है",
+          "text_hi": "CPU बंद है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "OS काम नहीं कर रहा",
+          "text_hi": "OS काम नहीं कर रहा",
+          "is_correct": false
+        }
+      },
+      "explanation": "कम ओवरहेड का अर्थ है कि अधिकांश CPU समय यूजर के उपयोगी कार्य में लग रहा है, जो कुशलता का संकेत है।",
+      "explanation_hi": "कम ओवरहेड का अर्थ है कि अधिकांश CPU समय यूजर के उपयोगी कार्य में लग रहा है, जो कुशलता का संकेत है।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "OS के किस कार्य में 'लॉगिन समय, उपयोग की अवधि और संसाधन खपत' का लेखा रखा जाता है?",
+      "question_text_hi": "OS के किस कार्य में 'लॉगिन समय, उपयोग की अवधि और संसाधन खपत' का लेखा रखा जाता है?",
+      "options": {
+        "A": {
+          "text": "Scheduling",
+          "text_hi": "Scheduling",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Paging",
+          "text_hi": "Paging",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Linking",
+          "text_hi": "Linking",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Accounting",
+          "text_hi": "Accounting",
+          "is_correct": true
+        }
+      },
+      "explanation": "यूजर के समय और संसाधन खपत का रिकॉर्ड रखना accounting सेवा है।",
+      "explanation_hi": "यूजर के समय और संसाधन खपत का रिकॉर्ड रखना accounting सेवा है।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "कौन सा कार्य 'user interface' और 'file management' दोनों से जुड़ा उदाहरण है?",
+      "question_text_hi": "कौन सा कार्य 'user interface' और 'file management' दोनों से जुड़ा उदाहरण है?",
+      "options": {
+        "A": {
+          "text": "CPU क्लॉक बदलना",
+          "text_hi": "CPU क्लॉक बदलना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "RAM बदलना",
+          "text_hi": "RAM बदलना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "BIOS अपडेट करना",
+          "text_hi": "BIOS अपडेट करना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "GUI में फोल्डर खोलकर फाइल कॉपी करना",
+          "text_hi": "GUI में फोल्डर खोलकर फाइल कॉपी करना",
+          "is_correct": true
+        }
+      },
+      "explanation": "GUI (user interface) से फाइलों पर operation करना दोनों कार्यों को जोड़ता है।",
+      "explanation_hi": "GUI (user interface) से फाइलों पर operation करना दोनों कार्यों को जोड़ता है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "hard",
+      "question_text": "OS के संसाधन प्रबंधन में 'preemption' का मूल विचार क्या है?",
+      "question_text_hi": "OS के संसाधन प्रबंधन में 'preemption' का मूल विचार क्या है?",
+      "options": {
+        "A": {
+          "text": "BIOS रोकना",
+          "text_hi": "BIOS रोकना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "फाइल मिटाना",
+          "text_hi": "फाइल मिटाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "चलते प्रोसेस से संसाधन (जैसे CPU) वापस लेकर दूसरे को देना",
+          "text_hi": "चलते प्रोसेस से संसाधन (जैसे CPU) वापस लेकर दूसरे को देना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "प्रोसेस को हमेशा चलने देना",
+          "text_hi": "प्रोसेस को हमेशा चलने देना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Preemption में OS चल रहे प्रोसेस से CPU छीनकर किसी अन्य को दे सकता है।",
+      "explanation_hi": "Preemption में OS चल रहे प्रोसेस से CPU छीनकर किसी अन्य को दे सकता है।"
+    }
+  ]
+}

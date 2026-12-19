@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 1: OS की बेसिक्स और बूटिंग – Easy Practice (50 प्रश्न)",
+  "slug": "os-lec-01-basics-and-booting-easy",
+  "description": "OS की बेसिक्स और बूटिंग पर Easy स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "easy",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1103,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "कंप्यूटर सिस्टम किन दो मुख्य भागों से मिलकर बनता है?",
+      "question_text_hi": "कंप्यूटर सिस्टम किन दो मुख्य भागों से मिलकर बनता है?",
+      "options": {
+        "A": {
+          "text": "केवल डेटा और सूचना",
+          "text_hi": "केवल डेटा और सूचना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हार्डवेयर और सॉफ्टवेयर",
+          "text_hi": "हार्डवेयर और सॉफ्टवेयर",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल CPU और RAM",
+          "text_hi": "केवल CPU और RAM",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल इनपुट और आउटपुट",
+          "text_hi": "केवल इनपुट और आउटपुट",
+          "is_correct": false
+        }
+      },
+      "explanation": "कंप्यूटर सिस्टम = हार्डवेयर (भौतिक पुर्जे) + सॉफ्टवेयर (प्रोग्राम)। दोनों के बिना कंप्यूटर उपयोगी नहीं है।",
+      "explanation_hi": "कंप्यूटर सिस्टम = हार्डवेयर (भौतिक पुर्जे) + सॉफ्टवेयर (प्रोग्राम)। दोनों के बिना कंप्यूटर उपयोगी नहीं है।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "प्रोग्रामों के संग्रह (collection) को क्या कहते हैं?",
+      "question_text_hi": "प्रोग्रामों के संग्रह (collection) को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "text": "नेटवर्क",
+          "text_hi": "नेटवर्क",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हार्डवेयर",
+          "text_hi": "हार्डवेयर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सॉफ्टवेयर",
+          "text_hi": "सॉफ्टवेयर",
+          "is_correct": true
+        },
+        "D": {
+          "text": "फर्मवेयर",
+          "text_hi": "फर्मवेयर",
+          "is_correct": false
+        }
+      },
+      "explanation": "निर्देशों (instructions) के समूह को प्रोग्राम कहते हैं और प्रोग्रामों के संग्रह को सॉफ्टवेयर।",
+      "explanation_hi": "निर्देशों (instructions) के समूह को प्रोग्राम कहते हैं और प्रोग्रामों के संग्रह को सॉफ्टवेयर।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "कंप्यूटर के भौतिक रूप से छुए जा सकने वाले भागों को क्या कहते हैं?",
+      "question_text_hi": "कंप्यूटर के भौतिक रूप से छुए जा सकने वाले भागों को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "text": "सॉफ्टवेयर",
+          "text_hi": "सॉफ्टवेयर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "डेटाबेस",
+          "text_hi": "डेटाबेस",
+          "is_correct": false
+        },
+        "C": {
+          "text": "प्रोग्राम",
+          "text_hi": "प्रोग्राम",
+          "is_correct": false
+        },
+        "D": {
+          "text": "हार्डवेयर",
+          "text_hi": "हार्डवेयर",
+          "is_correct": true
+        }
+      },
+      "explanation": "कीबोर्ड, माउस, मॉनिटर, CPU आदि छुए जा सकने वाले भाग हार्डवेयर कहलाते हैं।",
+      "explanation_hi": "कीबोर्ड, माउस, मॉनिटर, CPU आदि छुए जा सकने वाले भाग हार्डवेयर कहलाते हैं।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "ऑपरेटिंग सिस्टम किस प्रकार का सॉफ्टवेयर है?",
+      "question_text_hi": "ऑपरेटिंग सिस्टम किस प्रकार का सॉफ्टवेयर है?",
+      "options": {
+        "A": {
+          "text": "सिस्टम सॉफ्टवेयर",
+          "text_hi": "सिस्टम सॉफ्टवेयर",
+          "is_correct": true
+        },
+        "B": {
+          "text": "गेमिंग सॉफ्टवेयर",
+          "text_hi": "गेमिंग सॉफ्टवेयर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "यूटिलिटी एप्लीकेशन",
+          "text_hi": "यूटिलिटी एप्लीकेशन",
+          "is_correct": false
+        },
+        "D": {
+          "text": "एप्लीकेशन सॉफ्टवेयर",
+          "text_hi": "एप्लीकेशन सॉफ्टवेयर",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS कंप्यूटर को चलाने और मैनेज करने वाला सिस्टम सॉफ्टवेयर है।",
+      "explanation_hi": "OS कंप्यूटर को चलाने और मैनेज करने वाला सिस्टम सॉफ्टवेयर है।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "OS यूजर और हार्डवेयर के बीच क्या काम करता है?",
+      "question_text_hi": "OS यूजर और हार्डवेयर के बीच क्या काम करता है?",
+      "options": {
+        "A": {
+          "text": "केवल कंपाइलिंग",
+          "text_hi": "केवल कंपाइलिंग",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल प्रिंटिंग",
+          "text_hi": "केवल प्रिंटिंग",
+          "is_correct": false
+        },
+        "C": {
+          "text": "इंटरफेस (माध्यम)",
+          "text_hi": "इंटरफेस (माध्यम)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल स्टोरेज",
+          "text_hi": "केवल स्टोरेज",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS यूजर और कंप्यूटर हार्डवेयर के बीच इंटरफेस का काम करता है।",
+      "explanation_hi": "OS यूजर और कंप्यूटर हार्डवेयर के बीच इंटरफेस का काम करता है।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "निम्न में से कौन सा ऑपरेटिंग सिस्टम का उदाहरण है?",
+      "question_text_hi": "निम्न में से कौन सा ऑपरेटिंग सिस्टम का उदाहरण है?",
+      "options": {
+        "A": {
+          "text": "Linux",
+          "text_hi": "Linux",
+          "is_correct": true
+        },
+        "B": {
+          "text": "MS Word",
+          "text_hi": "MS Word",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Google Chrome",
+          "text_hi": "Google Chrome",
+          "is_correct": false
+        },
+        "D": {
+          "text": "VLC Player",
+          "text_hi": "VLC Player",
+          "is_correct": false
+        }
+      },
+      "explanation": "Linux एक ऑपरेटिंग सिस्टम है; बाकी तीनों एप्लीकेशन सॉफ्टवेयर हैं।",
+      "explanation_hi": "Linux एक ऑपरेटिंग सिस्टम है; बाकी तीनों एप्लीकेशन सॉफ्टवेयर हैं।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "मोबाइल फोन में सबसे अधिक प्रयुक्त ऑपरेटिंग सिस्टमों में से एक कौन सा है?",
+      "question_text_hi": "मोबाइल फोन में सबसे अधिक प्रयुक्त ऑपरेटिंग सिस्टमों में से एक कौन सा है?",
+      "options": {
+        "A": {
+          "text": "MS Office",
+          "text_hi": "MS Office",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Android",
+          "text_hi": "Android",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Photoshop",
+          "text_hi": "Photoshop",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Tally",
+          "text_hi": "Tally",
+          "is_correct": false
+        }
+      },
+      "explanation": "Android मोबाइल का लोकप्रिय ऑपरेटिंग सिस्टम है; यह Linux kernel पर आधारित है।",
+      "explanation_hi": "Android मोबाइल का लोकप्रिय ऑपरेटिंग सिस्टम है; यह Linux kernel पर आधारित है।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "Windows ऑपरेटिंग सिस्टम किस कंपनी का उत्पाद है?",
+      "question_text_hi": "Windows ऑपरेटिंग सिस्टम किस कंपनी का उत्पाद है?",
+      "options": {
+        "A": {
+          "text": "IBM",
+          "text_hi": "IBM",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Google",
+          "text_hi": "Google",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Apple",
+          "text_hi": "Apple",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Microsoft",
+          "text_hi": "Microsoft",
+          "is_correct": true
+        }
+      },
+      "explanation": "Windows OS को Microsoft कंपनी ने बनाया है।",
+      "explanation_hi": "Windows OS को Microsoft कंपनी ने बनाया है।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "iOS किस कंपनी का मोबाइल ऑपरेटिंग सिस्टम है?",
+      "question_text_hi": "iOS किस कंपनी का मोबाइल ऑपरेटिंग सिस्टम है?",
+      "options": {
+        "A": {
+          "text": "Microsoft",
+          "text_hi": "Microsoft",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Samsung",
+          "text_hi": "Samsung",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Apple",
+          "text_hi": "Apple",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Nokia",
+          "text_hi": "Nokia",
+          "is_correct": false
+        }
+      },
+      "explanation": "iOS, Apple के iPhone और iPad का ऑपरेटिंग सिस्टम है।",
+      "explanation_hi": "iOS, Apple के iPhone और iPad का ऑपरेटिंग सिस्टम है।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "MS Word किस प्रकार का सॉफ्टवेयर है?",
+      "question_text_hi": "MS Word किस प्रकार का सॉफ्टवेयर है?",
+      "options": {
+        "A": {
+          "text": "एप्लीकेशन सॉफ्टवेयर",
+          "text_hi": "एप्लीकेशन सॉफ्टवेयर",
+          "is_correct": true
+        },
+        "B": {
+          "text": "ऑपरेटिंग सिस्टम",
+          "text_hi": "ऑपरेटिंग सिस्टम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "लैंग्वेज ट्रांसलेटर",
+          "text_hi": "लैंग्वेज ट्रांसलेटर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सिस्टम सॉफ्टवेयर",
+          "text_hi": "सिस्टम सॉफ्टवेयर",
+          "is_correct": false
+        }
+      },
+      "explanation": "MS Word यूजर की दस्तावेज़ बनाने की जरूरत पूरी करता है, इसलिए यह एप्लीकेशन सॉफ्टवेयर है।",
+      "explanation_hi": "MS Word यूजर की दस्तावेज़ बनाने की जरूरत पूरी करता है, इसलिए यह एप्लीकेशन सॉफ्टवेयर है।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "निम्न में से कौन सा सिस्टम सॉफ्टवेयर नहीं है?",
+      "question_text_hi": "निम्न में से कौन सा सिस्टम सॉफ्टवेयर नहीं है?",
+      "options": {
+        "A": {
+          "text": "असेंबलर",
+          "text_hi": "असेंबलर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "ऑपरेटिंग सिस्टम",
+          "text_hi": "ऑपरेटिंग सिस्टम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कंपाइलर",
+          "text_hi": "कंपाइलर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "मीडिया प्लेयर",
+          "text_hi": "मीडिया प्लेयर",
+          "is_correct": true
+        }
+      },
+      "explanation": "मीडिया प्लेयर यूजर के उपयोग का एप्लीकेशन सॉफ्टवेयर है; OS, कंपाइलर और असेंबलर सिस्टम सॉफ्टवेयर हैं।",
+      "explanation_hi": "मीडिया प्लेयर यूजर के उपयोग का एप्लीकेशन सॉफ्टवेयर है; OS, कंपाइलर और असेंबलर सिस्टम सॉफ्टवेयर हैं।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "कंपाइलर, इंटरप्रेटर और असेंबलर को सामूहिक रूप से क्या कहा जाता है?",
+      "question_text_hi": "कंपाइलर, इंटरप्रेटर और असेंबलर को सामूहिक रूप से क्या कहा जाता है?",
+      "options": {
+        "A": {
+          "text": "फर्मवेयर",
+          "text_hi": "फर्मवेयर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "लैंग्वेज ट्रांसलेटर",
+          "text_hi": "लैंग्वेज ट्रांसलेटर",
+          "is_correct": true
+        },
+        "C": {
+          "text": "यूटिलिटी प्रोग्राम",
+          "text_hi": "यूटिलिटी प्रोग्राम",
+          "is_correct": false
+        },
+        "D": {
+          "text": "डिवाइस ड्राइवर",
+          "text_hi": "डिवाइस ड्राइवर",
+          "is_correct": false
+        }
+      },
+      "explanation": "ये तीनों प्रोग्राम को मशीन समझने लायक रूप में बदलते हैं, इसलिए लैंग्वेज ट्रांसलेटर कहलाते हैं।",
+      "explanation_hi": "ये तीनों प्रोग्राम को मशीन समझने लायक रूप में बदलते हैं, इसलिए लैंग्वेज ट्रांसलेटर कहलाते हैं।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "OS का वह मुख्य भाग जो सीधे हार्डवेयर से संपर्क करता है, क्या कहलाता है?",
+      "question_text_hi": "OS का वह मुख्य भाग जो सीधे हार्डवेयर से संपर्क करता है, क्या कहलाता है?",
+      "options": {
+        "A": {
+          "text": "ब्राउज़र",
+          "text_hi": "ब्राउज़र",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कर्नल",
+          "text_hi": "कर्नल",
+          "is_correct": true
+        },
+        "C": {
+          "text": "शेल",
+          "text_hi": "शेल",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कंपाइलर",
+          "text_hi": "कंपाइलर",
+          "is_correct": false
+        }
+      },
+      "explanation": "कर्नल OS का core भाग है जो सीधे हार्डवेयर से बात करता है।",
+      "explanation_hi": "कर्नल OS का core भाग है जो सीधे हार्डवेयर से बात करता है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "कर्नल को आमतौर पर OS का क्या कहा जाता है?",
+      "question_text_hi": "कर्नल को आमतौर पर OS का क्या कहा जाता है?",
+      "options": {
+        "A": {
+          "text": "मुँह (mouth)",
+          "text_hi": "मुँह (mouth)",
+          "is_correct": false
+        },
+        "B": {
+          "text": "आँख",
+          "text_hi": "आँख",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दिमाग (brain)",
+          "text_hi": "दिमाग (brain)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "हाथ",
+          "text_hi": "हाथ",
+          "is_correct": false
+        }
+      },
+      "explanation": "कर्नल process, memory और device management जैसे मुख्य काम करता है, इसलिए इसे OS का दिमाग कहते हैं।",
+      "explanation_hi": "कर्नल process, memory और device management जैसे मुख्य काम करता है, इसलिए इसे OS का दिमाग कहते हैं।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "यूजर की कमांड को सिस्टम कमांड में बदलने वाला भाग क्या कहलाता है?",
+      "question_text_hi": "यूजर की कमांड को सिस्टम कमांड में बदलने वाला भाग क्या कहलाता है?",
+      "options": {
+        "A": {
+          "text": "कर्नल",
+          "text_hi": "कर्नल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "POST",
+          "text_hi": "POST",
+          "is_correct": false
+        },
+        "C": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        },
+        "D": {
+          "text": "शेल",
+          "text_hi": "शेल",
+          "is_correct": true
+        }
+      },
+      "explanation": "शेल (Shell) यूजर की कमांड लेकर कर्नल तक पहुँचाने योग्य रूप में बदलता है।",
+      "explanation_hi": "शेल (Shell) यूजर की कमांड लेकर कर्नल तक पहुँचाने योग्य रूप में बदलता है।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "शेल को OS का क्या कहा जाता है?",
+      "question_text_hi": "शेल को OS का क्या कहा जाता है?",
+      "options": {
+        "A": {
+          "text": "मुँह (mouth)",
+          "text_hi": "मुँह (mouth)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "पैर",
+          "text_hi": "पैर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दिल",
+          "text_hi": "दिल",
+          "is_correct": false
+        },
+        "D": {
+          "text": "दिमाग (brain)",
+          "text_hi": "दिमाग (brain)",
+          "is_correct": false
+        }
+      },
+      "explanation": "शेल यूजर से कमांड लेता है, इसलिए उसे OS का मुँह कहा जाता है।",
+      "explanation_hi": "शेल यूजर से कमांड लेता है, इसलिए उसे OS का मुँह कहा जाता है।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "यूजर प्रोग्राम द्वारा कर्नल से सेवा माँगने का तरीका क्या कहलाता है?",
+      "question_text_hi": "यूजर प्रोग्राम द्वारा कर्नल से सेवा माँगने का तरीका क्या कहलाता है?",
+      "options": {
+        "A": {
+          "text": "इंटरप्ट",
+          "text_hi": "इंटरप्ट",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सिस्टम कॉल",
+          "text_hi": "सिस्टम कॉल",
+          "is_correct": true
+        },
+        "C": {
+          "text": "पोस्ट",
+          "text_hi": "पोस्ट",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बूट",
+          "text_hi": "बूट",
+          "is_correct": false
+        }
+      },
+      "explanation": "सिस्टम कॉल (System Call) के जरिए प्रोग्राम कर्नल से सेवाएँ माँगता है।",
+      "explanation_hi": "सिस्टम कॉल (System Call) के जरिए प्रोग्राम कर्नल से सेवाएँ माँगता है।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "RAM किस प्रकार की मेमोरी है?",
+      "question_text_hi": "RAM किस प्रकार की मेमोरी है?",
+      "options": {
+        "A": {
+          "text": "Volatile (अस्थिर)",
+          "text_hi": "Volatile (अस्थिर)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Optical",
+          "text_hi": "Optical",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Read-only",
+          "text_hi": "Read-only",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Non-volatile",
+          "text_hi": "Non-volatile",
+          "is_correct": false
+        }
+      },
+      "explanation": "RAM में बिजली जाते ही डेटा मिट जाता है, इसलिए यह volatile है।",
+      "explanation_hi": "RAM में बिजली जाते ही डेटा मिट जाता है, इसलिए यह volatile है।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "निम्न में से कौन सी non-volatile मेमोरी है?",
+      "question_text_hi": "निम्न में से कौन सी non-volatile मेमोरी है?",
+      "options": {
+        "A": {
+          "text": "Registers",
+          "text_hi": "Registers",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Cache",
+          "text_hi": "Cache",
+          "is_correct": false
+        },
+        "C": {
+          "text": "ROM",
+          "text_hi": "ROM",
+          "is_correct": true
+        },
+        "D": {
+          "text": "RAM",
+          "text_hi": "RAM",
+          "is_correct": false
+        }
+      },
+      "explanation": "ROM में पावर बंद होने पर भी डेटा सुरक्षित रहता है।",
+      "explanation_hi": "ROM में पावर बंद होने पर भी डेटा सुरक्षित रहता है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "बूटिंग (Booting) का क्या अर्थ है?",
+      "question_text_hi": "बूटिंग (Booting) का क्या अर्थ है?",
+      "options": {
+        "A": {
+          "text": "वायरस हटाना",
+          "text_hi": "वायरस हटाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कंप्यूटर बंद करना",
+          "text_hi": "कंप्यूटर बंद करना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "फाइल कॉपी करना",
+          "text_hi": "फाइल कॉपी करना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कंप्यूटर चालू करके OS को RAM में लोड करना",
+          "text_hi": "कंप्यूटर चालू करके OS को RAM में लोड करना",
+          "is_correct": true
+        }
+      },
+      "explanation": "बूटिंग वह प्रक्रिया है जिसमें कंप्यूटर चालू होकर OS को main memory में लोड करता है।",
+      "explanation_hi": "बूटिंग वह प्रक्रिया है जिसमें कंप्यूटर चालू होकर OS को main memory में लोड करता है।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "कंप्यूटर को बंद हालत से नए सिरे से चालू करना क्या कहलाता है?",
+      "question_text_hi": "कंप्यूटर को बंद हालत से नए सिरे से चालू करना क्या कहलाता है?",
+      "options": {
+        "A": {
+          "text": "Hot swap",
+          "text_hi": "Hot swap",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Soft boot",
+          "text_hi": "Soft boot",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Warm boot",
+          "text_hi": "Warm boot",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Cold boot",
+          "text_hi": "Cold boot",
+          "is_correct": true
+        }
+      },
+      "explanation": "बंद स्थिति से पावर ऑन करके शुरू करने को cold boot कहते हैं।",
+      "explanation_hi": "बंद स्थिति से पावर ऑन करके शुरू करने को cold boot कहते हैं।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "पहले से चालू कंप्यूटर को restart करना क्या कहलाता है?",
+      "question_text_hi": "पहले से चालू कंप्यूटर को restart करना क्या कहलाता है?",
+      "options": {
+        "A": {
+          "text": "Warm boot",
+          "text_hi": "Warm boot",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Power off",
+          "text_hi": "Power off",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Hibernate",
+          "text_hi": "Hibernate",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Cold boot",
+          "text_hi": "Cold boot",
+          "is_correct": false
+        }
+      },
+      "explanation": "चालू कंप्यूटर को restart करना warm boot (soft boot) है।",
+      "explanation_hi": "चालू कंप्यूटर को restart करना warm boot (soft boot) है।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "POST का पूरा नाम क्या है?",
+      "question_text_hi": "POST का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Power-Off System Test",
+          "text_hi": "Power-Off System Test",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Primary Operating System Table",
+          "text_hi": "Primary Operating System Table",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Power-On Self Test",
+          "text_hi": "Power-On Self Test",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Program On Storage Test",
+          "text_hi": "Program On Storage Test",
+          "is_correct": false
+        }
+      },
+      "explanation": "POST यानी Power-On Self Test, जो बूट के समय हार्डवेयर की जाँच करता है।",
+      "explanation_hi": "POST यानी Power-On Self Test, जो बूट के समय हार्डवेयर की जाँच करता है।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "बूट के समय हार्डवेयर की जाँच कौन करता है?",
+      "question_text_hi": "बूट के समय हार्डवेयर की जाँच कौन करता है?",
+      "options": {
+        "A": {
+          "text": "Linker",
+          "text_hi": "Linker",
+          "is_correct": false
+        },
+        "B": {
+          "text": "POST",
+          "text_hi": "POST",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Shell",
+          "text_hi": "Shell",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Compiler",
+          "text_hi": "Compiler",
+          "is_correct": false
+        }
+      },
+      "explanation": "POST हार्डवेयर (RAM, कीबोर्ड, डिस्क आदि) की प्रारंभिक जाँच करता है।",
+      "explanation_hi": "POST हार्डवेयर (RAM, कीबोर्ड, डिस्क आदि) की प्रारंभिक जाँच करता है।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "BIOS का पूरा नाम क्या है?",
+      "question_text_hi": "BIOS का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Binary Input Output System",
+          "text_hi": "Binary Input Output System",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Basic Input Output System",
+          "text_hi": "Basic Input Output System",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Basic Internal Operating System",
+          "text_hi": "Basic Internal Operating System",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Boot Input Output Service",
+          "text_hi": "Boot Input Output Service",
+          "is_correct": false
+        }
+      },
+      "explanation": "BIOS = Basic Input Output System, जो मदरबोर्ड की ROM/flash में रहता है।",
+      "explanation_hi": "BIOS = Basic Input Output System, जो मदरबोर्ड की ROM/flash में रहता है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "BIOS कहाँ संग्रहीत रहता है?",
+      "question_text_hi": "BIOS कहाँ संग्रहीत रहता है?",
+      "options": {
+        "A": {
+          "text": "कीबोर्ड में",
+          "text_hi": "कीबोर्ड में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "RAM में",
+          "text_hi": "RAM में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "मदरबोर्ड की ROM/फ्लैश चिप में",
+          "text_hi": "मदरबोर्ड की ROM/फ्लैश चिप में",
+          "is_correct": true
+        },
+        "D": {
+          "text": "हार्ड डिस्क के डेटा क्षेत्र में",
+          "text_hi": "हार्ड डिस्क के डेटा क्षेत्र में",
+          "is_correct": false
+        }
+      },
+      "explanation": "BIOS एक firmware है जो मदरबोर्ड की non-volatile चिप में रहता है।",
+      "explanation_hi": "BIOS एक firmware है जो मदरबोर्ड की non-volatile चिप में रहता है।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "हार्डवेयर चिप में पहले से बने सॉफ्टवेयर को क्या कहते हैं?",
+      "question_text_hi": "हार्डवेयर चिप में पहले से बने सॉफ्टवेयर को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "text": "फर्मवेयर",
+          "text_hi": "फर्मवेयर",
+          "is_correct": true
+        },
+        "B": {
+          "text": "फ्रीवेयर",
+          "text_hi": "फ्रीवेयर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "शेयरवेयर",
+          "text_hi": "शेयरवेयर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "मालवेयर",
+          "text_hi": "मालवेयर",
+          "is_correct": false
+        }
+      },
+      "explanation": "चिप में स्थायी रूप से बने सॉफ्टवेयर को firmware कहते हैं, जैसे BIOS।",
+      "explanation_hi": "चिप में स्थायी रूप से बने सॉफ्टवेयर को firmware कहते हैं, जैसे BIOS।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "UEFI किसका आधुनिक विकल्प है?",
+      "question_text_hi": "UEFI किसका आधुनिक विकल्प है?",
+      "options": {
+        "A": {
+          "text": "शेल का",
+          "text_hi": "शेल का",
+          "is_correct": false
+        },
+        "B": {
+          "text": "MBR का केवल",
+          "text_hi": "MBR का केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कर्नल का",
+          "text_hi": "कर्नल का",
+          "is_correct": false
+        },
+        "D": {
+          "text": "BIOS का",
+          "text_hi": "BIOS का",
+          "is_correct": true
+        }
+      },
+      "explanation": "UEFI पारंपरिक BIOS का आधुनिक उत्तराधिकारी firmware interface है।",
+      "explanation_hi": "UEFI पारंपरिक BIOS का आधुनिक उत्तराधिकारी firmware interface है।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "MBR का पूरा नाम क्या है?",
+      "question_text_hi": "MBR का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Memory Boot Record",
+          "text_hi": "Memory Boot Record",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Main Boot Register",
+          "text_hi": "Main Boot Register",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Master Binary Rule",
+          "text_hi": "Master Binary Rule",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Master Boot Record",
+          "text_hi": "Master Boot Record",
+          "is_correct": true
+        }
+      },
+      "explanation": "MBR = Master Boot Record, जो डिस्क के पहले सेक्टर में होता है।",
+      "explanation_hi": "MBR = Master Boot Record, जो डिस्क के पहले सेक्टर में होता है।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "बूट लोडर का मुख्य काम क्या है?",
+      "question_text_hi": "बूट लोडर का मुख्य काम क्या है?",
+      "options": {
+        "A": {
+          "text": "फाइल मिटाना",
+          "text_hi": "फाइल मिटाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "प्रिंट करना",
+          "text_hi": "प्रिंट करना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कर्नल को RAM में लोड करना",
+          "text_hi": "कर्नल को RAM में लोड करना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "वायरस खोजना",
+          "text_hi": "वायरस खोजना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Boot loader कर्नल को डिस्क से RAM में लोड करता है।",
+      "explanation_hi": "Boot loader कर्नल को डिस्क से RAM में लोड करता है।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "निम्न में से कौन सा बूट लोडर का उदाहरण है?",
+      "question_text_hi": "निम्न में से कौन सा बूट लोडर का उदाहरण है?",
+      "options": {
+        "A": {
+          "text": "GRUB",
+          "text_hi": "GRUB",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Paint",
+          "text_hi": "Paint",
+          "is_correct": false
+        },
+        "C": {
+          "text": "MS Excel",
+          "text_hi": "MS Excel",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Notepad",
+          "text_hi": "Notepad",
+          "is_correct": false
+        }
+      },
+      "explanation": "GRUB (Linux) और Windows Boot Manager बूट लोडर हैं।",
+      "explanation_hi": "GRUB (Linux) और Windows Boot Manager बूट लोडर हैं।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "OS सामान्यतः कंप्यूटर की किस मेमोरी में इंस्टॉल रहता है?",
+      "question_text_hi": "OS सामान्यतः कंप्यूटर की किस मेमोरी में इंस्टॉल रहता है?",
+      "options": {
+        "A": {
+          "text": "Cache",
+          "text_hi": "Cache",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Secondary memory (डिस्क)",
+          "text_hi": "Secondary memory (डिस्क)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल RAM",
+          "text_hi": "केवल RAM",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Registers",
+          "text_hi": "Registers",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS स्थायी रूप से secondary storage (HDD/SSD) में रहता है और बूट के समय RAM में लोड होता है।",
+      "explanation_hi": "OS स्थायी रूप से secondary storage (HDD/SSD) में रहता है और बूट के समय RAM में लोड होता है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "बूट होने के बाद OS का कर्नल कहाँ चलता है?",
+      "question_text_hi": "बूट होने के बाद OS का कर्नल कहाँ चलता है?",
+      "options": {
+        "A": {
+          "text": "केवल हार्ड डिस्क",
+          "text_hi": "केवल हार्ड डिस्क",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Main memory (RAM)",
+          "text_hi": "Main memory (RAM)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "प्रिंटर में",
+          "text_hi": "प्रिंटर में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल ROM",
+          "text_hi": "केवल ROM",
+          "is_correct": false
+        }
+      },
+      "explanation": "बूट लोडर कर्नल को RAM में लाता है और वहीं से वह चलता है।",
+      "explanation_hi": "बूट लोडर कर्नल को RAM में लाता है और वहीं से वह चलता है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "निम्न में से कौन सा यूटिलिटी सॉफ्टवेयर है?",
+      "question_text_hi": "निम्न में से कौन सा यूटिलिटी सॉफ्टवेयर है?",
+      "options": {
+        "A": {
+          "text": "एंटीवायरस",
+          "text_hi": "एंटीवायरस",
+          "is_correct": true
+        },
+        "B": {
+          "text": "गेम",
+          "text_hi": "गेम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "मूवी प्लेयर",
+          "text_hi": "मूवी प्लेयर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "MS PowerPoint",
+          "text_hi": "MS PowerPoint",
+          "is_correct": false
+        }
+      },
+      "explanation": "एंटीवायरस और डिस्क क्लीनअप जैसे प्रोग्राम सिस्टम की देखरेख करते हैं, इसलिए यूटिलिटी सॉफ्टवेयर हैं।",
+      "explanation_hi": "एंटीवायरस और डिस्क क्लीनअप जैसे प्रोग्राम सिस्टम की देखरेख करते हैं, इसलिए यूटिलिटी सॉफ्टवेयर हैं।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "नए प्रिंटर को चलाने के लिए कौन सा सॉफ्टवेयर आवश्यक है?",
+      "question_text_hi": "नए प्रिंटर को चलाने के लिए कौन सा सॉफ्टवेयर आवश्यक है?",
+      "options": {
+        "A": {
+          "text": "Web page",
+          "text_hi": "Web page",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Spreadsheet",
+          "text_hi": "Spreadsheet",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Presentation",
+          "text_hi": "Presentation",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Device driver",
+          "text_hi": "Device driver",
+          "is_correct": true
+        }
+      },
+      "explanation": "हर हार्डवेयर के लिए उसका device driver चाहिए, ताकि OS उसे नियंत्रित कर सके।",
+      "explanation_hi": "हर हार्डवेयर के लिए उसका device driver चाहिए, ताकि OS उसे नियंत्रित कर सके।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "कंप्यूटर के CPU, मेमोरी और I/O उपकरणों को क्या कहा जाता है?",
+      "question_text_hi": "कंप्यूटर के CPU, मेमोरी और I/O उपकरणों को क्या कहा जाता है?",
+      "options": {
+        "A": {
+          "text": "यूजर अकाउंट",
+          "text_hi": "यूजर अकाउंट",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नेटवर्क प्रोटोकॉल",
+          "text_hi": "नेटवर्क प्रोटोकॉल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "हार्डवेयर रिसोर्स",
+          "text_hi": "हार्डवेयर रिसोर्स",
+          "is_correct": true
+        },
+        "D": {
+          "text": "सॉफ्टवेयर पैकेज",
+          "text_hi": "सॉफ्टवेयर पैकेज",
+          "is_correct": false
+        }
+      },
+      "explanation": "ये कंप्यूटर के संसाधन (resources) हैं जिन्हें OS मैनेज करता है।",
+      "explanation_hi": "ये कंप्यूटर के संसाधन (resources) हैं जिन्हें OS मैनेज करता है।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "कौन सा कथन सही है? OS क्या मैनेज करता है?",
+      "question_text_hi": "कौन सा कथन सही है? OS क्या मैनेज करता है?",
+      "options": {
+        "A": {
+          "text": "CPU, मेमोरी, फाइलें और I/O डिवाइस",
+          "text_hi": "CPU, मेमोरी, फाइलें और I/O डिवाइस",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल कीबोर्ड",
+          "text_hi": "केवल कीबोर्ड",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल इंटरनेट",
+          "text_hi": "केवल इंटरनेट",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल मॉनिटर",
+          "text_hi": "केवल मॉनिटर",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS सभी हार्डवेयर संसाधनों का प्रबंधन करता है।",
+      "explanation_hi": "OS सभी हार्डवेयर संसाधनों का प्रबंधन करता है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "UNIX ऑपरेटिंग सिस्टम का विकास किस संस्था में हुआ?",
+      "question_text_hi": "UNIX ऑपरेटिंग सिस्टम का विकास किस संस्था में हुआ?",
+      "options": {
+        "A": {
+          "text": "Microsoft",
+          "text_hi": "Microsoft",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Apple",
+          "text_hi": "Apple",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Google",
+          "text_hi": "Google",
+          "is_correct": false
+        },
+        "D": {
+          "text": "AT&T Bell Labs",
+          "text_hi": "AT&T Bell Labs",
+          "is_correct": true
+        }
+      },
+      "explanation": "UNIX सन 1969 के आसपास AT&T Bell Labs में विकसित हुआ।",
+      "explanation_hi": "UNIX सन 1969 के आसपास AT&T Bell Labs में विकसित हुआ।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "Linux को किसने बनाया?",
+      "question_text_hi": "Linux को किसने बनाया?",
+      "options": {
+        "A": {
+          "text": "Dennis Ritchie",
+          "text_hi": "Dennis Ritchie",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Linus Torvalds",
+          "text_hi": "Linus Torvalds",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Bill Gates",
+          "text_hi": "Bill Gates",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Steve Jobs",
+          "text_hi": "Steve Jobs",
+          "is_correct": false
+        }
+      },
+      "explanation": "Linux kernel की शुरुआत Linus Torvalds ने 1991 में की।",
+      "explanation_hi": "Linux kernel की शुरुआत Linus Torvalds ने 1991 में की।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "Linux किस प्रकार का OS है?",
+      "question_text_hi": "Linux किस प्रकार का OS है?",
+      "options": {
+        "A": {
+          "text": "केवल क्लोज्ड सोर्स",
+          "text_hi": "केवल क्लोज्ड सोर्स",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल मोबाइल",
+          "text_hi": "केवल मोबाइल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "ओपन सोर्स",
+          "text_hi": "ओपन सोर्स",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल गेमिंग",
+          "text_hi": "केवल गेमिंग",
+          "is_correct": false
+        }
+      },
+      "explanation": "Linux का source code सबके लिए उपलब्ध है, इसलिए यह open source है।",
+      "explanation_hi": "Linux का source code सबके लिए उपलब्ध है, इसलिए यह open source है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "Command-line इंटरफेस में यूजर क्या करता है?",
+      "question_text_hi": "Command-line इंटरफेस में यूजर क्या करता है?",
+      "options": {
+        "A": {
+          "text": "केवल टचस्क्रीन चलाता है",
+          "text_hi": "केवल टचस्क्रीन चलाता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "टेक्स्ट कमांड टाइप करता है",
+          "text_hi": "टेक्स्ट कमांड टाइप करता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "वॉइस से चलाता है",
+          "text_hi": "वॉइस से चलाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "आइकन पर क्लिक करता है",
+          "text_hi": "आइकन पर क्लिक करता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "CLI में कमांड टाइप करके काम करवाए जाते हैं।",
+      "explanation_hi": "CLI में कमांड टाइप करके काम करवाए जाते हैं।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "आइकन, विंडो और माउस से चलने वाला इंटरफेस क्या कहलाता है?",
+      "question_text_hi": "आइकन, विंडो और माउस से चलने वाला इंटरफेस क्या कहलाता है?",
+      "options": {
+        "A": {
+          "text": "GUI",
+          "text_hi": "GUI",
+          "is_correct": true
+        },
+        "B": {
+          "text": "CLI",
+          "text_hi": "CLI",
+          "is_correct": false
+        },
+        "C": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        },
+        "D": {
+          "text": "API",
+          "text_hi": "API",
+          "is_correct": false
+        }
+      },
+      "explanation": "Graphical User Interface में आइकन, मेन्यू और विंडो होते हैं।",
+      "explanation_hi": "Graphical User Interface में आइकन, मेन्यू और विंडो होते हैं।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "MS-DOS किस प्रकार के इंटरफेस वाला OS था?",
+      "question_text_hi": "MS-DOS किस प्रकार के इंटरफेस वाला OS था?",
+      "options": {
+        "A": {
+          "text": "Voice",
+          "text_hi": "Voice",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Touch",
+          "text_hi": "Touch",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Graphical",
+          "text_hi": "Graphical",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Command-line",
+          "text_hi": "Command-line",
+          "is_correct": true
+        }
+      },
+      "explanation": "MS-DOS में कमांड टाइप करने पड़ते थे, इसलिए वह CLI आधारित है।",
+      "explanation_hi": "MS-DOS में कमांड टाइप करने पड़ते थे, इसलिए वह CLI आधारित है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "ऑपरेटिंग सिस्टम का सबसे पहला काम बूट प्रक्रिया में कंप्यूटर के किस भाग तक पहुँचना है?",
+      "question_text_hi": "ऑपरेटिंग सिस्टम का सबसे पहला काम बूट प्रक्रिया में कंप्यूटर के किस भाग तक पहुँचना है?",
+      "options": {
+        "A": {
+          "text": "क्लाउड तक",
+          "text_hi": "क्लाउड तक",
+          "is_correct": false
+        },
+        "B": {
+          "text": "ई-मेल तक",
+          "text_hi": "ई-मेल तक",
+          "is_correct": false
+        },
+        "C": {
+          "text": "हार्डवेयर संसाधनों तक",
+          "text_hi": "हार्डवेयर संसाधनों तक",
+          "is_correct": true
+        },
+        "D": {
+          "text": "इंटरनेट तक",
+          "text_hi": "इंटरनेट तक",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS चालू होकर हार्डवेयर संसाधनों पर नियंत्रण स्थापित करता है।",
+      "explanation_hi": "OS चालू होकर हार्डवेयर संसाधनों पर नियंत्रण स्थापित करता है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "हार्ड डिस्क में डेटा पावर बंद होने पर क्या होता है?",
+      "question_text_hi": "हार्ड डिस्क में डेटा पावर बंद होने पर क्या होता है?",
+      "options": {
+        "A": {
+          "text": "सुरक्षित रहता है",
+          "text_hi": "सुरक्षित रहता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कॉपी हो जाता है",
+          "text_hi": "कॉपी हो जाता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "आधा मिटता है",
+          "text_hi": "आधा मिटता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "मिट जाता है",
+          "text_hi": "मिट जाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "हार्ड डिस्क non-volatile है, इसलिए डेटा बना रहता है।",
+      "explanation_hi": "हार्ड डिस्क non-volatile है, इसलिए डेटा बना रहता है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "बूट प्रक्रिया में सबसे पहला चरण क्या है?",
+      "question_text_hi": "बूट प्रक्रिया में सबसे पहला चरण क्या है?",
+      "options": {
+        "A": {
+          "text": "यूजर प्रोग्राम चलना",
+          "text_hi": "यूजर प्रोग्राम चलना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Login स्क्रीन",
+          "text_hi": "Login स्क्रीन",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Power ON",
+          "text_hi": "Power ON",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कर्नल लोड",
+          "text_hi": "कर्नल लोड",
+          "is_correct": false
+        }
+      },
+      "explanation": "बूट पावर ऑन से शुरू होता है; फिर firmware, POST, बूट लोडर आदि आते हैं।",
+      "explanation_hi": "बूट पावर ऑन से शुरू होता है; फिर firmware, POST, बूट लोडर आदि आते हैं।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "बूट प्रक्रिया का अंतिम दिखने वाला चरण सामान्यतः क्या होता है?",
+      "question_text_hi": "बूट प्रक्रिया का अंतिम दिखने वाला चरण सामान्यतः क्या होता है?",
+      "options": {
+        "A": {
+          "text": "Power ON",
+          "text_hi": "Power ON",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Login स्क्रीन",
+          "text_hi": "Login स्क्रीन",
+          "is_correct": true
+        },
+        "C": {
+          "text": "POST",
+          "text_hi": "POST",
+          "is_correct": false
+        },
+        "D": {
+          "text": "MBR पढ़ना",
+          "text_hi": "MBR पढ़ना",
+          "is_correct": false
+        }
+      },
+      "explanation": "सभी सेवाएँ शुरू होने के बाद लॉगिन स्क्रीन आती है।",
+      "explanation_hi": "सभी सेवाएँ शुरू होने के बाद लॉगिन स्क्रीन आती है।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "कंप्यूटर में हार्डवेयर चलाने के लिए सबसे पहले इंस्टॉल किया जाने वाला सॉफ्टवेयर कौन सा है?",
+      "question_text_hi": "कंप्यूटर में हार्डवेयर चलाने के लिए सबसे पहले इंस्टॉल किया जाने वाला सॉफ्टवेयर कौन सा है?",
+      "options": {
+        "A": {
+          "text": "गेम",
+          "text_hi": "गेम",
+          "is_correct": false
+        },
+        "B": {
+          "text": "एंटीवायरस",
+          "text_hi": "एंटीवायरस",
+          "is_correct": false
+        },
+        "C": {
+          "text": "ब्राउज़र",
+          "text_hi": "ब्राउज़र",
+          "is_correct": false
+        },
+        "D": {
+          "text": "ऑपरेटिंग सिस्टम",
+          "text_hi": "ऑपरेटिंग सिस्टम",
+          "is_correct": true
+        }
+      },
+      "explanation": "हार्डवेयर के उपयोग के लिए सबसे पहले OS इंस्टॉल करना पड़ता है।",
+      "explanation_hi": "हार्डवेयर के उपयोग के लिए सबसे पहले OS इंस्टॉल करना पड़ता है।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "ब्राउज़र (जैसे Chrome) किस श्रेणी का सॉफ्टवेयर है?",
+      "question_text_hi": "ब्राउज़र (जैसे Chrome) किस श्रेणी का सॉफ्टवेयर है?",
+      "options": {
+        "A": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        },
+        "B": {
+          "text": "एप्लीकेशन सॉफ्टवेयर",
+          "text_hi": "एप्लीकेशन सॉफ्टवेयर",
+          "is_correct": true
+        },
+        "C": {
+          "text": "सिस्टम सॉफ्टवेयर",
+          "text_hi": "सिस्टम सॉफ्टवेयर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "फर्मवेयर",
+          "text_hi": "फर्मवेयर",
+          "is_correct": false
+        }
+      },
+      "explanation": "ब्राउज़र यूजर के वेब-सर्फिंग के काम का एप्लीकेशन सॉफ्टवेयर है।",
+      "explanation_hi": "ब्राउज़र यूजर के वेब-सर्फिंग के काम का एप्लीकेशन सॉफ्टवेयर है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1103,
+      "difficulty": "easy",
+      "question_text": "OS का पूरा रूप क्या है?",
+      "question_text_hi": "OS का पूरा रूप क्या है?",
+      "options": {
+        "A": {
+          "text": "Open Source",
+          "text_hi": "Open Source",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Optical Storage",
+          "text_hi": "Optical Storage",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Output Service",
+          "text_hi": "Output Service",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Operating System",
+          "text_hi": "Operating System",
+          "is_correct": true
+        }
+      },
+      "explanation": "OS का पूरा नाम Operating System है, जो कंप्यूटर के संसाधनों को नियंत्रित करता है।",
+      "explanation_hi": "OS का पूरा नाम Operating System है, जो कंप्यूटर के संसाधनों को नियंत्रित करता है।"
+    }
+  ]
+}

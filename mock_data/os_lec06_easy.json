@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 6: PCB, Dispatcher, FCFS और Convoy Effect – Easy Practice (50 प्रश्न)",
+  "slug": "os-lec-06-pcb-dispatcher-fcfs-easy",
+  "description": "PCB, Dispatcher, FCFS और Convoy Effect पर Easy स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "easy",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1108,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "PCB का पूरा नाम क्या है?",
+      "question_text_hi": "PCB का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Program Control Bus",
+          "text_hi": "Program Control Bus",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Process Counter Buffer",
+          "text_hi": "Process Counter Buffer",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Process Control Block",
+          "text_hi": "Process Control Block",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Primary Control Block",
+          "text_hi": "Primary Control Block",
+          "is_correct": false
+        }
+      },
+      "explanation": "PCB = Process Control Block, जिसमें OS हर process की जानकारी रखता है।",
+      "explanation_hi": "PCB = Process Control Block, जिसमें OS हर process की जानकारी रखता है।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "OS हर process के लिए क्या बनाता है?",
+      "question_text_hi": "OS हर process के लिए क्या बनाता है?",
+      "options": {
+        "A": {
+          "text": "एक PCB",
+          "text_hi": "एक PCB",
+          "is_correct": true
+        },
+        "B": {
+          "text": "एक नया CPU",
+          "text_hi": "एक नया CPU",
+          "is_correct": false
+        },
+        "C": {
+          "text": "एक नया OS",
+          "text_hi": "एक नया OS",
+          "is_correct": false
+        },
+        "D": {
+          "text": "एक BIOS",
+          "text_hi": "एक BIOS",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर process के लिए OS एक अलग PCB बनाता है।",
+      "explanation_hi": "हर process के लिए OS एक अलग PCB बनाता है।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "PCB में किसकी जानकारी रहती है?",
+      "question_text_hi": "PCB में किसकी जानकारी रहती है?",
+      "options": {
+        "A": {
+          "text": "केवल BIOS की",
+          "text_hi": "केवल BIOS की",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Process से जुड़ी सारी जानकारी",
+          "text_hi": "Process से जुड़ी सारी जानकारी",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल फाइलों के नाम",
+          "text_hi": "केवल फाइलों के नाम",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल मॉनिटर की",
+          "text_hi": "केवल मॉनिटर की",
+          "is_correct": false
+        }
+      },
+      "explanation": "PCB में process की state, PC, registers, memory आदि की जानकारी होती है।",
+      "explanation_hi": "PCB में process की state, PC, registers, memory आदि की जानकारी होती है।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "PCB सामान्यतः कहाँ रखा जाता है?",
+      "question_text_hi": "PCB सामान्यतः कहाँ रखा जाता है?",
+      "options": {
+        "A": {
+          "text": "केवल ROM में",
+          "text_hi": "केवल ROM में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल हार्ड डिस्क पर",
+          "text_hi": "केवल हार्ड डिस्क पर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल कैश में",
+          "text_hi": "केवल कैश में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Main memory (kernel क्षेत्र) में",
+          "text_hi": "Main memory (kernel क्षेत्र) में",
+          "is_correct": true
+        }
+      },
+      "explanation": "OS PCB को main memory में रखता है।",
+      "explanation_hi": "OS PCB को main memory में रखता है।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "PCB में 'Process ID' क्यों रखा जाता है?",
+      "question_text_hi": "PCB में 'Process ID' क्यों रखा जाता है?",
+      "options": {
+        "A": {
+          "text": "CPU की गति के लिए",
+          "text_hi": "CPU की गति के लिए",
+          "is_correct": false
+        },
+        "B": {
+          "text": "फाइल का नाम रखने के लिए",
+          "text_hi": "फाइल का नाम रखने के लिए",
+          "is_correct": false
+        },
+        "C": {
+          "text": "BIOS के लिए",
+          "text_hi": "BIOS के लिए",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process की अद्वितीय पहचान के लिए",
+          "text_hi": "Process की अद्वितीय पहचान के लिए",
+          "is_correct": true
+        }
+      },
+      "explanation": "PID से हर process की अलग पहचान होती है।",
+      "explanation_hi": "PID से हर process की अलग पहचान होती है।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "PCB में 'Process state' क्या बताती है?",
+      "question_text_hi": "PCB में 'Process state' क्या बताती है?",
+      "options": {
+        "A": {
+          "text": "process का रंग",
+          "text_hi": "process का रंग",
+          "is_correct": false
+        },
+        "B": {
+          "text": "process का नाम",
+          "text_hi": "process का नाम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Process New, Ready, Running आदि किस अवस्था में है",
+          "text_hi": "Process New, Ready, Running आदि किस अवस्था में है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "process की भाषा",
+          "text_hi": "process की भाषा",
+          "is_correct": false
+        }
+      },
+      "explanation": "State बताती है कि process अभी किस अवस्था में है।",
+      "explanation_hi": "State बताती है कि process अभी किस अवस्था में है।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "PCB में 'Program counter' क्या बताता है?",
+      "question_text_hi": "PCB में 'Program counter' क्या बताता है?",
+      "options": {
+        "A": {
+          "text": "CPU की गति",
+          "text_hi": "CPU की गति",
+          "is_correct": false
+        },
+        "B": {
+          "text": "अगला execute होने वाला instruction",
+          "text_hi": "अगला execute होने वाला instruction",
+          "is_correct": true
+        },
+        "C": {
+          "text": "फाइल का आकार",
+          "text_hi": "फाइल का आकार",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कुल RAM",
+          "text_hi": "कुल RAM",
+          "is_correct": false
+        }
+      },
+      "explanation": "Program counter अगले निर्देश का पता रखता है।",
+      "explanation_hi": "Program counter अगले निर्देश का पता रखता है।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "PCB में CPU registers की जानकारी क्यों रखी जाती है?",
+      "question_text_hi": "PCB में CPU registers की जानकारी क्यों रखी जाती है?",
+      "options": {
+        "A": {
+          "text": "Context switch के बाद process को वहीं से जारी रखने के लिए",
+          "text_hi": "Context switch के बाद process को वहीं से जारी रखने के लिए",
+          "is_correct": true
+        },
+        "B": {
+          "text": "फाइल बनाने के लिए",
+          "text_hi": "फाइल बनाने के लिए",
+          "is_correct": false
+        },
+        "C": {
+          "text": "BIOS बदलने के लिए",
+          "text_hi": "BIOS बदलने के लिए",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नेटवर्क के लिए",
+          "text_hi": "नेटवर्क के लिए",
+          "is_correct": false
+        }
+      },
+      "explanation": "Registers की स्थिति सहेजने से process रुकने के बाद वहीं से चल पाता है।",
+      "explanation_hi": "Registers की स्थिति सहेजने से process रुकने के बाद वहीं से चल पाता है।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "PCB में 'scheduling information' में क्या शामिल है?",
+      "question_text_hi": "PCB में 'scheduling information' में क्या शामिल है?",
+      "options": {
+        "A": {
+          "text": "BIOS का संस्करण",
+          "text_hi": "BIOS का संस्करण",
+          "is_correct": false
+        },
+        "B": {
+          "text": "प्रिंटर का नाम",
+          "text_hi": "प्रिंटर का नाम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Process की priority आदि",
+          "text_hi": "Process की priority आदि",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कीबोर्ड का प्रकार",
+          "text_hi": "कीबोर्ड का प्रकार",
+          "is_correct": false
+        }
+      },
+      "explanation": "Scheduling information में priority और scheduling queue के पॉइंटर जैसी जानकारी होती है।",
+      "explanation_hi": "Scheduling information में priority और scheduling queue के पॉइंटर जैसी जानकारी होती है।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "PCB की 'memory management information' में क्या रहता है?",
+      "question_text_hi": "PCB की 'memory management information' में क्या रहता है?",
+      "options": {
+        "A": {
+          "text": "केवल मॉनिटर",
+          "text_hi": "केवल मॉनिटर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Base/limit registers और page table",
+          "text_hi": "Base/limit registers और page table",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल यूजर का नाम",
+          "text_hi": "केवल यूजर का नाम",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल फाइल का नाम",
+          "text_hi": "केवल फाइल का नाम",
+          "is_correct": false
+        }
+      },
+      "explanation": "Memory management जानकारी में base/limit या page table की जानकारी होती है।",
+      "explanation_hi": "Memory management जानकारी में base/limit या page table की जानकारी होती है।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "PCB की 'accounting information' में क्या रहता है?",
+      "question_text_hi": "PCB की 'accounting information' में क्या रहता है?",
+      "options": {
+        "A": {
+          "text": "केवल BIOS",
+          "text_hi": "केवल BIOS",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल मॉनिटर",
+          "text_hi": "केवल मॉनिटर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल कीबोर्ड",
+          "text_hi": "केवल कीबोर्ड",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU के उपयोग की जानकारी",
+          "text_hi": "CPU के उपयोग की जानकारी",
+          "is_correct": true
+        }
+      },
+      "explanation": "Accounting information में CPU समय, समय-सीमा आदि का हिसाब होता है।",
+      "explanation_hi": "Accounting information में CPU समय, समय-सीमा आदि का हिसाब होता है।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "PCB की 'I/O status information' में क्या रहता है?",
+      "question_text_hi": "PCB की 'I/O status information' में क्या रहता है?",
+      "options": {
+        "A": {
+          "text": "Process को आवंटित I/O devices और खुली फाइलों की सूची",
+          "text_hi": "Process को आवंटित I/O devices और खुली फाइलों की सूची",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल पासवर्ड",
+          "text_hi": "केवल पासवर्ड",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल CPU",
+          "text_hi": "केवल CPU",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल RAM",
+          "text_hi": "केवल RAM",
+          "is_correct": false
+        }
+      },
+      "explanation": "I/O status information में devices और open files की जानकारी होती है।",
+      "explanation_hi": "I/O status information में devices और open files की जानकारी होती है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Context switch के समय OS पुराने process की state कहाँ सेव करता है?",
+      "question_text_hi": "Context switch के समय OS पुराने process की state कहाँ सेव करता है?",
+      "options": {
+        "A": {
+          "text": "ROM में",
+          "text_hi": "ROM में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "उसके PCB में",
+          "text_hi": "उसके PCB में",
+          "is_correct": true
+        },
+        "C": {
+          "text": "प्रिंटर में",
+          "text_hi": "प्रिंटर में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "BIOS में",
+          "text_hi": "BIOS में",
+          "is_correct": false
+        }
+      },
+      "explanation": "Context switch पर पुराने process की स्थिति उसके PCB में सहेजी जाती है।",
+      "explanation_hi": "Context switch पर पुराने process की स्थिति उसके PCB में सहेजी जाती है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Context switch के समय OS नए process की state कहाँ से लोड करता है?",
+      "question_text_hi": "Context switch के समय OS नए process की state कहाँ से लोड करता है?",
+      "options": {
+        "A": {
+          "text": "कीबोर्ड से",
+          "text_hi": "कीबोर्ड से",
+          "is_correct": false
+        },
+        "B": {
+          "text": "BIOS से",
+          "text_hi": "BIOS से",
+          "is_correct": false
+        },
+        "C": {
+          "text": "उसके PCB से",
+          "text_hi": "उसके PCB से",
+          "is_correct": true
+        },
+        "D": {
+          "text": "ROM से",
+          "text_hi": "ROM से",
+          "is_correct": false
+        }
+      },
+      "explanation": "नए process की स्थिति उसके PCB से load की जाती है।",
+      "explanation_hi": "नए process की स्थिति उसके PCB से load की जाती है।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Dispatcher का मुख्य काम क्या है?",
+      "question_text_hi": "Dispatcher का मुख्य काम क्या है?",
+      "options": {
+        "A": {
+          "text": "Short-term scheduler द्वारा चुने process को CPU का control देना",
+          "text_hi": "Short-term scheduler द्वारा चुने process को CPU का control देना",
+          "is_correct": true
+        },
+        "B": {
+          "text": "फाइल बनाना",
+          "text_hi": "फाइल बनाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "process चुनना",
+          "text_hi": "process चुनना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बूट करना",
+          "text_hi": "बूट करना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Dispatcher चुने गए process को CPU सौंपता है।",
+      "explanation_hi": "Dispatcher चुने गए process को CPU सौंपता है।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Dispatcher का वह कार्य कौन सा है जिसमें पुराने process की स्थिति सहेजकर नए की लोड की जाती है?",
+      "question_text_hi": "Dispatcher का वह कार्य कौन सा है जिसमें पुराने process की स्थिति सहेजकर नए की लोड की जाती है?",
+      "options": {
+        "A": {
+          "text": "Job queue बनाना",
+          "text_hi": "Job queue बनाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "मेमोरी बढ़ाना",
+          "text_hi": "मेमोरी बढ़ाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "फाइलें मिटाना",
+          "text_hi": "फाइलें मिटाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Context switch करना",
+          "text_hi": "Context switch करना",
+          "is_correct": true
+        }
+      },
+      "explanation": "Dispatcher का एक मुख्य काम context switch करना है।",
+      "explanation_hi": "Dispatcher का एक मुख्य काम context switch करना है।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "CPU सौंपने से पहले dispatcher processor को किस mode में ले जाता है?",
+      "question_text_hi": "CPU सौंपने से पहले dispatcher processor को किस mode में ले जाता है?",
+      "options": {
+        "A": {
+          "text": "User mode में जाना",
+          "text_hi": "User mode में जाना",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Kernel मिटाना",
+          "text_hi": "Kernel मिटाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "BIOS चलाना",
+          "text_hi": "BIOS चलाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "प्रिंट करना",
+          "text_hi": "प्रिंट करना",
+          "is_correct": false
+        }
+      },
+      "explanation": "CPU सौंपते समय dispatcher user mode में स्विच करता है।",
+      "explanation_hi": "CPU सौंपते समय dispatcher user mode में स्विच करता है।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "चुने गए process को चलाने के लिए dispatcher उसके program में क्या करता है?",
+      "question_text_hi": "चुने गए process को चलाने के लिए dispatcher उसके program में क्या करता है?",
+      "options": {
+        "A": {
+          "text": "फाइल कॉपी करना",
+          "text_hi": "फाइल कॉपी करना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "पासवर्ड बदलना",
+          "text_hi": "पासवर्ड बदलना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सही स्थान पर कूदना (jump)",
+          "text_hi": "सही स्थान पर कूदना (jump)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "नया OS बनाना",
+          "text_hi": "नया OS बनाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "वह process को उसके सहेजे गए स्थान से आगे चलाने के लिए सही निर्देश पर पहुँचाता है।",
+      "explanation_hi": "वह process को उसके सहेजे गए स्थान से आगे चलाने के लिए सही निर्देश पर पहुँचाता है।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Dispatch latency क्या है?",
+      "question_text_hi": "Dispatch latency क्या है?",
+      "options": {
+        "A": {
+          "text": "बूट समय",
+          "text_hi": "बूट समय",
+          "is_correct": false
+        },
+        "B": {
+          "text": "एक process को रोककर दूसरे को शुरू करने में लगा समय",
+          "text_hi": "एक process को रोककर दूसरे को शुरू करने में लगा समय",
+          "is_correct": true
+        },
+        "C": {
+          "text": "compile समय",
+          "text_hi": "compile समय",
+          "is_correct": false
+        },
+        "D": {
+          "text": "I/O का समय",
+          "text_hi": "I/O का समय",
+          "is_correct": false
+        }
+      },
+      "explanation": "Dispatcher को process बदलने में जितना समय लगता है, वह dispatch latency है।",
+      "explanation_hi": "Dispatcher को process बदलने में जितना समय लगता है, वह dispatch latency है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "यदि प्रश्न में Arrival Time न दिया हो तो सामान्यतः क्या माना जाता है?",
+      "question_text_hi": "यदि प्रश्न में Arrival Time न दिया हो तो सामान्यतः क्या माना जाता है?",
+      "options": {
+        "A": {
+          "text": "AT अनंत",
+          "text_hi": "AT अनंत",
+          "is_correct": false
+        },
+        "B": {
+          "text": "AT = BT",
+          "text_hi": "AT = BT",
+          "is_correct": false
+        },
+        "C": {
+          "text": "AT = 1",
+          "text_hi": "AT = 1",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सभी processes का AT = 0",
+          "text_hi": "सभी processes का AT = 0",
+          "is_correct": true
+        }
+      },
+      "explanation": "Arrival time न दिए जाने पर सभी processes का AT = 0 माना जाता है।",
+      "explanation_hi": "Arrival time न दिए जाने पर सभी processes का AT = 0 माना जाता है।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "CPU scheduling के संदर्भ में FCFS का विस्तृत रूप क्या है?",
+      "question_text_hi": "CPU scheduling के संदर्भ में FCFS का विस्तृत रूप क्या है?",
+      "options": {
+        "A": {
+          "text": "First Come First Serve",
+          "text_hi": "First Come First Serve",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Fast Core First Service",
+          "text_hi": "Fast Core First Service",
+          "is_correct": false
+        },
+        "C": {
+          "text": "First Cycle First Serve",
+          "text_hi": "First Cycle First Serve",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Final Call First Serve",
+          "text_hi": "Final Call First Serve",
+          "is_correct": false
+        }
+      },
+      "explanation": "FCFS = First Come First Serve।",
+      "explanation_hi": "FCFS = First Come First Serve।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "FCFS में CPU किसे पहले मिलता है?",
+      "question_text_hi": "FCFS में CPU किसे पहले मिलता है?",
+      "options": {
+        "A": {
+          "text": "जिसका नाम पहले आए",
+          "text_hi": "जिसका नाम पहले आए",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जिसकी priority सबसे अधिक",
+          "text_hi": "जिसकी priority सबसे अधिक",
+          "is_correct": false
+        },
+        "C": {
+          "text": "जिसका BT सबसे कम",
+          "text_hi": "जिसका BT सबसे कम",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जो process पहले आया",
+          "text_hi": "जो process पहले आया",
+          "is_correct": true
+        }
+      },
+      "explanation": "FCFS में आने के क्रम से सेवा मिलती है।",
+      "explanation_hi": "FCFS में आने के क्रम से सेवा मिलती है।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "FCFS किस प्रकार का scheduling है?",
+      "question_text_hi": "FCFS किस प्रकार का scheduling है?",
+      "options": {
+        "A": {
+          "text": "Real-time",
+          "text_hi": "Real-time",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Preemptive",
+          "text_hi": "Preemptive",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Non-preemptive",
+          "text_hi": "Non-preemptive",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Time-sharing",
+          "text_hi": "Time-sharing",
+          "is_correct": false
+        }
+      },
+      "explanation": "FCFS में एक बार CPU मिल जाने पर process पूरा होने या I/O तक चलता है, इसलिए यह non-preemptive है।",
+      "explanation_hi": "FCFS में एक बार CPU मिल जाने पर process पूरा होने या I/O तक चलता है, इसलिए यह non-preemptive है।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "FCFS को लागू करने के लिए कौन सी data structure उपयुक्त है?",
+      "question_text_hi": "FCFS को लागू करने के लिए कौन सी data structure उपयुक्त है?",
+      "options": {
+        "A": {
+          "text": "Stack",
+          "text_hi": "Stack",
+          "is_correct": false
+        },
+        "B": {
+          "text": "FIFO queue",
+          "text_hi": "FIFO queue",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Binary tree",
+          "text_hi": "Binary tree",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Graph",
+          "text_hi": "Graph",
+          "is_correct": false
+        }
+      },
+      "explanation": "FCFS में जो पहले आया वही पहले जाता है, इसलिए FIFO queue उपयुक्त है।",
+      "explanation_hi": "FCFS में जो पहले आया वही पहले जाता है, इसलिए FIFO queue उपयुक्त है।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "FCFS लागू करना कैसा होता है?",
+      "question_text_hi": "FCFS लागू करना कैसा होता है?",
+      "options": {
+        "A": {
+          "text": "आसान",
+          "text_hi": "आसान",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल हार्डवेयर से संभव",
+          "text_hi": "केवल हार्डवेयर से संभव",
+          "is_correct": false
+        },
+        "C": {
+          "text": "असंभव",
+          "text_hi": "असंभव",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बहुत जटिल",
+          "text_hi": "बहुत जटिल",
+          "is_correct": false
+        }
+      },
+      "explanation": "FCFS सरलतम scheduling algorithms में से है।",
+      "explanation_hi": "FCFS सरलतम scheduling algorithms में से है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "FCFS में Starvation की स्थिति कैसी होती है?",
+      "question_text_hi": "FCFS में Starvation की स्थिति कैसी होती है?",
+      "options": {
+        "A": {
+          "text": "हमेशा होता है",
+          "text_hi": "हमेशा होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल छोटे process के लिए",
+          "text_hi": "केवल छोटे process के लिए",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Starvation नहीं होता",
+          "text_hi": "Starvation नहीं होता",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल बड़े process के लिए",
+          "text_hi": "केवल बड़े process के लिए",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर process को अंततः अपनी बारी मिलती है, इसलिए starvation नहीं होता।",
+      "explanation_hi": "हर process को अंततः अपनी बारी मिलती है, इसलिए starvation नहीं होता।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "FCFS का मुख्य दोष क्या है?",
+      "question_text_hi": "FCFS का मुख्य दोष क्या है?",
+      "options": {
+        "A": {
+          "text": "starvation होता है",
+          "text_hi": "starvation होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "preemption जरूरी है",
+          "text_hi": "preemption जरूरी है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "लागू करना कठिन है",
+          "text_hi": "लागू करना कठिन है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "औसत waiting time अधिक हो सकता है",
+          "text_hi": "औसत waiting time अधिक हो सकता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "लंबे jobs के पीछे छोटे jobs को लंबा इंतजार करना पड़ता है।",
+      "explanation_hi": "लंबे jobs के पीछे छोटे jobs को लंबा इंतजार करना पड़ता है।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Convoy effect क्या है?",
+      "question_text_hi": "Convoy effect क्या है?",
+      "options": {
+        "A": {
+          "text": "मेमोरी का बढ़ना",
+          "text_hi": "मेमोरी का बढ़ना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "लंबे process के पीछे छोटे processes का लंबा इंतजार",
+          "text_hi": "लंबे process के पीछे छोटे processes का लंबा इंतजार",
+          "is_correct": true
+        },
+        "C": {
+          "text": "CPU का तेज़ चलना",
+          "text_hi": "CPU का तेज़ चलना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सभी processes का एक साथ चलना",
+          "text_hi": "सभी processes का एक साथ चलना",
+          "is_correct": false
+        }
+      },
+      "explanation": "पहला process बहुत लंबा हो तो बाकी छोटे processes रुके रहते हैं।",
+      "explanation_hi": "पहला process बहुत लंबा हो तो बाकी छोटे processes रुके रहते हैं।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Convoy effect का परिणाम क्या होता है?",
+      "question_text_hi": "Convoy effect का परिणाम क्या होता है?",
+      "options": {
+        "A": {
+          "text": "औसत waiting time घट जाता है",
+          "text_hi": "औसत waiting time घट जाता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "throughput अनंत हो जाता है",
+          "text_hi": "throughput अनंत हो जाता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU बंद हो जाता है",
+          "text_hi": "CPU बंद हो जाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "औसत waiting time बढ़ जाता है",
+          "text_hi": "औसत waiting time बढ़ जाता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "छोटे processes के इंतजार से औसत waiting time बढ़ जाता है।",
+      "explanation_hi": "छोटे processes के इंतजार से औसत waiting time बढ़ जाता है।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Convoy effect किस scheduling से सबसे अधिक जुड़ा है?",
+      "question_text_hi": "Convoy effect किस scheduling से सबसे अधिक जुड़ा है?",
+      "options": {
+        "A": {
+          "text": "Round Robin",
+          "text_hi": "Round Robin",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Priority preemptive",
+          "text_hi": "Priority preemptive",
+          "is_correct": false
+        },
+        "C": {
+          "text": "FCFS",
+          "text_hi": "FCFS",
+          "is_correct": true
+        },
+        "D": {
+          "text": "SRTF",
+          "text_hi": "SRTF",
+          "is_correct": false
+        }
+      },
+      "explanation": "Convoy effect मुख्यतः FCFS (non-preemptive) में दिखता है।",
+      "explanation_hi": "Convoy effect मुख्यतः FCFS (non-preemptive) में दिखता है।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Gantt chart का उपयोग किसलिए होता है?",
+      "question_text_hi": "Gantt chart का उपयोग किसलिए होता है?",
+      "options": {
+        "A": {
+          "text": "Processes के CPU पर चलने के क्रम और समय को दिखाने के लिए",
+          "text_hi": "Processes के CPU पर चलने के क्रम और समय को दिखाने के लिए",
+          "is_correct": true
+        },
+        "B": {
+          "text": "BIOS के लिए",
+          "text_hi": "BIOS के लिए",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नेटवर्क के लिए",
+          "text_hi": "नेटवर्क के लिए",
+          "is_correct": false
+        },
+        "D": {
+          "text": "फाइलें बनाने के लिए",
+          "text_hi": "फाइलें बनाने के लिए",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart में समय-रेखा पर processes का निष्पादन दिखाया जाता है।",
+      "explanation_hi": "Gantt chart में समय-रेखा पर processes का निष्पादन दिखाया जाता है।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Turnaround Time का सूत्र क्या है?",
+      "question_text_hi": "Turnaround Time का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "text": "BT − AT",
+          "text_hi": "BT − AT",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CT − AT",
+          "text_hi": "CT − AT",
+          "is_correct": true
+        },
+        "C": {
+          "text": "CT + AT",
+          "text_hi": "CT + AT",
+          "is_correct": false
+        },
+        "D": {
+          "text": "AT − CT",
+          "text_hi": "AT − CT",
+          "is_correct": false
+        }
+      },
+      "explanation": "TAT = Completion Time − Arrival Time।",
+      "explanation_hi": "TAT = Completion Time − Arrival Time।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Waiting Time का सूत्र क्या है?",
+      "question_text_hi": "Waiting Time का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "text": "AT − BT",
+          "text_hi": "AT − BT",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CT − AT",
+          "text_hi": "CT − AT",
+          "is_correct": false
+        },
+        "C": {
+          "text": "TAT − BT",
+          "text_hi": "TAT − BT",
+          "is_correct": true
+        },
+        "D": {
+          "text": "TAT + BT",
+          "text_hi": "TAT + BT",
+          "is_correct": false
+        }
+      },
+      "explanation": "WT = Turnaround Time − Burst Time।",
+      "explanation_hi": "WT = Turnaround Time − Burst Time।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "FCFS के उदाहरण में P1 (AT 0, BT 5) का Completion Time कितना है?",
+      "question_text_hi": "FCFS के उदाहरण में P1 (AT 0, BT 5) का Completion Time कितना है?",
+      "options": {
+        "A": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": true
+        },
+        "B": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        }
+      },
+      "explanation": "AT 0 और BT 5 वाले पहले process का CT = 0 + 5 = 5।",
+      "explanation_hi": "AT 0 और BT 5 वाले पहले process का CT = 0 + 5 = 5।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "FCFS में पहले आने वाले process का Waiting Time क्या होता है (AT = 0 पर)?",
+      "question_text_hi": "FCFS में पहले आने वाले process का Waiting Time क्या होता है (AT = 0 पर)?",
+      "options": {
+        "A": {
+          "text": "अनंत",
+          "text_hi": "अनंत",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": true
+        },
+        "C": {
+          "text": "BT के बराबर",
+          "text_hi": "BT के बराबर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "AT के बराबर",
+          "text_hi": "AT के बराबर",
+          "is_correct": false
+        }
+      },
+      "explanation": "पहले process को तुरंत CPU मिलता है, इसलिए WT = 0।",
+      "explanation_hi": "पहले process को तुरंत CPU मिलता है, इसलिए WT = 0।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Scheduling problem हल करने का पहला चरण क्या है?",
+      "question_text_hi": "Scheduling problem हल करने का पहला चरण क्या है?",
+      "options": {
+        "A": {
+          "text": "औसत निकालना",
+          "text_hi": "औसत निकालना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "WT निकालना",
+          "text_hi": "WT निकालना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "TAT निकालना",
+          "text_hi": "TAT निकालना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Gantt chart बनाना",
+          "text_hi": "Gantt chart बनाना",
+          "is_correct": true
+        }
+      },
+      "explanation": "पहले Gantt chart बनाकर CT निकाला जाता है, फिर TAT और WT।",
+      "explanation_hi": "पहले Gantt chart बनाकर CT निकाला जाता है, फिर TAT और WT।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Context switch में कौन सी जानकारी बदली जाती है?",
+      "question_text_hi": "Context switch में कौन सी जानकारी बदली जाती है?",
+      "options": {
+        "A": {
+          "text": "Process की state (PC, registers आदि)",
+          "text_hi": "Process की state (PC, registers आदि)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "मॉनिटर का रंग",
+          "text_hi": "मॉनिटर का रंग",
+          "is_correct": false
+        },
+        "C": {
+          "text": "फाइल का नाम",
+          "text_hi": "फाइल का नाम",
+          "is_correct": false
+        },
+        "D": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        }
+      },
+      "explanation": "Context switch में CPU registers सहित process की state सहेजी और लोड की जाती है।",
+      "explanation_hi": "Context switch में CPU registers सहित process की state सहेजी और लोड की जाती है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Context switch का समय किस प्रकार का होता है?",
+      "question_text_hi": "Context switch का समय किस प्रकार का होता है?",
+      "options": {
+        "A": {
+          "text": "उपयोगी कार्य",
+          "text_hi": "उपयोगी कार्य",
+          "is_correct": false
+        },
+        "B": {
+          "text": "ओवरहेड (उपयोगी कार्य नहीं)",
+          "text_hi": "ओवरहेड (उपयोगी कार्य नहीं)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "बूट कार्य",
+          "text_hi": "बूट कार्य",
+          "is_correct": false
+        },
+        "D": {
+          "text": "I/O कार्य",
+          "text_hi": "I/O कार्य",
+          "is_correct": false
+        }
+      },
+      "explanation": "Context switch के दौरान कोई उपयोगी user कार्य नहीं होता, इसलिए यह ओवरहेड है।",
+      "explanation_hi": "Context switch के दौरान कोई उपयोगी user कार्य नहीं होता, इसलिए यह ओवरहेड है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "PCB कौन बनाता है?",
+      "question_text_hi": "PCB कौन बनाता है?",
+      "options": {
+        "A": {
+          "text": "कंपाइलर",
+          "text_hi": "कंपाइलर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        },
+        "C": {
+          "text": "यूजर प्रोग्राम",
+          "text_hi": "यूजर प्रोग्राम",
+          "is_correct": false
+        },
+        "D": {
+          "text": "ऑपरेटिंग सिस्टम",
+          "text_hi": "ऑपरेटिंग सिस्टम",
+          "is_correct": true
+        }
+      },
+      "explanation": "Process बनने पर OS उसका PCB बनाता है।",
+      "explanation_hi": "Process बनने पर OS उसका PCB बनाता है।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Process के समाप्त होने पर उसके PCB का क्या होता है?",
+      "question_text_hi": "Process के समाप्त होने पर उसके PCB का क्या होता है?",
+      "options": {
+        "A": {
+          "text": "वह हमेशा रहता है",
+          "text_hi": "वह हमेशा रहता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "वह नया process बन जाता है",
+          "text_hi": "वह नया process बन जाता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "OS उसे हटा देता है",
+          "text_hi": "OS उसे हटा देता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "वह CPU में चला जाता है",
+          "text_hi": "वह CPU में चला जाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Terminate होने पर OS PCB और संसाधन मुक्त कर देता है।",
+      "explanation_hi": "Terminate होने पर OS PCB और संसाधन मुक्त कर देता है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Process तालिका (process table) में क्या होता है?",
+      "question_text_hi": "Process तालिका (process table) में क्या होता है?",
+      "options": {
+        "A": {
+          "text": "सभी processes के PCB की सूची",
+          "text_hi": "सभी processes के PCB की सूची",
+          "is_correct": true
+        },
+        "B": {
+          "text": "BIOS की सूची",
+          "text_hi": "BIOS की सूची",
+          "is_correct": false
+        },
+        "C": {
+          "text": "फाइलों की सूची",
+          "text_hi": "फाइलों की सूची",
+          "is_correct": false
+        },
+        "D": {
+          "text": "यूजर की सूची",
+          "text_hi": "यूजर की सूची",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS की process table में हर process का PCB दर्ज रहता है।",
+      "explanation_hi": "OS की process table में हर process का PCB दर्ज रहता है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "FCFS में एक बार CPU मिलने पर process क्या करता है?",
+      "question_text_hi": "FCFS में एक बार CPU मिलने पर process क्या करता है?",
+      "options": {
+        "A": {
+          "text": "हर quantum पर हटता है",
+          "text_hi": "हर quantum पर हटता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "पूरा होने या I/O माँगने तक चलता है",
+          "text_hi": "पूरा होने या I/O माँगने तक चलता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कभी नहीं चलता",
+          "text_hi": "कभी नहीं चलता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "तुरंत हटता है",
+          "text_hi": "तुरंत हटता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "FCFS non-preemptive है, इसलिए process स्वेच्छा से छोड़ने तक चलता है।",
+      "explanation_hi": "FCFS non-preemptive है, इसलिए process स्वेच्छा से छोड़ने तक चलता है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "FCFS कौन सी queue के क्रम का पालन करता है?",
+      "question_text_hi": "FCFS कौन सी queue के क्रम का पालन करता है?",
+      "options": {
+        "A": {
+          "text": "Priority क्रम",
+          "text_hi": "Priority क्रम",
+          "is_correct": false
+        },
+        "B": {
+          "text": "BT का क्रम",
+          "text_hi": "BT का क्रम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Ready queue का आगमन क्रम",
+          "text_hi": "Ready queue का आगमन क्रम",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Alphabet क्रम",
+          "text_hi": "Alphabet क्रम",
+          "is_correct": false
+        }
+      },
+      "explanation": "Ready queue में आने के क्रम से ही CPU मिलता है।",
+      "explanation_hi": "Ready queue में आने के क्रम से ही CPU मिलता है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "औसत Turnaround Time कैसे निकाला जाता है?",
+      "question_text_hi": "औसत Turnaround Time कैसे निकाला जाता है?",
+      "options": {
+        "A": {
+          "text": "सभी CT का गुणा",
+          "text_hi": "सभी CT का गुणा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सभी BT का योग",
+          "text_hi": "सभी BT का योग",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सभी AT का योग",
+          "text_hi": "सभी AT का योग",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सभी TAT का योग ÷ processes की संख्या",
+          "text_hi": "सभी TAT का योग ÷ processes की संख्या",
+          "is_correct": true
+        }
+      },
+      "explanation": "औसत TAT = कुल TAT / processes की संख्या।",
+      "explanation_hi": "औसत TAT = कुल TAT / processes की संख्या।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "औसत Waiting Time कैसे निकाला जाता है?",
+      "question_text_hi": "औसत Waiting Time कैसे निकाला जाता है?",
+      "options": {
+        "A": {
+          "text": "सभी AT का योग",
+          "text_hi": "सभी AT का योग",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सबसे बड़ा WT",
+          "text_hi": "सबसे बड़ा WT",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सभी CT का योग",
+          "text_hi": "सभी CT का योग",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सभी WT का योग ÷ processes की संख्या",
+          "text_hi": "सभी WT का योग ÷ processes की संख्या",
+          "is_correct": true
+        }
+      },
+      "explanation": "औसत WT = कुल WT / processes की संख्या।",
+      "explanation_hi": "औसत WT = कुल WT / processes की संख्या।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "FCFS में Response Time और Waiting Time का संबंध (बिना I/O) क्या है?",
+      "question_text_hi": "FCFS में Response Time और Waiting Time का संबंध (बिना I/O) क्या है?",
+      "options": {
+        "A": {
+          "text": "Response अधिक",
+          "text_hi": "Response अधिक",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Waiting शून्य",
+          "text_hi": "Waiting शून्य",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोनों बराबर",
+          "text_hi": "दोनों बराबर",
+          "is_correct": true
+        },
+        "D": {
+          "text": "दोनों शून्य",
+          "text_hi": "दोनों शून्य",
+          "is_correct": false
+        }
+      },
+      "explanation": "Non-preemptive FCFS में पहली बार मिलने पर process पूरा चलता है, इसलिए RT = WT।",
+      "explanation_hi": "Non-preemptive FCFS में पहली बार मिलने पर process पूरा चलता है, इसलिए RT = WT।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "PCB में कौन सी जानकारी नहीं होती?",
+      "question_text_hi": "PCB में कौन सी जानकारी नहीं होती?",
+      "options": {
+        "A": {
+          "text": "PID",
+          "text_hi": "PID",
+          "is_correct": false
+        },
+        "B": {
+          "text": "मॉनिटर का रिजॉल्यूशन",
+          "text_hi": "मॉनिटर का रिजॉल्यूशन",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Program counter",
+          "text_hi": "Program counter",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process state",
+          "text_hi": "Process state",
+          "is_correct": false
+        }
+      },
+      "explanation": "मॉनिटर का रिजॉल्यूशन process से संबंधित नहीं है, इसलिए PCB में नहीं रहता।",
+      "explanation_hi": "मॉनिटर का रिजॉल्यूशन process से संबंधित नहीं है, इसलिए PCB में नहीं रहता।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Dispatcher किसके द्वारा चुने गए process को CPU देता है?",
+      "question_text_hi": "Dispatcher किसके द्वारा चुने गए process को CPU देता है?",
+      "options": {
+        "A": {
+          "text": "Short-term scheduler",
+          "text_hi": "Short-term scheduler",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Compiler",
+          "text_hi": "Compiler",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Medium-term scheduler",
+          "text_hi": "Medium-term scheduler",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Long-term scheduler",
+          "text_hi": "Long-term scheduler",
+          "is_correct": false
+        }
+      },
+      "explanation": "Short-term scheduler के चयन के बाद dispatcher CPU सौंपता है।",
+      "explanation_hi": "Short-term scheduler के चयन के बाद dispatcher CPU सौंपता है।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Dispatch में लगे समय को क्या कहते हैं?",
+      "question_text_hi": "Dispatch में लगे समय को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "text": "Dispatch latency",
+          "text_hi": "Dispatch latency",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Response time",
+          "text_hi": "Response time",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Arrival time",
+          "text_hi": "Arrival time",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Burst time",
+          "text_hi": "Burst time",
+          "is_correct": false
+        }
+      },
+      "explanation": "इसे dispatch latency कहते हैं।",
+      "explanation_hi": "इसे dispatch latency कहते हैं।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1108,
+      "difficulty": "easy",
+      "question_text": "Process के PCB के संदर्भ में 'priority' कहाँ रखी जाती है?",
+      "question_text_hi": "Process के PCB के संदर्भ में 'priority' कहाँ रखी जाती है?",
+      "options": {
+        "A": {
+          "text": "I/O status में",
+          "text_hi": "I/O status में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Scheduling information में",
+          "text_hi": "Scheduling information में",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Memory info में",
+          "text_hi": "Memory info में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Accounting में",
+          "text_hi": "Accounting में",
+          "is_correct": false
+        }
+      },
+      "explanation": "Priority scheduling जानकारी का भाग है।",
+      "explanation_hi": "Priority scheduling जानकारी का भाग है।"
+    }
+  ]
+}

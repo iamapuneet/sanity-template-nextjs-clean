@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 15: Primary Memory और RAM Size की गिनती – Hard Practice (50 प्रश्न)",
+  "slug": "os-lec-15-primary-memory-ram-size-hard",
+  "description": "Primary Memory और RAM Size की गिनती पर Hard स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "hard",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1117,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "किसी memory में 12 address lines और 16 data lines हैं। इसकी कुल capacity क्या होगी?",
+      "question_text_hi": "किसी memory में 12 address lines और 16 data lines हैं। इसकी कुल capacity क्या होगी?",
+      "options": {
+        "A": {
+          "text": "32 KB",
+          "text_hi": "32 KB",
+          "is_correct": false
+        },
+        "B": {
+          "text": "16 KB",
+          "text_hi": "16 KB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8 KB",
+          "text_hi": "8 KB",
+          "is_correct": true
+        },
+        "D": {
+          "text": "4 KB",
+          "text_hi": "4 KB",
+          "is_correct": false
+        }
+      },
+      "explanation": "Capacity = 2^12 × 16 bits = 4K × 16 bits = 8 KB।",
+      "explanation_hi": "Capacity = 2^12 × 16 bits = 4K × 16 bits = 8 KB।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "किसी byte-addressable memory में 32K बाइट की capacity है। कितनी address lines चाहिए?",
+      "question_text_hi": "किसी byte-addressable memory में 32K बाइट की capacity है। कितनी address lines चाहिए?",
+      "options": {
+        "A": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "B": {
+          "text": "15",
+          "text_hi": "15",
+          "is_correct": true
+        },
+        "C": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": false
+        },
+        "D": {
+          "text": "30",
+          "text_hi": "30",
+          "is_correct": false
+        }
+      },
+      "explanation": "Address lines = log2(locations) = log2(2^15) = 15।",
+      "explanation_hi": "Address lines = log2(locations) = log2(2^15) = 15।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "1K × 4 की RAM chips से 4K × 16 की memory बनानी है। कुल कितनी chips चाहिए?",
+      "question_text_hi": "1K × 4 की RAM chips से 4K × 16 की memory बनानी है। कुल कितनी chips चाहिए?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": true
+        }
+      },
+      "explanation": "Chips = ((4K)/(1K)) × (16/4) = 4 × 4 = 16।",
+      "explanation_hi": "Chips = ((4K)/(1K)) × (16/4) = 4 × 4 = 16।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "1K × 8 की chips से 4K × 8 की memory बनानी है। chip select के लिए decoder में कितनी input lines (address के ऊपरी bits) चाहिए?",
+      "question_text_hi": "1K × 8 की chips से 4K × 8 की memory बनानी है। chip select के लिए decoder में कितनी input lines (address के ऊपरी bits) चाहिए?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "4 chips को चुनने के लिए log2(4) = 2 select bits चाहिए।",
+      "explanation_hi": "4 chips को चुनने के लिए log2(4) = 2 select bits चाहिए।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "किसी memory की capacity 128 KB है और उसमें 16 address lines हैं। प्रत्येक word कितने bits का है (data lines)?",
+      "question_text_hi": "किसी memory की capacity 128 KB है और उसमें 16 address lines हैं। प्रत्येक word कितने bits का है (data lines)?",
+      "options": {
+        "A": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "64",
+          "text_hi": "64",
+          "is_correct": false
+        },
+        "D": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": true
+        }
+      },
+      "explanation": "Capacity = 2^16 × word size से word size = 128 KB / 2^16 स्थान = 16 bits।",
+      "explanation_hi": "Capacity = 2^16 × word size से word size = 128 KB / 2^16 स्थान = 16 bits।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "64 MB में कितने KB होते हैं?",
+      "question_text_hi": "64 MB में कितने KB होते हैं?",
+      "options": {
+        "A": {
+          "text": "65536",
+          "text_hi": "65536",
+          "is_correct": true
+        },
+        "B": {
+          "text": "32768",
+          "text_hi": "32768",
+          "is_correct": false
+        },
+        "C": {
+          "text": "64000",
+          "text_hi": "64000",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6400",
+          "text_hi": "6400",
+          "is_correct": false
+        }
+      },
+      "explanation": "1 MB = 1024 KB, इसलिए 64 MB = 65536 KB।",
+      "explanation_hi": "1 MB = 1024 KB, इसलिए 64 MB = 65536 KB।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "1K × 8 की RAM chip में कुल कितने bits स्टोर हो सकते हैं?",
+      "question_text_hi": "1K × 8 की RAM chip में कुल कितने bits स्टोर हो सकते हैं?",
+      "options": {
+        "A": {
+          "text": "9216",
+          "text_hi": "9216",
+          "is_correct": false
+        },
+        "B": {
+          "text": "16384",
+          "text_hi": "16384",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8192",
+          "text_hi": "8192",
+          "is_correct": true
+        },
+        "D": {
+          "text": "4096",
+          "text_hi": "4096",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल bits = locations × word size = 2^10 × 8 = 8192।",
+      "explanation_hi": "कुल bits = locations × word size = 2^10 × 8 = 8192।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "1K × 4 की chips से 8K × 8 की memory बनाने के लिए कुल कितनी chips चाहिए?",
+      "question_text_hi": "1K × 4 की chips से 8K × 8 की memory बनाने के लिए कुल कितनी chips चाहिए?",
+      "options": {
+        "A": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": false
+        },
+        "B": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": true
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        }
+      },
+      "explanation": "Chips = (8K/1K) × (8/4) = 8 × 2 = 16।",
+      "explanation_hi": "Chips = (8K/1K) × (8/4) = 8 × 2 = 16।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "किसी memory में 12 address lines और 8 data lines हैं। इसकी कुल capacity क्या होगी?",
+      "question_text_hi": "किसी memory में 12 address lines और 8 data lines हैं। इसकी कुल capacity क्या होगी?",
+      "options": {
+        "A": {
+          "text": "4 KB",
+          "text_hi": "4 KB",
+          "is_correct": true
+        },
+        "B": {
+          "text": "8 KB",
+          "text_hi": "8 KB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "16 KB",
+          "text_hi": "16 KB",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2 KB",
+          "text_hi": "2 KB",
+          "is_correct": false
+        }
+      },
+      "explanation": "Capacity = 2^12 × 8 bits = 4K × 8 bits = 4 KB।",
+      "explanation_hi": "Capacity = 2^12 × 8 bits = 4K × 8 bits = 4 KB।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "किसी byte-addressable memory में 4K बाइट की capacity है। कितनी address lines चाहिए?",
+      "question_text_hi": "किसी byte-addressable memory में 4K बाइट की capacity है। कितनी address lines चाहिए?",
+      "options": {
+        "A": {
+          "text": "24",
+          "text_hi": "24",
+          "is_correct": false
+        },
+        "B": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        },
+        "C": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": false
+        },
+        "D": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": true
+        }
+      },
+      "explanation": "Address lines = log2(locations) = log2(2^12) = 12।",
+      "explanation_hi": "Address lines = log2(locations) = log2(2^12) = 12।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "2K × 4 की RAM chips से 16K × 32 की memory बनानी है। कुल कितनी chips चाहिए?",
+      "question_text_hi": "2K × 4 की RAM chips से 16K × 32 की memory बनानी है। कुल कितनी chips चाहिए?",
+      "options": {
+        "A": {
+          "text": "128",
+          "text_hi": "128",
+          "is_correct": false
+        },
+        "B": {
+          "text": "64",
+          "text_hi": "64",
+          "is_correct": true
+        },
+        "C": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": false
+        },
+        "D": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        }
+      },
+      "explanation": "Chips = ((16K)/(2K)) × (32/4) = 8 × 8 = 64।",
+      "explanation_hi": "Chips = ((16K)/(2K)) × (32/4) = 8 × 8 = 64।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "2K × 8 की chips से 16K × 8 की memory बनानी है। chip select के लिए decoder में कितनी input lines (address के ऊपरी bits) चाहिए?",
+      "question_text_hi": "2K × 8 की chips से 16K × 8 की memory बनानी है। chip select के लिए decoder में कितनी input lines (address के ऊपरी bits) चाहिए?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "D": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        }
+      },
+      "explanation": "8 chips को चुनने के लिए log2(8) = 3 select bits चाहिए।",
+      "explanation_hi": "8 chips को चुनने के लिए log2(8) = 3 select bits चाहिए।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "किसी memory की capacity 16 KB है और उसमें 11 address lines हैं। प्रत्येक word कितने bits का है (data lines)?",
+      "question_text_hi": "किसी memory की capacity 16 KB है और उसमें 11 address lines हैं। प्रत्येक word कितने bits का है (data lines)?",
+      "options": {
+        "A": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        },
+        "B": {
+          "text": "64",
+          "text_hi": "64",
+          "is_correct": true
+        },
+        "C": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": false
+        },
+        "D": {
+          "text": "128",
+          "text_hi": "128",
+          "is_correct": false
+        }
+      },
+      "explanation": "Capacity = 2^11 × word size से word size = 16 KB / 2^11 स्थान = 64 bits।",
+      "explanation_hi": "Capacity = 2^11 × word size से word size = 16 KB / 2^11 स्थान = 64 bits।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "किसी memory में 18 address lines और 8 data lines हैं। इसकी कुल capacity क्या होगी?",
+      "question_text_hi": "किसी memory में 18 address lines और 8 data lines हैं। इसकी कुल capacity क्या होगी?",
+      "options": {
+        "A": {
+          "text": "256 KB",
+          "text_hi": "256 KB",
+          "is_correct": true
+        },
+        "B": {
+          "text": "512 KB",
+          "text_hi": "512 KB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1 MB",
+          "text_hi": "1 MB",
+          "is_correct": false
+        },
+        "D": {
+          "text": "128 KB",
+          "text_hi": "128 KB",
+          "is_correct": false
+        }
+      },
+      "explanation": "Capacity = 2^18 × 8 bits = 256K × 8 bits = 256 KB।",
+      "explanation_hi": "Capacity = 2^18 × 8 bits = 256K × 8 bits = 256 KB।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "किसी byte-addressable memory में 2M बाइट की capacity है। कितनी address lines चाहिए?",
+      "question_text_hi": "किसी byte-addressable memory में 2M बाइट की capacity है। कितनी address lines चाहिए?",
+      "options": {
+        "A": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": false
+        },
+        "B": {
+          "text": "22",
+          "text_hi": "22",
+          "is_correct": false
+        },
+        "C": {
+          "text": "21",
+          "text_hi": "21",
+          "is_correct": true
+        },
+        "D": {
+          "text": "42",
+          "text_hi": "42",
+          "is_correct": false
+        }
+      },
+      "explanation": "Address lines = log2(locations) = log2(2^21) = 21।",
+      "explanation_hi": "Address lines = log2(locations) = log2(2^21) = 21।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "2K × 8 की RAM chips से 16K × 16 की memory बनानी है। कुल कितनी chips चाहिए?",
+      "question_text_hi": "2K × 8 की RAM chips से 16K × 16 की memory बनानी है। कुल कितनी chips चाहिए?",
+      "options": {
+        "A": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "B": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "C": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": false
+        },
+        "D": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": true
+        }
+      },
+      "explanation": "Chips = ((16K)/(2K)) × (16/8) = 8 × 2 = 16।",
+      "explanation_hi": "Chips = ((16K)/(2K)) × (16/8) = 8 × 2 = 16।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "किसी memory की capacity 4 KB है और उसमें 10 address lines हैं। प्रत्येक word कितने bits का है (data lines)?",
+      "question_text_hi": "किसी memory की capacity 4 KB है और उसमें 10 address lines हैं। प्रत्येक word कितने bits का है (data lines)?",
+      "options": {
+        "A": {
+          "text": "128",
+          "text_hi": "128",
+          "is_correct": false
+        },
+        "B": {
+          "text": "64",
+          "text_hi": "64",
+          "is_correct": false
+        },
+        "C": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "D": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": true
+        }
+      },
+      "explanation": "Capacity = 2^10 × word size से word size = 4 KB / 2^10 स्थान = 32 bits।",
+      "explanation_hi": "Capacity = 2^10 × word size से word size = 4 KB / 2^10 स्थान = 32 bits।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "4 KB में कितने बाइट होते हैं?",
+      "question_text_hi": "4 KB में कितने बाइट होते हैं?",
+      "options": {
+        "A": {
+          "text": "2048",
+          "text_hi": "2048",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4096",
+          "text_hi": "4096",
+          "is_correct": true
+        },
+        "C": {
+          "text": "32768",
+          "text_hi": "32768",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4000",
+          "text_hi": "4000",
+          "is_correct": false
+        }
+      },
+      "explanation": "1 KB = 1024 बाइट, इसलिए 4 KB = 4 × 1024 = 4096 बाइट।",
+      "explanation_hi": "1 KB = 1024 बाइट, इसलिए 4 KB = 4 × 1024 = 4096 बाइट।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "16K × 8 की RAM chip में कुल कितने bits स्टोर हो सकते हैं?",
+      "question_text_hi": "16K × 8 की RAM chip में कुल कितने bits स्टोर हो सकते हैं?",
+      "options": {
+        "A": {
+          "text": "131072",
+          "text_hi": "131072",
+          "is_correct": true
+        },
+        "B": {
+          "text": "65536",
+          "text_hi": "65536",
+          "is_correct": false
+        },
+        "C": {
+          "text": "147456",
+          "text_hi": "147456",
+          "is_correct": false
+        },
+        "D": {
+          "text": "262144",
+          "text_hi": "262144",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल bits = locations × word size = 2^14 × 8 = 131072।",
+      "explanation_hi": "कुल bits = locations × word size = 2^14 × 8 = 131072।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "1K × 8 की chips से 16K × 8 की memory बनाने के लिए कुल कितनी chips चाहिए?",
+      "question_text_hi": "1K × 8 की chips से 16K × 8 की memory बनाने के लिए कुल कितनी chips चाहिए?",
+      "options": {
+        "A": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": true
+        },
+        "D": {
+          "text": "17",
+          "text_hi": "17",
+          "is_correct": false
+        }
+      },
+      "explanation": "Chips = (16K/1K) × (8/8) = 16 × 1 = 16।",
+      "explanation_hi": "Chips = (16K/1K) × (8/8) = 16 × 1 = 16।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "एक 32-bit address bus वाला सिस्टम byte-addressable है। अधिकतम कितनी RAM सीधे addressable है?",
+      "question_text_hi": "एक 32-bit address bus वाला सिस्टम byte-addressable है। अधिकतम कितनी RAM सीधे addressable है?",
+      "options": {
+        "A": {
+          "text": "32 GB",
+          "text_hi": "32 GB",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8 GB",
+          "text_hi": "8 GB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2 GB",
+          "text_hi": "2 GB",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4 GB",
+          "text_hi": "4 GB",
+          "is_correct": true
+        }
+      },
+      "explanation": "सही उत्तर '4 GB' है। 2^32 बाइट = 4 GB।",
+      "explanation_hi": "सही उत्तर '4 GB' है। 2^32 बाइट = 4 GB।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "एक 64-bit address bus (सैद्धांतिक) से कितनी addressable memory बनती है?",
+      "question_text_hi": "एक 64-bit address bus (सैद्धांतिक) से कितनी addressable memory बनती है?",
+      "options": {
+        "A": {
+          "text": "64 बाइट",
+          "text_hi": "64 बाइट",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2^64 बाइट",
+          "text_hi": "2^64 बाइट",
+          "is_correct": true
+        },
+        "C": {
+          "text": "2^32 बाइट",
+          "text_hi": "2^32 बाइट",
+          "is_correct": false
+        },
+        "D": {
+          "text": "64 GB",
+          "text_hi": "64 GB",
+          "is_correct": false
+        }
+      },
+      "explanation": "n-bit address से 2^n locations बनते हैं।",
+      "explanation_hi": "n-bit address से 2^n locations बनते हैं।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "कौन सा कथन सही है? (SRAM बनाम DRAM)",
+      "question_text_hi": "कौन सा कथन सही है? (SRAM बनाम DRAM)",
+      "options": {
+        "A": {
+          "text": "SRAM को refresh चाहिए",
+          "text_hi": "SRAM को refresh चाहिए",
+          "is_correct": false
+        },
+        "B": {
+          "text": "SRAM धीमी, DRAM तेज़",
+          "text_hi": "SRAM धीमी, DRAM तेज़",
+          "is_correct": false
+        },
+        "C": {
+          "text": "SRAM तेज़ पर महँगी है, DRAM धीमी पर सस्ती",
+          "text_hi": "SRAM तेज़ पर महँगी है, DRAM धीमी पर सस्ती",
+          "is_correct": true
+        },
+        "D": {
+          "text": "दोनों समान",
+          "text_hi": "दोनों समान",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह SRAM और DRAM का मूल अंतर है।",
+      "explanation_hi": "यह SRAM और DRAM का मूल अंतर है।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "कौन सा कथन गलत है? (ROM के बारे में)",
+      "question_text_hi": "कौन सा कथन गलत है? (ROM के बारे में)",
+      "options": {
+        "A": {
+          "text": "ROM volatile होती है",
+          "text_hi": "ROM volatile होती है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "PROM एक बार प्रोग्राम होती है",
+          "text_hi": "PROM एक बार प्रोग्राम होती है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "EPROM को UV से मिटाया जाता है",
+          "text_hi": "EPROM को UV से मिटाया जाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "ROM non-volatile होती है",
+          "text_hi": "ROM non-volatile होती है",
+          "is_correct": false
+        }
+      },
+      "explanation": "ROM non-volatile है; इसे volatile कहना गलत है।",
+      "explanation_hi": "ROM non-volatile है; इसे volatile कहना गलत है।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "512K × 8 की memory के लिए address lines और data lines क्रमशः कितनी होंगी?",
+      "question_text_hi": "512K × 8 की memory के लिए address lines और data lines क्रमशः कितनी होंगी?",
+      "options": {
+        "A": {
+          "text": "18 और 8",
+          "text_hi": "18 और 8",
+          "is_correct": false
+        },
+        "B": {
+          "text": "19 और 8",
+          "text_hi": "19 और 8",
+          "is_correct": true
+        },
+        "C": {
+          "text": "20 और 8",
+          "text_hi": "20 और 8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "19 और 16",
+          "text_hi": "19 और 16",
+          "is_correct": false
+        }
+      },
+      "explanation": "512K = 2^19 locations, इसलिए 19 address lines और 8 data lines।",
+      "explanation_hi": "512K = 2^19 locations, इसलिए 19 address lines और 8 data lines।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "2M × 16 की memory के लिए address lines और capacity (बाइट में) क्या होंगी?",
+      "question_text_hi": "2M × 16 की memory के लिए address lines और capacity (बाइट में) क्या होंगी?",
+      "options": {
+        "A": {
+          "text": "21 lines और 2 MB",
+          "text_hi": "21 lines और 2 MB",
+          "is_correct": false
+        },
+        "B": {
+          "text": "22 lines और 4 MB",
+          "text_hi": "22 lines और 4 MB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "20 lines और 2 MB",
+          "text_hi": "20 lines और 2 MB",
+          "is_correct": false
+        },
+        "D": {
+          "text": "21 lines और 4 MB",
+          "text_hi": "21 lines और 4 MB",
+          "is_correct": true
+        }
+      },
+      "explanation": "2M = 2^21 locations, इसलिए 21 lines; capacity = 2^21 × 2 बाइट = 4 MB।",
+      "explanation_hi": "2M = 2^21 locations, इसलिए 21 lines; capacity = 2^21 × 2 बाइट = 4 MB।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "16K × 32 की memory के लिए address lines और capacity क्या होंगी?",
+      "question_text_hi": "16K × 32 की memory के लिए address lines और capacity क्या होंगी?",
+      "options": {
+        "A": {
+          "text": "14 lines और 64 KB",
+          "text_hi": "14 lines और 64 KB",
+          "is_correct": true
+        },
+        "B": {
+          "text": "14 lines और 16 KB",
+          "text_hi": "14 lines और 16 KB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "16 lines और 64 KB",
+          "text_hi": "16 lines और 64 KB",
+          "is_correct": false
+        },
+        "D": {
+          "text": "13 lines और 64 KB",
+          "text_hi": "13 lines और 64 KB",
+          "is_correct": false
+        }
+      },
+      "explanation": "16K = 2^14 locations, इसलिए 14 lines; capacity = 2^14 × 4 बाइट = 64 KB।",
+      "explanation_hi": "16K = 2^14 locations, इसलिए 14 lines; capacity = 2^14 × 4 बाइट = 64 KB।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "1K × 4 की chips से 2K × 8 की memory बनाने के लिए कितनी chips चाहिए?",
+      "question_text_hi": "1K × 4 की chips से 2K × 8 की memory बनाने के लिए कितनी chips चाहिए?",
+      "options": {
+        "A": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "B": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "D": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        }
+      },
+      "explanation": "(2K/1K) × (8/4) = 2 × 2 = 4।",
+      "explanation_hi": "(2K/1K) × (8/4) = 2 × 2 = 4।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "2K × 8 की chips से 16K × 16 की memory बनाने के लिए कितनी chips चाहिए?",
+      "question_text_hi": "2K × 8 की chips से 16K × 16 की memory बनाने के लिए कितनी chips चाहिए?",
+      "options": {
+        "A": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": true
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        }
+      },
+      "explanation": "(16K/2K) × (16/8) = 8 × 2 = 16।",
+      "explanation_hi": "(16K/2K) × (16/8) = 8 × 2 = 16।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "512 × 4 की chips से 4K × 8 की memory बनाने के लिए कितनी chips चाहिए?",
+      "question_text_hi": "512 × 4 की chips से 4K × 8 की memory बनाने के लिए कितनी chips चाहिए?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": false
+        },
+        "C": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": true
+        },
+        "D": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        }
+      },
+      "explanation": "(4K/512) × (8/4) = 8 × 2 = 16।",
+      "explanation_hi": "(4K/512) × (8/4) = 8 × 2 = 16।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "यदि कुल memory 64 KB है और हर chip 8 KB की है, तो कितनी chips चाहिए?",
+      "question_text_hi": "यदि कुल memory 64 KB है और हर chip 8 KB की है, तो कितनी chips चाहिए?",
+      "options": {
+        "A": {
+          "text": "64",
+          "text_hi": "64",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": true
+        },
+        "C": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '8' है। 64 KB / 8 KB = 8 chips।",
+      "explanation_hi": "सही उत्तर '8' है। 64 KB / 8 KB = 8 chips।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "कुल memory 1 MB है और हर chip 128 KB की है। कितनी chips चाहिए?",
+      "question_text_hi": "कुल memory 1 MB है और हर chip 128 KB की है। कितनी chips चाहिए?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "128",
+          "text_hi": "128",
+          "is_correct": false
+        },
+        "C": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "D": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": true
+        }
+      },
+      "explanation": "1 MB / 128 KB = 1024/128 = 8।",
+      "explanation_hi": "1 MB / 128 KB = 1024/128 = 8।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "8 chips के लिए chip select हेतु decoder में कितनी input lines चाहिए?",
+      "question_text_hi": "8 chips के लिए chip select हेतु decoder में कितनी input lines चाहिए?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        }
+      },
+      "explanation": "सही उत्तर '3' है। log2(8) = 3 select bits।",
+      "explanation_hi": "सही उत्तर '3' है। log2(8) = 3 select bits।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "16 chips के लिए chip select के लिए decoder में कितनी input lines चाहिए?",
+      "question_text_hi": "16 chips के लिए chip select के लिए decoder में कितनी input lines चाहिए?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "B": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '4' है। log2(16) = 4।",
+      "explanation_hi": "सही उत्तर '4' है। log2(16) = 4।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "कुल address lines 16 हैं और हर chip 1K locations की है। chip select के लिए कितने bits बचे?",
+      "question_text_hi": "कुल address lines 16 हैं और हर chip 1K locations की है। chip select के लिए कितने bits बचे?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        },
+        "D": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        }
+      },
+      "explanation": "1K = 2^10, इसलिए chip के भीतर 10 lines; बचे हुए 16 − 10 = 6 select bits।",
+      "explanation_hi": "1K = 2^10, इसलिए chip के भीतर 10 lines; बचे हुए 16 − 10 = 6 select bits।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "कुल 20 address lines में प्रत्येक chip 4K locations की है। chip-internal address lines कितनी होंगी?",
+      "question_text_hi": "कुल 20 address lines में प्रत्येक chip 4K locations की है। chip-internal address lines कितनी होंगी?",
+      "options": {
+        "A": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "B": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": true
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": false
+        }
+      },
+      "explanation": "4K = 2^12 locations, इसलिए 12 lines।",
+      "explanation_hi": "4K = 2^12 locations, इसलिए 12 lines।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "एक सिस्टम में 28-bit address है। chip 16K locations की है। chip select के लिए कितने bits चाहिए?",
+      "question_text_hi": "एक सिस्टम में 28-bit address है। chip 16K locations की है। chip select के लिए कितने bits चाहिए?",
+      "options": {
+        "A": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": true
+        },
+        "B": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "C": {
+          "text": "28",
+          "text_hi": "28",
+          "is_correct": false
+        },
+        "D": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        }
+      },
+      "explanation": "chip internal 14 lines (16K = 2^14); शेष 28 − 14 = 14 bits select के लिए।",
+      "explanation_hi": "chip internal 14 lines (16K = 2^14); शेष 28 − 14 = 14 bits select के लिए।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "कौन सी memory में 'refresh' की जरूरत नहीं है?",
+      "question_text_hi": "कौन सी memory में 'refresh' की जरूरत नहीं है?",
+      "options": {
+        "A": {
+          "text": "दोनों",
+          "text_hi": "दोनों",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "DRAM",
+          "text_hi": "DRAM",
+          "is_correct": false
+        },
+        "D": {
+          "text": "SRAM",
+          "text_hi": "SRAM",
+          "is_correct": true
+        }
+      },
+      "explanation": "SRAM flip-flop आधारित है और उसे refresh नहीं चाहिए।",
+      "explanation_hi": "SRAM flip-flop आधारित है और उसे refresh नहीं चाहिए।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "कौन सी memory पर BIOS रखा जाता है?",
+      "question_text_hi": "कौन सी memory पर BIOS रखा जाता है?",
+      "options": {
+        "A": {
+          "text": "Register",
+          "text_hi": "Register",
+          "is_correct": false
+        },
+        "B": {
+          "text": "DRAM",
+          "text_hi": "DRAM",
+          "is_correct": false
+        },
+        "C": {
+          "text": "ROM/Flash",
+          "text_hi": "ROM/Flash",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Cache",
+          "text_hi": "Cache",
+          "is_correct": false
+        }
+      },
+      "explanation": "BIOS को स्थायी रूप से रखने के लिए non-volatile memory चाहिए।",
+      "explanation_hi": "BIOS को स्थायी रूप से रखने के लिए non-volatile memory चाहिए।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "CPU, cache, RAM और SSD में से कौन सबसे अधिक capacity वाला होता है?",
+      "question_text_hi": "CPU, cache, RAM और SSD में से कौन सबसे अधिक capacity वाला होता है?",
+      "options": {
+        "A": {
+          "text": "RAM",
+          "text_hi": "RAM",
+          "is_correct": false
+        },
+        "B": {
+          "text": "SSD",
+          "text_hi": "SSD",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Cache",
+          "text_hi": "Cache",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU",
+          "text_hi": "CPU",
+          "is_correct": false
+        }
+      },
+      "explanation": "Secondary storage सबसे बड़ा होता है।",
+      "explanation_hi": "Secondary storage सबसे बड़ा होता है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "एक सिस्टम 1 GB RAM के साथ है और address bus 32-bit है। भविष्य में अधिकतम कितनी RAM लगाई जा सकती है?",
+      "question_text_hi": "एक सिस्टम 1 GB RAM के साथ है और address bus 32-bit है। भविष्य में अधिकतम कितनी RAM लगाई जा सकती है?",
+      "options": {
+        "A": {
+          "text": "4 GB",
+          "text_hi": "4 GB",
+          "is_correct": true
+        },
+        "B": {
+          "text": "8 GB",
+          "text_hi": "8 GB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2 GB",
+          "text_hi": "2 GB",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1 GB",
+          "text_hi": "1 GB",
+          "is_correct": false
+        }
+      },
+      "explanation": "32-bit address bus से अधिकतम 2^32 = 4 GB addressable है।",
+      "explanation_hi": "32-bit address bus से अधिकतम 2^32 = 4 GB addressable है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "यदि एक memory में 2^20 locations और 16-bit word हैं, तो कुल bits कितने हैं?",
+      "question_text_hi": "यदि एक memory में 2^20 locations और 16-bit word हैं, तो कुल bits कितने हैं?",
+      "options": {
+        "A": {
+          "text": "2^36",
+          "text_hi": "2^36",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2^24",
+          "text_hi": "2^24",
+          "is_correct": true
+        },
+        "C": {
+          "text": "2^20",
+          "text_hi": "2^20",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2^16",
+          "text_hi": "2^16",
+          "is_correct": false
+        }
+      },
+      "explanation": "2^20 × 16 = 2^20 × 2^4 = 2^24 bits।",
+      "explanation_hi": "2^20 × 16 = 2^20 × 2^4 = 2^24 bits।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "किसी memory में 2^20 locations और 16-bit word हैं। उसका आकार बाइट में क्या होगा?",
+      "question_text_hi": "किसी memory में 2^20 locations और 16-bit word हैं। उसका आकार बाइट में क्या होगा?",
+      "options": {
+        "A": {
+          "text": "1 MB",
+          "text_hi": "1 MB",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4 MB",
+          "text_hi": "4 MB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2 MB",
+          "text_hi": "2 MB",
+          "is_correct": true
+        },
+        "D": {
+          "text": "16 MB",
+          "text_hi": "16 MB",
+          "is_correct": false
+        }
+      },
+      "explanation": "2^24 bits / 8 = 2^21 बाइट = 2 MB।",
+      "explanation_hi": "2^24 bits / 8 = 2^21 बाइट = 2 MB।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "एक सिस्टम में 40 address lines और 8 data lines हैं। कुल capacity क्या है?",
+      "question_text_hi": "एक सिस्टम में 40 address lines और 8 data lines हैं। कुल capacity क्या है?",
+      "options": {
+        "A": {
+          "text": "4 GB",
+          "text_hi": "4 GB",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1 PB",
+          "text_hi": "1 PB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1 GB",
+          "text_hi": "1 GB",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1 TB",
+          "text_hi": "1 TB",
+          "is_correct": true
+        }
+      },
+      "explanation": "सही उत्तर '1 TB' है। 2^40 × 1 बाइट = 1 TB।",
+      "explanation_hi": "सही उत्तर '1 TB' है। 2^40 × 1 बाइट = 1 TB।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "2^n × m bits की memory में m का संबंध किससे है?",
+      "question_text_hi": "2^n × m bits की memory में m का संबंध किससे है?",
+      "options": {
+        "A": {
+          "text": "Data lines (word size)",
+          "text_hi": "Data lines (word size)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "locations",
+          "text_hi": "locations",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Address lines",
+          "text_hi": "Address lines",
+          "is_correct": false
+        },
+        "D": {
+          "text": "chips की संख्या",
+          "text_hi": "chips की संख्या",
+          "is_correct": false
+        }
+      },
+      "explanation": "m word size है, इसलिए data lines के बराबर।",
+      "explanation_hi": "m word size है, इसलिए data lines के बराबर।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "यदि memory capacity 4 KB है और word size 8 bits है, तो locations की संख्या क्या होगी?",
+      "question_text_hi": "यदि memory capacity 4 KB है और word size 8 bits है, तो locations की संख्या क्या होगी?",
+      "options": {
+        "A": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8192",
+          "text_hi": "8192",
+          "is_correct": false
+        },
+        "C": {
+          "text": "512",
+          "text_hi": "512",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4096",
+          "text_hi": "4096",
+          "is_correct": true
+        }
+      },
+      "explanation": "4 KB = 4096 बाइट और word 1 बाइट, इसलिए 4096 locations।",
+      "explanation_hi": "4 KB = 4096 बाइट और word 1 बाइट, इसलिए 4096 locations।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "यदि memory capacity 4 KB है और word size 16 bits है, तो locations की संख्या क्या होगी?",
+      "question_text_hi": "यदि memory capacity 4 KB है और word size 16 bits है, तो locations की संख्या क्या होगी?",
+      "options": {
+        "A": {
+          "text": "8192",
+          "text_hi": "8192",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2048",
+          "text_hi": "2048",
+          "is_correct": true
+        },
+        "C": {
+          "text": "1024",
+          "text_hi": "1024",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4096",
+          "text_hi": "4096",
+          "is_correct": false
+        }
+      },
+      "explanation": "4096 बाइट / 2 बाइट = 2048 locations।",
+      "explanation_hi": "4096 बाइट / 2 बाइट = 2048 locations।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "ऊपर की memory (4 KB, 16-bit word) के लिए address lines कितनी होंगी?",
+      "question_text_hi": "ऊपर की memory (4 KB, 16-bit word) के लिए address lines कितनी होंगी?",
+      "options": {
+        "A": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "B": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "C": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": true
+        },
+        "D": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": false
+        }
+      },
+      "explanation": "2048 = 2^11 locations, इसलिए 11 lines।",
+      "explanation_hi": "2048 = 2^11 locations, इसलिए 11 lines।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "एक बाइट-address सिस्टम में 2 बाइट का word पढ़ने के लिए address bus कितने bits का रहेगा यदि memory 64 KB है?",
+      "question_text_hi": "एक बाइट-address सिस्टम में 2 बाइट का word पढ़ने के लिए address bus कितने bits का रहेगा यदि memory 64 KB है?",
+      "options": {
+        "A": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": true
+        },
+        "B": {
+          "text": "17",
+          "text_hi": "17",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "15",
+          "text_hi": "15",
+          "is_correct": false
+        }
+      },
+      "explanation": "Byte-addressable 64 KB के लिए 16 bits ही चाहिए, चाहे word का आकार जो भी हो।",
+      "explanation_hi": "Byte-addressable 64 KB के लिए 16 bits ही चाहिए, चाहे word का आकार जो भी हो।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "hard",
+      "question_text": "परीक्षा में 'log₂' की गिनती का क्या महत्व है?",
+      "question_text_hi": "परीक्षा में 'log₂' की गिनती का क्या महत्व है?",
+      "options": {
+        "A": {
+          "text": "disk के लिए",
+          "text_hi": "disk के लिए",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Address lines निकालने के लिए",
+          "text_hi": "Address lines निकालने के लिए",
+          "is_correct": true
+        },
+        "C": {
+          "text": "CPU scheduling के लिए",
+          "text_hi": "CPU scheduling के लिए",
+          "is_correct": false
+        },
+        "D": {
+          "text": "deadlock के लिए",
+          "text_hi": "deadlock के लिए",
+          "is_correct": false
+        }
+      },
+      "explanation": "Address lines = log2(locations), इसलिए log की सहज गिनती जरूरी है।",
+      "explanation_hi": "Address lines = log2(locations), इसलिए log की सहज गिनती जरूरी है।"
+    }
+  ]
+}

@@ -38,6 +38,8 @@ export async function GET(req: NextRequest) {
         b.created_at AS bookmarked_at,
         q.question_text,
         q.question_text_hi,
+        q.question_media,
+        q.explanation_media,
         q.question_type,
         q.difficulty,
         q.explanation,

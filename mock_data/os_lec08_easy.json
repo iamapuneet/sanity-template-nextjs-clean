@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 8: Round Robin और Priority Scheduling – Easy Practice (50 प्रश्न)",
+  "slug": "os-lec-08-rr-and-priority-easy",
+  "description": "Round Robin और Priority Scheduling पर Easy स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "easy",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1110,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Round Robin में ready queue किस क्रम में चलती है?",
+      "question_text_hi": "Round Robin में ready queue किस क्रम में चलती है?",
+      "options": {
+        "A": {
+          "text": "Priority क्रम में",
+          "text_hi": "Priority क्रम में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "BT के क्रम में",
+          "text_hi": "BT के क्रम में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "LIFO क्रम में",
+          "text_hi": "LIFO क्रम में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "FIFO क्रम में",
+          "text_hi": "FIFO क्रम में",
+          "is_correct": true
+        }
+      },
+      "explanation": "RR में ready queue FIFO क्रम में चलती है और हर process को बारी मिलती है।",
+      "explanation_hi": "RR में ready queue FIFO क्रम में चलती है और हर process को बारी मिलती है।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Round Robin में हर process अधिकतम कितनी देर लगातार चलता है?",
+      "question_text_hi": "Round Robin में हर process अधिकतम कितनी देर लगातार चलता है?",
+      "options": {
+        "A": {
+          "text": "1 सेकंड हमेशा",
+          "text_hi": "1 सेकंड हमेशा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "एक time quantum तक",
+          "text_hi": "एक time quantum तक",
+          "is_correct": true
+        },
+        "D": {
+          "text": "पूरा होने तक",
+          "text_hi": "पूरा होने तक",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर process को एक बार में अधिकतम एक time quantum तक CPU मिलता है।",
+      "explanation_hi": "हर process को एक बार में अधिकतम एक time quantum तक CPU मिलता है।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Round Robin में time quantum बहुत बड़ा हो तो यह किसके जैसा हो जाता है?",
+      "question_text_hi": "Round Robin में time quantum बहुत बड़ा हो तो यह किसके जैसा हो जाता है?",
+      "options": {
+        "A": {
+          "text": "FCFS",
+          "text_hi": "FCFS",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Priority",
+          "text_hi": "Priority",
+          "is_correct": false
+        },
+        "C": {
+          "text": "SJF",
+          "text_hi": "SJF",
+          "is_correct": false
+        },
+        "D": {
+          "text": "SRTF",
+          "text_hi": "SRTF",
+          "is_correct": false
+        }
+      },
+      "explanation": "बहुत बड़े quantum में हर process एक बार में पूरा हो जाता है, इसलिए RR, FCFS जैसा हो जाता है।",
+      "explanation_hi": "बहुत बड़े quantum में हर process एक बार में पूरा हो जाता है, इसलिए RR, FCFS जैसा हो जाता है।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Round Robin में time quantum बहुत छोटा हो तो क्या होता है?",
+      "question_text_hi": "Round Robin में time quantum बहुत छोटा हो तो क्या होता है?",
+      "options": {
+        "A": {
+          "text": "CPU बंद हो जाता है",
+          "text_hi": "CPU बंद हो जाता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Context switch बहुत बढ़ते हैं और ओवरहेड बढ़ता है",
+          "text_hi": "Context switch बहुत बढ़ते हैं और ओवरहेड बढ़ता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Context switch शून्य हो जाते हैं",
+          "text_hi": "Context switch शून्य हो जाते हैं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Starvation हो जाता है",
+          "text_hi": "Starvation हो जाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "छोटे quantum से बार-बार process बदलना पड़ता है, इसलिए ओवरहेड और performance की हानि होती है।",
+      "explanation_hi": "छोटे quantum से बार-बार process बदलना पड़ता है, इसलिए ओवरहेड और performance की हानि होती है।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Round Robin में starvation होता है या नहीं?",
+      "question_text_hi": "Round Robin में starvation होता है या नहीं?",
+      "options": {
+        "A": {
+          "text": "हमेशा होता है",
+          "text_hi": "हमेशा होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल बड़े process में",
+          "text_hi": "केवल बड़े process में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल छोटे process में",
+          "text_hi": "केवल छोटे process में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नहीं होता",
+          "text_hi": "नहीं होता",
+          "is_correct": true
+        }
+      },
+      "explanation": "हर process को बारी-बारी से CPU मिलता है, इसलिए starvation नहीं होता।",
+      "explanation_hi": "हर process को बारी-बारी से CPU मिलता है, इसलिए starvation नहीं होता।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Round Robin के numerical में ready queue को कैसे हल करना चाहिए?",
+      "question_text_hi": "Round Robin के numerical में ready queue को कैसे हल करना चाहिए?",
+      "options": {
+        "A": {
+          "text": "केवल BT जोड़कर",
+          "text_hi": "केवल BT जोड़कर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Ready queue अलग से बनाकर",
+          "text_hi": "Ready queue अलग से बनाकर",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल AT देखकर",
+          "text_hi": "केवल AT देखकर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बिना queue के",
+          "text_hi": "बिना queue के",
+          "is_correct": false
+        }
+      },
+      "explanation": "हल करते समय ready queue का क्रम अलग से लिखने से गलती कम होती है।",
+      "explanation_hi": "हल करते समय ready queue का क्रम अलग से लिखने से गलती कम होती है।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Context switching क्या है?",
+      "question_text_hi": "Context switching क्या है?",
+      "options": {
+        "A": {
+          "text": "BIOS चलाना",
+          "text_hi": "BIOS चलाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नया OS बनाना",
+          "text_hi": "नया OS बनाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU को एक process से दूसरे process पर ले जाना",
+          "text_hi": "CPU को एक process से दूसरे process पर ले जाना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "फाइल कॉपी करना",
+          "text_hi": "फाइल कॉपी करना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Context switch में CPU का नियंत्रण एक process से दूसरे को सौंपा जाता है।",
+      "explanation_hi": "Context switch में CPU का नियंत्रण एक process से दूसरे को सौंपा जाता है।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Context switch के पहले चरण में क्या होता है?",
+      "question_text_hi": "Context switch के पहले चरण में क्या होता है?",
+      "options": {
+        "A": {
+          "text": "पुराने process की state (PCB) सेव होती है",
+          "text_hi": "पुराने process की state (PCB) सेव होती है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "हार्ड डिस्क फॉर्मेट होती है",
+          "text_hi": "हार्ड डिस्क फॉर्मेट होती है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "मॉनिटर बंद होता है",
+          "text_hi": "मॉनिटर बंद होता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नया OS बनता है",
+          "text_hi": "नया OS बनता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "पहले चल रहे process की स्थिति उसके PCB में सहेजी जाती है।",
+      "explanation_hi": "पहले चल रहे process की स्थिति उसके PCB में सहेजी जाती है।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Context switch के दूसरे चरण में क्या होता है?",
+      "question_text_hi": "Context switch के दूसरे चरण में क्या होता है?",
+      "options": {
+        "A": {
+          "text": "रैम घटती है",
+          "text_hi": "रैम घटती है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "पुराना process मिटता है",
+          "text_hi": "पुराना process मिटता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नए process की state लोड होती है",
+          "text_hi": "नए process की state लोड होती है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "BIOS लोड होता है",
+          "text_hi": "BIOS लोड होता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "नए process की सहेजी हुई स्थिति (PCB से) CPU में लोड की जाती है।",
+      "explanation_hi": "नए process की सहेजी हुई स्थिति (PCB से) CPU में लोड की जाती है।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Context switch का समय क्या माना जाता है?",
+      "question_text_hi": "Context switch का समय क्या माना जाता है?",
+      "options": {
+        "A": {
+          "text": "केवल ओवरहेड",
+          "text_hi": "केवल ओवरहेड",
+          "is_correct": true
+        },
+        "B": {
+          "text": "compile समय",
+          "text_hi": "compile समय",
+          "is_correct": false
+        },
+        "C": {
+          "text": "I/O कार्य",
+          "text_hi": "I/O कार्य",
+          "is_correct": false
+        },
+        "D": {
+          "text": "उपयोगी कार्य",
+          "text_hi": "उपयोगी कार्य",
+          "is_correct": false
+        }
+      },
+      "explanation": "Context switch के दौरान कोई उपयोगी user कार्य नहीं होता।",
+      "explanation_hi": "Context switch के दौरान कोई उपयोगी user कार्य नहीं होता।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Context switch का कार्य कौन करता है?",
+      "question_text_hi": "Context switch का कार्य कौन करता है?",
+      "options": {
+        "A": {
+          "text": "Loader",
+          "text_hi": "Loader",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Dispatcher",
+          "text_hi": "Dispatcher",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Linker",
+          "text_hi": "Linker",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Compiler",
+          "text_hi": "Compiler",
+          "is_correct": false
+        }
+      },
+      "explanation": "Dispatcher ही context switch करता है।",
+      "explanation_hi": "Dispatcher ही context switch करता है।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Priority scheduling में CPU किसे मिलता है?",
+      "question_text_hi": "Priority scheduling में CPU किसे मिलता है?",
+      "options": {
+        "A": {
+          "text": "सबसे छोटे नाम वाले को",
+          "text_hi": "सबसे छोटे नाम वाले को",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सबसे पुराने को हमेशा",
+          "text_hi": "सबसे पुराने को हमेशा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सबसे बड़े BT वाले को",
+          "text_hi": "सबसे बड़े BT वाले को",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सबसे ऊँची priority वाले process को",
+          "text_hi": "सबसे ऊँची priority वाले process को",
+          "is_correct": true
+        }
+      },
+      "explanation": "Priority scheduling में सबसे उच्च priority वाले process को CPU मिलता है।",
+      "explanation_hi": "Priority scheduling में सबसे उच्च priority वाले process को CPU मिलता है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Priority scheduling के कितने मोड होते हैं?",
+      "question_text_hi": "Priority scheduling के कितने मोड होते हैं?",
+      "options": {
+        "A": {
+          "text": "चार",
+          "text_hi": "चार",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दो (preemptive और non-preemptive)",
+          "text_hi": "दो (preemptive और non-preemptive)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "एक",
+          "text_hi": "एक",
+          "is_correct": false
+        },
+        "D": {
+          "text": "तीन",
+          "text_hi": "तीन",
+          "is_correct": false
+        }
+      },
+      "explanation": "Priority scheduling non-preemptive और preemptive दोनों रूपों में होती है।",
+      "explanation_hi": "Priority scheduling non-preemptive और preemptive दोनों रूपों में होती है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Priority की तुलना कब होती है?",
+      "question_text_hi": "Priority की तुलना कब होती है?",
+      "options": {
+        "A": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जब CPU बंद हो",
+          "text_hi": "जब CPU बंद हो",
+          "is_correct": false
+        },
+        "C": {
+          "text": "जब कोई process न हो",
+          "text_hi": "जब कोई process न हो",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जब ready queue में एक से अधिक process हों",
+          "text_hi": "जब ready queue में एक से अधिक process हों",
+          "is_correct": true
+        }
+      },
+      "explanation": "तुलना की आवश्यकता तभी है जब चुनने के लिए एक से अधिक ready process हों।",
+      "explanation_hi": "तुलना की आवश्यकता तभी है जब चुनने के लिए एक से अधिक ready process हों।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Preemptive priority में नया अधिक priority वाला process आए तो क्या होता है?",
+      "question_text_hi": "Preemptive priority में नया अधिक priority वाला process आए तो क्या होता है?",
+      "options": {
+        "A": {
+          "text": "वह हट जाता है",
+          "text_hi": "वह हट जाता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU बंद हो जाता है",
+          "text_hi": "CPU बंद हो जाता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "वह CPU छीन लेता है",
+          "text_hi": "वह CPU छीन लेता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "वह इंतजार करता है",
+          "text_hi": "वह इंतजार करता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Preemptive में उच्च priority का नया process चल रहे process को हटा देता है।",
+      "explanation_hi": "Preemptive में उच्च priority का नया process चल रहे process को हटा देता है।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Non-preemptive priority में नया उच्च priority process आए तो क्या होता है?",
+      "question_text_hi": "Non-preemptive priority में नया उच्च priority process आए तो क्या होता है?",
+      "options": {
+        "A": {
+          "text": "चल रहा process पूरा होने के बाद ही वह चलता है",
+          "text_hi": "चल रहा process पूरा होने के बाद ही वह चलता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "वह तुरंत चलता है",
+          "text_hi": "वह तुरंत चलता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "चल रहा process मिट जाता है",
+          "text_hi": "चल रहा process मिट जाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "वह रद्द हो जाता है",
+          "text_hi": "वह रद्द हो जाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Non-preemptive में CPU वापस नहीं लिया जाता।",
+      "explanation_hi": "Non-preemptive में CPU वापस नहीं लिया जाता।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Priority scheduling की मुख्य समस्या क्या है?",
+      "question_text_hi": "Priority scheduling की मुख्य समस्या क्या है?",
+      "options": {
+        "A": {
+          "text": "कम priority वाले process starve हो सकते हैं",
+          "text_hi": "कम priority वाले process starve हो सकते हैं",
+          "is_correct": true
+        },
+        "B": {
+          "text": "सभी processes starve होते हैं",
+          "text_hi": "सभी processes starve होते हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU बंद होता है",
+          "text_hi": "CPU बंद होता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "memory भरती है",
+          "text_hi": "memory भरती है",
+          "is_correct": false
+        }
+      },
+      "explanation": "लगातार उच्च priority processes आने पर कम priority वाले कभी नहीं चल पाते।",
+      "explanation_hi": "लगातार उच्च priority processes आने पर कम priority वाले कभी नहीं चल पाते।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Starvation का हल क्या है?",
+      "question_text_hi": "Starvation का हल क्या है?",
+      "options": {
+        "A": {
+          "text": "Segmentation",
+          "text_hi": "Segmentation",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Paging",
+          "text_hi": "Paging",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Aging",
+          "text_hi": "Aging",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Swapping",
+          "text_hi": "Swapping",
+          "is_correct": false
+        }
+      },
+      "explanation": "Aging में इंतजार करते process की priority धीरे-धीरे बढ़ाई जाती है।",
+      "explanation_hi": "Aging में इंतजार करते process की priority धीरे-धीरे बढ़ाई जाती है।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Aging क्या करती है?",
+      "question_text_hi": "Aging क्या करती है?",
+      "options": {
+        "A": {
+          "text": "CPU रोकती है",
+          "text_hi": "CPU रोकती है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "priority घटाती है",
+          "text_hi": "priority घटाती है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "process मिटा देती है",
+          "text_hi": "process मिटा देती है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "इंतजार करते process की priority धीरे-धीरे बढ़ाती है",
+          "text_hi": "इंतजार करते process की priority धीरे-धीरे बढ़ाती है",
+          "is_correct": true
+        }
+      },
+      "explanation": "Aging से लंबे समय से रुके process को अंततः CPU मिल जाता है।",
+      "explanation_hi": "Aging से लंबे समय से रुके process को अंततः CPU मिल जाता है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Priority numerical में सबसे पहले क्या देखना चाहिए?",
+      "question_text_hi": "Priority numerical में सबसे पहले क्या देखना चाहिए?",
+      "options": {
+        "A": {
+          "text": "केवल BT",
+          "text_hi": "केवल BT",
+          "is_correct": false
+        },
+        "B": {
+          "text": "छोटा नंबर ऊँची priority है या बड़ा",
+          "text_hi": "छोटा नंबर ऊँची priority है या बड़ा",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल AT",
+          "text_hi": "केवल AT",
+          "is_correct": false
+        },
+        "D": {
+          "text": "प्रश्न का रंग",
+          "text_hi": "प्रश्न का रंग",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर सवाल में स्पष्ट देखें कि छोटा नंबर ऊँची priority है या बड़ा नंबर।",
+      "explanation_hi": "हर सवाल में स्पष्ट देखें कि छोटा नंबर ऊँची priority है या बड़ा नंबर।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "यदि प्रश्न में लिखा हो '1 = सबसे ऊँची priority', तो किसे पहले CPU मिलेगा?",
+      "question_text_hi": "यदि प्रश्न में लिखा हो '1 = सबसे ऊँची priority', तो किसे पहले CPU मिलेगा?",
+      "options": {
+        "A": {
+          "text": "किसी को नहीं",
+          "text_hi": "किसी को नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सबसे बड़े नंबर वाले को",
+          "text_hi": "सबसे बड़े नंबर वाले को",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सबसे अंतिम को",
+          "text_hi": "सबसे अंतिम को",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Priority 1 वाले को",
+          "text_hi": "Priority 1 वाले को",
+          "is_correct": true
+        }
+      },
+      "explanation": "इस कन्वेंशन में 1 सबसे उच्च priority है।",
+      "explanation_hi": "इस कन्वेंशन में 1 सबसे उच्च priority है।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Priority scheduling में दो processes की priority बराबर हो तो सामान्यतः किसे चुनते हैं?",
+      "question_text_hi": "Priority scheduling में दो processes की priority बराबर हो तो सामान्यतः किसे चुनते हैं?",
+      "options": {
+        "A": {
+          "text": "जिसका नाम छोटा",
+          "text_hi": "जिसका नाम छोटा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जो पहले आया (FCFS)",
+          "text_hi": "जो पहले आया (FCFS)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "जो बाद में आया",
+          "text_hi": "जो बाद में आया",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जिसका BT अधिक",
+          "text_hi": "जिसका BT अधिक",
+          "is_correct": false
+        }
+      },
+      "explanation": "समान priority में आमतौर पर arrival के क्रम से चुनते हैं।",
+      "explanation_hi": "समान priority में आमतौर पर arrival के क्रम से चुनते हैं।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "SJF को किस प्रकार की priority scheduling माना जा सकता है?",
+      "question_text_hi": "SJF को किस प्रकार की priority scheduling माना जा सकता है?",
+      "options": {
+        "A": {
+          "text": "जिसमें priority = burst time का उल्टा/छोटा BT = उच्च priority",
+          "text_hi": "जिसमें priority = burst time का उल्टा/छोटा BT = उच्च priority",
+          "is_correct": true
+        },
+        "B": {
+          "text": "जिसमें priority = AT",
+          "text_hi": "जिसमें priority = AT",
+          "is_correct": false
+        },
+        "C": {
+          "text": "जिसमें कोई priority नहीं",
+          "text_hi": "जिसमें कोई priority नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जिसमें priority यादृच्छिक है",
+          "text_hi": "जिसमें priority यादृच्छिक है",
+          "is_correct": false
+        }
+      },
+      "explanation": "SJF में सबसे छोटे BT को सबसे उच्च priority दी जाती है।",
+      "explanation_hi": "SJF में सबसे छोटे BT को सबसे उच्च priority दी जाती है।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Round Robin किस प्रकार की scheduling है?",
+      "question_text_hi": "Round Robin किस प्रकार की scheduling है?",
+      "options": {
+        "A": {
+          "text": "Batch",
+          "text_hi": "Batch",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Non-preemptive",
+          "text_hi": "Non-preemptive",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Preemptive",
+          "text_hi": "Preemptive",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Offline",
+          "text_hi": "Offline",
+          "is_correct": false
+        }
+      },
+      "explanation": "Time quantum समाप्त होने पर process को हटाया जाता है, इसलिए RR preemptive है।",
+      "explanation_hi": "Time quantum समाप्त होने पर process को हटाया जाता है, इसलिए RR preemptive है।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Round Robin में अधूरा process कहाँ जोड़ा जाता है?",
+      "question_text_hi": "Round Robin में अधूरा process कहाँ जोड़ा जाता है?",
+      "options": {
+        "A": {
+          "text": "मिटा दिया जाता है",
+          "text_hi": "मिटा दिया जाता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Ready queue के पीछे",
+          "text_hi": "Ready queue के पीछे",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Ready queue के आगे",
+          "text_hi": "Ready queue के आगे",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Disk पर",
+          "text_hi": "Disk पर",
+          "is_correct": false
+        }
+      },
+      "explanation": "अधूरा process queue के अंत में भेजा जाता है।",
+      "explanation_hi": "अधूरा process queue के अंत में भेजा जाता है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Round Robin के संदर्भ में निश्चित CPU समय-खंड को और किस नाम से जाना जाता है?",
+      "question_text_hi": "Round Robin के संदर्भ में निश्चित CPU समय-खंड को और किस नाम से जाना जाता है?",
+      "options": {
+        "A": {
+          "text": "Arrival time",
+          "text_hi": "Arrival time",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Wait time",
+          "text_hi": "Wait time",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Time slice",
+          "text_hi": "Time slice",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Burst time",
+          "text_hi": "Burst time",
+          "is_correct": false
+        }
+      },
+      "explanation": "RR में निश्चित CPU समय को time quantum या time slice कहते हैं।",
+      "explanation_hi": "RR में निश्चित CPU समय को time quantum या time slice कहते हैं।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Round Robin में जिस process का BT quantum से कम हो वह क्या करता है?",
+      "question_text_hi": "Round Robin में जिस process का BT quantum से कम हो वह क्या करता है?",
+      "options": {
+        "A": {
+          "text": "पूरा quantum लेता है",
+          "text_hi": "पूरा quantum लेता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "इंतजार करता है",
+          "text_hi": "इंतजार करता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "हट जाता है",
+          "text_hi": "हट जाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "समय से पहले समाप्त होकर CPU छोड़ देता है",
+          "text_hi": "समय से पहले समाप्त होकर CPU छोड़ देता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "BT छोटा होने पर process पूरा होते ही CPU छोड़ देता है।",
+      "explanation_hi": "BT छोटा होने पर process पूरा होते ही CPU छोड़ देता है।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Priority scheduling में अधिकतम महत्व किसे दिया जाता है?",
+      "question_text_hi": "Priority scheduling में अधिकतम महत्व किसे दिया जाता है?",
+      "options": {
+        "A": {
+          "text": "Process की priority को",
+          "text_hi": "Process की priority को",
+          "is_correct": true
+        },
+        "B": {
+          "text": "AT को",
+          "text_hi": "AT को",
+          "is_correct": false
+        },
+        "C": {
+          "text": "BT को",
+          "text_hi": "BT को",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नाम को",
+          "text_hi": "नाम को",
+          "is_correct": false
+        }
+      },
+      "explanation": "इस algorithm का आधार priority ही है।",
+      "explanation_hi": "इस algorithm का आधार priority ही है।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Preemptive priority scheduling को क्या भी कहा जा सकता है?",
+      "question_text_hi": "Preemptive priority scheduling को क्या भी कहा जा सकता है?",
+      "options": {
+        "A": {
+          "text": "Round Robin",
+          "text_hi": "Round Robin",
+          "is_correct": false
+        },
+        "B": {
+          "text": "FCFS",
+          "text_hi": "FCFS",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Priority का preemptive रूप",
+          "text_hi": "Priority का preemptive रूप",
+          "is_correct": true
+        },
+        "D": {
+          "text": "SJF",
+          "text_hi": "SJF",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह priority scheduling का वह रूप है जिसमें उच्च priority नया process CPU छीन सकता है।",
+      "explanation_hi": "यह priority scheduling का वह रूप है जिसमें उच्च priority नया process CPU छीन सकता है।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Priority scheduling में priority किसके आधार पर तय हो सकती है?",
+      "question_text_hi": "Priority scheduling में priority किसके आधार पर तय हो सकती है?",
+      "options": {
+        "A": {
+          "text": "केवल नाम पर",
+          "text_hi": "केवल नाम पर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "बाहरी (user/OS नीति) या आंतरिक (memory, time आदि) कारकों पर",
+          "text_hi": "बाहरी (user/OS नीति) या आंतरिक (memory, time आदि) कारकों पर",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल अक्षर पर",
+          "text_hi": "केवल अक्षर पर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल रंग पर",
+          "text_hi": "केवल रंग पर",
+          "is_correct": false
+        }
+      },
+      "explanation": "Priority बाहरी नीति या आंतरिक मापदंडों दोनों से तय हो सकती है।",
+      "explanation_hi": "Priority बाहरी नीति या आंतरिक मापदंडों दोनों से तय हो सकती है।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "कौन सा algorithm FCFS जैसा तब बन जाता है जब time quantum बहुत बड़ा हो?",
+      "question_text_hi": "कौन सा algorithm FCFS जैसा तब बन जाता है जब time quantum बहुत बड़ा हो?",
+      "options": {
+        "A": {
+          "text": "Round Robin",
+          "text_hi": "Round Robin",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Priority",
+          "text_hi": "Priority",
+          "is_correct": false
+        },
+        "C": {
+          "text": "SRTF",
+          "text_hi": "SRTF",
+          "is_correct": false
+        },
+        "D": {
+          "text": "SJF",
+          "text_hi": "SJF",
+          "is_correct": false
+        }
+      },
+      "explanation": "बहुत बड़े quantum पर RR, FCFS जैसा हो जाता है।",
+      "explanation_hi": "बहुत बड़े quantum पर RR, FCFS जैसा हो जाता है।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "कौन सा algorithm starvation से मुक्त है?",
+      "question_text_hi": "कौन सा algorithm starvation से मुक्त है?",
+      "options": {
+        "A": {
+          "text": "Non-preemptive SJF",
+          "text_hi": "Non-preemptive SJF",
+          "is_correct": false
+        },
+        "B": {
+          "text": "SRTF",
+          "text_hi": "SRTF",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Preemptive Priority",
+          "text_hi": "Preemptive Priority",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Round Robin",
+          "text_hi": "Round Robin",
+          "is_correct": true
+        }
+      },
+      "explanation": "RR में सबको बारी मिलती है, इसलिए starvation नहीं।",
+      "explanation_hi": "RR में सबको बारी मिलती है, इसलिए starvation नहीं।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Round Robin में context switch का ओवरहेड किस पर निर्भर है?",
+      "question_text_hi": "Round Robin में context switch का ओवरहेड किस पर निर्भर है?",
+      "options": {
+        "A": {
+          "text": "BIOS पर",
+          "text_hi": "BIOS पर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Time quantum के आकार पर",
+          "text_hi": "Time quantum के आकार पर",
+          "is_correct": true
+        },
+        "C": {
+          "text": "फाइल के आकार पर",
+          "text_hi": "फाइल के आकार पर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कीबोर्ड पर",
+          "text_hi": "कीबोर्ड पर",
+          "is_correct": false
+        }
+      },
+      "explanation": "छोटे quantum पर context switch अधिक बार होते हैं।",
+      "explanation_hi": "छोटे quantum पर context switch अधिक बार होते हैं।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "इनमें से कौन सा time-sharing सिस्टम के लिए बनाया गया है?",
+      "question_text_hi": "इनमें से कौन सा time-sharing सिस्टम के लिए बनाया गया है?",
+      "options": {
+        "A": {
+          "text": "SJF",
+          "text_hi": "SJF",
+          "is_correct": false
+        },
+        "B": {
+          "text": "FCFS",
+          "text_hi": "FCFS",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Priority non-preemptive",
+          "text_hi": "Priority non-preemptive",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Round Robin",
+          "text_hi": "Round Robin",
+          "is_correct": true
+        }
+      },
+      "explanation": "RR time-sharing सिस्टम के लिए आदर्श है।",
+      "explanation_hi": "RR time-sharing सिस्टम के लिए आदर्श है।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Preemptive priority में कम priority process चल रहा हो और अधिक priority का process आए, तो चल रहा process कहाँ जाता है?",
+      "question_text_hi": "Preemptive priority में कम priority process चल रहा हो और अधिक priority का process आए, तो चल रहा process कहाँ जाता है?",
+      "options": {
+        "A": {
+          "text": "Ready queue में",
+          "text_hi": "Ready queue में",
+          "is_correct": true
+        },
+        "B": {
+          "text": "मिट जाता है",
+          "text_hi": "मिट जाता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Terminate हो जाता है",
+          "text_hi": "Terminate हो जाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "disk पर",
+          "text_hi": "disk पर",
+          "is_correct": false
+        }
+      },
+      "explanation": "उसे रोककर ready queue में वापस रखा जाता है।",
+      "explanation_hi": "उसे रोककर ready queue में वापस रखा जाता है।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Gantt chart में Round Robin का क्रम कैसा दिखता है?",
+      "question_text_hi": "Gantt chart में Round Robin का क्रम कैसा दिखता है?",
+      "options": {
+        "A": {
+          "text": "कोई खंड नहीं",
+          "text_hi": "कोई खंड नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल idle",
+          "text_hi": "केवल idle",
+          "is_correct": false
+        },
+        "C": {
+          "text": "एक ही process के कई खंड",
+          "text_hi": "एक ही process के कई खंड",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल एक खंड हर process का",
+          "text_hi": "केवल एक खंड हर process का",
+          "is_correct": false
+        }
+      },
+      "explanation": "RR में process बार-बार चलते हैं, इसलिए उनके कई टुकड़े दिखते हैं।",
+      "explanation_hi": "RR में process बार-बार चलते हैं, इसलिए उनके कई टुकड़े दिखते हैं।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "परीक्षा में बार-बार कौन सा प्रश्न पूछा जाता है?",
+      "question_text_hi": "परीक्षा में बार-बार कौन सा प्रश्न पूछा जाता है?",
+      "options": {
+        "A": {
+          "text": "CPU का रंग",
+          "text_hi": "CPU का रंग",
+          "is_correct": false
+        },
+        "B": {
+          "text": "बड़े time quantum पर RR किसके जैसा चलता है",
+          "text_hi": "बड़े time quantum पर RR किसके जैसा चलता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कीबोर्ड का आकार",
+          "text_hi": "कीबोर्ड का आकार",
+          "is_correct": false
+        },
+        "D": {
+          "text": "BIOS का नाम",
+          "text_hi": "BIOS का नाम",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह परीक्षा का प्रिय प्रश्न है; उत्तर FCFS है।",
+      "explanation_hi": "यह परीक्षा का प्रिय प्रश्न है; उत्तर FCFS है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "परीक्षा में 'context switching कौन करता है' का सही उत्तर क्या है?",
+      "question_text_hi": "परीक्षा में 'context switching कौन करता है' का सही उत्तर क्या है?",
+      "options": {
+        "A": {
+          "text": "Assembler",
+          "text_hi": "Assembler",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Linker",
+          "text_hi": "Linker",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Dispatcher",
+          "text_hi": "Dispatcher",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Compiler",
+          "text_hi": "Compiler",
+          "is_correct": false
+        }
+      },
+      "explanation": "Context switch dispatcher द्वारा किया जाता है।",
+      "explanation_hi": "Context switch dispatcher द्वारा किया जाता है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "सवाल को ध्यान से पढ़ने की सलाह क्यों दी जाती है?",
+      "question_text_hi": "सवाल को ध्यान से पढ़ने की सलाह क्यों दी जाती है?",
+      "options": {
+        "A": {
+          "text": "ताकि समय बर्बाद हो",
+          "text_hi": "ताकि समय बर्बाद हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "ताकि उत्तर बदले नहीं",
+          "text_hi": "ताकि उत्तर बदले नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई कारण नहीं",
+          "text_hi": "कोई कारण नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "ताकि पता चले कि असल में क्या पूछा गया है",
+          "text_hi": "ताकि पता चले कि असल में क्या पूछा गया है",
+          "is_correct": true
+        }
+      },
+      "explanation": "कई बार प्रश्न का असली आशय (जैसे priority का क्रम) अलग होता है।",
+      "explanation_hi": "कई बार प्रश्न का असली आशय (जैसे priority का क्रम) अलग होता है।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Priority scheduling में अगर सभी की priority समान हो तो यह किसके जैसा चलेगा?",
+      "question_text_hi": "Priority scheduling में अगर सभी की priority समान हो तो यह किसके जैसा चलेगा?",
+      "options": {
+        "A": {
+          "text": "FCFS",
+          "text_hi": "FCFS",
+          "is_correct": true
+        },
+        "B": {
+          "text": "SJF",
+          "text_hi": "SJF",
+          "is_correct": false
+        },
+        "C": {
+          "text": "SRTF",
+          "text_hi": "SRTF",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Round Robin",
+          "text_hi": "Round Robin",
+          "is_correct": false
+        }
+      },
+      "explanation": "समान priority में चयन आने के क्रम से होगा, इसलिए यह FCFS जैसा चलेगा।",
+      "explanation_hi": "समान priority में चयन आने के क्रम से होगा, इसलिए यह FCFS जैसा चलेगा।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "RR में 5 processes हैं और सब AT = 0 पर। पहली बारी में सबसे पहले किसे CPU मिलेगा?",
+      "question_text_hi": "RR में 5 processes हैं और सब AT = 0 पर। पहली बारी में सबसे पहले किसे CPU मिलेगा?",
+      "options": {
+        "A": {
+          "text": "जो ready queue में सबसे आगे हो",
+          "text_hi": "जो ready queue में सबसे आगे हो",
+          "is_correct": true
+        },
+        "B": {
+          "text": "किसी को नहीं",
+          "text_hi": "किसी को नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सबसे अंतिम को",
+          "text_hi": "सबसे अंतिम को",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सबसे बड़े BT वाले को",
+          "text_hi": "सबसे बड़े BT वाले को",
+          "is_correct": false
+        }
+      },
+      "explanation": "FIFO क्रम में सबसे आगे वाले को पहले CPU मिलता है।",
+      "explanation_hi": "FIFO क्रम में सबसे आगे वाले को पहले CPU मिलता है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Context switch के दौरान CPU क्या करता है?",
+      "question_text_hi": "Context switch के दौरान CPU क्या करता है?",
+      "options": {
+        "A": {
+          "text": "कोई user कार्य तेज़ी से",
+          "text_hi": "कोई user कार्य तेज़ी से",
+          "is_correct": false
+        },
+        "B": {
+          "text": "फाइलें बनाता है",
+          "text_hi": "फाइलें बनाता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई उपयोगी user कार्य नहीं",
+          "text_hi": "कोई उपयोगी user कार्य नहीं",
+          "is_correct": true
+        },
+        "D": {
+          "text": "नेटवर्क चलाता है",
+          "text_hi": "नेटवर्क चलाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Context switch के समय केवल state सहेजने और लोड करने का काम होता है, इसलिए यह केवल ओवरहेड होता है।",
+      "explanation_hi": "Context switch के समय केवल state सहेजने और लोड करने का काम होता है, इसलिए यह केवल ओवरहेड होता है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Preemptive priority में CPU बार-बार किसे मिलता है?",
+      "question_text_hi": "Preemptive priority में CPU बार-बार किसे मिलता है?",
+      "options": {
+        "A": {
+          "text": "यादृच्छिक को",
+          "text_hi": "यादृच्छिक को",
+          "is_correct": false
+        },
+        "B": {
+          "text": "अधिक priority वाले को",
+          "text_hi": "अधिक priority वाले को",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कम priority वाले को",
+          "text_hi": "कम priority वाले को",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सभी को समान",
+          "text_hi": "सभी को समान",
+          "is_correct": false
+        }
+      },
+      "explanation": "उच्च priority वाले processes को CPU पहले मिलता है।",
+      "explanation_hi": "उच्च priority वाले processes को CPU पहले मिलता है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Starvation किसे कहते हैं?",
+      "question_text_hi": "Starvation किसे कहते हैं?",
+      "options": {
+        "A": {
+          "text": "CPU का बंद होना",
+          "text_hi": "CPU का बंद होना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "फाइल का मिटना",
+          "text_hi": "फाइल का मिटना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "memory का भरना",
+          "text_hi": "memory का भरना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "किसी process को अनिश्चित काल तक CPU न मिलना",
+          "text_hi": "किसी process को अनिश्चित काल तक CPU न मिलना",
+          "is_correct": true
+        }
+      },
+      "explanation": "Starvation में process बहुत लंबे समय तक प्रतीक्षा करता रहता है।",
+      "explanation_hi": "Starvation में process बहुत लंबे समय तक प्रतीक्षा करता रहता है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Aging का लक्ष्य क्या है?",
+      "question_text_hi": "Aging का लक्ष्य क्या है?",
+      "options": {
+        "A": {
+          "text": "फाइल मिटाना",
+          "text_hi": "फाइल मिटाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "memory बढ़ाना",
+          "text_hi": "memory बढ़ाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU धीमा करना",
+          "text_hi": "CPU धीमा करना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Starvation रोकना",
+          "text_hi": "Starvation रोकना",
+          "is_correct": true
+        }
+      },
+      "explanation": "Aging priority बढ़ाकर कम priority वाले processes को भी CPU दिलाती है।",
+      "explanation_hi": "Aging priority बढ़ाकर कम priority वाले processes को भी CPU दिलाती है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "RR में time quantum का चयन किस पर असर डालता है?",
+      "question_text_hi": "RR में time quantum का चयन किस पर असर डालता है?",
+      "options": {
+        "A": {
+          "text": "BIOS पर",
+          "text_hi": "BIOS पर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "मॉनिटर पर",
+          "text_hi": "मॉनिटर पर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Response time और ओवरहेड पर",
+          "text_hi": "Response time और ओवरहेड पर",
+          "is_correct": true
+        },
+        "D": {
+          "text": "फाइल के आकार पर",
+          "text_hi": "फाइल के आकार पर",
+          "is_correct": false
+        }
+      },
+      "explanation": "Quantum का आकार response time और context switch ओवरहेड दोनों को प्रभावित करता है।",
+      "explanation_hi": "Quantum का आकार response time और context switch ओवरहेड दोनों को प्रभावित करता है।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Preemptive और Non-preemptive priority में मुख्य अंतर क्या है?",
+      "question_text_hi": "Preemptive और Non-preemptive priority में मुख्य अंतर क्या है?",
+      "options": {
+        "A": {
+          "text": "Preemptive में चल रहा process हटाया जा सकता है",
+          "text_hi": "Preemptive में चल रहा process हटाया जा सकता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Non-preemptive में हटाया जा सकता है",
+          "text_hi": "Non-preemptive में हटाया जा सकता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई अंतर नहीं",
+          "text_hi": "कोई अंतर नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Preemptive में priority नहीं होती",
+          "text_hi": "Preemptive में priority नहीं होती",
+          "is_correct": false
+        }
+      },
+      "explanation": "Preemptive में नया अधिक priority वाला process CPU ले सकता है।",
+      "explanation_hi": "Preemptive में नया अधिक priority वाला process CPU ले सकता है।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Priority scheduling किस स्थिति में FCFS जैसी हो सकती है?",
+      "question_text_hi": "Priority scheduling किस स्थिति में FCFS जैसी हो सकती है?",
+      "options": {
+        "A": {
+          "text": "सभी BT बराबर होने पर",
+          "text_hi": "सभी BT बराबर होने पर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सभी priorities बराबर होने पर",
+          "text_hi": "सभी priorities बराबर होने पर",
+          "is_correct": true
+        },
+        "C": {
+          "text": "सभी AT अलग होने पर",
+          "text_hi": "सभी AT अलग होने पर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "समान priority में arrival क्रम से चयन होता है।",
+      "explanation_hi": "समान priority में arrival क्रम से चयन होता है।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "RR में 'ready queue' कौन से processes रखती है?",
+      "question_text_hi": "RR में 'ready queue' कौन से processes रखती है?",
+      "options": {
+        "A": {
+          "text": "जो CPU के लिए तैयार हैं",
+          "text_hi": "जो CPU के लिए तैयार हैं",
+          "is_correct": true
+        },
+        "B": {
+          "text": "जो बंद हैं",
+          "text_hi": "जो बंद हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "जो I/O में हैं",
+          "text_hi": "जो I/O में हैं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जो समाप्त हो चुके",
+          "text_hi": "जो समाप्त हो चुके",
+          "is_correct": false
+        }
+      },
+      "explanation": "Ready queue में CPU की प्रतीक्षा कर रहे processes रहते हैं।",
+      "explanation_hi": "Ready queue में CPU की प्रतीक्षा कर रहे processes रहते हैं।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1110,
+      "difficulty": "easy",
+      "question_text": "Priority scheduling किस प्रकार की scheduling हो सकती है?",
+      "question_text_hi": "Priority scheduling किस प्रकार की scheduling हो सकती है?",
+      "options": {
+        "A": {
+          "text": "केवल Preemptive",
+          "text_hi": "केवल Preemptive",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Preemptive और Non-preemptive दोनों",
+          "text_hi": "Preemptive और Non-preemptive दोनों",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल Non-preemptive",
+          "text_hi": "केवल Non-preemptive",
+          "is_correct": false
+        }
+      },
+      "explanation": "Priority scheduling non-preemptive और preemptive दोनों संस्करणों में संभव है।",
+      "explanation_hi": "Priority scheduling non-preemptive और preemptive दोनों संस्करणों में संभव है।"
+    }
+  ]
+}

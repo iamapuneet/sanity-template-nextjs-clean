@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 14: Logical Address बनाम Physical Address – Medium Practice (50 प्रश्न)",
+  "slug": "os-lec-14-logical-vs-physical-address-medium",
+  "description": "Logical Address बनाम Physical Address पर Medium स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "medium",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1116,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Relocation (base) register में 5100 है और CPU 125 का logical address बनाता है। Physical address क्या होगा?",
+      "question_text_hi": "Relocation (base) register में 5100 है और CPU 125 का logical address बनाता है। Physical address क्या होगा?",
+      "options": {
+        "A": {
+          "text": "637",
+          "text_hi": "637",
+          "is_correct": false
+        },
+        "B": {
+          "text": "5225",
+          "text_hi": "5225",
+          "is_correct": true
+        },
+        "C": {
+          "text": "125",
+          "text_hi": "125",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4975",
+          "text_hi": "4975",
+          "is_correct": false
+        }
+      },
+      "explanation": "Physical address = Relocation register + Logical address = 5100 + 125 = 5225।",
+      "explanation_hi": "Physical address = Relocation register + Logical address = 5100 + 125 = 5225।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "किसी process का Limit register 4000 और Relocation register 20000 है। CPU logical address 2000 बनाता है। क्या होगा?",
+      "question_text_hi": "किसी process का Limit register 4000 और Relocation register 20000 है। CPU logical address 2000 बनाता है। क्या होगा?",
+      "options": {
+        "A": {
+          "text": "वैध पता; physical address 24000",
+          "text_hi": "वैध पता; physical address 24000",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Trap (अवैध पहुँच) और OS error",
+          "text_hi": "Trap (अवैध पहुँच) और OS error",
+          "is_correct": false
+        },
+        "C": {
+          "text": "वैध पता; physical address 2000",
+          "text_hi": "वैध पता; physical address 2000",
+          "is_correct": false
+        },
+        "D": {
+          "text": "वैध पता; physical address 22000",
+          "text_hi": "वैध पता; physical address 22000",
+          "is_correct": true
+        }
+      },
+      "explanation": "Logical address Limit से कम है, इसलिए वैध है और physical = 20000 + 2000 = 22000।",
+      "explanation_hi": "Logical address Limit से कम है, इसलिए वैध है और physical = 20000 + 2000 = 22000।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "किसी सिस्टम में logical address 12 bit का है। Logical Address Space में कुल कितने addresses होंगे?",
+      "question_text_hi": "किसी सिस्टम में logical address 12 bit का है। Logical Address Space में कुल कितने addresses होंगे?",
+      "options": {
+        "A": {
+          "text": "4096",
+          "text_hi": "4096",
+          "is_correct": true
+        },
+        "B": {
+          "text": "2048",
+          "text_hi": "2048",
+          "is_correct": false
+        },
+        "C": {
+          "text": "24",
+          "text_hi": "24",
+          "is_correct": false
+        },
+        "D": {
+          "text": "144",
+          "text_hi": "144",
+          "is_correct": false
+        }
+      },
+      "explanation": "n bit के address से 2^n addresses मिलते हैं: 2^12 = 4096।",
+      "explanation_hi": "n bit के address से 2^n addresses मिलते हैं: 2^12 = 4096।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "किसी सिस्टम में logical address space 4 KB (byte-addressable) का है। Logical address में कम से कम कितने bits चाहिए?",
+      "question_text_hi": "किसी सिस्टम में logical address space 4 KB (byte-addressable) का है। Logical address में कम से कम कितने bits चाहिए?",
+      "options": {
+        "A": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": false
+        },
+        "B": {
+          "text": "24",
+          "text_hi": "24",
+          "is_correct": false
+        },
+        "C": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": true
+        },
+        "D": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        }
+      },
+      "explanation": "4 KB = 2^12 बाइट, इसलिए n = 12 bits चाहिए।",
+      "explanation_hi": "4 KB = 2^12 बाइट, इसलिए n = 12 bits चाहिए।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Relocation (base) register में 2000 है और CPU 431 का logical address बनाता है। Physical address क्या होगा?",
+      "question_text_hi": "Relocation (base) register में 2000 है और CPU 431 का logical address बनाता है। Physical address क्या होगा?",
+      "options": {
+        "A": {
+          "text": "1569",
+          "text_hi": "1569",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2431",
+          "text_hi": "2431",
+          "is_correct": true
+        },
+        "C": {
+          "text": "431",
+          "text_hi": "431",
+          "is_correct": false
+        },
+        "D": {
+          "text": "862",
+          "text_hi": "862",
+          "is_correct": false
+        }
+      },
+      "explanation": "Physical address = Relocation register + Logical address = 2000 + 431 = 2431।",
+      "explanation_hi": "Physical address = Relocation register + Logical address = 2000 + 431 = 2431।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "किसी process का Limit register 2048 है। वैध logical addresses की अधिकतम संख्या (सबसे बड़ा वैध address) क्या होगी?",
+      "question_text_hi": "किसी process का Limit register 2048 है। वैध logical addresses की अधिकतम संख्या (सबसे बड़ा वैध address) क्या होगी?",
+      "options": {
+        "A": {
+          "text": "2047",
+          "text_hi": "2047",
+          "is_correct": true
+        },
+        "B": {
+          "text": "2049",
+          "text_hi": "2049",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2048",
+          "text_hi": "2048",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1024",
+          "text_hi": "1024",
+          "is_correct": false
+        }
+      },
+      "explanation": "Logical addresses 0 से Limit − 1 तक वैध हैं, इसलिए सबसे बड़ा वैध address = 2048 − 1 = 2047।",
+      "explanation_hi": "Logical addresses 0 से Limit − 1 तक वैध हैं, इसलिए सबसे बड़ा वैध address = 2048 − 1 = 2047।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "किसी सिस्टम में physical memory में 2^26 स्थान हैं और प्रत्येक स्थान 1 बाइट का है। कुल memory का आकार क्या होगा?",
+      "question_text_hi": "किसी सिस्टम में physical memory में 2^26 स्थान हैं और प्रत्येक स्थान 1 बाइट का है। कुल memory का आकार क्या होगा?",
+      "options": {
+        "A": {
+          "text": "32 MB",
+          "text_hi": "32 MB",
+          "is_correct": false
+        },
+        "B": {
+          "text": "128 MB",
+          "text_hi": "128 MB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "64 MB",
+          "text_hi": "64 MB",
+          "is_correct": true
+        },
+        "D": {
+          "text": "256 MB",
+          "text_hi": "256 MB",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल आकार = 2^26 बाइट = 64 MB।",
+      "explanation_hi": "कुल आकार = 2^26 बाइट = 64 MB।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "किसी सिस्टम की physical memory 2 MB है (byte-addressable)। Physical address में कितने bits होंगे?",
+      "question_text_hi": "किसी सिस्टम की physical memory 2 MB है (byte-addressable)। Physical address में कितने bits होंगे?",
+      "options": {
+        "A": {
+          "text": "22",
+          "text_hi": "22",
+          "is_correct": false
+        },
+        "B": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": false
+        },
+        "C": {
+          "text": "42",
+          "text_hi": "42",
+          "is_correct": false
+        },
+        "D": {
+          "text": "21",
+          "text_hi": "21",
+          "is_correct": true
+        }
+      },
+      "explanation": "2 MB = 2^21 बाइट, इसलिए 21 bits का physical address चाहिए।",
+      "explanation_hi": "2 MB = 2^21 बाइट, इसलिए 21 bits का physical address चाहिए।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "एक process को base 2000 और limit 1000 के साथ memory में रखा गया है। वह किस physical address-सीमा (पहला से अंतिम address) में है?",
+      "question_text_hi": "एक process को base 2000 और limit 1000 के साथ memory में रखा गया है। वह किस physical address-सीमा (पहला से अंतिम address) में है?",
+      "options": {
+        "A": {
+          "text": "2000 से 3000",
+          "text_hi": "2000 से 3000",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2000 से 3001",
+          "text_hi": "2000 से 3001",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2000 से 2999",
+          "text_hi": "2000 से 2999",
+          "is_correct": true
+        },
+        "D": {
+          "text": "2001 से 3000",
+          "text_hi": "2001 से 3000",
+          "is_correct": false
+        }
+      },
+      "explanation": "Process 2000 से शुरू होकर 1000 स्थान लेता है, इसलिए अंतिम address 2000 + 1000 − 1 = 2999।",
+      "explanation_hi": "Process 2000 से शुरू होकर 1000 स्थान लेता है, इसलिए अंतिम address 2000 + 1000 − 1 = 2999।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Relocation (base) register में 20500 है और CPU 388 का logical address बनाता है। Physical address क्या होगा?",
+      "question_text_hi": "Relocation (base) register में 20500 है और CPU 388 का logical address बनाता है। Physical address क्या होगा?",
+      "options": {
+        "A": {
+          "text": "20888",
+          "text_hi": "20888",
+          "is_correct": true
+        },
+        "B": {
+          "text": "388",
+          "text_hi": "388",
+          "is_correct": false
+        },
+        "C": {
+          "text": "20112",
+          "text_hi": "20112",
+          "is_correct": false
+        },
+        "D": {
+          "text": "7954",
+          "text_hi": "7954",
+          "is_correct": false
+        }
+      },
+      "explanation": "Physical address = Relocation register + Logical address = 20500 + 388 = 20888।",
+      "explanation_hi": "Physical address = Relocation register + Logical address = 20500 + 388 = 20888।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "किसी process का Limit register 1200 और Relocation register 8000 है। CPU logical address 1250 बनाता है। क्या होगा?",
+      "question_text_hi": "किसी process का Limit register 1200 और Relocation register 8000 है। CPU logical address 1250 बनाता है। क्या होगा?",
+      "options": {
+        "A": {
+          "text": "वैध पता; physical address 1250",
+          "text_hi": "वैध पता; physical address 1250",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Trap (अवैध पहुँच) और OS error",
+          "text_hi": "Trap (अवैध पहुँच) और OS error",
+          "is_correct": true
+        },
+        "C": {
+          "text": "वैध पता; physical address 9200",
+          "text_hi": "वैध पता; physical address 9200",
+          "is_correct": false
+        },
+        "D": {
+          "text": "वैध पता; physical address 9250",
+          "text_hi": "वैध पता; physical address 9250",
+          "is_correct": false
+        }
+      },
+      "explanation": "Logical address 1250 ≥ Limit 1200, इसलिए trap होता है और OS error देता है।",
+      "explanation_hi": "Logical address 1250 ≥ Limit 1200, इसलिए trap होता है और OS error देता है।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "किसी सिस्टम में logical address 11 bit का है। Logical Address Space में कुल कितने addresses होंगे?",
+      "question_text_hi": "किसी सिस्टम में logical address 11 bit का है। Logical Address Space में कुल कितने addresses होंगे?",
+      "options": {
+        "A": {
+          "text": "1024",
+          "text_hi": "1024",
+          "is_correct": false
+        },
+        "B": {
+          "text": "121",
+          "text_hi": "121",
+          "is_correct": false
+        },
+        "C": {
+          "text": "22",
+          "text_hi": "22",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2048",
+          "text_hi": "2048",
+          "is_correct": true
+        }
+      },
+      "explanation": "n bit के address से 2^n addresses मिलते हैं: 2^11 = 2048।",
+      "explanation_hi": "n bit के address से 2^n addresses मिलते हैं: 2^11 = 2048।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "किसी सिस्टम में logical address space 256 KB (byte-addressable) का है। Logical address में कम से कम कितने bits चाहिए?",
+      "question_text_hi": "किसी सिस्टम में logical address space 256 KB (byte-addressable) का है। Logical address में कम से कम कितने bits चाहिए?",
+      "options": {
+        "A": {
+          "text": "18",
+          "text_hi": "18",
+          "is_correct": true
+        },
+        "B": {
+          "text": "36",
+          "text_hi": "36",
+          "is_correct": false
+        },
+        "C": {
+          "text": "17",
+          "text_hi": "17",
+          "is_correct": false
+        },
+        "D": {
+          "text": "19",
+          "text_hi": "19",
+          "is_correct": false
+        }
+      },
+      "explanation": "256 KB = 2^18 बाइट, इसलिए n = 18 bits चाहिए।",
+      "explanation_hi": "256 KB = 2^18 बाइट, इसलिए n = 18 bits चाहिए।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Relocation (base) register में 5000 है और CPU 868 का logical address बनाता है। Physical address क्या होगा?",
+      "question_text_hi": "Relocation (base) register में 5000 है और CPU 868 का logical address बनाता है। Physical address क्या होगा?",
+      "options": {
+        "A": {
+          "text": "868",
+          "text_hi": "868",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4132",
+          "text_hi": "4132",
+          "is_correct": false
+        },
+        "C": {
+          "text": "5868",
+          "text_hi": "5868",
+          "is_correct": true
+        },
+        "D": {
+          "text": "4340",
+          "text_hi": "4340",
+          "is_correct": false
+        }
+      },
+      "explanation": "Physical address = Relocation register + Logical address = 5000 + 868 = 5868।",
+      "explanation_hi": "Physical address = Relocation register + Logical address = 5000 + 868 = 5868।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "किसी process का Limit register 4096 है। वैध logical addresses की अधिकतम संख्या (सबसे बड़ा वैध address) क्या होगी?",
+      "question_text_hi": "किसी process का Limit register 4096 है। वैध logical addresses की अधिकतम संख्या (सबसे बड़ा वैध address) क्या होगी?",
+      "options": {
+        "A": {
+          "text": "2048",
+          "text_hi": "2048",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4095",
+          "text_hi": "4095",
+          "is_correct": true
+        },
+        "C": {
+          "text": "4097",
+          "text_hi": "4097",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4096",
+          "text_hi": "4096",
+          "is_correct": false
+        }
+      },
+      "explanation": "Logical addresses 0 से Limit − 1 तक वैध हैं, इसलिए सबसे बड़ा वैध address = 4096 − 1 = 4095।",
+      "explanation_hi": "Logical addresses 0 से Limit − 1 तक वैध हैं, इसलिए सबसे बड़ा वैध address = 4096 − 1 = 4095।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "किसी सिस्टम में physical memory में 2^24 स्थान हैं और प्रत्येक स्थान 1 बाइट का है। कुल memory का आकार क्या होगा?",
+      "question_text_hi": "किसी सिस्टम में physical memory में 2^24 स्थान हैं और प्रत्येक स्थान 1 बाइट का है। कुल memory का आकार क्या होगा?",
+      "options": {
+        "A": {
+          "text": "64 MB",
+          "text_hi": "64 MB",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8 MB",
+          "text_hi": "8 MB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "32 MB",
+          "text_hi": "32 MB",
+          "is_correct": false
+        },
+        "D": {
+          "text": "16 MB",
+          "text_hi": "16 MB",
+          "is_correct": true
+        }
+      },
+      "explanation": "कुल आकार = 2^24 बाइट = 16 MB।",
+      "explanation_hi": "कुल आकार = 2^24 बाइट = 16 MB।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "किसी सिस्टम की physical memory 1 MB है (byte-addressable)। Physical address में कितने bits होंगे?",
+      "question_text_hi": "किसी सिस्टम की physical memory 1 MB है (byte-addressable)। Physical address में कितने bits होंगे?",
+      "options": {
+        "A": {
+          "text": "19",
+          "text_hi": "19",
+          "is_correct": false
+        },
+        "B": {
+          "text": "40",
+          "text_hi": "40",
+          "is_correct": false
+        },
+        "C": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": true
+        },
+        "D": {
+          "text": "21",
+          "text_hi": "21",
+          "is_correct": false
+        }
+      },
+      "explanation": "1 MB = 2^20 बाइट, इसलिए 20 bits का physical address चाहिए।",
+      "explanation_hi": "1 MB = 2^20 बाइट, इसलिए 20 bits का physical address चाहिए।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "एक process को base 5000 और limit 1000 के साथ memory में रखा गया है। वह किस physical address-सीमा (पहला से अंतिम address) में है?",
+      "question_text_hi": "एक process को base 5000 और limit 1000 के साथ memory में रखा गया है। वह किस physical address-सीमा (पहला से अंतिम address) में है?",
+      "options": {
+        "A": {
+          "text": "5001 से 6000",
+          "text_hi": "5001 से 6000",
+          "is_correct": false
+        },
+        "B": {
+          "text": "5000 से 5999",
+          "text_hi": "5000 से 5999",
+          "is_correct": true
+        },
+        "C": {
+          "text": "5000 से 6001",
+          "text_hi": "5000 से 6001",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5000 से 6000",
+          "text_hi": "5000 से 6000",
+          "is_correct": false
+        }
+      },
+      "explanation": "Process 5000 से शुरू होकर 1000 स्थान लेता है, इसलिए अंतिम address 5000 + 1000 − 1 = 5999।",
+      "explanation_hi": "Process 5000 से शुरू होकर 1000 स्थान लेता है, इसलिए अंतिम address 5000 + 1000 − 1 = 5999।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Relocation (base) register में 3100 है और CPU 316 का logical address बनाता है। Physical address क्या होगा?",
+      "question_text_hi": "Relocation (base) register में 3100 है और CPU 316 का logical address बनाता है। Physical address क्या होगा?",
+      "options": {
+        "A": {
+          "text": "316",
+          "text_hi": "316",
+          "is_correct": false
+        },
+        "B": {
+          "text": "979",
+          "text_hi": "979",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2784",
+          "text_hi": "2784",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3416",
+          "text_hi": "3416",
+          "is_correct": true
+        }
+      },
+      "explanation": "Physical address = Relocation register + Logical address = 3100 + 316 = 3416।",
+      "explanation_hi": "Physical address = Relocation register + Logical address = 3100 + 316 = 3416।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "किसी process का Limit register 4000 और Relocation register 14000 है। CPU logical address 3999 बनाता है। क्या होगा?",
+      "question_text_hi": "किसी process का Limit register 4000 और Relocation register 14000 है। CPU logical address 3999 बनाता है। क्या होगा?",
+      "options": {
+        "A": {
+          "text": "वैध पता; physical address 17999",
+          "text_hi": "वैध पता; physical address 17999",
+          "is_correct": true
+        },
+        "B": {
+          "text": "वैध पता; physical address 3999",
+          "text_hi": "वैध पता; physical address 3999",
+          "is_correct": false
+        },
+        "C": {
+          "text": "वैध पता; physical address 18000",
+          "text_hi": "वैध पता; physical address 18000",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Trap (अवैध पहुँच) और OS error",
+          "text_hi": "Trap (अवैध पहुँच) और OS error",
+          "is_correct": false
+        }
+      },
+      "explanation": "Logical address Limit से कम है, इसलिए वैध है और physical = 14000 + 3999 = 17999।",
+      "explanation_hi": "Logical address Limit से कम है, इसलिए वैध है और physical = 14000 + 3999 = 17999।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Process का आकार 2000 बाइट है (Limit = 2000)। logical address 1999 वैध है या अवैध?",
+      "question_text_hi": "Process का आकार 2000 बाइट है (Limit = 2000)। logical address 1999 वैध है या अवैध?",
+      "options": {
+        "A": {
+          "text": "वैध",
+          "text_hi": "वैध",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल base से तय होगा",
+          "text_hi": "केवल base से तय होगा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "अवैध",
+          "text_hi": "अवैध",
+          "is_correct": false
+        }
+      },
+      "explanation": "वैध सीमा 0 से 1999 है, इसलिए 1999 वैध है।",
+      "explanation_hi": "वैध सीमा 0 से 1999 है, इसलिए 1999 वैध है।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Limit = 2000 है। logical address 2000 वैध है या अवैध?",
+      "question_text_hi": "Limit = 2000 है। logical address 2000 वैध है या अवैध?",
+      "options": {
+        "A": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "वैध यदि base बड़ा हो",
+          "text_hi": "वैध यदि base बड़ा हो",
+          "is_correct": false
+        },
+        "C": {
+          "text": "वैध",
+          "text_hi": "वैध",
+          "is_correct": false
+        },
+        "D": {
+          "text": "अवैध (trap)",
+          "text_hi": "अवैध (trap)",
+          "is_correct": true
+        }
+      },
+      "explanation": "Logical address ≥ Limit होने पर trap होता है।",
+      "explanation_hi": "Logical address ≥ Limit होने पर trap होता है।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Base = 10000, Limit = 500 है। logical address 499 का physical address क्या है?",
+      "question_text_hi": "Base = 10000, Limit = 500 है। logical address 499 का physical address क्या है?",
+      "options": {
+        "A": {
+          "text": "10500",
+          "text_hi": "10500",
+          "is_correct": false
+        },
+        "B": {
+          "text": "499",
+          "text_hi": "499",
+          "is_correct": false
+        },
+        "C": {
+          "text": "10499",
+          "text_hi": "10499",
+          "is_correct": true
+        },
+        "D": {
+          "text": "9501",
+          "text_hi": "9501",
+          "is_correct": false
+        }
+      },
+      "explanation": "वैध है (499 < 500); physical = 10000 + 499 = 10499।",
+      "explanation_hi": "वैध है (499 < 500); physical = 10000 + 499 = 10499।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Base = 10000, Limit = 500 है। logical address 500 पर क्या होगा?",
+      "question_text_hi": "Base = 10000, Limit = 500 है। logical address 500 पर क्या होगा?",
+      "options": {
+        "A": {
+          "text": "physical 10500",
+          "text_hi": "physical 10500",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Trap",
+          "text_hi": "Trap",
+          "is_correct": true
+        },
+        "C": {
+          "text": "physical 500",
+          "text_hi": "physical 500",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "500 ≥ Limit है, इसलिए trap।",
+      "explanation_hi": "500 ≥ Limit है, इसलिए trap।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Logical और physical address के संदर्भ में 'virtual address' किसके समान है?",
+      "question_text_hi": "Logical और physical address के संदर्भ में 'virtual address' किसके समान है?",
+      "options": {
+        "A": {
+          "text": "Absolute address",
+          "text_hi": "Absolute address",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Physical address",
+          "text_hi": "Physical address",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Logical address",
+          "text_hi": "Logical address",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Hardware address",
+          "text_hi": "Hardware address",
+          "is_correct": false
+        }
+      },
+      "explanation": "Virtual और logical दोनों नाम एक ही धारणा के हैं।",
+      "explanation_hi": "Virtual और logical दोनों नाम एक ही धारणा के हैं।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Process का आकार 4 KB है। Logical address space में कितने addresses होंगे (byte-addressable)?",
+      "question_text_hi": "Process का आकार 4 KB है। Logical address space में कितने addresses होंगे (byte-addressable)?",
+      "options": {
+        "A": {
+          "text": "4000",
+          "text_hi": "4000",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1024",
+          "text_hi": "1024",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4096",
+          "text_hi": "4096",
+          "is_correct": true
+        }
+      },
+      "explanation": "4 KB = 4 × 1024 = 4096 बाइट।",
+      "explanation_hi": "4 KB = 4 × 1024 = 4096 बाइट।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "8 KB के process के लिए byte-addressable logical address में कम से कम कितने bits चाहिए?",
+      "question_text_hi": "8 KB के process के लिए byte-addressable logical address में कम से कम कितने bits चाहिए?",
+      "options": {
+        "A": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "B": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": true
+        },
+        "C": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "D": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": false
+        }
+      },
+      "explanation": "8 KB = 2^13 बाइट, इसलिए 13 bits।",
+      "explanation_hi": "8 KB = 2^13 बाइट, इसलिए 13 bits।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "64 KB के address space के लिए कितने bits चाहिए (byte-addressable)?",
+      "question_text_hi": "64 KB के address space के लिए कितने bits चाहिए (byte-addressable)?",
+      "options": {
+        "A": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": true
+        },
+        "B": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "64",
+          "text_hi": "64",
+          "is_correct": false
+        }
+      },
+      "explanation": "64 KB = 2^16 बाइट, इसलिए 16 bits।",
+      "explanation_hi": "64 KB = 2^16 बाइट, इसलिए 16 bits।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "1 MB के address space के लिए कितने bits चाहिए (byte-addressable)?",
+      "question_text_hi": "1 MB के address space के लिए कितने bits चाहिए (byte-addressable)?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "B": {
+          "text": "24",
+          "text_hi": "24",
+          "is_correct": false
+        },
+        "C": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": true
+        },
+        "D": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        }
+      },
+      "explanation": "1 MB = 2^20 बाइट, इसलिए 20 bits।",
+      "explanation_hi": "1 MB = 2^20 बाइट, इसलिए 20 bits।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "4 GB के address space के लिए कितने bits चाहिए (byte-addressable)?",
+      "question_text_hi": "4 GB के address space के लिए कितने bits चाहिए (byte-addressable)?",
+      "options": {
+        "A": {
+          "text": "30",
+          "text_hi": "30",
+          "is_correct": false
+        },
+        "B": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": true
+        },
+        "C": {
+          "text": "40",
+          "text_hi": "40",
+          "is_correct": false
+        },
+        "D": {
+          "text": "36",
+          "text_hi": "36",
+          "is_correct": false
+        }
+      },
+      "explanation": "4 GB = 2^32 बाइट, इसलिए 32 bits।",
+      "explanation_hi": "4 GB = 2^32 बाइट, इसलिए 32 bits।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "यदि logical address 24-bit है तो कुल addressable स्थान (byte-addressable) कितना होगा?",
+      "question_text_hi": "यदि logical address 24-bit है तो कुल addressable स्थान (byte-addressable) कितना होगा?",
+      "options": {
+        "A": {
+          "text": "16 KB",
+          "text_hi": "16 KB",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4 MB",
+          "text_hi": "4 MB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1 GB",
+          "text_hi": "1 GB",
+          "is_correct": false
+        },
+        "D": {
+          "text": "16 MB",
+          "text_hi": "16 MB",
+          "is_correct": true
+        }
+      },
+      "explanation": "2^24 = 16 M बाइट = 16 MB।",
+      "explanation_hi": "2^24 = 16 M बाइट = 16 MB।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Physical address 30-bit है तो अधिकतम physical memory (byte-addressable) कितनी हो सकती है?",
+      "question_text_hi": "Physical address 30-bit है तो अधिकतम physical memory (byte-addressable) कितनी हो सकती है?",
+      "options": {
+        "A": {
+          "text": "1 GB",
+          "text_hi": "1 GB",
+          "is_correct": true
+        },
+        "B": {
+          "text": "512 MB",
+          "text_hi": "512 MB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1 MB",
+          "text_hi": "1 MB",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4 GB",
+          "text_hi": "4 GB",
+          "is_correct": false
+        }
+      },
+      "explanation": "30-bit physical address से 2^30 बाइट addressable होते हैं, जो 1 GB के बराबर है।",
+      "explanation_hi": "30-bit physical address से 2^30 बाइट addressable होते हैं, जो 1 GB के बराबर है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Logical address space 2^16 और physical address space 2^20 है। कौन बड़ा है?",
+      "question_text_hi": "Logical address space 2^16 और physical address space 2^20 है। कौन बड़ा है?",
+      "options": {
+        "A": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Logical address space",
+          "text_hi": "Logical address space",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोनों समान",
+          "text_hi": "दोनों समान",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Physical address space",
+          "text_hi": "Physical address space",
+          "is_correct": true
+        }
+      },
+      "explanation": "2^20 > 2^16, इसलिए physical बड़ा है।",
+      "explanation_hi": "2^20 > 2^16, इसलिए physical बड़ा है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Logical और physical address के बारे में कौन सा कथन सही है?",
+      "question_text_hi": "Logical और physical address के बारे में कौन सा कथन सही है?",
+      "options": {
+        "A": {
+          "text": "Logical address CPU बनाता है और physical memory unit देखता है",
+          "text_hi": "Logical address CPU बनाता है और physical memory unit देखता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "दोनों केवल disk पर",
+          "text_hi": "दोनों केवल disk पर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Logical address memory unit देखता है",
+          "text_hi": "Logical address memory unit देखता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Physical address CPU बनाता है",
+          "text_hi": "Physical address CPU बनाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "यही दोनों की मूल परिभाषा है: CPU logical address बनाता है और memory unit physical address देखती है।",
+      "explanation_hi": "यही दोनों की मूल परिभाषा है: CPU logical address बनाता है और memory unit physical address देखती है।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Compile-time binding के बाद program को दूसरे स्थान पर चलाने में क्या कठिनाई है?",
+      "question_text_hi": "Compile-time binding के बाद program को दूसरे स्थान पर चलाने में क्या कठिनाई है?",
+      "options": {
+        "A": {
+          "text": "कोई कठिनाई नहीं",
+          "text_hi": "कोई कठिनाई नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दोबारा compile करना पड़ सकता है",
+          "text_hi": "दोबारा compile करना पड़ सकता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "CPU बंद होता है",
+          "text_hi": "CPU बंद होता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "memory बढ़ती है",
+          "text_hi": "memory बढ़ती है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Absolute address कंपाइल के समय तय होने से स्थान बदलने पर दोबारा compile करना पड़ता है।",
+      "explanation_hi": "Absolute address कंपाइल के समय तय होने से स्थान बदलने पर दोबारा compile करना पड़ता है।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Runtime binding के लिए क्या आवश्यक है?",
+      "question_text_hi": "Runtime binding के लिए क्या आवश्यक है?",
+      "options": {
+        "A": {
+          "text": "कोई हार्डवेयर नहीं",
+          "text_hi": "कोई हार्डवेयर नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दो CPU",
+          "text_hi": "दो CPU",
+          "is_correct": false
+        },
+        "C": {
+          "text": "MMU जैसा हार्डवेयर",
+          "text_hi": "MMU जैसा हार्डवेयर",
+          "is_correct": true
+        },
+        "D": {
+          "text": "अधिक disk",
+          "text_hi": "अधिक disk",
+          "is_correct": false
+        }
+      },
+      "explanation": "Execution के समय address बदलने के लिए हार्डवेयर समर्थन चाहिए।",
+      "explanation_hi": "Execution के समय address बदलने के लिए हार्डवेयर समर्थन चाहिए।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Base register में 3000 है। logical 0 से 99 तक के लिए physical addresses की सीमा क्या होगी?",
+      "question_text_hi": "Base register में 3000 है। logical 0 से 99 तक के लिए physical addresses की सीमा क्या होगी?",
+      "options": {
+        "A": {
+          "text": "3000 से 3100",
+          "text_hi": "3000 से 3100",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3001 से 3100",
+          "text_hi": "3001 से 3100",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0 से 99",
+          "text_hi": "0 से 99",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3000 से 3099",
+          "text_hi": "3000 से 3099",
+          "is_correct": true
+        }
+      },
+      "explanation": "0 + 3000 = 3000 और 99 + 3000 = 3099।",
+      "explanation_hi": "0 + 3000 = 3000 और 99 + 3000 = 3099।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Relocation register की भूमिका किस सुविधा के लिए महत्वपूर्ण है?",
+      "question_text_hi": "Relocation register की भूमिका किस सुविधा के लिए महत्वपूर्ण है?",
+      "options": {
+        "A": {
+          "text": "process को रोकना",
+          "text_hi": "process को रोकना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU को ठंडा करना",
+          "text_hi": "CPU को ठंडा करना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Process को memory में कहीं भी रखना (relocation)",
+          "text_hi": "Process को memory में कहीं भी रखना (relocation)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "disk को तेज़ करना",
+          "text_hi": "disk को तेज़ करना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Base बदलकर वही कोड किसी भी स्थान पर चल सकता है।",
+      "explanation_hi": "Base बदलकर वही कोड किसी भी स्थान पर चल सकता है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Limit register में 0 हो तो क्या होगा?",
+      "question_text_hi": "Limit register में 0 हो तो क्या होगा?",
+      "options": {
+        "A": {
+          "text": "कोई logical address वैध नहीं होगा",
+          "text_hi": "कोई logical address वैध नहीं होगा",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल 0 वैध",
+          "text_hi": "केवल 0 वैध",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सभी वैध होंगे",
+          "text_hi": "सभी वैध होंगे",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Logical < 0 कोई मान नहीं होता, इसलिए कोई पता वैध नहीं होगा।",
+      "explanation_hi": "Logical < 0 कोई मान नहीं होता, इसलिए कोई पता वैध नहीं होगा।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Hardware में address trap होने पर OS क्या करता है?",
+      "question_text_hi": "Hardware में address trap होने पर OS क्या करता है?",
+      "options": {
+        "A": {
+          "text": "memory बढ़ाता है",
+          "text_hi": "memory बढ़ाता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Error देकर process को रोकता/त्रुटि संभालता है",
+          "text_hi": "Error देकर process को रोकता/त्रुटि संभालता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "process तेज़ करता है",
+          "text_hi": "process तेज़ करता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कुछ नहीं करता",
+          "text_hi": "कुछ नहीं करता",
+          "is_correct": false
+        }
+      },
+      "explanation": "अवैध एक्सेस पर OS को नियंत्रण मिलता है और वह error संभालता है।",
+      "explanation_hi": "अवैध एक्सेस पर OS को नियंत्रण मिलता है और वह error संभालता है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Memory protection में 'trap' का अर्थ क्या है?",
+      "question_text_hi": "Memory protection में 'trap' का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "एक फाइल",
+          "text_hi": "एक फाइल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "एक प्रिंट कमांड",
+          "text_hi": "एक प्रिंट कमांड",
+          "is_correct": false
+        },
+        "C": {
+          "text": "एक नेटवर्क पैकेट",
+          "text_hi": "एक नेटवर्क पैकेट",
+          "is_correct": false
+        },
+        "D": {
+          "text": "अवैध एक्सेस पर hardware द्वारा OS को दिया गया interrupt/अपवाद",
+          "text_hi": "अवैध एक्सेस पर hardware द्वारा OS को दिया गया interrupt/अपवाद",
+          "is_correct": true
+        }
+      },
+      "explanation": "Trap एक सॉफ़्टवेयर-जैसा interrupt है जो त्रुटि पर OS को बुलाता है।",
+      "explanation_hi": "Trap एक सॉफ़्टवेयर-जैसा interrupt है जो त्रुटि पर OS को बुलाता है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "यदि दो processes का base और limit अलग-अलग क्षेत्र दर्शाते हैं, तो क्या होगा?",
+      "question_text_hi": "यदि दो processes का base और limit अलग-अलग क्षेत्र दर्शाते हैं, तो क्या होगा?",
+      "options": {
+        "A": {
+          "text": "कोई process नहीं चलेगा",
+          "text_hi": "कोई process नहीं चलेगा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "वे एक-दूसरे की memory में नहीं जा पाएँगे",
+          "text_hi": "वे एक-दूसरे की memory में नहीं जा पाएँगे",
+          "is_correct": true
+        },
+        "C": {
+          "text": "वे एक ही memory साझा करेंगे",
+          "text_hi": "वे एक ही memory साझा करेंगे",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU बंद होगा",
+          "text_hi": "CPU बंद होगा",
+          "is_correct": false
+        }
+      },
+      "explanation": "अलग-अलग base/limit से हर process अपने क्षेत्र में सीमित रहता है।",
+      "explanation_hi": "अलग-अलग base/limit से हर process अपने क्षेत्र में सीमित रहता है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Logical address space और physical address space का आकार हमेशा बराबर होना क्यों जरूरी नहीं है?",
+      "question_text_hi": "Logical address space और physical address space का आकार हमेशा बराबर होना क्यों जरूरी नहीं है?",
+      "options": {
+        "A": {
+          "text": "क्योंकि मैपिंग (जैसे paging/virtual memory) से logical, physical से बड़ा भी हो सकता है",
+          "text_hi": "क्योंकि मैपिंग (जैसे paging/virtual memory) से logical, physical से बड़ा भी हो सकता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "क्योंकि दोनों हमेशा बराबर होते हैं",
+          "text_hi": "क्योंकि दोनों हमेशा बराबर होते हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "क्योंकि CPU तेज़ है",
+          "text_hi": "क्योंकि CPU तेज़ है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "क्योंकि disk है",
+          "text_hi": "क्योंकि disk है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Virtual memory में logical space physical से बड़ा हो सकता है।",
+      "explanation_hi": "Virtual memory में logical space physical से बड़ा हो सकता है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Absolute address कब बनता है?",
+      "question_text_hi": "Absolute address कब बनता है?",
+      "options": {
+        "A": {
+          "text": "केवल नेटवर्क पर",
+          "text_hi": "केवल नेटवर्क पर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "compile के पहले",
+          "text_hi": "compile के पहले",
+          "is_correct": false
+        },
+        "C": {
+          "text": "जब logical address को base से जोड़कर physical बन जाए",
+          "text_hi": "जब logical address को base से जोड़कर physical बन जाए",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Absolute address का अर्थ वास्तविक memory का पता है।",
+      "explanation_hi": "Absolute address का अर्थ वास्तविक memory का पता है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Symbolic address से physical address तक का सही क्रम क्या है?",
+      "question_text_hi": "Symbolic address से physical address तक का सही क्रम क्या है?",
+      "options": {
+        "A": {
+          "text": "Symbolic → Logical (relative) → Physical (absolute)",
+          "text_hi": "Symbolic → Logical (relative) → Physical (absolute)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Physical → Logical → Symbolic",
+          "text_hi": "Physical → Logical → Symbolic",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Logical → Symbolic → Physical",
+          "text_hi": "Logical → Symbolic → Physical",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई क्रम नहीं",
+          "text_hi": "कोई क्रम नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Binding चरणों का यही सामान्य क्रम है।",
+      "explanation_hi": "Binding चरणों का यही सामान्य क्रम है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Process का Limit register 3000 है। logical address 2999 का क्या होगा?",
+      "question_text_hi": "Process का Limit register 3000 है। logical address 2999 का क्या होगा?",
+      "options": {
+        "A": {
+          "text": "वैध केवल base बड़ा हो",
+          "text_hi": "वैध केवल base बड़ा हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "trap",
+          "text_hi": "trap",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "वैध पहुँच",
+          "text_hi": "वैध पहुँच",
+          "is_correct": true
+        }
+      },
+      "explanation": "Logical address 2999, Limit 3000 से कम है, इसलिए यह वैध पहुँच है और trap नहीं होगा।",
+      "explanation_hi": "Logical address 2999, Limit 3000 से कम है, इसलिए यह वैध पहुँच है और trap नहीं होगा।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Base = 7000 हो तो logical 1 से 3 तक के physical addresses क्या होंगे?",
+      "question_text_hi": "Base = 7000 हो तो logical 1 से 3 तक के physical addresses क्या होंगे?",
+      "options": {
+        "A": {
+          "text": "6999, 6998, 6997",
+          "text_hi": "6999, 6998, 6997",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1, 2, 3",
+          "text_hi": "1, 2, 3",
+          "is_correct": false
+        },
+        "C": {
+          "text": "7001, 7002, 7003",
+          "text_hi": "7001, 7002, 7003",
+          "is_correct": true
+        },
+        "D": {
+          "text": "7000, 7001, 7002",
+          "text_hi": "7000, 7001, 7002",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर logical address में 7000 जोड़ें: 7001, 7002, 7003।",
+      "explanation_hi": "हर logical address में 7000 जोड़ें: 7001, 7002, 7003।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Base = 10 और logical = 10 हो तो physical address क्या होगा?",
+      "question_text_hi": "Base = 10 और logical = 10 हो तो physical address क्या होगा?",
+      "options": {
+        "A": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "B": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": true
+        },
+        "C": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "D": {
+          "text": "100",
+          "text_hi": "100",
+          "is_correct": false
+        }
+      },
+      "explanation": "Physical address = Relocation register + Logical address = 10 + 10 = 20।",
+      "explanation_hi": "Physical address = Relocation register + Logical address = 10 + 10 = 20।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Logical address space की 2^14 addresses के लिए कितने bits चाहिए?",
+      "question_text_hi": "Logical address space की 2^14 addresses के लिए कितने bits चाहिए?",
+      "options": {
+        "A": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": true
+        },
+        "B": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "C": {
+          "text": "28",
+          "text_hi": "28",
+          "is_correct": false
+        },
+        "D": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        }
+      },
+      "explanation": "2^14 addresses के लिए 14 bits पर्याप्त हैं।",
+      "explanation_hi": "2^14 addresses के लिए 14 bits पर्याप्त हैं।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "medium",
+      "question_text": "Logical address space 2^10 और base 2000 हो तो अधिकतम physical address क्या होगा (सबसे बड़ा logical = 1023)?",
+      "question_text_hi": "Logical address space 2^10 और base 2000 हो तो अधिकतम physical address क्या होगा (सबसे बड़ा logical = 1023)?",
+      "options": {
+        "A": {
+          "text": "2000",
+          "text_hi": "2000",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3023",
+          "text_hi": "3023",
+          "is_correct": true
+        },
+        "C": {
+          "text": "1023",
+          "text_hi": "1023",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3024",
+          "text_hi": "3024",
+          "is_correct": false
+        }
+      },
+      "explanation": "Physical = base + सबसे बड़ा logical = 2000 + 1023 = 3023।",
+      "explanation_hi": "Physical = base + सबसे बड़ा logical = 2000 + 1023 = 3023।"
+    }
+  ]
+}

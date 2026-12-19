@@ -1,5 +1,6 @@
 'use client'
 
+import QuestionMedia from '@/components/QuestionMedia'
 import React, { useEffect, useState, useRef, use } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
@@ -931,6 +932,7 @@ export default function ExamLiveInterface({ params }: { params: Promise<{ id: st
                   {currentQ?.question_text_hi || currentQ?.question_text}
                 </div>
               )}
+              <QuestionMedia media={(currentQ as any)?.question_media} />
             </div>
 
             {/* 4 Clean MCQ Option Cards (Supports Bilingual Hindi & English) */}

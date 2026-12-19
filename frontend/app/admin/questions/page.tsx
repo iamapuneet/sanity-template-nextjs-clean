@@ -1,5 +1,6 @@
 'use client'
 
+import QuestionMedia from '@/components/QuestionMedia'
 import React, { useState, useEffect, Suspense } from 'react'
 import { useSearchParams } from 'next/navigation'
 import Modal from '@/components/admin/Modal'
@@ -45,6 +46,55 @@ function QuestionsContent() {
   const [defaultMarks, setDefaultMarks] = useState<number>(1.0)
   const [defaultNegativeMarks, setDefaultNegativeMarks] = useState<number>(0.25)
   const [explanation, setExplanation] = useState('')
+  const [formSource, setFormSource] = useState('')
+  // Optional media: data table (pasted rows, first row = headers) and/or image
+  const [tableCaption, setTableCaption] = useState('')
+  const [tableText, setTableText] = useState('')
+  const [imageUrl, setImageUrl] = useState('')
+  const [imageCaption, setImageCaption] = useState('')
+  const [uploadingImage, setUploadingImage] = useState(false)
+
+  const parseTableText = (txt: string) => {
+    const lines = txt.split('\n').map((l) => l.trimEnd()).filter((l) => l.trim())
+    if (lines.length < 2) return null
+    const delim = lines[0].includes('\t') ? '\t' : lines[0].includes('|') ? '|' : ','
+    const cells = lines.map((l) => l.split(delim).map((c) => c.trim()))
+    return { headers: cells[0], rows: cells.slice(1) }
+  }
+  const buildQuestionMedia = () => {
+    const tbl = parseTableText(tableText)
+    const media: any = {}
+    if (tbl) media.table = { caption: tableCaption.trim() || undefined, ...tbl }
+    if (imageUrl.trim()) {
+      media.image = imageUrl.trim()
+      if (imageCaption.trim()) media.image_caption = imageCaption.trim()
+    }
+    return Object.keys(media).length ? media : null
+  }
+  const loadQuestionMedia = (raw: any) => {
+    let m: any = null
+    try { m = typeof raw === 'string' ? JSON.parse(raw) : raw } catch { m = null }
+    setTableCaption(m?.table?.caption || '')
+    setTableText(m?.table ? [m.table.headers || [], ...(m.table.rows || [])].filter((r: any) => r.length).map((r: string[]) => r.join(' | ')).join('\n') : '')
+    setImageUrl(m?.image || '')
+    setImageCaption(m?.image_caption || '')
+  }
+  const handleImageUpload = async (file?: File | null) => {
+    if (!file) return
+    setUploadingImage(true)
+    try {
+      const fd = new FormData()
+      fd.append('file', file)
+      const res = await fetch('/api/admin/uploads', { method: 'POST', body: fd })
+      const data = await res.json()
+      if (data.success) setImageUrl(data.url)
+      else alert(data.error || 'Upload failed')
+    } catch (e: any) {
+      alert(e.message || 'Upload failed')
+    } finally {
+      setUploadingImage(false)
+    }
+  }
   const [options, setOptions] = useState([
     { key: 'A', text: '', isCorrect: true },
     { key: 'B', text: '', isCorrect: false },
@@ -121,6 +171,8 @@ function QuestionsContent() {
     setDefaultMarks(1.0)
     setDefaultNegativeMarks(0.25)
     setExplanation('')
+    loadQuestionMedia(null)
+    setFormSource(selectedSource !== 'all' && selectedSource !== 'ExamForge Standard' ? selectedSource : '')
     setOptions([
       { key: 'A', text: '', isCorrect: true },
       { key: 'B', text: '', isCorrect: false },
@@ -141,6 +193,8 @@ function QuestionsContent() {
     setDefaultMarks(Number(q.default_marks || 1.0))
     setDefaultNegativeMarks(Number(q.default_negative_marks || 0.25))
     setExplanation(q.explanation || '')
+    loadQuestionMedia(q.question_media)
+    setFormSource(q.source && q.source !== 'ExamForge Standard' ? q.source : '')
     setOptions(
       q.options && q.options.length > 0
         ? q.options.map((o: any) => ({
@@ -195,6 +249,8 @@ function QuestionsContent() {
         default_marks: defaultMarks,
         default_negative_marks: defaultNegativeMarks,
         explanation,
+        source: formSource.trim() || null,
+        question_media: buildQuestionMedia(),
         options,
       }
 
@@ -375,11 +431,16 @@ function QuestionsContent() {
               className="w-full px-3 py-2 rounded-xl border border-[#262626] text-xs bg-[#151515] text-[#FAFAFA] focus:outline-none focus:border-[#52525B]"
             >
               <option value="all" className="bg-[#151515] text-[#FAFAFA]">All Coaching / Sources</option>
-              <option value="Computech Coaching" className="bg-[#151515] text-[#FAFAFA]">🏫 Computech Coaching</option>
-              {availableSources
-                .filter((s) => s.source && s.source !== 'Computech Coaching')
+              {/* Coaching institutes first, then standard / importer tags — all built from the live data */}
+              {[...availableSources]
+                .filter((s) => s.source)
+                .sort((a, b) => {
+                  const rank = (n: string) => (n === 'ExamForge Standard' ? 2 : /coaching|institute|academy|classes/i.test(n) ? 0 : 1)
+                  return rank(a.source) - rank(b.source) || Number(b.cnt) - Number(a.cnt)
+                })
                 .map((s) => (
                   <option key={s.source} value={s.source} className="bg-[#151515] text-[#FAFAFA]">
+                    {/coaching|institute|academy|classes/i.test(s.source) ? '🏫 ' : ''}
                     {s.source} ({s.cnt})
                   </option>
                 ))}
@@ -449,12 +510,12 @@ function QuestionsContent() {
                     {q.source && (
                       <span
                         className={`text-[10px] font-bold px-2 py-0.5 rounded border ${
-                          q.source === 'Computech Coaching'
+                          /coaching|institute|academy|classes/i.test(q.source)
                             ? 'bg-emerald-950/50 text-emerald-300 border-emerald-700/50'
                             : 'bg-[#151515] text-[#A1A1AA] border-[#262626]'
                         }`}
                       >
-                        {q.source === 'Computech Coaching' ? '🏫 ' : ''}
+                        {/coaching|institute|academy|classes/i.test(q.source) ? '🏫 ' : ''}
                         {q.source}
                       </span>
                     )}
@@ -512,6 +573,8 @@ function QuestionsContent() {
                     </div>
                   ))}
                 </div>
+
+                <QuestionMedia media={q.question_media} className="mb-3" />
 
                 {/* Explanation accordion */}
                 {isExpanded && q.explanation && (
@@ -757,6 +820,87 @@ function QuestionsContent() {
                 onChange={(e) => setDefaultNegativeMarks(parseFloat(e.target.value))}
                 className="w-full px-3 py-2 rounded-xl border border-[#262626] bg-[#151515] text-[#FAFAFA] text-xs focus:outline-none focus:border-[#52525B] font-mono"
               />
+            </div>
+          </div>
+
+          {/* Coaching / Source tag */}
+          <div>
+            <label className="block text-[11px] font-mono font-medium text-[#71717A] uppercase mb-1">
+              🏫 Coaching / Source Tag (optional)
+            </label>
+            <input
+              type="text"
+              list="question-source-options"
+              value={formSource}
+              onChange={(e) => setFormSource(e.target.value)}
+              placeholder="e.g. Computech Coaching — leave empty for ExamForge Standard"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-[#262626] bg-[#151515] text-[#FAFAFA] text-xs placeholder-[#71717A] focus:outline-none focus:border-[#52525B]"
+            />
+            <datalist id="question-source-options">
+              {availableSources
+                .filter((s) => s.source && s.source !== 'ExamForge Standard')
+                .map((s) => (
+                  <option key={s.source} value={s.source} />
+                ))}
+            </datalist>
+          </div>
+
+          {/* Optional table / image */}
+          <div className="rounded-xl border border-[#262626] bg-[#101010] p-3.5 space-y-3">
+            <div className="text-[11px] font-mono font-medium text-[#A1A1AA] uppercase">
+              📊 Table / 🖼 Image (optional)
+            </div>
+            <div>
+              <label className="block text-[11px] font-mono text-[#71717A] mb-1">
+                Table — paste rows; first row = column headers; separate cells with | or Tab or comma
+              </label>
+              <textarea
+                rows={5}
+                value={tableText}
+                onChange={(e) => setTableText(e.target.value)}
+                placeholder={'Process | AT | BT\nP1 | 0 | 5\nP2 | 1 | 3'}
+                className="w-full px-3.5 py-2.5 rounded-xl border border-[#262626] bg-[#151515] text-[#FAFAFA] text-xs font-mono placeholder-[#71717A] focus:outline-none focus:border-[#52525B]"
+              />
+              <input
+                type="text"
+                value={tableCaption}
+                onChange={(e) => setTableCaption(e.target.value)}
+                placeholder="Table caption (optional)"
+                className="mt-2 w-full px-3.5 py-2 rounded-xl border border-[#262626] bg-[#151515] text-[#FAFAFA] text-xs placeholder-[#71717A] focus:outline-none focus:border-[#52525B]"
+              />
+              {tableText.trim() && !parseTableText(tableText) && (
+                <p className="mt-1 text-[11px] text-amber-400">Table needs a header row and at least one data row.</p>
+              )}
+            </div>
+            <div>
+              <label className="block text-[11px] font-mono text-[#71717A] mb-1">Image — upload (PNG/JPG/WEBP/GIF, ≤3 MB) or paste a URL</label>
+              <div className="flex flex-wrap items-center gap-2">
+                <input
+                  type="file"
+                  accept="image/png,image/jpeg,image/webp,image/gif"
+                  onChange={(e) => handleImageUpload(e.target.files?.[0])}
+                  className="text-xs text-[#A1A1AA] file:mr-2 file:rounded-lg file:border-0 file:bg-[#202020] file:px-3 file:py-1.5 file:text-xs file:text-[#FAFAFA]"
+                />
+                {uploadingImage && <span className="text-[11px] text-[#A1A1AA]">Uploading…</span>}
+              </div>
+              <input
+                type="text"
+                value={imageUrl}
+                onChange={(e) => setImageUrl(e.target.value)}
+                placeholder="https://… or /uploads/…"
+                className="mt-2 w-full px-3.5 py-2 rounded-xl border border-[#262626] bg-[#151515] text-[#FAFAFA] text-xs placeholder-[#71717A] focus:outline-none focus:border-[#52525B]"
+              />
+              <input
+                type="text"
+                value={imageCaption}
+                onChange={(e) => setImageCaption(e.target.value)}
+                placeholder="Image caption (optional)"
+                className="mt-2 w-full px-3.5 py-2 rounded-xl border border-[#262626] bg-[#151515] text-[#FAFAFA] text-xs placeholder-[#71717A] focus:outline-none focus:border-[#52525B]"
+              />
+              {imageUrl.trim() && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={imageUrl} alt="preview" className="mt-2 max-h-40 rounded-lg border border-[#262626] bg-white object-contain p-1" />
+              )}
             </div>
           </div>
 

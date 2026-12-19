@@ -1,0 +1,154 @@
+# Lecture 19: Virtual Memory, Demand Paging, Page Fault, Page Replacement, Belady's anomaly
+# ---------------- EASY (50) ----------------
+E|Virtual memory में process का क्या हिस्सा RAM में रखा जाता है?|केवल जरूरी हिस्सा|पूरा process|कोई हिस्सा नहीं|केवल stack|Virtual memory में सिर्फ जरूरी हिस्सा RAM में रखा जाता है, बाकी disk पर।
+E|Virtual memory तकनीक से सबसे बड़ा व्यावहारिक फायदा क्या मिलता है?|RAM से बड़ा program भी चल सकता है|CPU तेज़ होता है|disk छोटी होती है|कोई लाभ नहीं|Process का केवल जरूरी भाग RAM में होने से बड़े programs भी चलाए जा सकते हैं।
+E|Virtual memory में process का बाकी हिस्सा कहाँ रहता है?|Disk पर|Cache में|Register में|ROM में|बाकी pages secondary storage (disk) पर रहते हैं।
+E|Demand paging में page कब लाया जाता है?|जब उसकी जरूरत पड़े|शुरू में ही सारे|कभी नहीं|केवल shutdown पर|Demand paging में page तभी memory में आता है जब उसकी माँग हो।
+E|Page fault क्या है?|CPU ऐसा page माँगे जो RAM में नहीं है|RAM का खराब होना|disk का भरना|CPU का रुकना|जब आवश्यक page memory में नहीं मिलता, तब page fault होता है।
+E|Page fault होने पर सबसे पहले क्या होता है?|Trap (OS को नियंत्रण)|process पूरा होता है|disk मिटती है|कुछ नहीं|Page fault एक trap पैदा करता है और OS जाँच शुरू करता है।
+E|Page fault संभालने में OS पहले क्या जाँचता है?|पता वैध है या नहीं|disk का नाम|CPU की गति|file का नाम|OS देखता है कि माँगा गया address process के लिए वैध है या अवैध।
+E|Page fault संभालने में disk से क्या लाया जाता है?|माँगा गया page|पूरा process|OS|BIOS|OS disk में उस page को ढूँढकर memory में लाता है।
+E|Page fault में खाली frame न हो तो क्या किया जाता है?|किसी page को replace करना|process मिटाना|CPU रोकना|कुछ नहीं|खाली frame न होने पर page replacement algorithm से किसी page को हटाया जाता है।
+E|Page लोड होने के बाद OS क्या करता है?|Page table update करता है|disk मिटाता है|CPU बंद करता है|कुछ नहीं|नया page-frame mapping page table में लिखा जाता है।
+E|Page fault संभालने के अंत में instruction का क्या होता है?|दोबारा चलाया जाता है|छोड़ दिया जाता है|मिटाया जाता है|कभी नहीं चलता|Page आने के बाद वही instruction फिर से execute किया जाता है।
+E|Thrashing कब होती है?|जब page faults बहुत अधिक हों|जब memory खाली हो|जब CPU तेज़ हो|जब disk खाली हो|अत्यधिक page faults से process का अधिकांश समय paging में चला जाता है।
+E|Thrashing का परिणाम क्या होता है?|CPU utilization गिर जाता है|CPU utilization बढ़ता है|कोई असर नहीं|disk खाली होती है|Thrashing में processes लगातार page fault से निपटते हैं, इसलिए उपयोगी काम घट जाता है।
+E|Page replacement algorithm का काम क्या है?|तय करना कि कौन सा page memory से हटाया जाए|process बनाना|file मिटाना|CPU बदलना|यह victim page का चयन करता है।
+E|FIFO page replacement में कौन सा page हटता है?|सबसे पुराना (सबसे पहले आया)|सबसे नया|सबसे कम उपयोग वाला|सबसे बड़ा|FIFO में सबसे पहले आया page पहले हटाया जाता है।
+E|FIFO का पूरा नाम क्या है?|First In First Out|Fast In Fast Out|First Input First Output|Final In Final Out|FIFO = First In First Out।
+E|FIFO की विशेषता क्या है?|आसान पर कभी-कभी बुरा चुनाव|सबसे कम faults हमेशा|बहुत जटिल|कभी काम नहीं करता|FIFO लागू करना सरल है पर यह उपयोगी pages भी हटा सकता है।
+E|LRU का पूरा नाम क्या है?|Least Recently Used|Last Run Used|Least Run Unit|Long Recently Used|LRU = Least Recently Used।
+E|LRU में कौन सा page हटता है?|जो सबसे लंबे समय से उपयोग नहीं हुआ|जो सबसे हाल में उपयोग हुआ|जो सबसे पहले आया|जो सबसे बड़ा है|LRU सबसे अधिक समय से अनुपयोगी page को हटाता है।
+E|Optimal page replacement में कौन सा page हटता है?|जिसकी जरूरत सबसे देर बाद पड़ेगी|जो सबसे पुराना है|जो सबसे हाल में उपयोग हुआ|जो सबसे छोटा है|Optimal भविष्य देखकर सबसे दूर में उपयोग होने वाला page हटाता है।
+E|Optimal algorithm की विशेषता क्या है?|सबसे कम page faults|सबसे अधिक faults|सबसे आसान लागू|कभी fault नहीं|Optimal में न्यूनतम संभव page faults होते हैं।
+E|Optimal algorithm को व्यवहार में लागू क्यों नहीं किया जा सकता?|भविष्य की references जानना असंभव है|यह बहुत धीमा है केवल|यह गलत है|disk नहीं है|यह भविष्य की जानकारी माँगता है, जो उपलब्ध नहीं होती।
+E|Optimal algorithm का उपयोग किसलिए होता है?|अन्य algorithms की तुलना के लिए|वास्तविक OS चलाने के लिए|disk के लिए|कोई उपयोग नहीं|यह मानक (benchmark) के रूप में तुलना में काम आता है।
+E|MRU का पूरा नाम क्या है?|Most Recently Used|Minimum Recently Used|Most Run Unit|Maximum Run Used|MRU = Most Recently Used।
+E|MRU में कौन सा page हटता है?|जो सबसे हाल में उपयोग हुआ|जो सबसे पुराना है|जो सबसे कम उपयोग हुआ|जो सबसे बड़ा है|MRU सबसे हाल में उपयोग हुआ page हटाता है।
+E|Belady's anomaly क्या है?|Frames बढ़ाने पर भी page faults बढ़ जाना|Frames बढ़ाने पर faults घटना|Page size बदलना|CPU गति बदलना|कुछ algorithms में अधिक frames देने पर भी faults बढ़ सकते हैं।
+E|Belady's anomaly किस algorithm में हो सकती है?|FIFO|LRU|Optimal|कोई नहीं|FIFO में frames बढ़ाने पर faults बढ़ने का उदाहरण मिलता है।
+E|Belady's anomaly किन algorithms में नहीं होती?|LRU और Optimal|FIFO|सभी में|कोई नहीं|LRU और Optimal stack algorithms हैं, इसलिए इनमें anomaly नहीं होती।
+E|LRU और Optimal को किस वर्ग का algorithm कहते हैं?|Stack algorithms|Queue algorithms|Heap algorithms|Tree algorithms|इन्हें stack algorithms कहा जाता है।
+E|Belady's anomaly का क्लासिक reference string कौन सा है?|1,2,3,4,1,2,5,1,2,3,4,5|7,0,1,2,0,3|1,1,1,1|0,1,0,1|यह शिक्षक द्वारा बताया गया क्लासिक उदाहरण है।
+E|1,2,3,4,1,2,5,1,2,3,4,5 पर FIFO से 3 frames में कितने faults होते हैं?|9|10|7|12|FIFO में 3 frames पर 9 faults होते हैं।
+E|1,2,3,4,1,2,5,1,2,3,4,5 पर FIFO से 4 frames में कितने faults होते हैं?|10|9|6|8|FIFO में 4 frames पर 10 faults होते हैं, जो 3 frames से अधिक हैं।
+E|Page hit ratio का सूत्र क्या है?|Hits / कुल references|Faults / कुल references|Hits × faults|Hits + faults|Hit ratio = hits ÷ total references।
+E|Page fault ratio का सूत्र क्या है?|Faults / कुल references|Hits / कुल references|Hits + faults|Faults − hits|Fault ratio = faults ÷ total references।
+E|Hit ratio और fault ratio का योग कितना होता है?|1|0|2|0.5|हर reference या तो hit है या fault, इसलिए योग 1।
+E|यदि 20 references में 8 faults हों तो hits कितने होंगे?|12|8|20|28|सही उत्तर '12' है। 20 − 8 = 12।
+E|यदि 20 references में 5 hits हों तो hit ratio क्या होगा?|0.25|0.5|0.2|5|सही उत्तर '0.25' है। 5/20 = 0.25।
+E|Page table में valid-invalid bit का एक उपयोग क्या है?|बताना कि page memory में है या नहीं|process का नाम|file का नाम|disk का नाम|Demand paging में bit बताता है कि page memory में उपलब्ध है या नहीं।
+E|Pure demand paging में शुरू में कितने pages memory में लाए जाते हैं?|कोई नहीं (केवल माँग पर)|सभी|आधे|एक चौथाई|Pure demand paging में process बिना किसी page के शुरू होता है।
+E|Page fault का समय किससे अधिक प्रभावित होता है?|Disk access time से|CPU गति से|cache से|register से|Disk से page लाना सबसे धीमा चरण है।
+E|Page fault rate बढ़ने पर effective access time पर क्या असर होता है?|बढ़ता है|घटता है|कोई असर नहीं|शून्य होता है|Page fault में अधिक समय लगने से EAT बढ़ता है।
+E|Locality of reference का अर्थ क्या है?|Process थोड़े समय में कुछ ही pages बार-बार उपयोग करता है|process हर बार नया page माँगता है|process disk पर रहता है|process बंद होता है|Locality के कारण virtual memory प्रभावी रहती है।
+E|कौन सा algorithm 'सबसे पुराना' page हटाता है?|FIFO|LRU|MRU|Optimal|FIFO आगमन के क्रम पर काम करता है।
+E|FIFO में hit होने पर page का क्रम क्या होता है?|नहीं बदलता|सबसे आगे आ जाता है|सबसे पीछे जाता है|हट जाता है|FIFO में hit होने पर queue का क्रम नहीं बदलता।
+E|LRU में hit होने पर page का क्या होता है?|उसे सबसे हाल का मान लिया जाता है|उसका क्रम नहीं बदलता|वह हट जाता है|कुछ नहीं|LRU में हर hit पर page 'सबसे हाल में उपयोग हुआ' मान लिया जाता है।
+E|शुरू में खाली frames भरने पर भी page fault गिना जाता है या नहीं?|हाँ गिना जाता है|नहीं गिना जाता|कभी-कभी|केवल Optimal में|खाली frame भरने पर भी page memory में नहीं था, इसलिए fault गिना जाता है।
+E|परीक्षा में कौन सा प्रश्न अक्सर पूछा जाता है?|Belady's anomaly किसमें होती है (FIFO)|CPU का रंग|BIOS का नाम|मॉनिटर|शिक्षक के अनुसार यही LRU/Optimal के व्यवहार के साथ पूछा जाता है।
+E|Page fault की सेवा के लिए OS कितनी बार मेमोरी को सीधे बदलता है?|Page table और frame दोनों अद्यतन होते हैं|कोई नहीं|केवल disk|केवल CPU|Page लोड होने पर frame में डेटा और page table में mapping दोनों अद्यतन होते हैं।
+E|Virtual address space और physical memory में कौन बड़ा हो सकता है?|Virtual address space|Physical memory केवल|दोनों हमेशा बराबर|कोई नहीं|Virtual memory में logical space physical से बड़ा हो सकता है।
+E|Swapping और demand paging में मुख्य अंतर क्या है?|Demand paging में केवल जरूरी pages लाए जाते हैं|दोनों समान|Swapping में pages होते हैं|कोई अंतर नहीं|Demand paging pages के स्तर पर काम करता है, swapping पूरे process पर।
+# ---------------- MEDIUM (50) ----------------
+M|Reference string 5, 2, 3, 5, 3, 5, 1, 5, 4, 0, 3, 1, 5 और 4 frames (शुरू में खाली) हैं। FIFO page replacement में कुल कितने page faults होंगे?|7|8|6|9|FIFO पर सिमुलेशन से F/H क्रम: F F F H H H F H F F H H F; कुल faults = 7।
+M|Reference string 0, 1, 3, 3, 1, 2, 1, 4, 0, 1, 2 और 4 frames (शुरू में खाली) हैं। Optimal में कुल कितने page hits होंगे?|6|7|5|8|कुल references 11 हैं और faults 5 हैं, इसलिए hits = 11 − 5 = 6।
+M|Reference string 2, 3, 3, 3, 3, 1, 3, 3, 2, 3, 3, 1 और 3 frames (शुरू में खाली) हैं। MRU में page hit ratio क्या होगा?|0.75|0.25|0.833|0.667|Hit ratio = hits / कुल references = 9/12 = 0.75।
+M|Reference string 3, 4, 0, 4, 1, 4, 3, 4, 4, 3 और 3 frames (शुरू में खाली) पर FIFO, LRU, Optimal और MRU की तुलना की गई। किस algorithm में सबसे कम page faults होंगे?|Optimal|FIFO|LRU|MRU|Faults: FIFO 6, LRU 5, Optimal 4, MRU 5; सबसे कम Optimal में।
+M|Reference string 2, 3, 4, 3, 2, 5, 4, 2, 2, 3, 4, 4, 1, 3, 2, 2 और 3 frames (शुरू में खाली) हैं। FIFO में जब पहली बार replacement होता है (reference संख्या 6 = page 5), तब कौन सा page हटाया जाता है?|2|3|1|4|FIFO के नियम से पहली replacement पर page 2 हटता है।
+M|Reference string 0, 3, 2, 1, 3, 4, 3, 2, 4, 1, 3, 1 पर Optimal में frames 3 और 4 के लिए faults की तुलना की गई। 4 frames पर कुल कितने faults होंगे?|5|6|4|7|Optimal में 4 frames पर सिमुलेशन से faults = 5।
+M|Reference string 4, 4, 4, 1, 1, 4, 2, 4, 3, 2, 4 पर FIFO से 3 frames और 4 frames के page faults की तुलना करें। 4 frames में 3 frames के मुकाबले faults का अंतर (4 frames − 3 frames) कितना होगा?|-1|0|-2|1|FIFO: 3 frames पर 5 faults और 4 frames पर 4 faults; अंतर = 4 − 5 = -1।
+M|Reference string 3, 2, 4, 3, 0, 4, 3, 3, 5, 3, 4, 2, 4, 4, 3 और 3 frames (शुरू में खाली) हैं। MRU page replacement में कुल कितने page faults होंगे?|9|10|8|11|MRU पर सिमुलेशन से F/H क्रम: F F F H F H F H F F F H H H F; कुल faults = 9।
+M|Reference string 3, 1, 2, 3, 3, 1, 4, 4, 3, 2, 1, 3, 3, 2, 2, 4 और 4 frames (शुरू में खाली) हैं। MRU में कुल कितने page hits होंगे?|12|13|11|4|कुल references 16 हैं और faults 4 हैं, इसलिए hits = 16 − 4 = 12।
+M|Reference string 6, 5, 3, 5, 0, 6, 2, 2, 2, 2, 6, 2, 3 और 3 frames (शुरू में खाली) हैं। LRU में page hit ratio क्या होगा?|0.462|0.538|0.385|0.077|Hit ratio = hits / कुल references = 6/13 = 0.462।
+M|Reference string 2, 3, 4, 1, 1, 4, 4, 2, 5, 5, 3, 4, 1, 4 और 3 frames (शुरू में खाली) पर FIFO, LRU, Optimal और MRU की तुलना की गई। किस algorithm में सबसे कम page faults होंगे?|Optimal|FIFO|LRU|MRU|Faults: FIFO 9, LRU 9, Optimal 6, MRU 8; सबसे कम Optimal में।
+M|Reference string 1, 6, 3, 5, 1, 4, 4, 0, 5, 6, 1, 5, 5 और 4 frames (शुरू में खाली) हैं। Optimal में जब पहली बार replacement होता है (reference संख्या 6 = page 4), तब कौन सा page हटाया जाता है?|3|6|0|5|Optimal के नियम से पहली replacement पर page 3 हटता है।
+M|Reference string 2, 4, 2, 2, 3, 2, 4, 4, 1, 1, 3, 2, 1, 2, 3, 2 पर MRU में frames 3 और 4 के लिए faults की तुलना की गई। 4 frames पर कुल कितने faults होंगे?|4|5|3|6|MRU में 4 frames पर सिमुलेशन से faults = 4।
+M|Reference string 2, 3, 1, 5, 2, 2, 6, 0, 4, 4, 1, 2 पर FIFO से 3 frames और 4 frames के page faults की तुलना करें। 4 frames में 3 frames के मुकाबले faults का अंतर (4 frames − 3 frames) कितना होगा?|-1|0|-2|1|FIFO: 3 frames पर 10 faults और 4 frames पर 9 faults; अंतर = 9 − 10 = -1।
+M|Reference string 3, 1, 1, 4, 2, 4, 1, 2, 4, 1, 2 और 3 frames (शुरू में खाली) हैं। LRU page replacement में कुल कितने page faults होंगे?|4|5|3|6|LRU पर सिमुलेशन से F/H क्रम: F F H F F H H H H H H; कुल faults = 4।
+M|Reference string 7, 6, 4, 6, 1, 4, 4, 6, 0, 4, 4, 1, 7, 4 और 4 frames (शुरू में खाली) हैं। FIFO में कुल कितने page hits होंगे?|8|9|7|6|कुल references 14 हैं और faults 6 हैं, इसलिए hits = 14 − 6 = 8।
+M|Page fault की सेवा के चरणों का सही क्रम कौन सा है?|Trap → वैधता जाँच → disk से page खोजना → frame (replace) → page load → page table update → instruction दोबारा|Page load → trap → instruction → table|Instruction → trap → disk → load|Disk → trap → table → instruction|यह शिक्षक के बताए चरणों का सही क्रम है।
+M|Thrashing से बचने का एक उपाय क्या है?|Degree of multiprogramming घटाना|और processes जोड़ना|page size घटाना केवल|RAM घटाना|Processes कम करने से हर process को पर्याप्त frames मिलते हैं।
+M|Thrashing तब होती है जब process को क्या नहीं मिलता?|उसके working set के लिए पर्याप्त frames|CPU|disk|file|Frames कम पड़ने से लगातार page fault होते रहते हैं।
+M|Demand paging का एक लाभ क्या है?|कम memory से अधिक processes चल सकते हैं|सभी pages पहले load होते हैं|disk का उपयोग नहीं होता|कोई लाभ नहीं|केवल आवश्यक pages आने से memory की बचत होती है।
+M|Effective access time (EAT) demand paging में किस सूत्र से निकलता है? (p = page fault दर)|(1 − p) × memory time + p × fault service time|p × memory time|memory time + p|(1 − p) + p|यह सूत्र fault और non-fault दोनों स्थितियों को शामिल करता है।
+M|यदि memory access 200 ns और p = 0 हो, तो EAT क्या होगा?|200 ns|0|400 ns|इनमें से कोई नहीं|कोई fault नहीं, इसलिए EAT = memory access time = 200 ns।
+M|Memory access 100 ns, fault सेवा समय 8 ms और p = 0.001 है। EAT लगभग क्या होगा (ns में)?|8099.9|100|8000100|8000|EAT = 0.999×100 + 0.001×8,000,000 = 99.9 + 8000 = 8099.9 ns।
+M|Belady's anomaly को देखने के लिए किस reference string का उपयोग किया जाता है?|1,2,3,4,1,2,5,1,2,3,4,5|1,2,3|7,7,7|0,0,0|यह क्लासिक string FIFO में frames बढ़ने पर faults बढ़ाती है।
+M|Reference string 1,2,3,4,1,2,5,1,2,3,4,5 पर LRU से 3 frames में कितने faults होंगे?|10|9|7|12|LRU में 3 frames पर 10 faults होते हैं।
+M|Reference string 1,2,3,4,1,2,5,1,2,3,4,5 पर LRU से 4 frames में कितने faults होंगे?|8|10|9|6|LRU में 4 frames पर 8 faults होते हैं।
+M|Reference string 1,2,3,4,1,2,5,1,2,3,4,5 पर Optimal से 3 frames में कितने faults होंगे?|7|9|10|6|Optimal में 3 frames पर 7 faults।
+M|Reference string 1,2,3,4,1,2,5,1,2,3,4,5 पर Optimal से 4 frames में कितने faults होंगे?|6|7|8|10|Optimal में 4 frames पर 6 faults।
+M|Belady's anomaly में FIFO का 3 और 4 frames का अंतर (4 − 3) क्या है?|+1|−1|0|+3|3 frames पर 9 और 4 frames पर 10 faults, इसलिए अंतर +1।
+M|LRU में frames 3 से 4 होने पर faults 10 से 8 हो गए। यह किसका उदाहरण है?|Stack algorithm का सामान्य व्यवहार|Belady's anomaly|Thrashing|Compaction|LRU में frames बढ़ने पर faults घटते या समान रहते हैं।
+M|Page replacement में 'victim page' क्या है?|जिस page को हटाया जाता है|जो नया आता है|जो सबसे बड़ा है|जो खाली है|हटाए जाने के लिए चुना गया page victim कहलाता है।
+M|Dirty bit (modify bit) का उपयोग क्या है?|बताना कि page बदला गया है, ताकि disk पर लिखना पड़ेगा या नहीं|process का नाम|file का नाम|frame का आकार|यदि page बदला नहीं गया हो तो victim को disk पर लिखने की जरूरत नहीं।
+M|Reference bit का उपयोग किस algorithm में अनुमान लगाने के लिए होता है?|LRU approximation|FIFO|Optimal|MRU|Reference bit से पता चलता है कि page हाल में उपयोग हुआ या नहीं।
+M|Second chance algorithm किसका संशोधन है?|FIFO का|LRU का|Optimal का|MRU का|यह FIFO में reference bit जोड़कर बना है।
+M|Page fault और segmentation fault में अंतर क्या है?|Page fault सामान्य हो सकता है; अवैध पता होने पर गंभीर त्रुटि|दोनों समान|page fault हमेशा त्रुटि|segmentation fault सामान्य|वैध पते पर page fault को OS संभाल लेता है, अवैध पते पर process समाप्त होता है।
+M|Logical address space बड़ा और physical memory छोटी हो तो कौन सी तकनीक काम आती है?|Virtual memory|Compaction|Static linking|Fixed partition|Virtual memory से RAM से बड़ा address space संभव है।
+M|Hit ratio 0.75 हो तो fault ratio क्या होगा?|0.25|0.75|1|0|Fault ratio = 1 − hit ratio = 0.25।
+M|40 references में 30 faults हों तो hit ratio क्या होगा?|0.25|0.75|0.3|0.4|Hits = 10, इसलिए 10/40 = 0.25।
+M|यदि 50 references में hit ratio 0.6 है, तो कितने faults होंगे?|20|30|25|40|Hits = 30; faults = 50 − 30 = 20।
+M|किस algorithm में 'पुराने' का अर्थ आगमन का समय है?|FIFO|LRU|MRU|Optimal|FIFO में उपयोग नहीं, केवल आगमन का समय देखा जाता है।
+M|किस algorithm में 'पुराने' का अर्थ अंतिम उपयोग का समय है?|LRU|FIFO|Optimal|MRU|LRU अंतिम उपयोग समय देखता है।
+M|Optimal algorithm में 'देखना' किस दिशा में होता है?|आगे (भविष्य) की string में|पीछे (अतीत)|दोनों|कहीं नहीं|यह आगे की references देखकर सबसे दूर उपयोग होने वाला page चुनता है।
+M|LRU में 'देखना' किस दिशा में होता है?|पीछे (अतीत) की references में|आगे|दोनों|कहीं नहीं|LRU अतीत के उपयोग को देखकर निर्णय लेता है।
+M|LRU को लागू करने का एक तरीका क्या है?|Counter या stack|केवल queue|कोई तरीका नहीं|केवल disk|हर page के साथ समय/counter या stack में क्रम रखा जाता है।
+M|Optimal algorithm को 'MIN' भी क्यों कहा जाता है?|यह न्यूनतम page faults देता है|यह सबसे छोटा है|यह सबसे नया है|कोई कारण नहीं|Optimal (MIN) सबसे कम faults का आदर्श देता है।
+M|कौन सा algorithm सैद्धांतिक रूप से सबसे कम page faults देता है?|Optimal|FIFO|LRU|MRU|Optimal सबसे कम faults का मानक है।
+M|Page faults बहुत अधिक होने पर CPU utilization पर क्या असर होता है?|घटता है|बढ़ता है|समान|शून्य से अधिक बढ़ता है|Thrashing में CPU अधिकतर समय I/O की प्रतीक्षा में रहता है।
+M|Frames की संख्या बढ़ाने पर आम तौर पर page faults का क्या होता है?|घटते हैं (अधिकांश algorithms में)|हमेशा बढ़ते हैं|समान रहते हैं|शून्य होते हैं|सामान्यतः अधिक frames से faults घटते हैं; FIFO में अपवाद संभव है।
+# ---------------- HARD (50) ----------------
+H|Reference string 0, 1, 4, 2, 1, 2, 1, 3, 3, 1, 4, 1, 0, 3, 0, 4, 1 और 4 frames (शुरू में खाली) हैं। MRU page replacement में कुल कितने page faults होंगे?|8|9|7|10|MRU पर सिमुलेशन से F/H क्रम: F F F F H H H F H F H H H F F H H; कुल faults = 8।
+H|Reference string 3, 0, 3, 1, 4, 1, 2, 4, 0, 1, 2, 2, 2, 1, 2, 1 और 4 frames (शुरू में खाली) हैं। Optimal में कुल कितने page hits होंगे?|11|12|10|5|कुल references 16 हैं और faults 5 हैं, इसलिए hits = 16 − 5 = 11।
+H|Reference string 4, 1, 2, 2, 0, 1, 2, 3, 3, 4, 2, 1, 3, 0, 3, 2, 3, 2, 1, 1 और 4 frames (शुरू में खाली) हैं। Optimal में page hit ratio क्या होगा?|0.7|0.3|0.75|0.65|Hit ratio = hits / कुल references = 14/20 = 0.7।
+H|Reference string 3, 1, 4, 2, 3, 0, 5, 4, 4, 3, 2, 1, 4, 5, 5, 5 और 3 frames (शुरू में खाली) पर FIFO, LRU, Optimal और MRU की तुलना की गई। किस algorithm में सबसे कम page faults होंगे?|Optimal|FIFO|LRU|MRU|Faults: FIFO 13, LRU 13, Optimal 8, MRU 10; सबसे कम Optimal में।
+H|Reference string 0, 3, 1, 5, 6, 6, 5, 2, 5, 1, 3, 1, 2, 1, 1 और 3 frames (शुरू में खाली) हैं। MRU में जब पहली बार replacement होता है (reference संख्या 4 = page 5), तब कौन सा page हटाया जाता है?|1|2|0|6|MRU के नियम से पहली replacement पर page 1 हटता है।
+H|Reference string 4, 1, 1, 3, 1, 3, 2, 3, 3, 3, 2, 1, 3, 3, 1, 4 पर MRU में frames 3 और 4 के लिए faults की तुलना की गई। 4 frames पर कुल कितने faults होंगे?|4|5|3|6|MRU में 4 frames पर सिमुलेशन से faults = 4।
+H|Reference string 0, 2, 4, 1, 2, 4, 5, 3, 2, 3, 3, 3, 2, 4, 1, 4, 1, 2, 1 पर FIFO से 3 frames और 4 frames के page faults की तुलना करें। 4 frames में 3 frames के मुकाबले faults का अंतर (4 frames − 3 frames) कितना होगा?|0|1|-1|2|FIFO: 3 frames पर 9 faults और 4 frames पर 9 faults; अंतर = 9 − 9 = 0।
+H|Reference string 2, 2, 3, 2, 2, 3, 2, 1, 0, 3, 2, 5, 4, 4, 2, 3, 3, 1, 4, 2 और 4 frames (शुरू में खाली) हैं। MRU page replacement में कुल कितने page faults होंगे?|8|9|7|10|MRU पर सिमुलेशन से F/H क्रम: F H F H H H H F F H H F F H F H H H F H; कुल faults = 8।
+H|Reference string 3, 5, 2, 4, 4, 1, 5, 1, 5, 2, 3, 4, 1, 4, 1, 2, 2 और 3 frames (शुरू में खाली) हैं। FIFO में कुल कितने page hits होंगे?|6|7|5|11|कुल references 17 हैं और faults 11 हैं, इसलिए hits = 17 − 11 = 6।
+H|Reference string 1, 2, 2, 1, 2, 2, 3, 3, 0, 2, 4, 2, 1, 1, 2, 2 और 3 frames (शुरू में खाली) हैं। LRU में page hit ratio क्या होगा?|0.625|0.375|0.688|0.562|Hit ratio = hits / कुल references = 10/16 = 0.625।
+H|Reference string 2, 3, 4, 2, 5, 4, 2, 2, 2, 1, 1, 1, 0, 3, 3, 5, 5, 2, 0 और 4 frames (शुरू में खाली) पर FIFO, LRU, Optimal और MRU की तुलना की गई। किस algorithm में सबसे कम page faults होंगे?|Optimal|FIFO|LRU|MRU|Faults: FIFO 8, LRU 9, Optimal 6, MRU 7; सबसे कम Optimal में।
+H|Reference string 4, 2, 1, 2, 2, 6, 3, 2, 5, 4, 4, 5, 2, 4 और 3 frames (शुरू में खाली) हैं। LRU में जब पहली बार replacement होता है (reference संख्या 6 = page 6), तब कौन सा page हटाया जाता है?|4|5|3|1|LRU के नियम से पहली replacement पर page 4 हटता है।
+H|Reference string 6, 7, 2, 7, 4, 6, 3, 6, 5, 5, 4, 2, 6, 1, 3, 4, 7, 6, 7, 3 पर MRU में frames 3 और 4 के लिए faults की तुलना की गई। 4 frames पर कुल कितने faults होंगे?|12|13|11|14|MRU में 4 frames पर सिमुलेशन से faults = 12।
+H|Reference string 0, 0, 0, 1, 1, 0, 2, 4, 1, 5, 4, 5, 2, 5, 4 पर FIFO से 3 frames और 4 frames के page faults की तुलना करें। 4 frames में 3 frames के मुकाबले faults का अंतर (4 frames − 3 frames) कितना होगा?|0|1|-1|2|FIFO: 3 frames पर 5 faults और 4 frames पर 5 faults; अंतर = 5 − 5 = 0।
+H|Reference string 3, 3, 2, 1, 3, 2, 0, 2, 3, 1, 0, 3, 1, 0, 1 और 4 frames (शुरू में खाली) हैं। MRU page replacement में कुल कितने page faults होंगे?|4|5|3|6|MRU पर सिमुलेशन से F/H क्रम: F H F F H H F H H H H H H H H; कुल faults = 4।
+H|Reference string 1, 4, 1, 1, 1, 1, 4, 0, 2, 3, 1, 0, 1, 2 और 4 frames (शुरू में खाली) हैं। MRU में कुल कितने page hits होंगे?|8|9|7|6|कुल references 14 हैं और faults 6 हैं, इसलिए hits = 14 − 6 = 8।
+H|Memory access 100 ns, page fault सेवा समय 10 ms है। EAT 200 ns से अधिक न हो, इसके लिए page fault दर p लगभग कितनी होनी चाहिए?|लगभग 1 में 100,000 (1.0×10^-5)|1 में 10|1 में 100|1 में 1,000|EAT = 100(1−p) + 10^7 p ≈ 100 + 10^7 p ≤ 200 ⇒ p ≤ 10^-5।
+H|Page fault सेवा समय 8 ms, memory access 200 ns और p = 0.0001 है। EAT लगभग कितना होगा (ns में)?|1000|200|8000|800|EAT = 0.9999×200 + 0.0001×8,000,000 ≈ 200 + 800 = 1000 ns।
+H|Belady's anomaly किस कारण होती है?|FIFO page की उपयोगिता नहीं देखता, केवल आने का क्रम|LRU का दोष|Optimal का दोष|disk की गति|FIFO का चयन उपयोग से स्वतंत्र है, इसलिए अधिक frames से भी बुरा परिणाम संभव।
+H|Stack property (inclusion property) का अर्थ क्या है?|n frames पर memory में pages का समूह n+1 frames वाले समूह का उपसमुच्चय होता है|n frames का समूह n+1 से बड़ा होता है|pages हटते नहीं|frames नहीं होते|इसी गुण से LRU/Optimal में frames बढ़ाने पर faults नहीं बढ़ते।
+H|Belady's anomaly के संदर्भ में कौन सा कथन सही है?|LRU में Belady's anomaly नहीं होती|FIFO में कभी नहीं होती|Optimal में होती है|LRU में अवश्य होती है|LRU और Optimal stack algorithms हैं, इसलिए उनमें anomaly नहीं होती।
+H|Stack algorithms के संदर्भ में कौन सा कथन गलत है?|FIFO एक stack algorithm है|LRU एक stack algorithm है|Optimal एक stack algorithm है|Belady's anomaly FIFO में संभव है|FIFO stack algorithm नहीं है; पहला कथन गलत है।
+H|यदि सभी pages एक ही बार माँगे जाएँ (कोई दोहराव नहीं) और n pages हों, तो किसी भी algorithm में faults कितने होंगे?|n|0|1|n/2|हर पहला reference fault होता है, इसलिए n faults।
+H|यदि केवल एक ही page बार-बार माँगा जाए (n बार), तो कम से कम 1 frame में कुल faults कितने होंगे?|1|n|0|n−1|पहला reference fault, बाकी सब hits।
+H|यदि frames की संख्या distinct pages की संख्या के बराबर या अधिक हो, तो किसी भी algorithm में न्यूनतम faults कितने होंगे?|Distinct pages की संख्या|कुल references की संख्या|शून्य|एक|हर distinct page का पहला उपयोग fault होता है, और फिर कोई replacement नहीं।
+H|Reference string 1,2,3,4,1,2,5,1,2,3,4,5 में distinct pages कितने हैं?|5|12|4|3|यहाँ pages 1, 2, 3, 4, 5 हैं।
+H|Reference string 1,2,3,4,1,2,5,1,2,3,4,5 में 5 frames पर किसी भी algorithm में faults कितने होंगे?|5|12|10|7|Frames distinct pages के बराबर हैं, इसलिए केवल 5 पहले-उपयोग वाले faults।
+H|FIFO में 'सबसे पुराने' page को हटाने से कौन सी समस्या आ सकती है?|बार-बार उपयोग होने वाला page भी हट सकता है|कभी fault नहीं होता|हमेशा सर्वोत्तम|CPU रुकता है|FIFO उपयोग आवृत्ति नहीं देखता।
+H|LRU को शुद्ध रूप से लागू करना कठिन क्यों माना जाता है?|हर memory reference पर समय या क्रम अद्यतन करना पड़ता है|यह असंभव है|यह बहुत सरल है|disk नहीं है|हर access पर hardware/software को counter या stack अद्यतन करना पड़ता है।
+H|Clock algorithm किसका सन्निकटन है?|LRU का|FIFO का|Optimal का|MRU का|Clock reference bit से LRU का अनुमान लगाता है।
+H|Working set model का उद्देश्य क्या है?|Process को उसके हाल में उपयोग किए pages के लिए पर्याप्त frames देना|process मिटाना|disk भरना|CPU बदलना|इससे thrashing रोकी जाती है।
+H|Page-fault frequency (PFF) scheme का उपयोग क्या है?|Page fault दर देखकर frames घटाना/बढ़ाना|disk का आकार बदलना|CPU गति बदलना|process मिटाना|यह thrashing नियंत्रित करने की तकनीक है।
+H|Global replacement और local replacement में अंतर क्या है?|Global में किसी भी process का frame, local में केवल अपने process का|दोनों समान|local में सभी processes के|global में केवल अपने के|यह replacement के दायरे का भेद है।
+H|Copy-on-write का उपयोग किस संदर्भ में होता है?|fork() के बाद pages साझा रखना जब तक कोई उन्हें बदले नहीं|disk मिटाने में|CPU बदलने में|file बनाने में|इससे memory की बचत होती है।
+H|Memory-mapped file का क्या अर्थ है?|File को process के virtual address space में जोड़ना|file को मिटाना|file को ज़िप करना|disk भरना|File के हिस्सों को pages की तरह सीधे memory की तरह पढ़ा जा सकता है।
+H|Demand paging में 'restart instruction' आवश्यक क्यों है?|Fault के बाद वही instruction फिर चलाना पड़ता है|instruction मिटता है|CPU बंद होता है|कोई कारण नहीं|Page आने पर instruction को शुरू से दोबारा चलाया जाता है।
+H|Page fault की सेवा में सबसे लंबा समय किसका होता है?|Disk से page पढ़ने का|trap का|page table update का|instruction restart का|Disk I/O के मुकाबले अन्य चरण बहुत छोटे हैं।
+H|Optimal algorithm में यदि दो pages कभी दोबारा उपयोग नहीं होंगे, तो कौन सा हटाएँ?|दोनों में से कोई भी|हमेशा बायाँ|हमेशा दायाँ|दोनों|दोनों का अगला उपयोग 'कभी नहीं' है, इसलिए कोई भी हटाया जा सकता है।
+H|FIFO में 3 frames और string 1,2,3,1,2,3 पर कितने faults होंगे?|3|6|4|2|तीनों pages पहली बार fault, फिर तीनों hits।
+H|FIFO में 2 frames और string 1,2,1,2,1,2 पर कितने faults होंगे?|2|6|4|3|1 और 2 पहली बार fault, फिर hits।
+H|FIFO में 2 frames और string 1,2,3,1,2,3 पर कितने faults होंगे?|6|3|4|5|हर reference पर page मौजूद नहीं मिलता, इसलिए सभी 6 faults।
+H|LRU में 2 frames और string 1,2,3,1,2,3 पर कितने faults होंगे?|6|3|4|5|LRU में भी हर बार वही page हटता है जिसकी जरूरत अगली बार होती है।
+H|MRU में 2 frames और string 1,2,3,1,2,3 पर कितने faults होंगे?|4|6|3|2|1,2 fault; 3 fault (2 हटा); 1 hit; 2 fault (1 हटा); 3 hit — कुल 4।
+H|FIFO में 3 frames और string 1,2,3,4,1,2,3,4 पर कितने faults होंगे?|8|4|6|5|हर reference पर page वही है जो अभी-अभी हटा था, इसलिए 8 faults।
+H|LRU में 3 frames और string 1,2,3,4,1,2,3,4 पर कितने faults होंगे?|8|4|6|5|LRU में भी चक्रीय क्रम के कारण 8 faults।
+H|Optimal में 3 frames और string 1,2,3,4,1,2,3,4 पर कितने faults होंगे?|5|8|4|6|पहले 4 references पर 4 faults; फिर 1 और 2 hit, 3 पर fault (कभी दोबारा उपयोग न होने वाला page हटता है), 4 hit — कुल 5।
+H|MRU में 3 frames और string 1,2,3,4,1,2,3,4 पर कितने faults होंगे?|5|8|4|6|MRU में 1,2,3,4 पर 4 faults (4 आने पर सबसे हाल का 3 हटता है); फिर 1 और 2 hit; 3 पर fault (सबसे हाल का 2 हटता है); अंत में 4 hit — कुल 5 faults।
+M|Virtual memory लागू करने के लिए कौन सा हार्डवेयर समर्थन आवश्यक है?|Page table के साथ valid-invalid bit और MMU|केवल बड़ी disk|दो CPU|ROM|Demand paging के लिए page table, valid bit और MMU चाहिए।
+M|Page fault बार-बार होने पर कौन सी स्थिति बनती है?|Thrashing|Compaction|Swapping केवल|Linking|अत्यधिक page faults को thrashing कहा जाता है।
+H|एक ही reference string और उतने ही frames पर FIFO और Optimal के page faults की तुलना में कौन सा कथन हमेशा सही है?|FIFO के faults Optimal से कम नहीं हो सकते|FIFO के faults हमेशा Optimal से कम होते हैं|दोनों हमेशा समान होते हैं|कोई निश्चित संबंध नहीं|Optimal न्यूनतम संभव faults देता है, इसलिए FIFO के faults Optimal के बराबर या अधिक ही होंगे।
+H|FIFO में 3 frames पर 9 faults और 4 frames पर 10 faults मिलना Belady's anomaly क्यों कहलाता है?|क्योंकि frames बढ़ाने पर faults घटने की जगह बढ़ गए|क्योंकि faults घट गए|क्योंकि faults बराबर रहे|क्योंकि frames घट गए|सामान्यतः अधिक frames पर कम faults होने चाहिए; उल्टा होना anomaly है।
+H|Page fault सेवा के समय तीन मुख्य घटकों में से कौन सा सबसे महँगा है?|Page को disk से पढ़ना|Interrupt सेवा|process restart|trap|Disk I/O मिलीसेकंड में होती है, बाकी नैनोसेकंड-माइक्रोसेकंड में।

@@ -1,0 +1,154 @@
+# Lecture 4: प्रोसेस और प्रोसेस स्टेट्स
+# ---------------- EASY (50) ----------------
+E|Program क्या है?|डिस्क पर रखे instructions का निष्क्रिय सेट|चलता हुआ प्रोग्राम|CPU की एक इकाई|RAM का नाम|Program डिस्क पर रखा instructions का स्थिर संग्रह है, जो स्वयं नहीं चलता।
+E|कंप्यूटर में 'Process' किसे कहते हैं?|चलता हुआ (सक्रिय) प्रोग्राम|डिस्क पर रखी फाइल|केवल एक फोल्डर|हार्डवेयर का भाग|Process निष्पादन में चल रहा प्रोग्राम है।
+E|Program को सक्रिय या निष्क्रिय के रूप में क्या कहा जाता है?|Program निष्क्रिय (passive) है|Program सक्रिय है|Program हमेशा चलता है|Program केवल RAM में होता है|Program एक passive entity है, जबकि process active entity है।
+E|Process को कौन से संसाधन मिलते हैं?|CPU, मेमोरी और अन्य रिसोर्स|केवल स्क्रीन|केवल कीबोर्ड|कोई नहीं|चलने के लिए process को CPU, memory, I/O आदि संसाधन आवंटित होते हैं।
+E|5-state process मॉडल में कुल कितनी states होती हैं?|5|4|7|3|इस मॉडल में New, Ready, Running, Wait/Block और Terminated — कुल 5 states हैं।
+E|7-state process मॉडल में कुल कितनी states होती हैं?|7|5|6|8|5-state में Suspended Ready और Suspended Wait जोड़ने पर 7 states बनती हैं।
+E|नया बनता हुआ process किस state में होता है?|New|Ready|Running|Wait|प्रोसेस जब बन रहा होता है, वह New state में होता है।
+E|CPU का इंतजार करता हुआ process किस state में होता है?|Ready|Running|Wait|Terminated|Main memory में CPU की प्रतीक्षा करते processes Ready state में रहते हैं।
+E|CPU पर चलता हुआ process किस state में है?|Running|Ready|Wait|New|जिस process के पास CPU है, वह Running state में है।
+E|I/O पूरा होने का इंतजार करता process किस state में होता है?|Wait/Block|Ready|Running|New|I/O की प्रतीक्षा वाली अवस्था Wait (Blocked) state कहलाती है।
+E|काम पूरा कर चुका process किस state में जाता है?|Terminated|New|Ready|Wait|काम पूरा होने पर process Terminated (completion) state में जाता है।
+E|Ready state के सभी processes किस queue में रहते हैं?|Ready queue|Wait queue|Print queue|Job queue केवल|CPU की प्रतीक्षा करने वाले processes ready queue में रहते हैं।
+E|एक CPU वाले सिस्टम में एक समय में कितने process Running state में हो सकते हैं?|एक|दो|तीन|असीमित|एक CPU पर एक समय में केवल एक process चल सकता है।
+E|New से Ready में process को कौन admit करता है?|Long-term scheduler|Short-term scheduler|Dispatcher|Compiler|Long-term scheduler नए process को ready में admit करता है।
+E|Ready से Running में process को CPU कौन देता है?|Scheduler/Dispatcher|Compiler|Linker|Loader|Short-term scheduler चुनता है और dispatcher CPU सौंपता है।
+E|Time quantum खत्म होने पर Running process किस state में जाता है?|Ready|Wait|Terminated|New|Quantum खत्म होने पर process preempt होकर Ready में लौट जाता है।
+E|Running process को जब I/O की आवश्यकता होती है तो वह किस state में जाता है?|Wait/Block|Ready|Terminated|New|I/O माँगने पर process Wait state में जाता है।
+E|I/O पूरा होने पर process किस state में जाता है?|Ready|Running|Terminated|New|I/O पूरा होने पर process Ready में आता है, सीधे Running में नहीं।
+E|काम पूरा होने पर Running process किस state में जाता है?|Terminated|Ready|Wait|New|Running से Terminated का संक्रमण process के समाप्त होने पर होता है।
+E|5-state मॉडल में कौन सा संक्रमण (transition) अनुमत नहीं है?|Wait → Running|New → Ready|Ready → Running|Running → Wait|Wait state से process पहले Ready में आता है; सीधे Running में नहीं जाता।
+E|कौन सा संक्रमण 5-state मॉडल में अनुमत नहीं है?|Ready → Wait|Running → Ready|Wait → Ready|New → Ready|Ready में रहते process I/O नहीं माँगता, इसलिए Ready से Wait नहीं जाता।
+E|कौन सा संक्रमण अनुमत नहीं है?|New → Running|New → Ready|Ready → Running|Wait → Ready|नया process पहले Ready में जाता है, New से सीधे Running में नहीं।
+E|7-state मॉडल में कौन सी दो नई states जुड़ती हैं?|Suspended Ready और Suspended Wait|Hot और Cold|Fast और Slow|Open और Closed|Suspended Ready और Suspended Wait नई states हैं।
+E|Suspended states कहाँ रहती हैं?|Secondary memory में|Main memory में|Cache में|Registers में|Suspended processes swap out होकर secondary memory में रहते हैं।
+E|Swap out का अर्थ क्या है?|Process को main memory से secondary memory में भेजना|Process को RAM में लाना|Process को मिटाना|Process को CPU देना|Swap out में process main memory से हटाकर डिस्क पर रखा जाता है।
+E|Swap in का अर्थ क्या है?|Process को secondary memory से वापस main memory में लाना|Process को डिस्क पर भेजना|Process मिटाना|CPU बंद करना|Swap in में process को डिस्क से RAM में वापस लाया जाता है।
+E|Main memory में कौन सी states होती हैं?|Ready, Running और Wait/Block|New, Suspended Ready, Suspended Wait|केवल Terminated|केवल New|Ready, Running और Wait/Block states के processes main memory में होते हैं।
+E|Secondary memory में कौन सी states होती हैं (7-state मॉडल में)?|New, Suspended Ready, Suspended Wait|Ready, Running, Wait|केवल Running|केवल Ready|ये तीनों अवस्थाएँ secondary memory में मानी जाती हैं।
+E|Process life cycle में states किस नाम से जानी जाती हैं?|Process states|Disk states|Memory cells|File modes|प्रक्रिया के जीवन-चक्र की अवस्थाओं को process states कहते हैं।
+E|Process के लिए 'Ready' का अर्थ क्या है?|वह चलने को तैयार है पर CPU नहीं मिला|वह चल रहा है|वह I/O कर रहा है|वह समाप्त हो गया|Ready में process को केवल CPU चाहिए, बाकी सब तैयार है।
+E|मेमोरी भर जाने पर OS क्या कर सकता है?|कुछ processes को swap out कर सकता है|कंप्यूटर बंद कर देता है|BIOS मिटा देता है|कैश बढ़ाता है|Main memory भर जाने पर OS कुछ processes को डिस्क पर भेज देता है।
+E|Process के लिए CPU का इंतजार करने वाले processes कितने हो सकते हैं?|कई|केवल एक|कोई नहीं|हमेशा दो|Ready queue में कई processes एक साथ हो सकते हैं।
+E|Process का Wait state किस घटना के कारण होता है?|I/O या किसी घटना का इंतजार|CPU मिलना|Process का बनना|Process का हटना|Process किसी I/O या event के पूरा होने की प्रतीक्षा में Wait state में जाता है।
+E|Terminated state का दूसरा नाम क्या है?|Exit/Completion state|Ready state|New state|Wait state|काम पूरा हो जाना completion/exit state कहलाता है।
+E|Process creation के दौरान प्रोग्राम कहाँ होता है?|Secondary memory में|Registers में|Cache में|मॉनिटर में|New state में प्रोग्राम अभी secondary memory में होता है और main memory में लाया जा रहा होता है।
+E|चलते समय process की मेमोरी में 'text section' में क्या होता है?|प्रोग्राम कोड|लोकल वेरिएबल|यूजर पासवर्ड|OS का BIOS|Text section में प्रोग्राम का executable कोड होता है।
+E|Process की 'stack' में सामान्यतः क्या रखा जाता है?|Function calls और लोकल वेरिएबल|केवल हार्डवेयर पते|BIOS कोड|कंपाइलर|Stack function call के पैरामीटर, लोकल वेरिएबल और return address रखता है।
+E|Process की 'heap' का उपयोग क्या है?|डायनेमिक मेमोरी आवंटन|केवल कोड रखना|केवल रजिस्टर रखना|केवल I/O|Heap में runtime पर dynamically allocated मेमोरी रहती है।
+E|Process की 'data section' में क्या रहता है?|ग्लोबल वेरिएबल|केवल function कॉल|केवल CPU रजिस्टर|केवल BIOS|Data section में global और static variables रहते हैं।
+E|Process के चलने के दौरान CPU का अगला निर्देश कौन सा है, यह कौन बताता है?|Program Counter|Stack pointer केवल|BIOS|Cache|Program Counter अगले निष्पादित होने वाले निर्देश का पता रखता है।
+E|एक process का दूसरे process से अलग होना क्या दर्शाता है?|हर process का अपना address space होता है|सब processes एक ही मेमोरी साझा करते हैं|process नहीं होते|OS नहीं होता|हर process का अलग address space और संसाधन होते हैं।
+E|OS किसके द्वारा processes का जीवन-चक्र संचालित करता है?|Scheduler और dispatcher के द्वारा|Linker के द्वारा|Compiler के द्वारा|BIOS के द्वारा|OS के schedulers और dispatcher processes की अवस्थाएँ बदलते हैं।
+E|Preemption का अर्थ क्या है?|चलते process से CPU वापस ले लेना|CPU में तेज़ी लाना|मेमोरी बढ़ाना|फाइल मिटाना|Preemption में OS चल रहे process से CPU छीनकर किसी और को दे सकता है।
+E|Process terminate होने पर OS उसके संसाधनों का क्या करता है?|उन्हें वापस ले लेता है|हमेशा के लिए रोक लेता है|उन्हें दूसरे कंप्यूटर में भेजता है|उन्हें मिटा देता है नहीं|Terminate होने पर OS process का आवंटित मेमोरी और संसाधन मुक्त कर देता है।
+E|Process life cycle में सबसे पहली state कौन सी होती है?|New|Running|Terminated|Wait|हर process New state से शुरू होता है।
+E|Blocked state का दूसरा नाम क्या है?|Wait|Run|New|Exit|Wait और Blocked एक ही state के नाम हैं।
+E|CPU को खाली न रहने देने के लिए OS क्या करता है?|Ready queue से नया process चलाता है|कंप्यूटर बंद करता है|सभी processes हटाता है|कैश मिटाता है|CPU idle न रहे इसलिए OS ready queue से अगला process चुनता है।
+E|Process के बनने से लेकर समाप्त होने तक की यात्रा को क्या कहते हैं?|Process life cycle|Boot cycle|Clock cycle|Print cycle|प्रक्रिया का आरंभ से अंत तक का चक्र process life cycle है।
+E|Process की 'Running' state में एक साथ कितने process अधिकतम (1 CPU) होंगे?|1|0|2|सभी|एक CPU केवल एक process चला सकता है, इसलिए अधिकतम 1।
+E|Process के संदर्भ में 'Ready queue' कहाँ होती है?|Main memory में|केवल डिस्क पर|केवल ROM में|केवल प्रिंटर में|Ready queue के processes main memory में होते हैं, CPU की प्रतीक्षा करते हैं।
+# ---------------- MEDIUM (50) ----------------
+M|एक process ने कीबोर्ड से इनपुट माँगा। अब वह किस state में जाएगा?|Wait/Block|Ready|Running|Terminated|इनपुट की प्रतीक्षा में process Wait state में चला जाता है।
+M|एक Running process का time quantum समाप्त हो गया। अगली state क्या होगी?|Ready|Wait|Terminated|New|Time quantum खत्म होने पर process preempt होकर Ready में लौटता है।
+M|एक उच्च-प्राथमिकता वाला process आने पर Running process क्या कर सकता है (preemptive priority में)?|Ready में लौट सकता है|Terminated हो जाता है|New में जाता है|Wait में जाता है|उच्च priority वाले के आने पर चलता process preempt होकर Ready में जा सकता है।
+M|Disk read पूरा होने पर process कहाँ जाएगा?|Ready queue में|सीधे CPU पर|Terminated में|New में|I/O पूरा होने पर process पहले Ready में आता है।
+M|Process को Wait से सीधे Running में क्यों नहीं भेजा जाता?|क्योंकि CPU चुनने का निर्णय scheduler करता है और वह Ready से ही होता है|क्योंकि Wait में CPU नहीं होता|क्योंकि यह हार्डवेयर नियम है|क्योंकि Running state नहीं होती|CPU किसे मिले, यह scheduler ready queue से तय करता है।
+M|5-state मॉडल में कुल कितने वैध संक्रमण (transitions) हैं (New→Ready, Ready→Running, Running→Ready, Running→Wait, Wait→Ready, Running→Terminated)?|6|5|4|8|ऊपर बताए छह संक्रमण ही वैध हैं।
+M|कौन सा संक्रमण 'Dispatch' कहलाता है?|Ready → Running|Running → Ready|Wait → Ready|New → Ready|Dispatcher जब ready process को CPU देता है, उसे dispatch कहते हैं।
+M|कौन सा संक्रमण 'Admit' कहलाता है?|New → Ready|Ready → Running|Running → Wait|Wait → Ready|Long-term scheduler द्वारा New से Ready में लाना admit कहलाता है।
+M|'Timeout/Preempt' संक्रमण कौन सा है?|Running → Ready|Ready → Running|Wait → Ready|Running → Terminated|Quantum खत्म या preempt होने पर Running से Ready होता है।
+M|'Event wait / I/O request' संक्रमण कौन सा है?|Running → Wait|Wait → Running|Ready → Wait|New → Wait|Running process I/O माँगने पर Wait में जाता है।
+M|'Event occurs' संक्रमण कौन सा है?|Wait → Ready|Ready → Wait|Running → Wait|Wait → Running|I/O या इवेंट पूरा होने पर Wait से Ready में जाता है।
+M|Main memory भर जाने पर किस प्रकार के processes को suspend करना सामान्यतः उचित है?|Wait/Blocked processes|Running process|Terminated process|कोई नहीं|Blocked process CPU नहीं माँग रहा, इसलिए उसे swap out करना कम हानिकारक है।
+M|Suspended Wait से Suspended Ready में process कब जाता है?|जब उसकी प्रतीक्षित घटना पूरी हो जाए पर वह अभी डिस्क पर है|जब CPU मिले|जब process बने|जब मेमोरी मिटे|इवेंट पूरा होने पर process Suspended Wait से Suspended Ready में जाता है।
+M|Suspended Ready से Ready में process कैसे आता है?|Swap in द्वारा|Dispatch द्वारा|Terminate द्वारा|Boot द्वारा|Main memory में स्थान मिलने पर swap in से process Ready में आता है।
+M|7-state मॉडल में 'suspend' शब्द का मुख्य प्रयोजन क्या है?|मेमोरी खाली करना|CPU तेज़ करना|नेटवर्क बढ़ाना|फाइल मिटाना|Process को swap out करके main memory उपलब्ध कराना।
+M|इनमें से कौन सी state main memory में नहीं मानी जाती?|Suspended Ready|Ready|Running|Wait/Block|Suspended Ready secondary memory में होती है।
+M|इनमें से कौन सी state main memory में होती है?|Wait/Block|New|Suspended Wait|Suspended Ready|Wait/Block main memory में, जबकि बाकी तीन secondary में मानी जाती हैं।
+M|Process और program में कौन सा कथन सही है?|एक program से कई process बन सकते हैं|एक program से केवल एक process बनता है|process डिस्क पर रहता है|program CPU पर चलता है|उदाहरण: एक ही ब्राउज़र program की कई विंडो अलग-अलग processes हो सकती हैं।
+M|एक ही प्रोग्राम को दो बार चलाने पर क्या बनता है?|दो अलग process|एक ही process|कोई process नहीं|एक thread|हर निष्पादन का अपना address space और state होता है, इसलिए दो process बनते हैं।
+M|Process की memory layout में 'stack' का मुख्य उपयोग क्या है?|function call का रिकॉर्ड और लोकल डेटा|प्रोग्राम कोड रखना|ग्लोबल डेटा रखना|dynamic allocation|Stack call frames और लोकल वेरिएबल रखता है।
+M|malloc() से लिया गया मेमोरी ब्लॉक किस भाग में होगा?|Heap|Stack|Text|BIOS|Dynamic memory allocation heap से होता है।
+M|कोई ग्लोबल वेरिएबल process की किस section में रहता है?|Data section|Stack|Text|Register|Global/static variables data section में होते हैं।
+M|एक सिस्टम में 8 processes हैं और 1 CPU है। यदि उनमें से एक process Running है, तो अधिकतम कितने processes Ready state में हो सकते हैं?|7|8|1|0|एक process Running है तो शेष 8 − 1 = 7 processes अधिकतम Ready हो सकते हैं।
+M|एक system में 5 processes हैं और 1 CPU है। एक ही समय में अधिकतम कितने processes Wait/Block में हो सकते हैं?|5|4|1|0|सभी 5 processes I/O की प्रतीक्षा में हो सकते हैं, तब CPU idle रहेगा।
+M|एक system में 4 CPU हैं। अधिकतम कितने processes एक साथ Running हो सकते हैं?|4|1|2|8|प्रत्येक CPU एक process चलाता है, इसलिए अधिकतम 4।
+M|1 CPU और n processes हों तो Running process की न्यूनतम संख्या क्या हो सकती है?|0|1|n|n−1|सभी processes Wait में हों तो कोई Running नहीं होगा।
+M|Ready state के बारे में कौन सा कथन सही है?|Ready state का process केवल CPU की प्रतीक्षा में है|Ready state का process I/O कर रहा है|Ready state का process समाप्त है|Ready state का process डिस्क पर बनता है|Ready का अर्थ है केवल CPU की कमी।
+M|Process का जन्म (creation) किन घटनाओं से हो सकता है?|यूजर का प्रोग्राम चलाना, system boot, fork() आदि|केवल बिजली जाना|केवल प्रिंटर|केवल BIOS|नए process का निर्माण यूजर के रन करने, सिस्टम स्टार्ट और parent द्वारा fork आदि से होता है।
+M|Process termination के सामान्य कारण कौन से हैं?|Normal completion, error, या parent द्वारा समाप्त|केवल CPU तेज़ होना|केवल नया प्रिंटर|RAM बढ़ना|Process सामान्य रूप से समाप्त हो सकता है या error/parent की कार्रवाई से।
+M|कौन सा process पहले CPU पाएगा, यह किस पर निर्भर करता है?|Scheduling algorithm पर|BIOS पर|फाइल के नाम पर|मॉनिटर पर|Ready processes में चयन scheduling policy से होता है।
+M|Process संक्रमणों के बारे में कौन सा कथन गलत है?|Running से Wait जाना संभव है|Wait से Ready जाना संभव है|Ready से Wait जाना संभव है|New से Ready जाना संभव है|Ready process I/O के लिए नहीं रुकता, इसलिए Ready → Wait वैध नहीं है।
+M|Process के चलने के दौरान CPU रजिस्टरों की स्थिति कहाँ सुरक्षित रखी जाती है (preempt होने पर)?|PCB में|BIOS में|ROM में|प्रिंटर में|Preempt होने पर process का context उसके PCB में सुरक्षित रखा जाता है।
+M|Process का 'context' क्या है?|प्रोग्राम काउंटर, रजिस्टर आदि की स्थिति|केवल फाइल का नाम|केवल यूजर का नाम|केवल प्रिंटर|Context में process की वर्तमान स्थिति (PC, रजिस्टर आदि) शामिल होती है।
+M|Context switch का मुख्य कार्य क्या है?|एक process की स्थिति सुरक्षित रखकर दूसरे की स्थिति लोड करना|नया फोल्डर बनाना|BIOS अपडेट करना|वायरस हटाना|Context switch में पुराने process की स्थिति save और नए की load की जाती है।
+M|कौन सी स्थिति में process Ready से Running में जाएगा?|जब dispatcher उसे CPU देगा|जब I/O माँगेगा|जब समाप्त होगा|जब New बनेगा|Ready से Running का संक्रमण dispatcher द्वारा CPU देने पर होता है।
+M|Process एक 'सक्रिय इकाई' है, इसका अर्थ क्या है?|वह निष्पादन में है और उसकी अवस्था बदलती है|वह फाइल है|वह निष्क्रिय है|वह हार्डवेयर है|Process चलती हुई इकाई है, इसकी state बदलती रहती है।
+M|Process state और उसके अर्थ की कौन सी जोड़ी सही है?|New – प्रक्रिया का निर्माण|Ready – I/O की प्रतीक्षा|Wait – CPU पर चल रहा|Running – समाप्त|New process बन रहे होने की अवस्था है।
+M|कौन सा कथन main memory और process states के बारे में सही है?|Ready, Running और Wait तीनों states main memory में होती हैं|केवल Running main memory में होती है|केवल Ready main memory में होती है|कोई state main memory में नहीं होती|Ready, Running और Wait/Block तीनों main memory में रहती हैं।
+M|Process का 'swap out' होना किस सुविधा के कारण संभव है?|Secondary memory (swap space)|ROM|Cache|Registers|Swap space पर suspended processes रखे जाते हैं।
+M|कौन सा संक्रमण 7-state मॉडल में जुड़ता है?|Ready → Suspended Ready|Running → Terminated|New → Ready|Wait → Ready|Suspended states आने से Ready से Suspended Ready का संक्रमण जुड़ता है।
+M|Process के Wait से Suspended Wait में जाने का कारण क्या है?|Main memory खाली करना|CPU देना|I/O पूरा होना|process बनना|Blocked process को swap out करके memory खाली की जाती है।
+M|I/O-bound process के बारे में कौन सा कथन सही है?|वह अधिकतर समय I/O की प्रतीक्षा (Wait) में रहता है|वह अधिकतर समय CPU पर चलता है|वह कभी Wait में नहीं जाता|वह केवल New में रहता है|I/O-bound process का अधिकांश समय I/O में बीतता है।
+M|CPU-bound process का अधिकतर समय किस state में बीतता है?|Running/Ready|Wait|New|Terminated|CPU-bound process अधिकतर समय गणना में, यानी Running या Ready में रहता है।
+M|Process states को बदलने का काम मुख्यतः कौन करता है?|OS (kernel)|BIOS|कंपाइलर|ब्राउज़र|Process की state परिवर्तन kernel के schedulers और dispatcher के द्वारा होता है।
+M|Process में 'program counter' बदलने का क्या अर्थ है?|अगला निर्देश बदल गया|process समाप्त हुआ|मेमोरी बदली|फाइल बदली|PC हर निर्देश के बाद अगले निर्देश के पते पर जाता है।
+M|यदि सभी processes Wait में हों, तो CPU की स्थिति क्या होगी?|CPU idle रहेगा|CPU 100% व्यस्त|CPU जल जाएगा|CPU मिट जाएगा|चलाने योग्य कोई process न होने से CPU खाली रहेगा।
+M|1 CPU और n processes हैं। यदि कोई process Running है, तो Wait में अधिकतम कितने processes हो सकते हैं?|n − 1|n|1|0|Running वाले को छोड़कर शेष n − 1 processes सभी Wait में हो सकते हैं।
+M|Terminated state के बाद process के PCB और संसाधनों के साथ OS क्या करता है?|संसाधन वापस लेकर PCB हटा देता है|उन्हें हमेशा सुरक्षित रखता है|उन्हें CPU में भेज देता है|उनसे नया process बना देता है|समाप्ति के बाद OS संसाधन मुक्त करता है और PCB को हटा देता है।
+M|एक ब्राउज़र हर टैब के लिए अलग process बनाता है और एक मुख्य process भी चलाता है। 5 टैब खुले होने पर कुल कितने processes होंगे?|6|5|1|10|5 टैब-processes और 1 मुख्य process मिलाकर 6।
+M|fork() से बना नया (child) process पहले किस state में बनता है और फिर कहाँ जाता है?|New में बनकर admit होने पर Ready में|सीधे Running में|Wait में|Terminated में|नया बना process New में होता है और admit होने के बाद Ready में पहुँचता है।
+# ---------------- HARD (50) ----------------
+H|कथन: (1) Ready → Running dispatcher करता है (2) Wait → Running सीधे संभव है (3) Running → Ready preemption में होता है। कौन से कथन सही हैं?|केवल 1 और 3|केवल 1 और 2|केवल 2 और 3|1, 2 और 3|Wait से Running सीधे संभव नहीं है; Ready से Running dispatch और Running से Ready preemption होते हैं।
+H|5-state मॉडल में कितने संक्रमण ऐसे हैं जिनमें Running state शामिल है?|4|3|2|6|Ready→Running, Running→Ready, Running→Wait, Running→Terminated — कुल 4 संक्रमण Running से जुड़े हैं।
+H|5-state मॉडल में कितने संक्रमण Ready state में प्रवेश करते हैं?|3|1|2|4|New→Ready, Running→Ready और Wait→Ready — तीन संक्रमण Ready में प्रवेश करते हैं।
+H|किसी सिस्टम में 6 processes हैं और 2 CPU हैं। एक ही समय में Running की अधिकतम संख्या क्या है?|2|6|1|3|दो CPU होने से अधिकतम 2 processes एक साथ Running हो सकते हैं।
+H|एक सिस्टम में 6 processes और 2 CPU हैं तथा दोनों CPU पर process चल रहे हैं। Ready और Wait की अधिकतम कुल संख्या क्या होगी?|4|6|2|0|कुल 6 में से 2 Running हैं, इसलिए Ready + Wait कुल अधिकतम 4।
+H|एक सिस्टम में 10 processes हैं और कोई process New या Terminated में नहीं है। कुल कितने processes Ready, Running या Wait में बँटे होंगे?|10|1|0|5|कोई process New/Terminated नहीं है, इसलिए सभी 10 इन्हीं तीन states में बँटे होंगे।
+H|एक सिस्टम में केवल 3 processes हैं, 1 CPU है और कोई process Wait में नहीं है। यदि एक Running है, तो Ready में कितने होंगे?|2|3|1|0|कुल 3 में से 1 Running है और Wait में कोई नहीं, इसलिए शेष 2 Ready।
+H|यदि सभी processes I/O की प्रतीक्षा में Wait state में हों, तो CPU और Ready queue की स्थिति क्या होगी?|CPU idle और Ready queue खाली|CPU व्यस्त|Ready queue भरी|दोनों बंद|कोई process तैयार नहीं, इसलिए Ready queue खाली और CPU idle।
+H|7-state मॉडल में कौन सा संक्रमण संभव नहीं है?|Suspended Wait → Running|Ready → Suspended Ready|Wait → Suspended Wait|Suspended Ready → Ready|Suspended state वाला process पहले main memory में लौटकर Ready होता है; सीधे Running नहीं जाता।
+H|7-state मॉडल में Suspended Wait से Wait में जाने का कारण क्या है?|Swap in, जबकि प्रतीक्षित घटना अभी बाकी है|CPU मिलना|process समाप्त|नई process|Swap in होकर process Wait में लौटता है यदि इवेंट पूरी तरह नहीं हुआ।
+H|7-state मॉडल के बारे में कौन सा कथन गलत है?|Suspended Ready process सीधे CPU पर चल सकता है|Suspended processes secondary memory में होते हैं|Ready process main memory में होता है|Wait process main memory में हो सकता है|Suspended Ready को पहले swap in होकर Ready होना पड़ता है।
+H|OS किस स्थिति में Ready process को भी swap out कर सकता है?|Memory बहुत कम हो और Wait processes उपलब्ध न हों|CPU idle हो|सभी processes terminated हों|कभी नहीं|यदि मेमोरी अत्यंत कम हो और Blocked processes पर्याप्त न हों, तो Ready को भी swap out किया जा सकता है।
+H|एक process Running से Wait जाता है। CPU के लिए अगला process कौन सा घटक चुनेगा?|Short-term (CPU) scheduler|Long-term scheduler|Medium-term scheduler|BIOS|CPU खाली होने पर अगला Ready process short-term scheduler चुनता है।
+H|Process swapping का निर्णय कौन सा scheduler लेता है?|Medium-term scheduler|Short-term scheduler|Long-term scheduler|कोई नहीं|Medium-term scheduler processes को memory से हटाने/वापस लाने का काम करता है।
+H|Long-term scheduler का संबंध किस state-संक्रमण से है?|New → Ready|Ready → Running|Running → Wait|Wait → Ready|Long-term scheduler job pool से processes को Ready में admit करता है।
+H|Process के exit करने पर कौन सा state-संक्रमण होता है?|Running → Terminated|Ready → Running|New → Ready|Wait → Ready|Process के समाप्त होने पर Running से Terminated का संक्रमण होता है।
+H|Ready queue में 5 processes हैं और CPU एक process चला रहा है। Ready और Running की संख्याएँ क्या होंगी?|Ready 5, Running 1|Ready 4, Running 2|Ready 6, Running 0|Ready 0, Running 5|Ready queue में 5 और CPU पर चलता हुआ 1 — दोनों अलग गिने जाते हैं।
+H|Process P का program counter 100 पर था जब वह preempt हुआ। फिर से Running होने पर वह कहाँ से जारी रहेगा?|PCB में सहेजे PC मान 100 से|0 से|अंत से|यादृच्छिक पते से|PCB में सहेजे PC से process वहीं से आगे चलता है जहाँ वह रुका था।
+H|एक ही program की दो instances P1 और P2 चल रही हैं। कौन सी चीज़ दोनों के लिए अलग-अलग होगी?|Stack, data और PCB|Program का text कोड (संभवतः साझा)|डिस्क पर program फाइल|OS का kernel कोड|दोनों के stack, data section और PCB अलग होते हैं; कोड साझा हो सकता है।
+H|एक C प्रोग्राम में global 'int x = 5;' और function के अंदर 'int y = 3;' है। x और y क्रमशः कहाँ रहेंगे?|Data section और Stack|Stack और Data|Heap और Stack|Text और Heap|ग्लोबल variable data section में और लोकल variable stack में रहता है।
+H|किसी function में लोकल pointer p = malloc(100) लिखा गया है। p और 100 बाइट का ब्लॉक क्रमशः कहाँ होंगे?|p stack में, 100 बाइट heap में|दोनों stack में|दोनों heap में|दोनों data में|Pointer variable (लोकल) stack पर रहता है और malloc से मिला ब्लॉक heap पर।
+H|यदि process की stack लगातार बढ़ती जाए और अपनी सीमा पार कर ले, तो क्या होगा?|Stack overflow|Heap शून्य हो जाएगा|BIOS बदल जाएगा|कुछ नहीं|अत्यधिक recursion से stack की सीमा पार होने पर stack overflow होता है।
+H|Wait queue और Ready queue में मुख्य अंतर क्या है?|Wait queue में I/O/event की प्रतीक्षा करने वाले, Ready queue में CPU की प्रतीक्षा करने वाले processes होते हैं|दोनों एक हैं|Ready queue में I/O की प्रतीक्षा वाले होते हैं|Wait queue में CPU मिलता है|दोनों queues का उद्देश्य अलग है।
+H|एक Running process fork() से child बनाता है। child किस मार्ग से चलना शुरू करता है?|New से Ready में आकर, फिर dispatch होकर|सीधे Terminated में|केवल Wait में|सीधे Running में बिना Ready के|Child process बनता है, admit होकर Ready में पहुँचता है और scheduler के चुनने पर चलता है।
+H|एक सिस्टम में अचानक सारे processes Wait में चले गए। OS के लिए कौन सा कदम उचित है?|CPU idle रखकर I/O पूरा होने का इंतजार|सारे processes मिटाना|कंप्यूटर बंद करना|BIOS रीसेट|चलाने लायक कुछ नहीं है, इसलिए OS I/O पूरा होने तक CPU खाली रखता है।
+H|Process की state बदलने पर उसका PCB अद्यतन (update) होना क्यों जरूरी है?|ताकि OS जान सके कि process किस अवस्था में है|ताकि हार्डवेयर बदले|ताकि BIOS चले|ताकि कैश मिटे|PCB में process की state आदि सहेजी जाती है, जिससे OS उसे ट्रैक करता है।
+H|समाप्त हो चुका process, जिसकी entry parent द्वारा exit status पढ़े जाने तक बनी रहती है, क्या कहलाता है?|Zombie process|Orphan process|Daemon|Thread|Terminated होकर भी parent के wait() की प्रतीक्षा में PCB बनाए रखने वाला process zombie कहलाता है।
+H|मेमोरी भर जाने पर नए process का New से Ready में admit होना किससे रुक सकता है?|Degree of multiprogramming की सीमा|BIOS|कीबोर्ड|कंपाइलर|मेमोरी सीमित होने से long-term scheduler admit रोक सकता है।
+H|Terminated state के बाद किस घटना की संभावना नहीं रहती?|फिर से Running होना|संसाधनों का मुक्त होना|PCB का हटाया जाना|Parent को exit status मिलना|Terminated process दोबारा Running नहीं हो सकता।
+H|एक सिस्टम में 12 processes हैं: 3 Wait, 2 Suspended Wait, 1 Suspended Ready, 5 Ready और 1 Running। main memory में कितने processes हैं?|9|12|7|6|Main memory में Wait (3) + Ready (5) + Running (1) = 9; suspended वाले (2 + 1 = 3) secondary में हैं।
+H|एक सिस्टम में 4 Wait, 1 Suspended Wait, 2 Suspended Ready, 3 Ready और 1 Running processes हैं। secondary memory में कितने processes होंगे?|3|11|7|0|Secondary में Suspended Wait (1) + Suspended Ready (2) = 3 processes।
+H|5-state मॉडल में 'Ready → Wait' संक्रमण क्यों नहीं होता?|Ready process I/O नहीं माँग सकता क्योंकि वह चल ही नहीं रहा|क्योंकि यह हार्डवेयर नियम है|क्योंकि Wait मौजूद नहीं|क्योंकि Ready में CPU है|I/O अनुरोध केवल चलते हुए (Running) process ही करता है।
+H|Wait → Ready संक्रमण को ट्रिगर कौन करता है?|I/O completion का इंटरप्ट|Timer केवल|BIOS|Compiler|I/O पूरा होने पर interrupt आता है और OS process को Ready में डालता है।
+H|New state के बारे में कौन सा कथन सही है?|New state में program का भाग secondary memory में होता है|New state CPU में रहती है|New state registers में रहती है|New state BIOS में रहती है|New state में process बन रहा होता है और उसका program अभी secondary memory में होता है।
+H|Dispatcher का कार्य किस संक्रमण से सबसे सीधे जुड़ा है?|Ready → Running|Wait → Ready|New → Ready|Running → Terminated|Dispatcher चुने गए process को CPU का नियंत्रण देता है।
+H|Dispatch latency का अर्थ क्या है?|एक process को रोककर दूसरे को शुरू करने में लगा समय|I/O समय|प्रोग्राम compile का समय|बूट का समय|Dispatch latency में context switch का समय शामिल होता है।
+H|Process life cycle का कौन सा मार्ग सही है?|New → Ready → Running → Wait → Ready → Running → Terminated|New → Running → Ready → Terminated → Wait|Ready → New → Wait → Running → Terminated|Running → New → Ready → Wait|यह वैध मार्ग है: admit, dispatch, I/O wait, I/O पूरा, फिर dispatch और अंत में terminate।
+H|कौन सा process-मार्ग अवैध है?|New → Ready → Wait → Running|New → Ready → Running → Terminated|New → Ready → Running → Ready → Running → Terminated|New → Ready → Running → Wait → Ready → Running → Terminated|Ready से Wait और Wait से Running दोनों संक्रमण वैध नहीं हैं।
+H|Processes की संख्या बहुत बढ़ाने पर swapping की आवश्यकता क्यों बढ़ती है?|Main memory सीमित होती है|CPU धीमा होता है|BIOS छोटा होता है|कैश बड़ा होता है|अधिक processes को रखने के लिए RAM कम पड़ने पर कुछ को डिस्क पर भेजना पड़ता है।
+H|Non-preemptive scheduling में 'Running → Ready' संक्रमण के बारे में क्या सत्य है?|यह जबरन नहीं होता; process स्वयं CPU छोड़ता है|यह हर quantum पर होता है|यह हर I/O पर होता है|यह हमेशा होता है|Non-preemptive में process स्वयं I/O माँगने या समाप्त होने पर ही CPU छोड़ता है, जबरन नहीं।
+H|Round Robin में एक process का quantum खत्म हुआ और वह अभी पूरा नहीं हुआ। वह कहाँ जाएगा?|Ready queue के अंत में|Terminated|Wait queue|New|Quantum समाप्त होने पर अधूरा process Ready queue के अंत में जाता है।
+H|CPU-bound और I/O-bound processes के संतुलित मिश्रण से क्या लाभ होता है?|CPU और I/O दोनों का उपयोग बेहतर होता है|CPU हमेशा idle रहता है|कोई लाभ नहीं|केवल batch में होता है|संतुलित मिश्रण से CPU और I/O डिवाइस दोनों व्यस्त रहते हैं।
+H|कौन सा संक्रमण-समूह Medium-term scheduler से सबसे अधिक जुड़ा है?|Ready/Wait → Suspended Ready/Suspended Wait|New → Ready|Ready → Running|Running → Terminated|Medium-term scheduler swapping यानी suspend/resume के संक्रमण संभालता है।
+H|Process का 'text section' सामान्यतः read-only और साझा क्यों किया जा सकता है?|कोड निष्पादन में बदलता नहीं, इसलिए कई processes एक ही कोड साझा कर सकते हैं|कोड रोज बदलता है|text में डेटा बदलता है|text हार्डवेयर है|निष्पादन के दौरान कोड नहीं बदलता, इसलिए मेमोरी बचाने के लिए साझा किया जा सकता है।
+H|Process control में 'PID' क्या है?|हर process की अद्वितीय पहचान संख्या|प्रिंटर की संख्या|RAM का पता|फाइल का नाम|PID हर process को दी गई यूनिक पहचान होती है।
+H|Parent और child process के PID के बारे में क्या सही है?|दोनों के PID अलग होते हैं|दोनों के PID समान होते हैं|child का PID नहीं होता|parent का PID नहीं होता|हर process का अपना अलग PID होता है।
+H|20 processes और 4 CPU वाले सिस्टम में सभी 4 CPU व्यस्त हैं और कोई process Wait में नहीं है। Ready में कितने processes होंगे?|16|20|4|0|चारों CPU व्यस्त हैं यानी 4 Running; शेष 20 − 4 = 16 processes Ready हैं।
+H|एक process Running है और उसी समय किसी दूसरे process के लिए I/O पूरा होने का इंटरप्ट आता है। दूसरा process किस संक्रमण से गुजरेगा?|Wait से Ready|Wait से Running|Ready से Wait|Terminated|इंटरप्ट पर दूसरा process Wait से Ready में आता है; Running process अपने आप नहीं बदलता।
+H|एक process Suspended Wait में है और उसकी प्रतीक्षित I/O घटना पूरी हो जाती है। उसकी नई state क्या होगी?|Suspended Ready|Ready|Running|Wait|घटना पूरी होने पर process अभी भी डिस्क पर है, इसलिए वह Suspended Wait से Suspended Ready में जाता है।
+H|1 CPU और 3 processes P1, P2, P3 हैं। P1 Running है, P2 I/O की प्रतीक्षा में है और P3 CPU की प्रतीक्षा में। P1 का quantum समाप्त हुआ और P3 को CPU मिला। अब तीनों की states क्रमशः क्या होंगी?|P1 Ready, P2 Wait, P3 Running|P1 Wait, P2 Ready, P3 Running|P1 Running, P2 Wait, P3 Ready|P1 Ready, P2 Running, P3 Wait|Quantum खत्म होने पर P1 Ready में गया, P2 Wait में बना रहा और P3 को CPU मिलने से वह Running हुआ।

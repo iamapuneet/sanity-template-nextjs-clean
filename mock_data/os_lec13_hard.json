@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 13: Deadlock (भाग 2): संभालने के तरीके – Hard Practice (50 प्रश्न)",
+  "slug": "os-lec-13-deadlock-part2-hard",
+  "description": "Deadlock (भाग 2): संभालने के तरीके पर Hard स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "hard",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1115,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 0, 1), Max (1, 4, 5); P1: Allocation (3, 2, 2), Max (8, 7, 4); P2: Allocation (0, 2, 3), Max (5, 6, 8); P3: Allocation (1, 3, 0), Max (1, 6, 2)। Available = (5, 5, 2)। निम्न में से कौन सा क्रम एक वैध safe sequence है?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 0, 1), Max (1, 4, 5); P1: Allocation (3, 2, 2), Max (8, 7, 4); P2: Allocation (0, 2, 3), Max (5, 6, 8); P3: Allocation (1, 3, 0), Max (1, 6, 2)। Available = (5, 5, 2)। निम्न में से कौन सा क्रम एक वैध safe sequence है?",
+      "options": {
+        "A": {
+          "text": "P2 → P1 → P0 → P3",
+          "text_hi": "P2 → P1 → P0 → P3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "P2 → P3 → P0 → P1",
+          "text_hi": "P2 → P3 → P0 → P1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "P1 → P0 → P2 → P3",
+          "text_hi": "P1 → P0 → P2 → P3",
+          "is_correct": true
+        },
+        "D": {
+          "text": "P0 → P2 → P1 → P3",
+          "text_hi": "P0 → P2 → P1 → P3",
+          "is_correct": false
+        }
+      },
+      "explanation": "Need निकालकर Available से हर चरण जाँचने पर क्रम P1 → P0 → P2 → P3 वैध है; अन्य क्रमों में किसी चरण पर Need उपलब्ध work से अधिक रह जाती है।",
+      "explanation_hi": "Need निकालकर Available से हर चरण जाँचने पर क्रम P1 → P0 → P2 → P3 वैध है; अन्य क्रमों में किसी चरण पर Need उपलब्ध work से अधिक रह जाती है।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 2, 0), Max (1, 6, 5); P1: Allocation (0, 1, 2), Max (4, 2, 2); P2: Allocation (3, 1, 0), Max (7, 6, 2); P3: Allocation (2, 1, 3), Max (4, 6, 4); P4: Allocation (2, 2, 0), Max (5, 5, 1)। Available = (1, 4, 1)। P1 अतिरिक्त (2, 0, 2) resources माँगता है। Banker's algorithm के अनुसार क्या होगा?",
+      "question_text_hi": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 2, 0), Max (1, 6, 5); P1: Allocation (0, 1, 2), Max (4, 2, 2); P2: Allocation (3, 1, 0), Max (7, 6, 2); P3: Allocation (2, 1, 3), Max (4, 6, 4); P4: Allocation (2, 2, 0), Max (5, 5, 1)। Available = (1, 4, 1)। P1 अतिरिक्त (2, 0, 2) resources माँगता है। Banker's algorithm के अनुसार क्या होगा?",
+      "options": {
+        "A": {
+          "text": "नहीं, request अपनी Need से अधिक है",
+          "text_hi": "नहीं, request अपनी Need से अधिक है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "नहीं, resources उपलब्ध नहीं हैं (process को इंतजार करना होगा)",
+          "text_hi": "नहीं, resources उपलब्ध नहीं हैं (process को इंतजार करना होगा)",
+          "is_correct": false
+        },
+        "C": {
+          "text": "हाँ, grant किया जा सकता है (नई स्थिति safe)",
+          "text_hi": "हाँ, grant किया जा सकता है (नई स्थिति safe)",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नहीं, grant नहीं करना चाहिए (नई स्थिति unsafe)",
+          "text_hi": "नहीं, grant नहीं करना चाहिए (नई स्थिति unsafe)",
+          "is_correct": false
+        }
+      },
+      "explanation": "Need P1 = (4, 1, 0), Available = (1, 4, 1)। Request > Need है, इसलिए त्रुटि/अस्वीकृत।",
+      "explanation_hi": "Need P1 = (4, 1, 0), Available = (1, 4, 1)। Request > Need है, इसलिए त्रुटि/अस्वीकृत।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 3, 0), Max (4, 6, 0); P1: Allocation (1, 0, 0), Max (4, 1, 0); P2: Allocation (2, 2, 3), Max (4, 4, 4); P3: Allocation (0, 1, 1), Max (5, 6, 2); P4: Allocation (2, 0, 3), Max (6, 2, 4)। Available = (6, 3, 2)। safe sequence P0 → P1 → P2 → P3 → P4 में पहले दो processes (P0 → P1) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
+      "question_text_hi": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 3, 0), Max (4, 6, 0); P1: Allocation (1, 0, 0), Max (4, 1, 0); P2: Allocation (2, 2, 3), Max (4, 4, 4); P3: Allocation (0, 1, 1), Max (5, 6, 2); P4: Allocation (2, 0, 3), Max (6, 2, 4)। Available = (6, 3, 2)। safe sequence P0 → P1 → P2 → P3 → P4 में पहले दो processes (P0 → P1) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
+      "options": {
+        "A": {
+          "text": "(7, 3, 2)",
+          "text_hi": "(7, 3, 2)",
+          "is_correct": false
+        },
+        "B": {
+          "text": "(7, 6, 2)",
+          "text_hi": "(7, 6, 2)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "(6, 6, 2)",
+          "text_hi": "(6, 6, 2)",
+          "is_correct": false
+        },
+        "D": {
+          "text": "(9, 8, 5)",
+          "text_hi": "(9, 8, 5)",
+          "is_correct": false
+        }
+      },
+      "explanation": "Available (6, 3, 2) में क्रम से P0 और P1 का Allocation जोड़ने पर (7, 6, 2) मिलता है।",
+      "explanation_hi": "Available (6, 3, 2) में क्रम से P0 और P1 का Allocation जोड़ने पर (7, 6, 2) मिलता है।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 2, 0), Max (7, 2, 1); P1: Allocation (0, 2, 2), Max (4, 7, 3); P2: Allocation (2, 3, 3), Max (6, 8, 3); P3: Allocation (3, 2, 0), Max (8, 3, 2)। Available = (4, 2, 1)। क्या सिस्टम safe state में है?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 2, 0), Max (7, 2, 1); P1: Allocation (0, 2, 2), Max (4, 7, 3); P2: Allocation (2, 3, 3), Max (6, 8, 3); P3: Allocation (3, 2, 0), Max (8, 3, 2)। Available = (4, 2, 1)। क्या सिस्टम safe state में है?",
+      "options": {
+        "A": {
+          "text": "केवल Available देखकर कहा जा सकता है कि deadlock पक्का है",
+          "text_hi": "केवल Available देखकर कहा जा सकता है कि deadlock पक्का है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हाँ, सिस्टम safe state में है",
+          "text_hi": "हाँ, सिस्टम safe state में है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "इसे Banker's algorithm से तय नहीं किया जा सकता",
+          "text_hi": "इसे Banker's algorithm से तय नहीं किया जा सकता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नहीं, सिस्टम unsafe state में है",
+          "text_hi": "नहीं, सिस्टम unsafe state में है",
+          "is_correct": true
+        }
+      },
+      "explanation": "Need = P0(5, 0, 1), P1(4, 5, 1), P2(4, 5, 0), P3(5, 1, 2)। Available (4, 2, 1) से कोई पूरा क्रम नहीं बनता, इसलिए unsafe।",
+      "explanation_hi": "Need = P0(5, 0, 1), P1(4, 5, 1), P2(4, 5, 0), P3(5, 1, 2)। Available (4, 2, 1) से कोई पूरा क्रम नहीं बनता, इसलिए unsafe।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 3, 2), Max (1, 5, 6); P1: Allocation (0, 1, 0), Max (0, 2, 4); P2: Allocation (3, 1, 3), Max (8, 2, 4); P3: Allocation (3, 0, 1), Max (5, 5, 2)। Available = (4, 7, 6)। P3 अतिरिक्त (0, 0, 2) resources माँगता है। Banker's algorithm के अनुसार क्या होगा?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 3, 2), Max (1, 5, 6); P1: Allocation (0, 1, 0), Max (0, 2, 4); P2: Allocation (3, 1, 3), Max (8, 2, 4); P3: Allocation (3, 0, 1), Max (5, 5, 2)। Available = (4, 7, 6)। P3 अतिरिक्त (0, 0, 2) resources माँगता है। Banker's algorithm के अनुसार क्या होगा?",
+      "options": {
+        "A": {
+          "text": "नहीं, resources उपलब्ध नहीं हैं (process को इंतजार करना होगा)",
+          "text_hi": "नहीं, resources उपलब्ध नहीं हैं (process को इंतजार करना होगा)",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नहीं, request अपनी Need से अधिक है",
+          "text_hi": "नहीं, request अपनी Need से अधिक है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "हाँ, grant किया जा सकता है (नई स्थिति safe)",
+          "text_hi": "हाँ, grant किया जा सकता है (नई स्थिति safe)",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नहीं, grant नहीं करना चाहिए (नई स्थिति unsafe)",
+          "text_hi": "नहीं, grant नहीं करना चाहिए (नई स्थिति unsafe)",
+          "is_correct": false
+        }
+      },
+      "explanation": "Need P3 = (2, 5, 1), Available = (4, 7, 6)। Request > Need है, इसलिए त्रुटि/अस्वीकृत।",
+      "explanation_hi": "Need P3 = (2, 5, 1), Available = (4, 7, 6)। Request > Need है, इसलिए त्रुटि/अस्वीकृत।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 0, 3), Max (7, 5, 6); P1: Allocation (0, 0, 1), Max (5, 5, 3); P2: Allocation (3, 0, 0), Max (5, 3, 1); P3: Allocation (1, 0, 0), Max (2, 5, 4)। Available = (6, 9, 3)। निम्न में से कौन सा क्रम एक वैध safe sequence है?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 0, 3), Max (7, 5, 6); P1: Allocation (0, 0, 1), Max (5, 5, 3); P2: Allocation (3, 0, 0), Max (5, 3, 1); P3: Allocation (1, 0, 0), Max (2, 5, 4)। Available = (6, 9, 3)। निम्न में से कौन सा क्रम एक वैध safe sequence है?",
+      "options": {
+        "A": {
+          "text": "P0 → P1 → P2 → P3",
+          "text_hi": "P0 → P1 → P2 → P3",
+          "is_correct": true
+        },
+        "B": {
+          "text": "P3 → P1 → P0 → P2",
+          "text_hi": "P3 → P1 → P0 → P2",
+          "is_correct": false
+        },
+        "C": {
+          "text": "P3 → P0 → P2 → P1",
+          "text_hi": "P3 → P0 → P2 → P1",
+          "is_correct": false
+        },
+        "D": {
+          "text": "P3 → P0 → P1 → P2",
+          "text_hi": "P3 → P0 → P1 → P2",
+          "is_correct": false
+        }
+      },
+      "explanation": "Need निकालकर Available से हर चरण जाँचने पर क्रम P0 → P1 → P2 → P3 वैध है; अन्य क्रमों में किसी चरण पर Need उपलब्ध work से अधिक रह जाती है।",
+      "explanation_hi": "Need निकालकर Available से हर चरण जाँचने पर क्रम P0 → P1 → P2 → P3 वैध है; अन्य क्रमों में किसी चरण पर Need उपलब्ध work से अधिक रह जाती है।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 0, 0), Max (4, 1, 0); P1: Allocation (2, 2, 0), Max (2, 4, 0); P2: Allocation (1, 0, 2), Max (4, 0, 5); P3: Allocation (2, 3, 0), Max (4, 3, 5)। Available = (1, 5, 10)। निम्न में से कौन सा क्रम एक वैध safe sequence है?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 0, 0), Max (4, 1, 0); P1: Allocation (2, 2, 0), Max (2, 4, 0); P2: Allocation (1, 0, 2), Max (4, 0, 5); P3: Allocation (2, 3, 0), Max (4, 3, 5)। Available = (1, 5, 10)। निम्न में से कौन सा क्रम एक वैध safe sequence है?",
+      "options": {
+        "A": {
+          "text": "P2 → P0 → P3 → P1",
+          "text_hi": "P2 → P0 → P3 → P1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "P0 → P3 → P1 → P2",
+          "text_hi": "P0 → P3 → P1 → P2",
+          "is_correct": false
+        },
+        "C": {
+          "text": "P2 → P1 → P0 → P3",
+          "text_hi": "P2 → P1 → P0 → P3",
+          "is_correct": false
+        },
+        "D": {
+          "text": "P1 → P0 → P2 → P3",
+          "text_hi": "P1 → P0 → P2 → P3",
+          "is_correct": true
+        }
+      },
+      "explanation": "Need निकालकर Available से हर चरण जाँचने पर क्रम P1 → P0 → P2 → P3 वैध है; अन्य क्रमों में किसी चरण पर Need उपलब्ध work से अधिक रह जाती है।",
+      "explanation_hi": "Need निकालकर Available से हर चरण जाँचने पर क्रम P1 → P0 → P2 → P3 वैध है; अन्य क्रमों में किसी चरण पर Need उपलब्ध work से अधिक रह जाती है।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 3, 0), Max (1, 5, 1); P1: Allocation (2, 3, 2), Max (2, 6, 6); P2: Allocation (2, 1, 2), Max (6, 2, 7); P3: Allocation (2, 2, 1), Max (2, 3, 4)। Available = (2, 1, 2)। P3 अतिरिक्त (0, 0, 2) resources माँगता है। Banker's algorithm के अनुसार क्या होगा?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 3, 0), Max (1, 5, 1); P1: Allocation (2, 3, 2), Max (2, 6, 6); P2: Allocation (2, 1, 2), Max (6, 2, 7); P3: Allocation (2, 2, 1), Max (2, 3, 4)। Available = (2, 1, 2)। P3 अतिरिक्त (0, 0, 2) resources माँगता है। Banker's algorithm के अनुसार क्या होगा?",
+      "options": {
+        "A": {
+          "text": "नहीं, request अपनी Need से अधिक है",
+          "text_hi": "नहीं, request अपनी Need से अधिक है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नहीं, resources उपलब्ध नहीं हैं (process को इंतजार करना होगा)",
+          "text_hi": "नहीं, resources उपलब्ध नहीं हैं (process को इंतजार करना होगा)",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नहीं, grant नहीं करना चाहिए (नई स्थिति unsafe)",
+          "text_hi": "नहीं, grant नहीं करना चाहिए (नई स्थिति unsafe)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "हाँ, grant किया जा सकता है (नई स्थिति safe)",
+          "text_hi": "हाँ, grant किया जा सकता है (नई स्थिति safe)",
+          "is_correct": false
+        }
+      },
+      "explanation": "Need P3 = (0, 1, 3), Available = (2, 1, 2)। Request ≤ Need और ≤ Available है; मान लेने पर कोई safe sequence नहीं बनती।",
+      "explanation_hi": "Need P3 = (0, 1, 3), Available = (2, 1, 2)। Request ≤ Need और ≤ Available है; मान लेने पर कोई safe sequence नहीं बनती।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 0, 3), Max (1, 0, 8); P1: Allocation (1, 1, 2), Max (3, 2, 3); P2: Allocation (0, 0, 2), Max (1, 0, 2); P3: Allocation (1, 0, 0), Max (2, 4, 2); P4: Allocation (3, 2, 3), Max (6, 7, 6)। Available = (3, 4, 2)। safe sequence P1 → P2 → P0 → P3 → P4 में पहले दो processes (P1 → P2) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
+      "question_text_hi": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 0, 3), Max (1, 0, 8); P1: Allocation (1, 1, 2), Max (3, 2, 3); P2: Allocation (0, 0, 2), Max (1, 0, 2); P3: Allocation (1, 0, 0), Max (2, 4, 2); P4: Allocation (3, 2, 3), Max (6, 7, 6)। Available = (3, 4, 2)। safe sequence P1 → P2 → P0 → P3 → P4 में पहले दो processes (P1 → P2) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
+      "options": {
+        "A": {
+          "text": "(4, 5, 4)",
+          "text_hi": "(4, 5, 4)",
+          "is_correct": false
+        },
+        "B": {
+          "text": "(4, 5, 9)",
+          "text_hi": "(4, 5, 9)",
+          "is_correct": false
+        },
+        "C": {
+          "text": "(3, 4, 4)",
+          "text_hi": "(3, 4, 4)",
+          "is_correct": false
+        },
+        "D": {
+          "text": "(4, 5, 6)",
+          "text_hi": "(4, 5, 6)",
+          "is_correct": true
+        }
+      },
+      "explanation": "Available (3, 4, 2) में क्रम से P1 और P2 का Allocation जोड़ने पर (4, 5, 6) मिलता है।",
+      "explanation_hi": "Available (3, 4, 2) में क्रम से P1 और P2 का Allocation जोड़ने पर (4, 5, 6) मिलता है।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (3, 0, 0), Max (7, 4, 0); P1: Allocation (0, 3, 3), Max (0, 5, 8); P2: Allocation (0, 0, 2), Max (1, 4, 7); P3: Allocation (2, 1, 1), Max (6, 3, 5); P4: Allocation (3, 0, 3), Max (7, 2, 6)। Available = (1, 4, 1)। क्या सिस्टम safe state में है?",
+      "question_text_hi": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (3, 0, 0), Max (7, 4, 0); P1: Allocation (0, 3, 3), Max (0, 5, 8); P2: Allocation (0, 0, 2), Max (1, 4, 7); P3: Allocation (2, 1, 1), Max (6, 3, 5); P4: Allocation (3, 0, 3), Max (7, 2, 6)। Available = (1, 4, 1)। क्या सिस्टम safe state में है?",
+      "options": {
+        "A": {
+          "text": "इसे Banker's algorithm से तय नहीं किया जा सकता",
+          "text_hi": "इसे Banker's algorithm से तय नहीं किया जा सकता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल Available देखकर कहा जा सकता है कि deadlock पक्का है",
+          "text_hi": "केवल Available देखकर कहा जा सकता है कि deadlock पक्का है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नहीं, सिस्टम unsafe state में है",
+          "text_hi": "नहीं, सिस्टम unsafe state में है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "हाँ, सिस्टम safe state में है",
+          "text_hi": "हाँ, सिस्टम safe state में है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Need = P0(4, 4, 0), P1(0, 2, 5), P2(1, 4, 5), P3(4, 2, 4), P4(4, 2, 3)। Available (1, 4, 1) से कोई पूरा क्रम नहीं बनता, इसलिए unsafe।",
+      "explanation_hi": "Need = P0(4, 4, 0), P1(0, 2, 5), P2(1, 4, 5), P3(4, 2, 4), P4(4, 2, 3)। Available (1, 4, 1) से कोई पूरा क्रम नहीं बनता, इसलिए unsafe।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 1, 3), Max (6, 4, 6); P1: Allocation (2, 0, 0), Max (4, 3, 1); P2: Allocation (1, 0, 0), Max (2, 2, 1); P3: Allocation (0, 3, 0), Max (0, 4, 0)। Available = (5, 4, 6)। P1 अतिरिक्त (1, 1, 0) resources माँगता है। Banker's algorithm के अनुसार क्या होगा?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 1, 3), Max (6, 4, 6); P1: Allocation (2, 0, 0), Max (4, 3, 1); P2: Allocation (1, 0, 0), Max (2, 2, 1); P3: Allocation (0, 3, 0), Max (0, 4, 0)। Available = (5, 4, 6)। P1 अतिरिक्त (1, 1, 0) resources माँगता है। Banker's algorithm के अनुसार क्या होगा?",
+      "options": {
+        "A": {
+          "text": "हाँ, grant किया जा सकता है (नई स्थिति safe)",
+          "text_hi": "हाँ, grant किया जा सकता है (नई स्थिति safe)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "नहीं, grant नहीं करना चाहिए (नई स्थिति unsafe)",
+          "text_hi": "नहीं, grant नहीं करना चाहिए (नई स्थिति unsafe)",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नहीं, request अपनी Need से अधिक है",
+          "text_hi": "नहीं, request अपनी Need से अधिक है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नहीं, resources उपलब्ध नहीं हैं (process को इंतजार करना होगा)",
+          "text_hi": "नहीं, resources उपलब्ध नहीं हैं (process को इंतजार करना होगा)",
+          "is_correct": false
+        }
+      },
+      "explanation": "Need P1 = (2, 3, 1), Available = (5, 4, 6)। Request ≤ Need और ≤ Available है; मान लेने पर safe sequence P0 → P1 → P2 → P3 बनती है।",
+      "explanation_hi": "Need P1 = (2, 3, 1), Available = (5, 4, 6)। Request ≤ Need और ≤ Available है; मान लेने पर safe sequence P0 → P1 → P2 → P3 बनती है।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 2, 1), Max (6, 6, 5); P1: Allocation (0, 1, 1), Max (3, 3, 6); P2: Allocation (3, 0, 3), Max (4, 3, 4); P3: Allocation (0, 0, 0), Max (0, 1, 2); P4: Allocation (0, 1, 0), Max (1, 5, 4)। Available = (4, 4, 2)। निम्न में से कौन सा क्रम एक वैध safe sequence है?",
+      "question_text_hi": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 2, 1), Max (6, 6, 5); P1: Allocation (0, 1, 1), Max (3, 3, 6); P2: Allocation (3, 0, 3), Max (4, 3, 4); P3: Allocation (0, 0, 0), Max (0, 1, 2); P4: Allocation (0, 1, 0), Max (1, 5, 4)। Available = (4, 4, 2)। निम्न में से कौन सा क्रम एक वैध safe sequence है?",
+      "options": {
+        "A": {
+          "text": "P0 → P4 → P1 → P3 → P2",
+          "text_hi": "P0 → P4 → P1 → P3 → P2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "P2 → P0 → P1 → P3 → P4",
+          "text_hi": "P2 → P0 → P1 → P3 → P4",
+          "is_correct": true
+        },
+        "C": {
+          "text": "P4 → P1 → P3 → P0 → P2",
+          "text_hi": "P4 → P1 → P3 → P0 → P2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "P1 → P3 → P0 → P4 → P2",
+          "text_hi": "P1 → P3 → P0 → P4 → P2",
+          "is_correct": false
+        }
+      },
+      "explanation": "Need निकालकर Available से हर चरण जाँचने पर क्रम P2 → P0 → P1 → P3 → P4 वैध है; अन्य क्रमों में किसी चरण पर Need उपलब्ध work से अधिक रह जाती है।",
+      "explanation_hi": "Need निकालकर Available से हर चरण जाँचने पर क्रम P2 → P0 → P1 → P3 → P4 वैध है; अन्य क्रमों में किसी चरण पर Need उपलब्ध work से अधिक रह जाती है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 2, 2), Max (4, 4, 5); P1: Allocation (1, 1, 0), Max (4, 3, 4); P2: Allocation (1, 3, 0), Max (2, 6, 4); P3: Allocation (0, 0, 0), Max (4, 3, 2)। Available = (2, 2, 4)। निम्न में से कौन सा क्रम एक वैध safe sequence है?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 2, 2), Max (4, 4, 5); P1: Allocation (1, 1, 0), Max (4, 3, 4); P2: Allocation (1, 3, 0), Max (2, 6, 4); P3: Allocation (0, 0, 0), Max (4, 3, 2)। Available = (2, 2, 4)। निम्न में से कौन सा क्रम एक वैध safe sequence है?",
+      "options": {
+        "A": {
+          "text": "P2 → P0 → P3 → P1",
+          "text_hi": "P2 → P0 → P3 → P1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "P3 → P1 → P0 → P2",
+          "text_hi": "P3 → P1 → P0 → P2",
+          "is_correct": false
+        },
+        "C": {
+          "text": "P3 → P0 → P1 → P2",
+          "text_hi": "P3 → P0 → P1 → P2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "P0 → P1 → P2 → P3",
+          "text_hi": "P0 → P1 → P2 → P3",
+          "is_correct": true
+        }
+      },
+      "explanation": "Need निकालकर Available से हर चरण जाँचने पर क्रम P0 → P1 → P2 → P3 वैध है; अन्य क्रमों में किसी चरण पर Need उपलब्ध work से अधिक रह जाती है।",
+      "explanation_hi": "Need निकालकर Available से हर चरण जाँचने पर क्रम P0 → P1 → P2 → P3 वैध है; अन्य क्रमों में किसी चरण पर Need उपलब्ध work से अधिक रह जाती है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (3, 3, 0), Max (8, 8, 1); P1: Allocation (3, 2, 1), Max (7, 2, 3); P2: Allocation (0, 0, 0), Max (5, 1, 0); P3: Allocation (1, 1, 3), Max (1, 4, 3)। Available = (5, 5, 2)। P2 अतिरिक्त (1, 2, 2) resources माँगता है। Banker's algorithm के अनुसार क्या होगा?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (3, 3, 0), Max (8, 8, 1); P1: Allocation (3, 2, 1), Max (7, 2, 3); P2: Allocation (0, 0, 0), Max (5, 1, 0); P3: Allocation (1, 1, 3), Max (1, 4, 3)। Available = (5, 5, 2)। P2 अतिरिक्त (1, 2, 2) resources माँगता है। Banker's algorithm के अनुसार क्या होगा?",
+      "options": {
+        "A": {
+          "text": "नहीं, request अपनी Need से अधिक है",
+          "text_hi": "नहीं, request अपनी Need से अधिक है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "नहीं, grant नहीं करना चाहिए (नई स्थिति unsafe)",
+          "text_hi": "नहीं, grant नहीं करना चाहिए (नई स्थिति unsafe)",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नहीं, resources उपलब्ध नहीं हैं (process को इंतजार करना होगा)",
+          "text_hi": "नहीं, resources उपलब्ध नहीं हैं (process को इंतजार करना होगा)",
+          "is_correct": false
+        },
+        "D": {
+          "text": "हाँ, grant किया जा सकता है (नई स्थिति safe)",
+          "text_hi": "हाँ, grant किया जा सकता है (नई स्थिति safe)",
+          "is_correct": false
+        }
+      },
+      "explanation": "Need P2 = (5, 1, 0), Available = (5, 5, 2)। Request > Need है, इसलिए त्रुटि/अस्वीकृत।",
+      "explanation_hi": "Need P2 = (5, 1, 0), Available = (5, 5, 2)। Request > Need है, इसलिए त्रुटि/अस्वीकृत।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 2, 0), Max (2, 2, 0); P1: Allocation (0, 0, 1), Max (2, 1, 2); P2: Allocation (0, 2, 0), Max (1, 2, 4); P3: Allocation (3, 0, 1), Max (4, 5, 6)। Available = (3, 5, 5)। safe sequence P0 → P1 → P2 → P3 में पहले दो processes (P0 → P1) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 2, 0), Max (2, 2, 0); P1: Allocation (0, 0, 1), Max (2, 1, 2); P2: Allocation (0, 2, 0), Max (1, 2, 4); P3: Allocation (3, 0, 1), Max (4, 5, 6)। Available = (3, 5, 5)। safe sequence P0 → P1 → P2 → P3 में पहले दो processes (P0 → P1) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
+      "options": {
+        "A": {
+          "text": "(3, 5, 6)",
+          "text_hi": "(3, 5, 6)",
+          "is_correct": false
+        },
+        "B": {
+          "text": "(4, 7, 6)",
+          "text_hi": "(4, 7, 6)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "(4, 9, 6)",
+          "text_hi": "(4, 9, 6)",
+          "is_correct": false
+        },
+        "D": {
+          "text": "(4, 7, 5)",
+          "text_hi": "(4, 7, 5)",
+          "is_correct": false
+        }
+      },
+      "explanation": "Available (3, 5, 5) में क्रम से P0 और P1 का Allocation जोड़ने पर (4, 7, 6) मिलता है।",
+      "explanation_hi": "Available (3, 5, 5) में क्रम से P0 और P1 का Allocation जोड़ने पर (4, 7, 6) मिलता है।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (3, 0, 0), Max (7, 3, 5); P1: Allocation (2, 1, 3), Max (7, 5, 8); P2: Allocation (1, 3, 2), Max (6, 7, 6); P3: Allocation (0, 3, 2), Max (0, 8, 4)। Available = (5, 4, 1)। क्या सिस्टम safe state में है?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (3, 0, 0), Max (7, 3, 5); P1: Allocation (2, 1, 3), Max (7, 5, 8); P2: Allocation (1, 3, 2), Max (6, 7, 6); P3: Allocation (0, 3, 2), Max (0, 8, 4)। Available = (5, 4, 1)। क्या सिस्टम safe state में है?",
+      "options": {
+        "A": {
+          "text": "हाँ, सिस्टम safe state में है",
+          "text_hi": "हाँ, सिस्टम safe state में है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल Available देखकर कहा जा सकता है कि deadlock पक्का है",
+          "text_hi": "केवल Available देखकर कहा जा सकता है कि deadlock पक्का है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नहीं, सिस्टम unsafe state में है",
+          "text_hi": "नहीं, सिस्टम unsafe state में है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "इसे Banker's algorithm से तय नहीं किया जा सकता",
+          "text_hi": "इसे Banker's algorithm से तय नहीं किया जा सकता",
+          "is_correct": false
+        }
+      },
+      "explanation": "Need = P0(4, 3, 5), P1(5, 4, 5), P2(5, 4, 4), P3(0, 5, 2)। Available (5, 4, 1) से कोई पूरा क्रम नहीं बनता, इसलिए unsafe।",
+      "explanation_hi": "Need = P0(4, 3, 5), P1(5, 4, 5), P2(5, 4, 4), P3(0, 5, 2)। Available (5, 4, 1) से कोई पूरा क्रम नहीं बनता, इसलिए unsafe।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 0, 0), Max (1, 1, 1); P1: Allocation (0, 2, 0), Max (2, 6, 4); P2: Allocation (3, 0, 1), Max (5, 1, 1); P3: Allocation (2, 2, 2), Max (2, 3, 5)। Available = (2, 4, 3)। P0 अतिरिक्त (2, 1, 2) resources माँगता है। Banker's algorithm के अनुसार क्या होगा?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 0, 0), Max (1, 1, 1); P1: Allocation (0, 2, 0), Max (2, 6, 4); P2: Allocation (3, 0, 1), Max (5, 1, 1); P3: Allocation (2, 2, 2), Max (2, 3, 5)। Available = (2, 4, 3)। P0 अतिरिक्त (2, 1, 2) resources माँगता है। Banker's algorithm के अनुसार क्या होगा?",
+      "options": {
+        "A": {
+          "text": "नहीं, request अपनी Need से अधिक है",
+          "text_hi": "नहीं, request अपनी Need से अधिक है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "हाँ, grant किया जा सकता है (नई स्थिति safe)",
+          "text_hi": "हाँ, grant किया जा सकता है (नई स्थिति safe)",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नहीं, grant नहीं करना चाहिए (नई स्थिति unsafe)",
+          "text_hi": "नहीं, grant नहीं करना चाहिए (नई स्थिति unsafe)",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नहीं, resources उपलब्ध नहीं हैं (process को इंतजार करना होगा)",
+          "text_hi": "नहीं, resources उपलब्ध नहीं हैं (process को इंतजार करना होगा)",
+          "is_correct": false
+        }
+      },
+      "explanation": "Need P0 = (1, 1, 1), Available = (2, 4, 3)। Request > Need है, इसलिए त्रुटि/अस्वीकृत।",
+      "explanation_hi": "Need P0 = (1, 1, 1), Available = (2, 4, 3)। Request > Need है, इसलिए त्रुटि/अस्वीकृत।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 0, 0), Max (4, 3, 0); P1: Allocation (0, 1, 1), Max (2, 6, 6); P2: Allocation (1, 1, 3), Max (2, 6, 4); P3: Allocation (1, 0, 0), Max (6, 0, 4); P4: Allocation (2, 0, 0), Max (7, 5, 3)। Available = (5, 6, 3)। निम्न में से कौन सा क्रम एक वैध safe sequence है?",
+      "question_text_hi": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 0, 0), Max (4, 3, 0); P1: Allocation (0, 1, 1), Max (2, 6, 6); P2: Allocation (1, 1, 3), Max (2, 6, 4); P3: Allocation (1, 0, 0), Max (6, 0, 4); P4: Allocation (2, 0, 0), Max (7, 5, 3)। Available = (5, 6, 3)। निम्न में से कौन सा क्रम एक वैध safe sequence है?",
+      "options": {
+        "A": {
+          "text": "P1 → P3 → P4 → P0 → P2",
+          "text_hi": "P1 → P3 → P4 → P0 → P2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "P4 → P3 → P1 → P0 → P2",
+          "text_hi": "P4 → P3 → P1 → P0 → P2",
+          "is_correct": false
+        },
+        "C": {
+          "text": "P1 → P3 → P0 → P4 → P2",
+          "text_hi": "P1 → P3 → P0 → P4 → P2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "P0 → P2 → P1 → P3 → P4",
+          "text_hi": "P0 → P2 → P1 → P3 → P4",
+          "is_correct": true
+        }
+      },
+      "explanation": "Need निकालकर Available से हर चरण जाँचने पर क्रम P0 → P2 → P1 → P3 → P4 वैध है; अन्य क्रमों में किसी चरण पर Need उपलब्ध work से अधिक रह जाती है।",
+      "explanation_hi": "Need निकालकर Available से हर चरण जाँचने पर क्रम P0 → P2 → P1 → P3 → P4 वैध है; अन्य क्रमों में किसी चरण पर Need उपलब्ध work से अधिक रह जाती है।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। safe sequence P1 → P3 → P4 → P0 → P2 के अंतिम चरण पर P2 की Need (6,0,0) पूरी हो पाती है, क्योंकि उस समय Available का पहला घटक कितना होता है?",
+      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। safe sequence P1 → P3 → P4 → P0 → P2 के अंतिम चरण पर P2 की Need (6,0,0) पूरी हो पाती है, क्योंकि उस समय Available का पहला घटक कितना होता है?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "C": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": true
+        },
+        "D": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        }
+      },
+      "explanation": "P0 पूरा होने के बाद Available (7, 5, 5) है; पहला घटक 7 ≥ 6।",
+      "explanation_hi": "P0 पूरा होने के बाद Available (7, 5, 5) है; पहला घटक 7 ≥ 6।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Banker's algorithm में यदि P4 का Max (4,3,3) और Allocation (1,0,2) हो, तो P4 की Need क्या होगी?",
+      "question_text_hi": "Banker's algorithm में यदि P4 का Max (4,3,3) और Allocation (1,0,2) हो, तो P4 की Need क्या होगी?",
+      "options": {
+        "A": {
+          "text": "(4, 3, 1)",
+          "text_hi": "(4, 3, 1)",
+          "is_correct": false
+        },
+        "B": {
+          "text": "(3, 3, 1)",
+          "text_hi": "(3, 3, 1)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "(1, 0, 2)",
+          "text_hi": "(1, 0, 2)",
+          "is_correct": false
+        },
+        "D": {
+          "text": "(5, 3, 5)",
+          "text_hi": "(5, 3, 5)",
+          "is_correct": false
+        }
+      },
+      "explanation": "Need = Max − Allocation = (4,3,3) − (1,0,2) = (3,3,1)।",
+      "explanation_hi": "Need = Max − Allocation = (4,3,3) − (1,0,2) = (3,3,1)।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Banker's में किसी process की Need (0,0,0) हो तो क्या होता है?",
+      "question_text_hi": "Banker's में किसी process की Need (0,0,0) हो तो क्या होता है?",
+      "options": {
+        "A": {
+          "text": "वह कभी पूरा नहीं होगा",
+          "text_hi": "वह कभी पूरा नहीं होगा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "वह deadlock में है",
+          "text_hi": "वह deadlock में है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "वह तुरंत पूरा हो सकता है",
+          "text_hi": "वह तुरंत पूरा हो सकता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई असर नहीं",
+          "text_hi": "कोई असर नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Need शून्य होने पर किसी अतिरिक्त resource की जरूरत नहीं, इसलिए वह पूरा होकर resource लौटा सकता है।",
+      "explanation_hi": "Need शून्य होने पर किसी अतिरिक्त resource की जरूरत नहीं, इसलिए वह पूरा होकर resource लौटा सकता है।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "यदि Available (0,0,0) है और कोई भी process की Need (0,0,0) नहीं है, तो स्थिति क्या है?",
+      "question_text_hi": "यदि Available (0,0,0) है और कोई भी process की Need (0,0,0) नहीं है, तो स्थिति क्या है?",
+      "options": {
+        "A": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Safe",
+          "text_hi": "Safe",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Deadlock नहीं",
+          "text_hi": "Deadlock नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Unsafe (कोई process आगे नहीं बढ़ सकता)",
+          "text_hi": "Unsafe (कोई process आगे नहीं बढ़ सकता)",
+          "is_correct": true
+        }
+      },
+      "explanation": "कोई Need ≤ Available नहीं है, इसलिए कोई safe sequence शुरू ही नहीं होती।",
+      "explanation_hi": "कोई Need ≤ Available नहीं है, इसलिए कोई safe sequence शुरू ही नहीं होती।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Banker's में यदि सभी processes की Need ≤ Available हो, तो स्थिति क्या होगी?",
+      "question_text_hi": "Banker's में यदि सभी processes की Need ≤ Available हो, तो स्थिति क्या होगी?",
+      "options": {
+        "A": {
+          "text": "Safe",
+          "text_hi": "Safe",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Unsafe",
+          "text_hi": "Unsafe",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Deadlock",
+          "text_hi": "Deadlock",
+          "is_correct": false
+        }
+      },
+      "explanation": "कोई भी क्रम सम्भव है, इसलिए safe।",
+      "explanation_hi": "कोई भी क्रम सम्भव है, इसलिए safe।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Deadlock detection (एकल-instance) में wait-for graph का चक्र किसके समतुल्य है?",
+      "question_text_hi": "Deadlock detection (एकल-instance) में wait-for graph का चक्र किसके समतुल्य है?",
+      "options": {
+        "A": {
+          "text": "Safe state",
+          "text_hi": "Safe state",
+          "is_correct": false
+        },
+        "B": {
+          "text": "RAG में चक्र",
+          "text_hi": "RAG में चक्र",
+          "is_correct": true
+        },
+        "C": {
+          "text": "CPU utilization",
+          "text_hi": "CPU utilization",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Page fault",
+          "text_hi": "Page fault",
+          "is_correct": false
+        }
+      },
+      "explanation": "Single-instance resources के लिए दोनों समतुल्य हैं।",
+      "explanation_hi": "Single-instance resources के लिए दोनों समतुल्य हैं।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Wait-for graph कब बनाया जा सकता है?",
+      "question_text_hi": "Wait-for graph कब बनाया जा सकता है?",
+      "options": {
+        "A": {
+          "text": "जब हर resource का केवल एक instance हो",
+          "text_hi": "जब हर resource का केवल एक instance हो",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल disk पर",
+          "text_hi": "केवल disk पर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जब resource के अनेक instances हों",
+          "text_hi": "जब resource के अनेक instances हों",
+          "is_correct": false
+        }
+      },
+      "explanation": "Wait-for graph single-instance resources वाले सिस्टम के लिए उपयुक्त है।",
+      "explanation_hi": "Wait-for graph single-instance resources वाले सिस्टम के लिए उपयुक्त है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "कौन सा विकल्प Prevention, Avoidance, Detection-Recovery का सही तुलनात्मक क्रम बताता है (कम से अधिक ढील)?",
+      "question_text_hi": "कौन सा विकल्प Prevention, Avoidance, Detection-Recovery का सही तुलनात्मक क्रम बताता है (कम से अधिक ढील)?",
+      "options": {
+        "A": {
+          "text": "सभी समान",
+          "text_hi": "सभी समान",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Prevention (सबसे कठोर) → Avoidance → Detection-Recovery",
+          "text_hi": "Prevention (सबसे कठोर) → Avoidance → Detection-Recovery",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Ostrich सबसे कठोर",
+          "text_hi": "Ostrich सबसे कठोर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Detection → Avoidance → Prevention",
+          "text_hi": "Detection → Avoidance → Prevention",
+          "is_correct": false
+        }
+      },
+      "explanation": "Prevention सबसे अधिक सीमाएँ लगाता है और detection-recovery सबसे कम।",
+      "explanation_hi": "Prevention सबसे अधिक सीमाएँ लगाता है और detection-recovery सबसे कम।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "यदि सिस्टम हमेशा safe state में रहे, तो क्या deadlock संभव है?",
+      "question_text_hi": "यदि सिस्टम हमेशा safe state में रहे, तो क्या deadlock संभव है?",
+      "options": {
+        "A": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कभी-कभी",
+          "text_hi": "कभी-कभी",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नहीं",
+          "text_hi": "नहीं",
+          "is_correct": true
+        },
+        "D": {
+          "text": "हाँ",
+          "text_hi": "हाँ",
+          "is_correct": false
+        }
+      },
+      "explanation": "Safe state में deadlock नहीं हो सकता।",
+      "explanation_hi": "Safe state में deadlock नहीं हो सकता।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Banker's में Available (1,1,1) और P का Need (2,0,0) है। क्या P पूरा हो सकता है?",
+      "question_text_hi": "Banker's में Available (1,1,1) और P का Need (2,0,0) है। क्या P पूरा हो सकता है?",
+      "options": {
+        "A": {
+          "text": "केवल यदि Max बड़ा हो",
+          "text_hi": "केवल यदि Max बड़ा हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        },
+        "C": {
+          "text": "हाँ",
+          "text_hi": "हाँ",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नहीं, क्योंकि पहला घटक 2 > 1",
+          "text_hi": "नहीं, क्योंकि पहला घटक 2 > 1",
+          "is_correct": true
+        }
+      },
+      "explanation": "Need ≤ Available सभी घटकों पर होना चाहिए, पर 2 > 1।",
+      "explanation_hi": "Need ≤ Available सभी घटकों पर होना चाहिए, पर 2 > 1।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Banker's में Available (2,2,2) और P का Need (2,2,2) है। क्या P पूरा हो सकता है?",
+      "question_text_hi": "Banker's में Available (2,2,2) और P का Need (2,2,2) है। क्या P पूरा हो सकता है?",
+      "options": {
+        "A": {
+          "text": "केवल यदि Max छोटा हो",
+          "text_hi": "केवल यदि Max छोटा हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नहीं",
+          "text_hi": "नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "हाँ, क्योंकि Need ≤ Available",
+          "text_hi": "हाँ, क्योंकि Need ≤ Available",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        }
+      },
+      "explanation": "प्रत्येक घटक पर Need = Available है, इसलिए शर्त (≤) पूरी होती है।",
+      "explanation_hi": "प्रत्येक घटक पर Need = Available है, इसलिए शर्त (≤) पूरी होती है।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Banker's में Available (3,0,2) और P की Need (1,1,0) है। क्या P पूरा हो सकता है?",
+      "question_text_hi": "Banker's में Available (3,0,2) और P की Need (1,1,0) है। क्या P पूरा हो सकता है?",
+      "options": {
+        "A": {
+          "text": "नहीं, दूसरा घटक 1 > 0",
+          "text_hi": "नहीं, दूसरा घटक 1 > 0",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल पहला घटक देखें",
+          "text_hi": "केवल पहला घटक देखें",
+          "is_correct": false
+        },
+        "D": {
+          "text": "हाँ",
+          "text_hi": "हाँ",
+          "is_correct": false
+        }
+      },
+      "explanation": "दूसरे resource type की माँग Available से अधिक है।",
+      "explanation_hi": "दूसरे resource type की माँग Available से अधिक है।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Banker's में Max = (5,5,5) और Allocation = (2,3,1) हो तो Need क्या है?",
+      "question_text_hi": "Banker's में Max = (5,5,5) और Allocation = (2,3,1) हो तो Need क्या है?",
+      "options": {
+        "A": {
+          "text": "(2, 3, 1)",
+          "text_hi": "(2, 3, 1)",
+          "is_correct": false
+        },
+        "B": {
+          "text": "(3, 2, 4)",
+          "text_hi": "(3, 2, 4)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "(7, 8, 6)",
+          "text_hi": "(7, 8, 6)",
+          "is_correct": false
+        },
+        "D": {
+          "text": "(5, 5, 5)",
+          "text_hi": "(5, 5, 5)",
+          "is_correct": false
+        }
+      },
+      "explanation": "Need = Max − Allocation = (3, 2, 4)।",
+      "explanation_hi": "Need = Max − Allocation = (3, 2, 4)।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "तीन resource types में कुल (10, 5, 7) और Allocation का कुल (7, 2, 5) हो तो Available क्या होगा?",
+      "question_text_hi": "तीन resource types में कुल (10, 5, 7) और Allocation का कुल (7, 2, 5) हो तो Available क्या होगा?",
+      "options": {
+        "A": {
+          "text": "(7, 2, 5)",
+          "text_hi": "(7, 2, 5)",
+          "is_correct": false
+        },
+        "B": {
+          "text": "(10, 5, 7)",
+          "text_hi": "(10, 5, 7)",
+          "is_correct": false
+        },
+        "C": {
+          "text": "(17, 7, 12)",
+          "text_hi": "(17, 7, 12)",
+          "is_correct": false
+        },
+        "D": {
+          "text": "(3, 3, 2)",
+          "text_hi": "(3, 3, 2)",
+          "is_correct": true
+        }
+      },
+      "explanation": "Available = कुल − कुल Allocation = (3, 3, 2)।",
+      "explanation_hi": "Available = कुल − कुल Allocation = (3, 3, 2)।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "कुल resources (12, 8, 6) हैं और कुल allocated (9, 5, 4) है। Available क्या है?",
+      "question_text_hi": "कुल resources (12, 8, 6) हैं और कुल allocated (9, 5, 4) है। Available क्या है?",
+      "options": {
+        "A": {
+          "text": "(21, 13, 10)",
+          "text_hi": "(21, 13, 10)",
+          "is_correct": false
+        },
+        "B": {
+          "text": "(9, 5, 4)",
+          "text_hi": "(9, 5, 4)",
+          "is_correct": false
+        },
+        "C": {
+          "text": "(3, 3, 2)",
+          "text_hi": "(3, 3, 2)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "(12, 8, 6)",
+          "text_hi": "(12, 8, 6)",
+          "is_correct": false
+        }
+      },
+      "explanation": "Available = (12 − 9, 8 − 5, 6 − 4) = (3, 3, 2)।",
+      "explanation_hi": "Available = (12 − 9, 8 − 5, 6 − 4) = (3, 3, 2)।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Resource preemption से recovery में 'victim' चुनने का मापदंड क्या हो सकता है?",
+      "question_text_hi": "Resource preemption से recovery में 'victim' चुनने का मापदंड क्या हो सकता है?",
+      "options": {
+        "A": {
+          "text": "कम लागत और बार-बार एक ही process न चुनना",
+          "text_hi": "कम लागत और बार-बार एक ही process न चुनना",
+          "is_correct": true
+        },
+        "B": {
+          "text": "सबसे महत्वपूर्ण process",
+          "text_hi": "सबसे महत्वपूर्ण process",
+          "is_correct": false
+        },
+        "C": {
+          "text": "यादृच्छिक",
+          "text_hi": "यादृच्छिक",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "लागत कम और starvation से बचाव दोनों ध्यान रखे जाते हैं।",
+      "explanation_hi": "लागत कम और starvation से बचाव दोनों ध्यान रखे जाते हैं।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Deadlock detection algorithm की आवृत्ति बहुत बढ़ाने का क्या परिणाम है?",
+      "question_text_hi": "Deadlock detection algorithm की आवृत्ति बहुत बढ़ाने का क्या परिणाम है?",
+      "options": {
+        "A": {
+          "text": "ओवरहेड घटता है",
+          "text_hi": "ओवरहेड घटता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "ओवरहेड बढ़ता है",
+          "text_hi": "ओवरहेड बढ़ता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "deadlock बढ़ता है",
+          "text_hi": "deadlock बढ़ता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई असर नहीं",
+          "text_hi": "कोई असर नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "बार-बार जाँच से CPU समय खर्च होता है।",
+      "explanation_hi": "बार-बार जाँच से CPU समय खर्च होता है।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Deadlock detection की आवृत्ति बहुत कम रखने का क्या परिणाम हो सकता है?",
+      "question_text_hi": "Deadlock detection की आवृत्ति बहुत कम रखने का क्या परिणाम हो सकता है?",
+      "options": {
+        "A": {
+          "text": "ओवरहेड बढ़ेगा",
+          "text_hi": "ओवरहेड बढ़ेगा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "deadlock असंभव होगा",
+          "text_hi": "deadlock असंभव होगा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई असर नहीं",
+          "text_hi": "कोई असर नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Deadlock देर से पहचाना जाएगा और processes लंबे समय तक अटके रहेंगे",
+          "text_hi": "Deadlock देर से पहचाना जाएगा और processes लंबे समय तक अटके रहेंगे",
+          "is_correct": true
+        }
+      },
+      "explanation": "कम आवृत्ति से अवरोध लंबे समय तक बना रह सकता है।",
+      "explanation_hi": "कम आवृत्ति से अवरोध लंबे समय तक बना रह सकता है।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "कौन सी रणनीति में process की max माँग पहले से घोषित करनी पड़ती है?",
+      "question_text_hi": "कौन सी रणनीति में process की max माँग पहले से घोषित करनी पड़ती है?",
+      "options": {
+        "A": {
+          "text": "Avoidance (Banker's)",
+          "text_hi": "Avoidance (Banker's)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Recovery",
+          "text_hi": "Recovery",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Ostrich",
+          "text_hi": "Ostrich",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Detection",
+          "text_hi": "Detection",
+          "is_correct": false
+        }
+      },
+      "explanation": "Banker's algorithm के लिए प्रत्येक process को अपनी अधिकतम माँग बतानी पड़ती है।",
+      "explanation_hi": "Banker's algorithm के लिए प्रत्येक process को अपनी अधिकतम माँग बतानी पड़ती है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Hold and wait तोड़ने के लिए 'सारे resource शुरू में माँगना' का दोष क्या है?",
+      "question_text_hi": "Hold and wait तोड़ने के लिए 'सारे resource शुरू में माँगना' का दोष क्या है?",
+      "options": {
+        "A": {
+          "text": "कोई दोष नहीं",
+          "text_hi": "कोई दोष नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU धीमा होता है",
+          "text_hi": "CPU धीमा होता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "memory बढ़ती है",
+          "text_hi": "memory बढ़ती है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process को भविष्य की अनिश्चित माँगों का अंदाज़ा लगाना पड़ता है",
+          "text_hi": "Process को भविष्य की अनिश्चित माँगों का अंदाज़ा लगाना पड़ता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "सभी जरूरतें पहले से ज्ञात होना कठिन है।",
+      "explanation_hi": "सभी जरूरतें पहले से ज्ञात होना कठिन है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Circular wait तोड़ने के क्रमांक नियम का एक व्यावहारिक दोष क्या है?",
+      "question_text_hi": "Circular wait तोड़ने के क्रमांक नियम का एक व्यावहारिक दोष क्या है?",
+      "options": {
+        "A": {
+          "text": "कोई दोष नहीं",
+          "text_hi": "कोई दोष नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Process को अपनी सुविधा के क्रम में resource माँगने की स्वतंत्रता नहीं रहती",
+          "text_hi": "Process को अपनी सुविधा के क्रम में resource माँगने की स्वतंत्रता नहीं रहती",
+          "is_correct": true
+        },
+        "C": {
+          "text": "memory बढ़ती है",
+          "text_hi": "memory बढ़ती है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "तेज़ चलता है",
+          "text_hi": "तेज़ चलता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "निश्चित क्रम में माँगने की बाध्यता होती है।",
+      "explanation_hi": "निश्चित क्रम में माँगने की बाध्यता होती है।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "कौन सा विकल्प Banker's algorithm के चरणों का सही क्रम है?",
+      "question_text_hi": "कौन सा विकल्प Banker's algorithm के चरणों का सही क्रम है?",
+      "options": {
+        "A": {
+          "text": "कोई क्रम नहीं",
+          "text_hi": "कोई क्रम नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Allocation घटाओ → Max जोड़ो → बंद करो",
+          "text_hi": "Allocation घटाओ → Max जोड़ो → बंद करो",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Need निकालो → Available से Need जाँचो → process चलाओ → Allocation लौटाओ → दोहराओ",
+          "text_hi": "Need निकालो → Available से Need जाँचो → process चलाओ → Allocation लौटाओ → दोहराओ",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Available मिटाओ → फिर शुरू करो",
+          "text_hi": "Available मिटाओ → फिर शुरू करो",
+          "is_correct": false
+        }
+      },
+      "explanation": "यही Banker's safety algorithm की चरणबद्ध प्रक्रिया है।",
+      "explanation_hi": "यही Banker's safety algorithm की चरणबद्ध प्रक्रिया है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Banker's में Work वेक्टर शुरू में किसके बराबर होता है?",
+      "question_text_hi": "Banker's में Work वेक्टर शुरू में किसके बराबर होता है?",
+      "options": {
+        "A": {
+          "text": "Max",
+          "text_hi": "Max",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Allocation",
+          "text_hi": "Allocation",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Need",
+          "text_hi": "Need",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Available",
+          "text_hi": "Available",
+          "is_correct": true
+        }
+      },
+      "explanation": "Safety algorithm में Work = Available से शुरू होता है।",
+      "explanation_hi": "Safety algorithm में Work = Available से शुरू होता है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Safety algorithm में Finish[i] क्या दर्शाता है?",
+      "question_text_hi": "Safety algorithm में Finish[i] क्या दर्शाता है?",
+      "options": {
+        "A": {
+          "text": "process का नाम",
+          "text_hi": "process का नाम",
+          "is_correct": false
+        },
+        "B": {
+          "text": "process की priority",
+          "text_hi": "process की priority",
+          "is_correct": false
+        },
+        "C": {
+          "text": "क्या process i पूरा मान लिया गया है",
+          "text_hi": "क्या process i पूरा मान लिया गया है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "process की उम्र",
+          "text_hi": "process की उम्र",
+          "is_correct": false
+        }
+      },
+      "explanation": "Finish[i] true होने पर process i पूर्ण माना जाता है।",
+      "explanation_hi": "Finish[i] true होने पर process i पूर्ण माना जाता है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "यदि Safety algorithm में सभी Finish[i] true हो जाएँ, तो क्या निष्कर्ष है?",
+      "question_text_hi": "यदि Safety algorithm में सभी Finish[i] true हो जाएँ, तो क्या निष्कर्ष है?",
+      "options": {
+        "A": {
+          "text": "सिस्टम safe है",
+          "text_hi": "सिस्टम safe है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "सिस्टम unsafe है",
+          "text_hi": "सिस्टम unsafe है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "deadlock है",
+          "text_hi": "deadlock है",
+          "is_correct": false
+        }
+      },
+      "explanation": "सब processes पूरे हो सकें तो safe sequence मौजूद है।",
+      "explanation_hi": "सब processes पूरे हो सकें तो safe sequence मौजूद है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "यदि Safety algorithm में कुछ Finish[i] false रह जाएँ, तो क्या निष्कर्ष है?",
+      "question_text_hi": "यदि Safety algorithm में कुछ Finish[i] false रह जाएँ, तो क्या निष्कर्ष है?",
+      "options": {
+        "A": {
+          "text": "सिस्टम safe है",
+          "text_hi": "सिस्टम safe है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सिस्टम unsafe है",
+          "text_hi": "सिस्टम unsafe है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "deadlock नहीं है",
+          "text_hi": "deadlock नहीं है",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुछ process पूरे नहीं हो सके, इसलिए कोई पूर्ण safe sequence नहीं बनी।",
+      "explanation_hi": "कुछ process पूरे नहीं हो सके, इसलिए कोई पूर्ण safe sequence नहीं बनी।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Prevention में चार में से कौन सी शर्त सबसे कठिनाई से तोड़ी जाती है?",
+      "question_text_hi": "Prevention में चार में से कौन सी शर्त सबसे कठिनाई से तोड़ी जाती है?",
+      "options": {
+        "A": {
+          "text": "No preemption",
+          "text_hi": "No preemption",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Circular wait",
+          "text_hi": "Circular wait",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Hold and wait",
+          "text_hi": "Hold and wait",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": true
+        }
+      },
+      "explanation": "कई resource स्वभाव से non-shareable हैं, इसलिए mutual exclusion तोड़ना सबसे कठिन है।",
+      "explanation_hi": "कई resource स्वभाव से non-shareable हैं, इसलिए mutual exclusion तोड़ना सबसे कठिन है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "परीक्षा में मिलान प्रश्न: 'Resource को क्रमांक' किस शर्त का उपाय है?",
+      "question_text_hi": "परीक्षा में मिलान प्रश्न: 'Resource को क्रमांक' किस शर्त का उपाय है?",
+      "options": {
+        "A": {
+          "text": "Circular wait",
+          "text_hi": "Circular wait",
+          "is_correct": true
+        },
+        "B": {
+          "text": "No preemption",
+          "text_hi": "No preemption",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Hold and wait",
+          "text_hi": "Hold and wait",
+          "is_correct": false
+        }
+      },
+      "explanation": "क्रमांक और बढ़ते क्रम में माँग circular wait को तोड़ते हैं।",
+      "explanation_hi": "क्रमांक और बढ़ते क्रम में माँग circular wait को तोड़ते हैं।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "परीक्षा में मिलान प्रश्न: 'Resource जबरदस्ती वापस' किस शर्त का उपाय है?",
+      "question_text_hi": "परीक्षा में मिलान प्रश्न: 'Resource जबरदस्ती वापस' किस शर्त का उपाय है?",
+      "options": {
+        "A": {
+          "text": "Hold and wait",
+          "text_hi": "Hold and wait",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": false
+        },
+        "C": {
+          "text": "No preemption",
+          "text_hi": "No preemption",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Circular wait",
+          "text_hi": "Circular wait",
+          "is_correct": false
+        }
+      },
+      "explanation": "Resource छीन लेना no preemption तोड़ता है।",
+      "explanation_hi": "Resource छीन लेना no preemption तोड़ता है।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "परीक्षा में मिलान प्रश्न: 'सारे resource शुरू में माँगना' किस शर्त का उपाय है?",
+      "question_text_hi": "परीक्षा में मिलान प्रश्न: 'सारे resource शुरू में माँगना' किस शर्त का उपाय है?",
+      "options": {
+        "A": {
+          "text": "Circular wait",
+          "text_hi": "Circular wait",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Hold and wait",
+          "text_hi": "Hold and wait",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": false
+        },
+        "D": {
+          "text": "No preemption",
+          "text_hi": "No preemption",
+          "is_correct": false
+        }
+      },
+      "explanation": "सब पहले माँग लेने से बीच में प्रतीक्षा नहीं रहती।",
+      "explanation_hi": "सब पहले माँग लेने से बीच में प्रतीक्षा नहीं रहती।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "परीक्षा में मिलान प्रश्न: 'Resource को shareable बनाना' किस शर्त का उपाय है?",
+      "question_text_hi": "परीक्षा में मिलान प्रश्न: 'Resource को shareable बनाना' किस शर्त का उपाय है?",
+      "options": {
+        "A": {
+          "text": "No preemption",
+          "text_hi": "No preemption",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Hold and wait",
+          "text_hi": "Hold and wait",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Circular wait",
+          "text_hi": "Circular wait",
+          "is_correct": false
+        }
+      },
+      "explanation": "Shareable resource पर विशेष अधिकार की आवश्यकता नहीं रहती।",
+      "explanation_hi": "Shareable resource पर विशेष अधिकार की आवश्यकता नहीं रहती।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1115,
+      "difficulty": "hard",
+      "question_text": "Avoidance में सिस्टम को हमेशा किस स्थिति में रखा जाता है?",
+      "question_text_hi": "Avoidance में सिस्टम को हमेशा किस स्थिति में रखा जाता है?",
+      "options": {
+        "A": {
+          "text": "Safe state",
+          "text_hi": "Safe state",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Unsafe state",
+          "text_hi": "Unsafe state",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Deadlock state",
+          "text_hi": "Deadlock state",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Idle state",
+          "text_hi": "Idle state",
+          "is_correct": false
+        }
+      },
+      "explanation": "Banker's algorithm सिस्टम को safe state में बनाए रखता है।",
+      "explanation_hi": "Banker's algorithm सिस्टम को safe state में बनाए रखता है।"
+    }
+  ]
+}

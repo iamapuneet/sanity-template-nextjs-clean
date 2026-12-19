@@ -76,6 +76,7 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ id: 
         aq.negative_marks,
         q.question_text,
         q.question_text_hi,
+        q.question_media,
         q.question_type,
         q.difficulty,
         q.language_code,

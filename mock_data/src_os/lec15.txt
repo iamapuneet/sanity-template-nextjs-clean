@@ -1,0 +1,154 @@
+# Lecture 15: Primary Memory और RAM Size की गिनती
+# ---------------- EASY (50) ----------------
+E|Primary (Main) memory किसे कहते हैं?|वह memory जिससे CPU सीधे data/instruction लेता है|हार्ड डिस्क|pen drive|DVD|CPU सीधे जिस memory से डेटा और निर्देश लेता है, वह primary memory है।
+E|Primary memory में कौन से दो प्रकार आते हैं?|RAM और ROM|HDD और SSD|CD और DVD|Cache और disk|Primary memory में RAM (read-write) और ROM (read-only) आते हैं।
+E|कंप्यूटर की primary memory में RAM का विस्तृत रूप क्या है?|Random Access Memory|Read Access Memory|Rapid Active Memory|Run Application Memory|RAM = Random Access Memory।
+E|कंप्यूटर की primary memory में ROM का विस्तृत रूप क्या है?|Read Only Memory|Random Only Memory|Read Output Memory|Run Operating Memory|सही उत्तर 'Read Only Memory' है। ROM = Read Only Memory।
+E|RAM किस प्रकार की memory है?|Read-write और volatile|Read-only और non-volatile|केवल read|केवल write|RAM में पढ़ना और लिखना दोनों संभव है, पर बिजली जाने पर डेटा मिट जाता है।
+E|ROM किस प्रकार की memory है?|Read-only और non-volatile|Read-write और volatile|केवल volatile|केवल write|ROM सामान्यतः केवल पढ़ने योग्य है और बिजली बंद होने पर भी डेटा रखती है।
+E|Volatile memory का अर्थ क्या है?|बिजली बंद होने पर डेटा मिट जाए|बिजली बंद होने पर भी डेटा रहे|डेटा कभी न मिटे|डेटा केवल लिखा जाए|Volatile memory बिजली जाते ही अपना डेटा खो देती है।
+E|Non-volatile memory का अर्थ क्या है?|बिजली बंद होने पर भी डेटा बना रहे|बिजली जाते ही डेटा मिट जाए|डेटा केवल RAM में रहे|डेटा कभी न लिखा जाए|Non-volatile memory डेटा को बिना बिजली के भी सुरक्षित रखती है।
+E|SRAM का पूरा नाम क्या है?|Static RAM|Standard RAM|Simple RAM|Speed RAM|सही उत्तर 'Static RAM' है। SRAM = Static RAM।
+E|DRAM का पूरा नाम क्या है?|Dynamic RAM|Direct RAM|Double RAM|Digital RAM|सही उत्तर 'Dynamic RAM' है। DRAM = Dynamic RAM।
+E|SRAM की विशेषता क्या है?|तेज़ और महँगी|धीमी और सस्ती|refresh चाहिए|केवल read-only|SRAM तेज़ पर महँगी होती है।
+E|SRAM आमतौर पर कहाँ उपयोग होती है?|Cache memory में|Main RAM में|हार्ड डिस्क में|ROM में|तेज़ गति के कारण cache में SRAM उपयोग होती है।
+E|DRAM की विशेषता क्या है?|धीमी, सस्ती और refresh चाहिए|तेज़ और महँगी|refresh नहीं चाहिए|केवल read-only|DRAM में capacitor का चार्ज लीक होता है, इसलिए समय-समय पर refresh करना पड़ता है।
+E|DRAM आमतौर पर कहाँ उपयोग होती है?|Main RAM में|Cache में|Register में|ROM में|कंप्यूटर की मुख्य RAM DRAM से बनती है।
+E|ROM के प्रकारों में कौन सा शामिल है?|PROM|SRAM|DRAM|Cache|PROM, EPROM, EEPROM और Flash ROM के प्रकार हैं।
+E|PROM का पूरा नाम क्या है?|Programmable ROM|Primary ROM|Portable ROM|Power ROM|PROM = Programmable Read Only Memory।
+E|EPROM का पूरा नाम क्या है?|Erasable Programmable ROM|Extra Programmable ROM|Electronic PROM केवल|External ROM|EPROM को पराबैंगनी किरणों से मिटाकर दोबारा प्रोग्राम किया जा सकता है।
+E|EEPROM का पूरा नाम क्या है?|Electrically Erasable Programmable ROM|Extra Erasable PROM|External Electrical ROM|Easy Erasable PROM|EEPROM को बिजली से मिटाया और दोबारा प्रोग्राम किया जा सकता है।
+E|Flash memory किस प्रकार की memory है?|Non-volatile (EEPROM का रूप)|Volatile|केवल read|केवल cache|Flash memory बिजली के बिना भी डेटा रखती है और ब्लॉक में मिटाई जा सकती है।
+E|Memory hierarchy में सबसे तेज़ और छोटी memory कौन सी है?|Register|Cache|Main memory|Secondary storage|Hierarchy में Register सबसे ऊपर है: सबसे तेज़ पर सबसे छोटी।
+E|Memory hierarchy का सही क्रम (तेज़ से धीमी) क्या है?|Register → Cache → Main memory → Secondary storage|Secondary → Main → Cache → Register|Cache → Register → Main → Secondary|Main → Cache → Register → Secondary|तेज़ और महँगी memory ऊपर, धीमी और सस्ती नीचे होती है।
+E|Memory hierarchy में ऊपर की memory कैसी होती है?|तेज़ और महँगी|धीमी और सस्ती|बड़ी और सस्ती|धीमी और महँगी|ऊपर की memory तेज़ और प्रति बाइट महँगी होती है।
+E|Memory hierarchy में नीचे की memory कैसी होती है?|बड़ी और सस्ती|छोटी और महँगी|तेज़ और महँगी|छोटी और तेज़|नीचे की memory आकार में बड़ी पर धीमी और सस्ती होती है।
+E|Secondary storage का उदाहरण कौन सा है?|SSD/HDD|RAM|Cache|Register|SSD और HDD secondary storage हैं।
+E|1 Byte में कितने bits होते हैं?|8|4|16|10|सही उत्तर '8' है। 1 बाइट = 8 bits।
+E|1 KB कितने बाइट के बराबर है?|1024|1000|2048|512|सही उत्तर '1024' है। 1 KB = 2^10 = 1024 बाइट।
+E|1 MB कितने बाइट के बराबर है?|2^20|2^10|2^30|2^40|सही उत्तर '2^20' है। 1 MB = 2^20 बाइट।
+E|1 GB कितने बाइट के बराबर है?|2^30|2^20|2^40|2^10|सही उत्तर '2^30' है। 1 GB = 2^30 बाइट।
+E|1 TB कितने बाइट के बराबर है?|2^40|2^30|2^50|2^20|सही उत्तर '2^40' है। 1 TB = 2^40 बाइट।
+E|Memory capacity का सूत्र क्या है?|2^(address lines) × word size|address lines × word size|2 × address lines|word size / address lines|Capacity = 2^(address lines) × word size।
+E|Address lines की संख्या कैसे निकलती है?|log2(locations की संख्या)|locations × 2|locations + 1|locations / 2|Address lines = log2(locations)।
+E|Data lines की संख्या किसके बराबर होती है?|Word size (bits)|Locations की संख्या|Address lines|1|Data lines word के आकार के बराबर होती हैं।
+E|16 address lines और byte-addressable memory की capacity क्या होगी?|64 KB|16 KB|1 MB|256 KB|सही उत्तर '64 KB' है। 2^16 × 1 बाइट = 64 KB।
+E|4 GB memory (byte-addressable) के लिए कितनी address lines चाहिए?|32|30|36|16|4 GB = 2^32 बाइट, इसलिए log2(2^32) = 32।
+E|1K × 8 की chip से 4K × 16 की memory बनाने के लिए कितनी chips चाहिए?|8|4|16|2|(4K/1K) × (16/8) = 4 × 2 = 8।
+E|12 address lines और 8 data lines वाली memory की capacity क्या होगी?|4 KB|1 KB|8 KB|12 KB|2^12 × 8 bits = 4K × 8 = 4 KB।
+E|परीक्षा में सबसे अधिक किस प्रकार के numerical आते हैं?|2^n से capacity और address lines निकालने के|CPU scheduling के केवल|deadlock के केवल|disk के केवल|शिक्षक के अनुसार 2^n से capacity और address lines निकालने के numerical सबसे अधिक आते हैं।
+E|परीक्षा के लिए किस मान को याद रखना चाहिए?|1 KB = 1024 बाइट|1 KB = 1000 बाइट|1 KB = 100 बाइट|1 KB = 10 बाइट|कंप्यूटर में 1 KB = 1024 बाइट माना जाता है।
+E|Cache memory किस श्रेणी में आती है?|Register और main memory के बीच की तेज़ memory|Secondary storage|ROM|Virtual memory केवल|Cache CPU और main memory के बीच गति का अंतर कम करती है।
+E|Main memory (RAM) के नीचे hierarchy में कौन आता है?|Secondary storage|Cache|Register|कोई नहीं|RAM के नीचे SSD/HDD जैसा secondary storage होता है।
+E|BIOS जैसी स्थायी बूट सूचना किस memory में रखी जाती है?|ROM (या Flash)|RAM|Cache|Register|BIOS फर्मवेयर non-volatile ROM/Flash में रखा जाता है।
+E|कौन सी memory तेज़ है: SRAM या DRAM?|SRAM|DRAM|दोनों समान|कोई नहीं|SRAM तेज़ होती है, इसलिए cache में उपयोग होती है।
+E|कौन सी memory सस्ती है: SRAM या DRAM?|DRAM|SRAM|दोनों समान|कोई नहीं|DRAM सस्ती और अधिक घनत्व वाली होती है।
+E|Refresh की आवश्यकता किसे पड़ती है?|DRAM को|SRAM को|ROM को|Register को|DRAM में संग्रहित चार्ज लीक होता है, इसलिए refresh चाहिए।
+E|Locations की संख्या 1024 हो तो address lines कितनी चाहिए?|10|8|12|1024|सही उत्तर '10' है। log2(1024) = 10।
+E|Locations की संख्या 256 हो तो address lines कितनी चाहिए?|8|6|10|256|सही उत्तर '8' है। log2(256) = 8।
+E|Locations की संख्या 4096 हो तो address lines कितनी चाहिए?|12|10|14|4096|सही उत्तर '12' है। log2(4096) = 12।
+E|Locations की संख्या 65536 हो तो address lines कितनी चाहिए?|16|8|32|65536|सही उत्तर '16' है। log2(65536) = 16।
+# ---------------- MEDIUM (50) ----------------
+M|किसी memory में 11 address lines और 32 data lines हैं। इसकी कुल capacity क्या होगी?|8 KB|4 KB|16 KB|32 KB|Capacity = 2^11 × 32 bits = 2K × 32 bits = 8 KB।
+M|किसी byte-addressable memory में 128M बाइट की capacity है। कितनी address lines चाहिए?|27|26|28|54|Address lines = log2(locations) = log2(2^27) = 27।
+M|2K × 4 की RAM chips से 8K × 32 की memory बनानी है। कुल कितनी chips चाहिए?|32|12|16|64|Chips = ((8K)/(2K)) × (32/4) = 4 × 8 = 32।
+M|1K × 8 की chips से 32K × 8 की memory बनानी है। chip select के लिए decoder में कितनी input lines (address के ऊपरी bits) चाहिए?|5|6|32|4|32 chips को चुनने के लिए log2(32) = 5 select bits चाहिए।
+M|किसी memory की capacity 128 KB है और उसमें 15 address lines हैं। प्रत्येक word कितने bits का है (data lines)?|32|16|64|128|Capacity = 2^15 × word size से word size = 128 KB / 2^15 स्थान = 32 bits।
+M|32 KB में कितने बाइट होते हैं?|32768|32000|262144|16384|1 KB = 1024 बाइट, इसलिए 32 KB = 32 × 1024 = 32768 बाइट।
+M|2K × 16 की RAM chip में कुल कितने bits स्टोर हो सकते हैं?|32768|16384|65536|34816|कुल bits = locations × word size = 2^11 × 16 = 32768।
+M|1K × 8 की chips से 32K × 8 की memory बनाने के लिए कुल कितनी chips चाहिए?|32|16|64|33|Chips = (32K/1K) × (8/8) = 32 × 1 = 32।
+M|किसी memory में 14 address lines और 32 data lines हैं। इसकी कुल capacity क्या होगी?|64 KB|32 KB|128 KB|256 KB|Capacity = 2^14 × 32 bits = 16K × 32 bits = 64 KB।
+M|किसी byte-addressable memory में 16K बाइट की capacity है। कितनी address lines चाहिए?|14|13|15|28|Address lines = log2(locations) = log2(2^14) = 14।
+M|1K × 4 की RAM chips से 4K × 32 की memory बनानी है। कुल कितनी chips चाहिए?|32|12|16|64|Chips = ((4K)/(1K)) × (32/4) = 4 × 8 = 32।
+M|1K × 8 की chips से 8K × 8 की memory बनानी है। chip select के लिए decoder में कितनी input lines (address के ऊपरी bits) चाहिए?|3|4|8|2|8 chips को चुनने के लिए log2(8) = 3 select bits चाहिए।
+M|किसी memory की capacity 32 KB है और उसमें 12 address lines हैं। प्रत्येक word कितने bits का है (data lines)?|64|32|128|12|Capacity = 2^12 × word size से word size = 32 KB / 2^12 स्थान = 64 bits।
+M|32 MB में कितने KB होते हैं?|32768|32000|3200|16384|1 MB = 1024 KB, इसलिए 32 MB = 32768 KB।
+M|32K × 8 की RAM chip में कुल कितने bits स्टोर हो सकते हैं?|262144|131072|524288|294912|कुल bits = locations × word size = 2^15 × 8 = 262144।
+M|1K × 8 की chips से 8K × 8 की memory बनाने के लिए कुल कितनी chips चाहिए?|8|4|16|9|Chips = (8K/1K) × (8/8) = 8 × 1 = 8।
+M|किसी memory में 9 address lines और 8 data lines हैं। इसकी कुल capacity क्या होगी?|512 बाइट|256 बाइट|1 KB|2 KB|Capacity = 2^9 × 8 bits = 512 × 8 bits = 512 बाइट।
+M|किसी byte-addressable memory में 32M बाइट की capacity है। कितनी address lines चाहिए?|25|24|26|50|Address lines = log2(locations) = log2(2^25) = 25।
+M|2K × 8 की RAM chips से 8K × 32 की memory बनानी है। कुल कितनी chips चाहिए?|16|8|32|4|Chips = ((8K)/(2K)) × (32/8) = 4 × 4 = 16।
+M|4K × 8 की chips से 64K × 8 की memory बनानी है। chip select के लिए decoder में कितनी input lines (address के ऊपरी bits) चाहिए?|4|5|16|3|16 chips को चुनने के लिए log2(16) = 4 select bits चाहिए।
+M|किसी memory की capacity 64 KB है और उसमें 14 address lines हैं। प्रत्येक word कितने bits का है (data lines)?|32|16|64|128|Capacity = 2^14 × word size से word size = 64 KB / 2^14 स्थान = 32 bits।
+M|8 KB में कितने बाइट होते हैं?|8192|8000|65536|4096|1 KB = 1024 बाइट, इसलिए 8 KB = 8 × 1024 = 8192 बाइट।
+M|64K × 8 की RAM chip में कुल कितने bits स्टोर हो सकते हैं?|524288|262144|1048576|589824|कुल bits = locations × word size = 2^16 × 8 = 524288।
+M|1K × 4 की chips से 4K × 8 की memory बनाने के लिए कुल कितनी chips चाहिए?|8|4|16|6|Chips = (4K/1K) × (8/4) = 4 × 2 = 8।
+E|Registers किसका हिस्सा होते हैं?|CPU का|Hard disk का|RAM का केवल|Monitor का|Registers CPU के भीतर की सबसे तेज़ स्टोरेज इकाइयाँ हैं।
+E|कौन सी memory बिजली बंद होने पर भी डेटा रखती है?|ROM|DRAM|SRAM|Register|ROM non-volatile है, इसलिए डेटा बना रहता है।
+M|2^n से capacity निकालने में n का अर्थ क्या है?|Address lines की संख्या|Data lines की संख्या|chips की संख्या|बाइट की संख्या|Capacity = 2^(address lines) × word size, इसलिए n = address lines।
+M|किसी memory में 10 address lines और 16 data lines हैं। कुल bits कितने होंगे?|16384|10240|1024|160|2^10 × 16 = 1024 × 16 = 16384 bits।
+M|किसी memory में 10 address lines और 16 data lines हैं। capacity बाइट में क्या होगी?|2048 बाइट|1024 बाइट|4096 बाइट|16384 बाइट|16384 bits / 8 = 2048 बाइट = 2 KB।
+M|एक memory में 1M locations हैं और हर location 4 बाइट का है। कुल capacity क्या होगी?|4 MB|1 MB|8 MB|4 KB|सही उत्तर '4 MB' है। 1M × 4 बाइट = 4 MB।
+M|एक memory में 64K locations और 16-bit word हैं। capacity क्या होगी?|128 KB|64 KB|256 KB|32 KB|सही उत्तर '128 KB' है। 64K × 2 बाइट = 128 KB।
+M|1 GB RAM के लिए byte-addressable सिस्टम में कितनी address lines चाहिए?|30|20|32|10|1 GB = 2^30 बाइट, इसलिए 30 lines।
+M|512 MB RAM के लिए byte-addressable सिस्टम में कितनी address lines चाहिए?|29|30|28|32|512 MB = 2^29 बाइट, इसलिए 29 lines।
+M|256 KB memory के लिए byte-addressable सिस्टम में कितनी address lines चाहिए?|18|16|20|8|256 KB = 2^18 बाइट, इसलिए 18 lines।
+M|1K × 8 की चार chips को locations बढ़ाने के लिए जोड़ें तो कुल memory कितनी होगी?|4K × 8|1K × 32|4K × 32|1K × 8|चार chips को series में (address space बढ़ाने के लिए) जोड़ने पर locations 4K हो जाते हैं और word 8 bit रहता है।
+M|1K × 8 की चार chips को word size बढ़ाने के लिए जोड़ें तो कुल memory कितनी होगी?|1K × 32|4K × 8|4K × 32|1K × 8|Word size बढ़ाने के लिए chips समानांतर जोड़ी जाती हैं: 1K locations और 32 bits।
+M|DRAM को 'dynamic' क्यों कहा जाता है?|क्योंकि इसे बार-बार refresh करना पड़ता है|क्योंकि यह बहुत तेज़ है|क्योंकि यह read-only है|क्योंकि यह बदलती नहीं|चार्ज के रिसाव के कारण dynamic RAM को आवर्ती refresh चाहिए।
+M|SRAM को 'static' क्यों कहा जाता है?|क्योंकि यह बिना refresh के डेटा बनाए रखती है (जब तक बिजली हो)|क्योंकि यह हिलती नहीं|क्योंकि यह read-only है|क्योंकि यह धीमी है|SRAM flip-flop आधारित होती है और refresh की जरूरत नहीं पड़ती।
+M|Cache किस प्रकार की RAM से बनता है?|SRAM|DRAM|ROM|EPROM|Cache के लिए तेज़ SRAM उपयोग होती है।
+M|CPU सबसे तेज़ किस memory से डेटा पाता है?|Registers|Cache|RAM|SSD|Registers CPU के भीतर होते हैं और सबसे तेज़ हैं।
+M|EPROM को मिटाने के लिए किसका उपयोग होता है?|पराबैंगनी (UV) किरणें|बिजली का संकेत|पानी|ध्वनि|EPROM की सामग्री UV प्रकाश से मिटाई जाती है।
+M|EEPROM को मिटाने के लिए किसका उपयोग होता है?|बिजली का संकेत|UV किरणें|पानी|ध्वनि|EEPROM में बिजली से erase किया जाता है।
+M|PROM को कितनी बार प्रोग्राम किया जा सकता है?|एक बार|असीमित|दो बार|कभी नहीं|PROM एक बार ही प्रोग्राम की जा सकती है।
+M|Flash memory किस रूप में सामान्यतः उपलब्ध है?|Pen drive, SSD आदि में|CPU के भीतर केवल|monitor में|printer में|Pen drive और SSD flash memory पर आधारित हैं।
+M|एक सिस्टम में 20 address lines हैं और byte-addressable है। कुल memory कितनी addressable है?|1 MB|1 GB|64 KB|4 MB|सही उत्तर '1 MB' है। 2^20 बाइट = 1 MB।
+M|एक सिस्टम में 24 address lines हैं और byte-addressable है। कुल memory कितनी addressable है?|16 MB|1 MB|4 GB|64 KB|सही उत्तर '16 MB' है। 2^24 बाइट = 16 MB।
+M|एक सिस्टम में 8 address lines और 8 data lines हैं। कुल bits कितने हैं?|2048|256|64|1024|2^8 × 8 = 256 × 8 = 2048 bits।
+M|एक सिस्टम में 2^12 locations और 8 data lines हैं। capacity KB में क्या होगी?|4 KB|1 KB|8 KB|12 KB|2^12 × 8 bits = 4096 बाइट = 4 KB।
+M|एक सिस्टम में 2^13 locations और 8 data lines हैं। capacity KB में क्या होगी?|8 KB|4 KB|16 KB|13 KB|2^13 × 1 बाइट = 8192 बाइट = 8 KB।
+M|किसी memory की address lines 12 से बढ़ाकर 14 कर दी जाएँ, तो locations की संख्या कितनी गुना हो जाएगी?|4 गुना|2 गुना|8 गुना|14 गुना|हर नई line से locations दोगुने होते हैं; 2 lines बढ़ने पर 2^2 = 4 गुना।
+M|Address lines 1 बढ़ाने पर locations की संख्या पर क्या असर होता है?|दोगुनी|आधी|समान|चार गुनी|हर नई line से locations 2 गुना हो जाते हैं।
+M|कौन सा क्रम सही है (अधिक से कम गति)?|Register > Cache > RAM > SSD|SSD > RAM > Cache > Register|RAM > Cache > Register > SSD|Cache > Register > SSD > RAM|Hierarchy में ऊपर की memory तेज़ होती है।
+# ---------------- HARD (50) ----------------
+H|किसी memory में 12 address lines और 16 data lines हैं। इसकी कुल capacity क्या होगी?|8 KB|4 KB|16 KB|32 KB|Capacity = 2^12 × 16 bits = 4K × 16 bits = 8 KB।
+H|किसी byte-addressable memory में 32K बाइट की capacity है। कितनी address lines चाहिए?|15|14|16|30|Address lines = log2(locations) = log2(2^15) = 15।
+H|1K × 4 की RAM chips से 4K × 16 की memory बनानी है। कुल कितनी chips चाहिए?|16|8|32|4|Chips = ((4K)/(1K)) × (16/4) = 4 × 4 = 16।
+H|1K × 8 की chips से 4K × 8 की memory बनानी है। chip select के लिए decoder में कितनी input lines (address के ऊपरी bits) चाहिए?|2|3|4|1|4 chips को चुनने के लिए log2(4) = 2 select bits चाहिए।
+H|किसी memory की capacity 128 KB है और उसमें 16 address lines हैं। प्रत्येक word कितने bits का है (data lines)?|16|8|32|64|Capacity = 2^16 × word size से word size = 128 KB / 2^16 स्थान = 16 bits।
+H|64 MB में कितने KB होते हैं?|65536|64000|6400|32768|1 MB = 1024 KB, इसलिए 64 MB = 65536 KB।
+H|1K × 8 की RAM chip में कुल कितने bits स्टोर हो सकते हैं?|8192|4096|16384|9216|कुल bits = locations × word size = 2^10 × 8 = 8192।
+H|1K × 4 की chips से 8K × 8 की memory बनाने के लिए कुल कितनी chips चाहिए?|16|8|32|10|Chips = (8K/1K) × (8/4) = 8 × 2 = 16।
+H|किसी memory में 12 address lines और 8 data lines हैं। इसकी कुल capacity क्या होगी?|4 KB|2 KB|8 KB|16 KB|Capacity = 2^12 × 8 bits = 4K × 8 bits = 4 KB।
+H|किसी byte-addressable memory में 4K बाइट की capacity है। कितनी address lines चाहिए?|12|11|13|24|Address lines = log2(locations) = log2(2^12) = 12।
+H|2K × 4 की RAM chips से 16K × 32 की memory बनानी है। कुल कितनी chips चाहिए?|64|16|32|128|Chips = ((16K)/(2K)) × (32/4) = 8 × 8 = 64।
+H|2K × 8 की chips से 16K × 8 की memory बनानी है। chip select के लिए decoder में कितनी input lines (address के ऊपरी bits) चाहिए?|3|4|8|2|8 chips को चुनने के लिए log2(8) = 3 select bits चाहिए।
+H|किसी memory की capacity 16 KB है और उसमें 11 address lines हैं। प्रत्येक word कितने bits का है (data lines)?|64|32|128|11|Capacity = 2^11 × word size से word size = 16 KB / 2^11 स्थान = 64 bits।
+H|किसी memory में 18 address lines और 8 data lines हैं। इसकी कुल capacity क्या होगी?|256 KB|128 KB|512 KB|1 MB|Capacity = 2^18 × 8 bits = 256K × 8 bits = 256 KB।
+H|किसी byte-addressable memory में 2M बाइट की capacity है। कितनी address lines चाहिए?|21|20|22|42|Address lines = log2(locations) = log2(2^21) = 21।
+H|2K × 8 की RAM chips से 16K × 16 की memory बनानी है। कुल कितनी chips चाहिए?|16|10|8|32|Chips = ((16K)/(2K)) × (16/8) = 8 × 2 = 16।
+H|किसी memory की capacity 4 KB है और उसमें 10 address lines हैं। प्रत्येक word कितने bits का है (data lines)?|32|16|64|128|Capacity = 2^10 × word size से word size = 4 KB / 2^10 स्थान = 32 bits।
+H|4 KB में कितने बाइट होते हैं?|4096|4000|32768|2048|1 KB = 1024 बाइट, इसलिए 4 KB = 4 × 1024 = 4096 बाइट।
+H|16K × 8 की RAM chip में कुल कितने bits स्टोर हो सकते हैं?|131072|65536|262144|147456|कुल bits = locations × word size = 2^14 × 8 = 131072।
+H|1K × 8 की chips से 16K × 8 की memory बनाने के लिए कुल कितनी chips चाहिए?|16|8|32|17|Chips = (16K/1K) × (8/8) = 16 × 1 = 16।
+H|एक 32-bit address bus वाला सिस्टम byte-addressable है। अधिकतम कितनी RAM सीधे addressable है?|4 GB|2 GB|8 GB|32 GB|सही उत्तर '4 GB' है। 2^32 बाइट = 4 GB।
+H|एक 64-bit address bus (सैद्धांतिक) से कितनी addressable memory बनती है?|2^64 बाइट|64 बाइट|2^32 बाइट|64 GB|n-bit address से 2^n locations बनते हैं।
+H|कौन सा कथन सही है? (SRAM बनाम DRAM)|SRAM तेज़ पर महँगी है, DRAM धीमी पर सस्ती|SRAM धीमी, DRAM तेज़|दोनों समान|SRAM को refresh चाहिए|यह SRAM और DRAM का मूल अंतर है।
+H|कौन सा कथन गलत है? (ROM के बारे में)|ROM volatile होती है|ROM non-volatile होती है|EPROM को UV से मिटाया जाता है|PROM एक बार प्रोग्राम होती है|ROM non-volatile है; इसे volatile कहना गलत है।
+H|512K × 8 की memory के लिए address lines और data lines क्रमशः कितनी होंगी?|19 और 8|18 और 8|20 और 8|19 और 16|512K = 2^19 locations, इसलिए 19 address lines और 8 data lines।
+H|2M × 16 की memory के लिए address lines और capacity (बाइट में) क्या होंगी?|21 lines और 4 MB|20 lines और 2 MB|21 lines और 2 MB|22 lines और 4 MB|2M = 2^21 locations, इसलिए 21 lines; capacity = 2^21 × 2 बाइट = 4 MB।
+H|16K × 32 की memory के लिए address lines और capacity क्या होंगी?|14 lines और 64 KB|16 lines और 64 KB|14 lines और 16 KB|13 lines और 64 KB|16K = 2^14 locations, इसलिए 14 lines; capacity = 2^14 × 4 बाइट = 64 KB।
+H|1K × 4 की chips से 2K × 8 की memory बनाने के लिए कितनी chips चाहिए?|4|2|8|16|(2K/1K) × (8/4) = 2 × 2 = 4।
+H|2K × 8 की chips से 16K × 16 की memory बनाने के लिए कितनी chips चाहिए?|16|8|32|4|(16K/2K) × (16/8) = 8 × 2 = 16।
+H|512 × 4 की chips से 4K × 8 की memory बनाने के लिए कितनी chips चाहिए?|16|8|32|4|(4K/512) × (8/4) = 8 × 2 = 16।
+H|यदि कुल memory 64 KB है और हर chip 8 KB की है, तो कितनी chips चाहिए?|8|4|16|64|सही उत्तर '8' है। 64 KB / 8 KB = 8 chips।
+H|कुल memory 1 MB है और हर chip 128 KB की है। कितनी chips चाहिए?|8|4|16|128|1 MB / 128 KB = 1024/128 = 8।
+H|8 chips के लिए chip select हेतु decoder में कितनी input lines चाहिए?|3|8|2|4|सही उत्तर '3' है। log2(8) = 3 select bits।
+H|16 chips के लिए chip select के लिए decoder में कितनी input lines चाहिए?|4|16|2|3|सही उत्तर '4' है। log2(16) = 4।
+H|कुल address lines 16 हैं और हर chip 1K locations की है। chip select के लिए कितने bits बचे?|6|10|16|4|1K = 2^10, इसलिए chip के भीतर 10 lines; बचे हुए 16 − 10 = 6 select bits।
+H|कुल 20 address lines में प्रत्येक chip 4K locations की है। chip-internal address lines कितनी होंगी?|12|8|20|16|4K = 2^12 locations, इसलिए 12 lines।
+H|एक सिस्टम में 28-bit address है। chip 16K locations की है। chip select के लिए कितने bits चाहिए?|14|12|16|28|chip internal 14 lines (16K = 2^14); शेष 28 − 14 = 14 bits select के लिए।
+H|कौन सी memory में 'refresh' की जरूरत नहीं है?|SRAM|DRAM|दोनों|कोई नहीं|SRAM flip-flop आधारित है और उसे refresh नहीं चाहिए।
+H|कौन सी memory पर BIOS रखा जाता है?|ROM/Flash|DRAM|Cache|Register|BIOS को स्थायी रूप से रखने के लिए non-volatile memory चाहिए।
+H|CPU, cache, RAM और SSD में से कौन सबसे अधिक capacity वाला होता है?|SSD|RAM|Cache|CPU|Secondary storage सबसे बड़ा होता है।
+H|एक सिस्टम 1 GB RAM के साथ है और address bus 32-bit है। भविष्य में अधिकतम कितनी RAM लगाई जा सकती है?|4 GB|1 GB|2 GB|8 GB|32-bit address bus से अधिकतम 2^32 = 4 GB addressable है।
+H|यदि एक memory में 2^20 locations और 16-bit word हैं, तो कुल bits कितने हैं?|2^24|2^20|2^16|2^36|2^20 × 16 = 2^20 × 2^4 = 2^24 bits।
+H|किसी memory में 2^20 locations और 16-bit word हैं। उसका आकार बाइट में क्या होगा?|2 MB|1 MB|4 MB|16 MB|2^24 bits / 8 = 2^21 बाइट = 2 MB।
+H|एक सिस्टम में 40 address lines और 8 data lines हैं। कुल capacity क्या है?|1 TB|1 GB|1 PB|4 GB|सही उत्तर '1 TB' है। 2^40 × 1 बाइट = 1 TB।
+H|2^n × m bits की memory में m का संबंध किससे है?|Data lines (word size)|Address lines|chips की संख्या|locations|m word size है, इसलिए data lines के बराबर।
+H|यदि memory capacity 4 KB है और word size 8 bits है, तो locations की संख्या क्या होगी?|4096|512|8192|32|4 KB = 4096 बाइट और word 1 बाइट, इसलिए 4096 locations।
+H|यदि memory capacity 4 KB है और word size 16 bits है, तो locations की संख्या क्या होगी?|2048|4096|1024|8192|4096 बाइट / 2 बाइट = 2048 locations।
+H|ऊपर की memory (4 KB, 16-bit word) के लिए address lines कितनी होंगी?|11|12|10|13|2048 = 2^11 locations, इसलिए 11 lines।
+H|एक बाइट-address सिस्टम में 2 बाइट का word पढ़ने के लिए address bus कितने bits का रहेगा यदि memory 64 KB है?|16|15|17|8|Byte-addressable 64 KB के लिए 16 bits ही चाहिए, चाहे word का आकार जो भी हो।
+H|परीक्षा में 'log₂' की गिनती का क्या महत्व है?|Address lines निकालने के लिए|CPU scheduling के लिए|deadlock के लिए|disk के लिए|Address lines = log2(locations), इसलिए log की सहज गिनती जरूरी है।

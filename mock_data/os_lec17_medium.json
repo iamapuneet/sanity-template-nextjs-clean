@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 17: Contiguous Memory Allocation – Medium Practice (50 प्रश्न)",
+  "slug": "os-lec-17-contiguous-allocation-medium",
+  "description": "Contiguous Memory Allocation पर Medium स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "medium",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1119,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Memory में holes (क्रम से) 370K, 500K, 80K, 640K, 360K, 110K हैं। Processes 76K, 210K, 260K इसी क्रम में आते हैं। First fit में 2वाँ process (210K) किस hole में जाएगा (hole की मूल साइज़ बताइए)?",
+      "question_text_hi": "Memory में holes (क्रम से) 370K, 500K, 80K, 640K, 360K, 110K हैं। Processes 76K, 210K, 260K इसी क्रम में आते हैं। First fit में 2वाँ process (210K) किस hole में जाएगा (hole की मूल साइज़ बताइए)?",
+      "options": {
+        "A": {
+          "text": "370K",
+          "text_hi": "370K",
+          "is_correct": true
+        },
+        "B": {
+          "text": "640K",
+          "text_hi": "640K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "80K",
+          "text_hi": "80K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "360K",
+          "text_hi": "360K",
+          "is_correct": false
+        }
+      },
+      "explanation": "First fit के नियम से 2वाँ process 210K, 370K वाले hole में जाता है (पिछले processes के बाद hole घटे हुए आकार में माने जाते हैं)।",
+      "explanation_hi": "First fit के नियम से 2वाँ process 210K, 370K वाले hole में जाता है (पिछले processes के बाद hole घटे हुए आकार में माने जाते हैं)।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Holes (क्रम से) 320K, 570K, 400K, 280K और processes 100K, 410K, 428K, 56K (इसी क्रम में) हैं, प्रत्येक hole आवश्यकतानुसार बाँटा जा सकता है। First fit से कितने processes को जगह नहीं मिलेगी?",
+      "question_text_hi": "Holes (क्रम से) 320K, 570K, 400K, 280K और processes 100K, 410K, 428K, 56K (इसी क्रम में) हैं, प्रत्येक hole आवश्यकतानुसार बाँटा जा सकता है। First fit से कितने processes को जगह नहीं मिलेगी?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": true
+        }
+      },
+      "explanation": "First fit में जगह न पा सकने वाले processes: 428K; कुल 1।",
+      "explanation_hi": "First fit में जगह न पा सकने वाले processes: 428K; कुल 1।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Holes (क्रम से) 310K, 280K, 300K, 540K हैं और processes 30K, 204K, 232K, 104K (इसी क्रम में) हैं। First fit से allocation के बाद कुल खाली memory कितनी बचेगी (K में)?",
+      "question_text_hi": "Holes (क्रम से) 310K, 280K, 300K, 540K हैं और processes 30K, 204K, 232K, 104K (इसी क्रम में) हैं। First fit से allocation के बाद कुल खाली memory कितनी बचेगी (K में)?",
+      "options": {
+        "A": {
+          "text": "1430K",
+          "text_hi": "1430K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "860K",
+          "text_hi": "860K",
+          "is_correct": true
+        },
+        "C": {
+          "text": "850K",
+          "text_hi": "850K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "870K",
+          "text_hi": "870K",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल holes = 1430K; allocate हुए processes का योग = 570K; बची memory = 1430K − 570K = 860K।",
+      "explanation_hi": "कुल holes = 1430K; allocate हुए processes का योग = 570K; बची memory = 1430K − 570K = 860K।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Fixed partitions 130K, 470K, 430K, 50K, 480K हैं (partition बाँटे नहीं जा सकते)। Processes 178K, 200K, 438K (क्रम से) Best fit से allocate होते हैं। कुल internal fragmentation कितना होगा (K में, केवल allocate हुए processes के लिए)?",
+      "question_text_hi": "Fixed partitions 130K, 470K, 430K, 50K, 480K हैं (partition बाँटे नहीं जा सकते)। Processes 178K, 200K, 438K (क्रम से) Best fit से allocate होते हैं। कुल internal fragmentation कितना होगा (K में, केवल allocate हुए processes के लिए)?",
+      "options": {
+        "A": {
+          "text": "584K",
+          "text_hi": "584K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "554K",
+          "text_hi": "554K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "564K",
+          "text_hi": "564K",
+          "is_correct": true
+        },
+        "D": {
+          "text": "574K",
+          "text_hi": "574K",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर allocate हुए process के लिए (partition − process) जोड़ने पर internal fragmentation = 564K।",
+      "explanation_hi": "हर allocate हुए process के लिए (partition − process) जोड़ने पर internal fragmentation = 564K।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Memory में holes (क्रम से) 450K, 280K, 660K, 650K, 270K हैं। Processes 150K, 30K, 402K इसी क्रम में आते हैं। Best fit में 2वाँ process (30K) किस hole में जाएगा (hole की मूल साइज़ बताइए)?",
+      "question_text_hi": "Memory में holes (क्रम से) 450K, 280K, 660K, 650K, 270K हैं। Processes 150K, 30K, 402K इसी क्रम में आते हैं। Best fit में 2वाँ process (30K) किस hole में जाएगा (hole की मूल साइज़ बताइए)?",
+      "options": {
+        "A": {
+          "text": "270K",
+          "text_hi": "270K",
+          "is_correct": true
+        },
+        "B": {
+          "text": "280K",
+          "text_hi": "280K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "650K",
+          "text_hi": "650K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "660K",
+          "text_hi": "660K",
+          "is_correct": false
+        }
+      },
+      "explanation": "Best fit के नियम से 2वाँ process 30K, 270K वाले hole में जाता है (पिछले processes के बाद hole घटे हुए आकार में माने जाते हैं)।",
+      "explanation_hi": "Best fit के नियम से 2वाँ process 30K, 270K वाले hole में जाता है (पिछले processes के बाद hole घटे हुए आकार में माने जाते हैं)।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Holes (क्रम से) 440K, 660K, 250K, 110K और processes 326K, 292K, 492K (इसी क्रम में) हैं, प्रत्येक hole आवश्यकतानुसार बाँटा जा सकता है। Best fit से कितने processes को जगह नहीं मिलेगी?",
+      "question_text_hi": "Holes (क्रम से) 440K, 660K, 250K, 110K और processes 326K, 292K, 492K (इसी क्रम में) हैं, प्रत्येक hole आवश्यकतानुसार बाँटा जा सकता है। Best fit से कितने processes को जगह नहीं मिलेगी?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": true
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        }
+      },
+      "explanation": "Best fit में जगह न पा सकने वाले processes: 492K; कुल 1।",
+      "explanation_hi": "Best fit में जगह न पा सकने वाले processes: 492K; कुल 1।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Holes (क्रम से) 350K, 490K, 370K, 630K हैं और processes 94K, 48K, 488K, 346K (इसी क्रम में) हैं। First fit से allocation के बाद कुल खाली memory कितनी बचेगी (K में)?",
+      "question_text_hi": "Holes (क्रम से) 350K, 490K, 370K, 630K हैं और processes 94K, 48K, 488K, 346K (इसी क्रम में) हैं। First fit से allocation के बाद कुल खाली memory कितनी बचेगी (K में)?",
+      "options": {
+        "A": {
+          "text": "1840K",
+          "text_hi": "1840K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "874K",
+          "text_hi": "874K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "864K",
+          "text_hi": "864K",
+          "is_correct": true
+        },
+        "D": {
+          "text": "854K",
+          "text_hi": "854K",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल holes = 1840K; allocate हुए processes का योग = 976K; बची memory = 1840K − 976K = 864K।",
+      "explanation_hi": "कुल holes = 1840K; allocate हुए processes का योग = 976K; बची memory = 1840K − 976K = 864K।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Fixed partitions 260K, 600K, 520K, 240K हैं (partition बाँटे नहीं जा सकते)। Processes 452K, 234K, 170K (क्रम से) First fit से allocate होते हैं। कुल internal fragmentation कितना होगा (K में, केवल allocate हुए processes के लिए)?",
+      "question_text_hi": "Fixed partitions 260K, 600K, 520K, 240K हैं (partition बाँटे नहीं जा सकते)। Processes 452K, 234K, 170K (क्रम से) First fit से allocate होते हैं। कुल internal fragmentation कितना होगा (K में, केवल allocate हुए processes के लिए)?",
+      "options": {
+        "A": {
+          "text": "544K",
+          "text_hi": "544K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "534K",
+          "text_hi": "534K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "514K",
+          "text_hi": "514K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "524K",
+          "text_hi": "524K",
+          "is_correct": true
+        }
+      },
+      "explanation": "हर allocate हुए process के लिए (partition − process) जोड़ने पर internal fragmentation = 524K।",
+      "explanation_hi": "हर allocate हुए process के लिए (partition − process) जोड़ने पर internal fragmentation = 524K।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Memory में holes (क्रम से) 260K, 630K, 670K, 450K, 660K हैं। Processes 168K, 260K, 226K, 480K इसी क्रम में आते हैं। First fit में 1वाँ process (168K) किस hole में जाएगा (hole की मूल साइज़ बताइए)?",
+      "question_text_hi": "Memory में holes (क्रम से) 260K, 630K, 670K, 450K, 660K हैं। Processes 168K, 260K, 226K, 480K इसी क्रम में आते हैं। First fit में 1वाँ process (168K) किस hole में जाएगा (hole की मूल साइज़ बताइए)?",
+      "options": {
+        "A": {
+          "text": "450K",
+          "text_hi": "450K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "630K",
+          "text_hi": "630K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "670K",
+          "text_hi": "670K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "260K",
+          "text_hi": "260K",
+          "is_correct": true
+        }
+      },
+      "explanation": "First fit के नियम से 1वाँ process 168K, 260K वाले hole में जाता है (पिछले processes के बाद hole घटे हुए आकार में माने जाते हैं)।",
+      "explanation_hi": "First fit के नियम से 1वाँ process 168K, 260K वाले hole में जाता है (पिछले processes के बाद hole घटे हुए आकार में माने जाते हैं)।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Holes (क्रम से) 390K, 80K, 300K, 250K, 610K और processes 132K, 408K, 370K (इसी क्रम में) हैं, प्रत्येक hole आवश्यकतानुसार बाँटा जा सकता है। First fit से कितने processes को जगह नहीं मिलेगी?",
+      "question_text_hi": "Holes (क्रम से) 390K, 80K, 300K, 250K, 610K और processes 132K, 408K, 370K (इसी क्रम में) हैं, प्रत्येक hole आवश्यकतानुसार बाँटा जा सकता है। First fit से कितने processes को जगह नहीं मिलेगी?",
+      "options": {
+        "A": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": true
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "First fit में जगह न पा सकने वाले processes: 370K; कुल 1।",
+      "explanation_hi": "First fit में जगह न पा सकने वाले processes: 370K; कुल 1।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Holes (क्रम से) 100K, 650K, 330K, 260K, 110K, 220K हैं और processes 182K, 112K, 266K (इसी क्रम में) हैं। First fit से allocation के बाद कुल खाली memory कितनी बचेगी (K में)?",
+      "question_text_hi": "Holes (क्रम से) 100K, 650K, 330K, 260K, 110K, 220K हैं और processes 182K, 112K, 266K (इसी क्रम में) हैं। First fit से allocation के बाद कुल खाली memory कितनी बचेगी (K में)?",
+      "options": {
+        "A": {
+          "text": "1110K",
+          "text_hi": "1110K",
+          "is_correct": true
+        },
+        "B": {
+          "text": "1670K",
+          "text_hi": "1670K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1120K",
+          "text_hi": "1120K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1100K",
+          "text_hi": "1100K",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल holes = 1670K; allocate हुए processes का योग = 560K; बची memory = 1670K − 560K = 1110K।",
+      "explanation_hi": "कुल holes = 1670K; allocate हुए processes का योग = 560K; बची memory = 1670K − 560K = 1110K।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Fixed partitions 90K, 580K, 640K, 490K, 530K, 140K हैं (partition बाँटे नहीं जा सकते)। Processes 140K, 386K, 482K (क्रम से) Best fit से allocate होते हैं। कुल internal fragmentation कितना होगा (K में, केवल allocate हुए processes के लिए)?",
+      "question_text_hi": "Fixed partitions 90K, 580K, 640K, 490K, 530K, 140K हैं (partition बाँटे नहीं जा सकते)। Processes 140K, 386K, 482K (क्रम से) Best fit से allocate होते हैं। कुल internal fragmentation कितना होगा (K में, केवल allocate हुए processes के लिए)?",
+      "options": {
+        "A": {
+          "text": "142K",
+          "text_hi": "142K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "172K",
+          "text_hi": "172K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "152K",
+          "text_hi": "152K",
+          "is_correct": true
+        },
+        "D": {
+          "text": "162K",
+          "text_hi": "162K",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर allocate हुए process के लिए (partition − process) जोड़ने पर internal fragmentation = 152K।",
+      "explanation_hi": "हर allocate हुए process के लिए (partition − process) जोड़ने पर internal fragmentation = 152K।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Memory में holes (क्रम से) 490K, 560K, 400K, 570K हैं। Processes 372K, 444K, 300K इसी क्रम में आते हैं। Best fit में 1वाँ process (372K) किस hole में जाएगा (hole की मूल साइज़ बताइए)?",
+      "question_text_hi": "Memory में holes (क्रम से) 490K, 560K, 400K, 570K हैं। Processes 372K, 444K, 300K इसी क्रम में आते हैं। Best fit में 1वाँ process (372K) किस hole में जाएगा (hole की मूल साइज़ बताइए)?",
+      "options": {
+        "A": {
+          "text": "560K",
+          "text_hi": "560K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "570K",
+          "text_hi": "570K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "490K",
+          "text_hi": "490K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "400K",
+          "text_hi": "400K",
+          "is_correct": true
+        }
+      },
+      "explanation": "Best fit के नियम से 1वाँ process 372K, 400K वाले hole में जाता है (पिछले processes के बाद hole घटे हुए आकार में माने जाते हैं)।",
+      "explanation_hi": "Best fit के नियम से 1वाँ process 372K, 400K वाले hole में जाता है (पिछले processes के बाद hole घटे हुए आकार में माने जाते हैं)।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Holes (क्रम से) 300K, 220K, 160K, 490K, 50K और processes 74K, 186K, 308K, 488K (इसी क्रम में) हैं, प्रत्येक hole आवश्यकतानुसार बाँटा जा सकता है। Worst fit से कितने processes को जगह नहीं मिलेगी?",
+      "question_text_hi": "Holes (क्रम से) 300K, 220K, 160K, 490K, 50K और processes 74K, 186K, 308K, 488K (इसी क्रम में) हैं, प्रत्येक hole आवश्यकतानुसार बाँटा जा सकता है। Worst fit से कितने processes को जगह नहीं मिलेगी?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        },
+        "C": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "Worst fit में जगह न पा सकने वाले processes: 308K, 488K; कुल 2।",
+      "explanation_hi": "Worst fit में जगह न पा सकने वाले processes: 308K, 488K; कुल 2।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Holes (क्रम से) 230K, 460K, 530K, 590K, 600K, 330K हैं और processes 168K, 264K, 382K, 214K (इसी क्रम में) हैं। Best fit से allocation के बाद कुल खाली memory कितनी बचेगी (K में)?",
+      "question_text_hi": "Holes (क्रम से) 230K, 460K, 530K, 590K, 600K, 330K हैं और processes 168K, 264K, 382K, 214K (इसी क्रम में) हैं। Best fit से allocation के बाद कुल खाली memory कितनी बचेगी (K में)?",
+      "options": {
+        "A": {
+          "text": "1712K",
+          "text_hi": "1712K",
+          "is_correct": true
+        },
+        "B": {
+          "text": "1702K",
+          "text_hi": "1702K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1722K",
+          "text_hi": "1722K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2740K",
+          "text_hi": "2740K",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल holes = 2740K; allocate हुए processes का योग = 1028K; बची memory = 2740K − 1028K = 1712K।",
+      "explanation_hi": "कुल holes = 2740K; allocate हुए processes का योग = 1028K; बची memory = 2740K − 1028K = 1712K।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Fixed partitions 380K, 430K, 680K, 370K हैं (partition बाँटे नहीं जा सकते)। Processes 30K, 182K, 176K, 270K (क्रम से) Best fit से allocate होते हैं। कुल internal fragmentation कितना होगा (K में, केवल allocate हुए processes के लिए)?",
+      "question_text_hi": "Fixed partitions 380K, 430K, 680K, 370K हैं (partition बाँटे नहीं जा सकते)। Processes 30K, 182K, 176K, 270K (क्रम से) Best fit से allocate होते हैं। कुल internal fragmentation कितना होगा (K में, केवल allocate हुए processes के लिए)?",
+      "options": {
+        "A": {
+          "text": "1222K",
+          "text_hi": "1222K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1212K",
+          "text_hi": "1212K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1202K",
+          "text_hi": "1202K",
+          "is_correct": true
+        },
+        "D": {
+          "text": "1192K",
+          "text_hi": "1192K",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर allocate हुए process के लिए (partition − process) जोड़ने पर internal fragmentation = 1202K।",
+      "explanation_hi": "हर allocate हुए process के लिए (partition − process) जोड़ने पर internal fragmentation = 1202K।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Memory में holes (क्रम से) 660K, 80K, 200K, 610K हैं। Processes 170K, 40K, 420K इसी क्रम में आते हैं। First fit में 2वाँ process (40K) किस hole में जाएगा (hole की मूल साइज़ बताइए)?",
+      "question_text_hi": "Memory में holes (क्रम से) 660K, 80K, 200K, 610K हैं। Processes 170K, 40K, 420K इसी क्रम में आते हैं। First fit में 2वाँ process (40K) किस hole में जाएगा (hole की मूल साइज़ बताइए)?",
+      "options": {
+        "A": {
+          "text": "80K",
+          "text_hi": "80K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "610K",
+          "text_hi": "610K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "660K",
+          "text_hi": "660K",
+          "is_correct": true
+        },
+        "D": {
+          "text": "200K",
+          "text_hi": "200K",
+          "is_correct": false
+        }
+      },
+      "explanation": "First fit के नियम से 2वाँ process 40K, 660K वाले hole में जाता है (पिछले processes के बाद hole घटे हुए आकार में माने जाते हैं)।",
+      "explanation_hi": "First fit के नियम से 2वाँ process 40K, 660K वाले hole में जाता है (पिछले processes के बाद hole घटे हुए आकार में माने जाते हैं)।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Holes (क्रम से) 330K, 380K, 130K, 350K, 370K, 410K और processes 432K, 140K, 462K (इसी क्रम में) हैं, प्रत्येक hole आवश्यकतानुसार बाँटा जा सकता है। Best fit से कितने processes को जगह नहीं मिलेगी?",
+      "question_text_hi": "Holes (क्रम से) 330K, 380K, 130K, 350K, 370K, 410K और processes 432K, 140K, 462K (इसी क्रम में) हैं, प्रत्येक hole आवश्यकतानुसार बाँटा जा सकता है। Best fit से कितने processes को जगह नहीं मिलेगी?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        }
+      },
+      "explanation": "Best fit में जगह न पा सकने वाले processes: 432K, 462K; कुल 2।",
+      "explanation_hi": "Best fit में जगह न पा सकने वाले processes: 432K, 462K; कुल 2।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Holes (क्रम से) 540K, 270K, 210K, 70K, 480K हैं और processes 312K, 360K, 38K (इसी क्रम में) हैं। First fit से allocation के बाद कुल खाली memory कितनी बचेगी (K में)?",
+      "question_text_hi": "Holes (क्रम से) 540K, 270K, 210K, 70K, 480K हैं और processes 312K, 360K, 38K (इसी क्रम में) हैं। First fit से allocation के बाद कुल खाली memory कितनी बचेगी (K में)?",
+      "options": {
+        "A": {
+          "text": "860K",
+          "text_hi": "860K",
+          "is_correct": true
+        },
+        "B": {
+          "text": "870K",
+          "text_hi": "870K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "850K",
+          "text_hi": "850K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1570K",
+          "text_hi": "1570K",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल holes = 1570K; allocate हुए processes का योग = 710K; बची memory = 1570K − 710K = 860K।",
+      "explanation_hi": "कुल holes = 1570K; allocate हुए processes का योग = 710K; बची memory = 1570K − 710K = 860K।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Fixed partitions 690K, 630K, 350K, 540K हैं (partition बाँटे नहीं जा सकते)। Processes 264K, 184K, 74K, 426K (क्रम से) Worst fit से allocate होते हैं। कुल internal fragmentation कितना होगा (K में, केवल allocate हुए processes के लिए)?",
+      "question_text_hi": "Fixed partitions 690K, 630K, 350K, 540K हैं (partition बाँटे नहीं जा सकते)। Processes 264K, 184K, 74K, 426K (क्रम से) Worst fit से allocate होते हैं। कुल internal fragmentation कितना होगा (K में, केवल allocate हुए processes के लिए)?",
+      "options": {
+        "A": {
+          "text": "1348K",
+          "text_hi": "1348K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1328K",
+          "text_hi": "1328K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1358K",
+          "text_hi": "1358K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1338K",
+          "text_hi": "1338K",
+          "is_correct": true
+        }
+      },
+      "explanation": "हर allocate हुए process के लिए (partition − process) जोड़ने पर internal fragmentation = 1338K।",
+      "explanation_hi": "हर allocate हुए process के लिए (partition − process) जोड़ने पर internal fragmentation = 1338K।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Memory में holes (क्रम से) 540K, 110K, 240K, 590K हैं। Processes 402K, 78K, 62K इसी क्रम में आते हैं। Worst fit में 2वाँ process (78K) किस hole में जाएगा (hole की मूल साइज़ बताइए)?",
+      "question_text_hi": "Memory में holes (क्रम से) 540K, 110K, 240K, 590K हैं। Processes 402K, 78K, 62K इसी क्रम में आते हैं। Worst fit में 2वाँ process (78K) किस hole में जाएगा (hole की मूल साइज़ बताइए)?",
+      "options": {
+        "A": {
+          "text": "540K",
+          "text_hi": "540K",
+          "is_correct": true
+        },
+        "B": {
+          "text": "590K",
+          "text_hi": "590K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "110K",
+          "text_hi": "110K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "240K",
+          "text_hi": "240K",
+          "is_correct": false
+        }
+      },
+      "explanation": "Worst fit के नियम से 2वाँ process 78K, 540K वाले hole में जाता है (पिछले processes के बाद hole घटे हुए आकार में माने जाते हैं)।",
+      "explanation_hi": "Worst fit के नियम से 2वाँ process 78K, 540K वाले hole में जाता है (पिछले processes के बाद hole घटे हुए आकार में माने जाते हैं)।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Holes (क्रम से) 350K, 250K, 90K, 300K, 80K और processes 356K, 60K, 336K (इसी क्रम में) हैं, प्रत्येक hole आवश्यकतानुसार बाँटा जा सकता है। Best fit से कितने processes को जगह नहीं मिलेगी?",
+      "question_text_hi": "Holes (क्रम से) 350K, 250K, 90K, 300K, 80K और processes 356K, 60K, 336K (इसी क्रम में) हैं, प्रत्येक hole आवश्यकतानुसार बाँटा जा सकता है। Best fit से कितने processes को जगह नहीं मिलेगी?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": true
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "Best fit में जगह न पा सकने वाले processes: 356K; कुल 1।",
+      "explanation_hi": "Best fit में जगह न पा सकने वाले processes: 356K; कुल 1।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Holes (क्रम से) 640K, 250K, 350K, 270K हैं और processes 42K, 350K, 330K (इसी क्रम में) हैं। Best fit से allocation के बाद कुल खाली memory कितनी बचेगी (K में)?",
+      "question_text_hi": "Holes (क्रम से) 640K, 250K, 350K, 270K हैं और processes 42K, 350K, 330K (इसी क्रम में) हैं। Best fit से allocation के बाद कुल खाली memory कितनी बचेगी (K में)?",
+      "options": {
+        "A": {
+          "text": "798K",
+          "text_hi": "798K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1510K",
+          "text_hi": "1510K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "778K",
+          "text_hi": "778K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "788K",
+          "text_hi": "788K",
+          "is_correct": true
+        }
+      },
+      "explanation": "कुल holes = 1510K; allocate हुए processes का योग = 722K; बची memory = 1510K − 722K = 788K।",
+      "explanation_hi": "कुल holes = 1510K; allocate हुए processes का योग = 722K; बची memory = 1510K − 722K = 788K।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Fixed partitions 390K, 50K, 640K, 120K, 620K, 570K हैं (partition बाँटे नहीं जा सकते)। Processes 42K, 36K, 300K (क्रम से) Worst fit से allocate होते हैं। कुल internal fragmentation कितना होगा (K में, केवल allocate हुए processes के लिए)?",
+      "question_text_hi": "Fixed partitions 390K, 50K, 640K, 120K, 620K, 570K हैं (partition बाँटे नहीं जा सकते)। Processes 42K, 36K, 300K (क्रम से) Worst fit से allocate होते हैं। कुल internal fragmentation कितना होगा (K में, केवल allocate हुए processes के लिए)?",
+      "options": {
+        "A": {
+          "text": "1462K",
+          "text_hi": "1462K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1452K",
+          "text_hi": "1452K",
+          "is_correct": true
+        },
+        "C": {
+          "text": "1442K",
+          "text_hi": "1442K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1472K",
+          "text_hi": "1472K",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर allocate हुए process के लिए (partition − process) जोड़ने पर internal fragmentation = 1452K।",
+      "explanation_hi": "हर allocate हुए process के लिए (partition − process) जोड़ने पर internal fragmentation = 1452K।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Fixed partition में 4 partitions हैं। अधिकतम कितने processes एक साथ memory में रह सकते हैं?",
+      "question_text_hi": "Fixed partition में 4 partitions हैं। अधिकतम कितने processes एक साथ memory में रह सकते हैं?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "असीमित",
+          "text_hi": "असीमित",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        }
+      },
+      "explanation": "Degree of multiprogramming partitions की संख्या के बराबर होती है।",
+      "explanation_hi": "Degree of multiprogramming partitions की संख्या के बराबर होती है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Partitions 300K, 600K हैं और processes 200K, 450K हैं (fixed, प्रत्येक एक partition में)। कुल internal fragmentation कितना होगा (200K→300K, 450K→600K)?",
+      "question_text_hi": "Partitions 300K, 600K हैं और processes 200K, 450K हैं (fixed, प्रत्येक एक partition में)। कुल internal fragmentation कितना होगा (200K→300K, 450K→600K)?",
+      "options": {
+        "A": {
+          "text": "250K",
+          "text_hi": "250K",
+          "is_correct": true
+        },
+        "B": {
+          "text": "350K",
+          "text_hi": "350K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "100K",
+          "text_hi": "100K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "150K",
+          "text_hi": "150K",
+          "is_correct": false
+        }
+      },
+      "explanation": "(300−200) + (600−450) = 100 + 150 = 250K।",
+      "explanation_hi": "(300−200) + (600−450) = 100 + 150 = 250K।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Fixed partition में आकार 500K का partition है और process 500K का। internal fragmentation कितना होगा?",
+      "question_text_hi": "Fixed partition में आकार 500K का partition है और process 500K का। internal fragmentation कितना होगा?",
+      "options": {
+        "A": {
+          "text": "500K",
+          "text_hi": "500K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": true
+        },
+        "C": {
+          "text": "1K",
+          "text_hi": "1K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "250K",
+          "text_hi": "250K",
+          "is_correct": false
+        }
+      },
+      "explanation": "Partition और process बराबर हैं, इसलिए कोई बर्बादी नहीं।",
+      "explanation_hi": "Partition और process बराबर हैं, इसलिए कोई बर्बादी नहीं।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Variable partition में external fragmentation क्यों होता है?",
+      "question_text_hi": "Variable partition में external fragmentation क्यों होता है?",
+      "options": {
+        "A": {
+          "text": "CPU रुका",
+          "text_hi": "CPU रुका",
+          "is_correct": false
+        },
+        "B": {
+          "text": "partition निश्चित हैं",
+          "text_hi": "partition निश्चित हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Processes के आने-जाने से छोटे बिखरे holes बनते हैं",
+          "text_hi": "Processes के आने-जाने से छोटे बिखरे holes बनते हैं",
+          "is_correct": true
+        },
+        "D": {
+          "text": "disk भर गई",
+          "text_hi": "disk भर गई",
+          "is_correct": false
+        }
+      },
+      "explanation": "समय के साथ आवंटन और मुक्त करने से holes बिखर जाते हैं।",
+      "explanation_hi": "समय के साथ आवंटन और मुक्त करने से holes बिखर जाते हैं।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "कौन सी strategy search में सबसे कम समय ले सकती है?",
+      "question_text_hi": "कौन सी strategy search में सबसे कम समय ले सकती है?",
+      "options": {
+        "A": {
+          "text": "First fit",
+          "text_hi": "First fit",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Best fit",
+          "text_hi": "Best fit",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Worst fit",
+          "text_hi": "Worst fit",
+          "is_correct": false
+        }
+      },
+      "explanation": "First fit पहला पर्याप्त hole मिलते ही रुक जाता है।",
+      "explanation_hi": "First fit पहला पर्याप्त hole मिलते ही रुक जाता है।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Best fit में समस्या क्या हो सकती है?",
+      "question_text_hi": "Best fit में समस्या क्या हो सकती है?",
+      "options": {
+        "A": {
+          "text": "कोई समस्या नहीं",
+          "text_hi": "कोई समस्या नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "search बहुत तेज़",
+          "text_hi": "search बहुत तेज़",
+          "is_correct": false
+        },
+        "C": {
+          "text": "बहुत बड़े holes बनते हैं",
+          "text_hi": "बहुत बड़े holes बनते हैं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बहुत छोटे बेकार holes बनते हैं",
+          "text_hi": "बहुत छोटे बेकार holes बनते हैं",
+          "is_correct": true
+        }
+      },
+      "explanation": "सबसे कम अवशेष छोड़ने पर अत्यंत छोटे उपयोग-रहित holes जमा हो जाते हैं।",
+      "explanation_hi": "सबसे कम अवशेष छोड़ने पर अत्यंत छोटे उपयोग-रहित holes जमा हो जाते हैं।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Best fit को पूरी सूची खोजना क्यों पड़ता है?",
+      "question_text_hi": "Best fit को पूरी सूची खोजना क्यों पड़ता है?",
+      "options": {
+        "A": {
+          "text": "memory बढ़ाने के लिए",
+          "text_hi": "memory बढ़ाने के लिए",
+          "is_correct": false
+        },
+        "B": {
+          "text": "पहला hole पाने के लिए",
+          "text_hi": "पहला hole पाने के लिए",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सबसे छोटा पर्याप्त hole खोजने के लिए",
+          "text_hi": "सबसे छोटा पर्याप्त hole खोजने के लिए",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई कारण नहीं",
+          "text_hi": "कोई कारण नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "जब तक सारे holes नहीं देखे, सबसे छोटा पर्याप्त पता नहीं चलता (यदि सूची क्रमबद्ध न हो)।",
+      "explanation_hi": "जब तक सारे holes नहीं देखे, सबसे छोटा पर्याप्त पता नहीं चलता (यदि सूची क्रमबद्ध न हो)।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Worst fit को पूरी सूची खोजना क्यों पड़ता है?",
+      "question_text_hi": "Worst fit को पूरी सूची खोजना क्यों पड़ता है?",
+      "options": {
+        "A": {
+          "text": "कोई कारण नहीं",
+          "text_hi": "कोई कारण नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सबसे बड़ा hole खोजने के लिए",
+          "text_hi": "सबसे बड़ा hole खोजने के लिए",
+          "is_correct": true
+        },
+        "C": {
+          "text": "memory बढ़ाने के लिए",
+          "text_hi": "memory बढ़ाने के लिए",
+          "is_correct": false
+        },
+        "D": {
+          "text": "पहला hole पाने के लिए",
+          "text_hi": "पहला hole पाने के लिए",
+          "is_correct": false
+        }
+      },
+      "explanation": "सबसे बड़ा hole पाने के लिए सारे holes देखने पड़ते हैं (यदि सूची क्रमबद्ध न हो)।",
+      "explanation_hi": "सबसे बड़ा hole पाने के लिए सारे holes देखने पड़ते हैं (यदि सूची क्रमबद्ध न हो)।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Compaction में processes को कैसे चलाया जाता है?",
+      "question_text_hi": "Compaction में processes को कैसे चलाया जाता है?",
+      "options": {
+        "A": {
+          "text": "उन्हें मिटाकर",
+          "text_hi": "उन्हें मिटाकर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "disk पर भेजकर",
+          "text_hi": "disk पर भेजकर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "उन्हें एक ओर खिसकाकर",
+          "text_hi": "उन्हें एक ओर खिसकाकर",
+          "is_correct": true
+        },
+        "D": {
+          "text": "उन्हें बाँटकर",
+          "text_hi": "उन्हें बाँटकर",
+          "is_correct": false
+        }
+      },
+      "explanation": "Processes को memory के एक सिरे की ओर सटाया जाता है, जिससे सारे holes एक में जुड़ जाएँ।",
+      "explanation_hi": "Processes को memory के एक सिरे की ओर सटाया जाता है, जिससे सारे holes एक में जुड़ जाएँ।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Compaction के बाद क्या सुनिश्चित होना चाहिए?",
+      "question_text_hi": "Compaction के बाद क्या सुनिश्चित होना चाहिए?",
+      "options": {
+        "A": {
+          "text": "disk खाली हो",
+          "text_hi": "disk खाली हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Processes के base/relocation register अद्यतन हों",
+          "text_hi": "Processes के base/relocation register अद्यतन हों",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Processes बंद हों",
+          "text_hi": "Processes बंद हों",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU बंद हो",
+          "text_hi": "CPU बंद हो",
+          "is_correct": false
+        }
+      },
+      "explanation": "जगह बदलने पर base register बदलना जरूरी है ताकि address सही रहें।",
+      "explanation_hi": "जगह बदलने पर base register बदलना जरूरी है ताकि address सही रहें।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Holes 200K, 300K, 150K हैं। कुल खाली memory कितनी है?",
+      "question_text_hi": "Holes 200K, 300K, 150K हैं। कुल खाली memory कितनी है?",
+      "options": {
+        "A": {
+          "text": "500K",
+          "text_hi": "500K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "450K",
+          "text_hi": "450K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "300K",
+          "text_hi": "300K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "650K",
+          "text_hi": "650K",
+          "is_correct": true
+        }
+      },
+      "explanation": "कुल खाली memory सभी holes का योग है: 200 + 300 + 150 = 650K।",
+      "explanation_hi": "कुल खाली memory सभी holes का योग है: 200 + 300 + 150 = 650K।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Holes 200K, 300K, 150K हैं और 400K का process आना है। क्या contiguous allocation में आएगा?",
+      "question_text_hi": "Holes 200K, 300K, 150K हैं और 400K का process आना है। क्या contiguous allocation में आएगा?",
+      "options": {
+        "A": {
+          "text": "नहीं, क्योंकि सबसे बड़ा hole 300K है",
+          "text_hi": "नहीं, क्योंकि सबसे बड़ा hole 300K है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कभी-कभी",
+          "text_hi": "कभी-कभी",
+          "is_correct": false
+        },
+        "D": {
+          "text": "हाँ",
+          "text_hi": "हाँ",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल 650K है पर कोई एक hole 400K का नहीं।",
+      "explanation_hi": "कुल 650K है पर कोई एक hole 400K का नहीं।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Holes 200K, 300K, 150K हैं। Compaction के बाद 400K का process आएगा या नहीं?",
+      "question_text_hi": "Holes 200K, 300K, 150K हैं। Compaction के बाद 400K का process आएगा या नहीं?",
+      "options": {
+        "A": {
+          "text": "हाँ, क्योंकि एक 650K का hole बन जाएगा",
+          "text_hi": "हाँ, क्योंकि एक 650K का hole बन जाएगा",
+          "is_correct": true
+        },
+        "B": {
+          "text": "नहीं",
+          "text_hi": "नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल swapping से",
+          "text_hi": "केवल swapping से",
+          "is_correct": false
+        }
+      },
+      "explanation": "Compaction से सारा खाली 650K एक साथ आ जाता है।",
+      "explanation_hi": "Compaction से सारा खाली 650K एक साथ आ जाता है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Fixed partition में 500K, 200K, 300K partitions हैं। 250K का process Best fit से कहाँ जाएगा?",
+      "question_text_hi": "Fixed partition में 500K, 200K, 300K partitions हैं। 250K का process Best fit से कहाँ जाएगा?",
+      "options": {
+        "A": {
+          "text": "200K",
+          "text_hi": "200K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "300K",
+          "text_hi": "300K",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कहीं नहीं",
+          "text_hi": "कहीं नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "500K",
+          "text_hi": "500K",
+          "is_correct": false
+        }
+      },
+      "explanation": "250K के लिए सबसे छोटा पर्याप्त partition 300K है।",
+      "explanation_hi": "250K के लिए सबसे छोटा पर्याप्त partition 300K है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Fixed partition में 500K, 200K, 300K partitions हैं। 250K का process Worst fit से कहाँ जाएगा?",
+      "question_text_hi": "Fixed partition में 500K, 200K, 300K partitions हैं। 250K का process Worst fit से कहाँ जाएगा?",
+      "options": {
+        "A": {
+          "text": "300K",
+          "text_hi": "300K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कहीं नहीं",
+          "text_hi": "कहीं नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "500K",
+          "text_hi": "500K",
+          "is_correct": true
+        },
+        "D": {
+          "text": "200K",
+          "text_hi": "200K",
+          "is_correct": false
+        }
+      },
+      "explanation": "Worst fit सबसे बड़ा partition 500K चुनता है।",
+      "explanation_hi": "Worst fit सबसे बड़ा partition 500K चुनता है।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Fixed partition में 500K, 200K, 300K partitions हैं। 250K का process First fit से कहाँ जाएगा?",
+      "question_text_hi": "Fixed partition में 500K, 200K, 300K partitions हैं। 250K का process First fit से कहाँ जाएगा?",
+      "options": {
+        "A": {
+          "text": "300K",
+          "text_hi": "300K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कहीं नहीं",
+          "text_hi": "कहीं नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "200K",
+          "text_hi": "200K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "500K",
+          "text_hi": "500K",
+          "is_correct": true
+        }
+      },
+      "explanation": "क्रम में पहला पर्याप्त (≥250K) partition 500K है।",
+      "explanation_hi": "क्रम में पहला पर्याप्त (≥250K) partition 500K है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Fixed partitions 100K, 200K, 300K हैं। 350K का process आए तो क्या होगा?",
+      "question_text_hi": "Fixed partitions 100K, 200K, 300K हैं। 350K का process आए तो क्या होगा?",
+      "options": {
+        "A": {
+          "text": "सब मिलाकर आ जाएगा",
+          "text_hi": "सब मिलाकर आ जाएगा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "compaction से आ जाएगा",
+          "text_hi": "compaction से आ जाएगा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "300K में आ जाएगा",
+          "text_hi": "300K में आ जाएगा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई partition पर्याप्त नहीं, इसलिए जगह नहीं मिलेगी",
+          "text_hi": "कोई partition पर्याप्त नहीं, इसलिए जगह नहीं मिलेगी",
+          "is_correct": true
+        }
+      },
+      "explanation": "Fixed में सबसे बड़ा partition 300K है और बाँट या जोड़ नहीं सकते।",
+      "explanation_hi": "Fixed में सबसे बड़ा partition 300K है और बाँट या जोड़ नहीं सकते।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Variable partition में process पूरा होने पर बगल के दो holes जुड़ सकते हैं। इसे क्या कहते हैं?",
+      "question_text_hi": "Variable partition में process पूरा होने पर बगल के दो holes जुड़ सकते हैं। इसे क्या कहते हैं?",
+      "options": {
+        "A": {
+          "text": "Segmentation",
+          "text_hi": "Segmentation",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Paging",
+          "text_hi": "Paging",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Coalescing",
+          "text_hi": "Coalescing",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Swapping",
+          "text_hi": "Swapping",
+          "is_correct": false
+        }
+      },
+      "explanation": "पास-पास के holes को मिलाकर बड़ा hole बनाना coalescing कहलाता है।",
+      "explanation_hi": "पास-पास के holes को मिलाकर बड़ा hole बनाना coalescing कहलाता है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "External fragmentation का हल कौन सा है?",
+      "question_text_hi": "External fragmentation का हल कौन सा है?",
+      "options": {
+        "A": {
+          "text": "और disk",
+          "text_hi": "और disk",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Compaction",
+          "text_hi": "Compaction",
+          "is_correct": true
+        },
+        "C": {
+          "text": "और cache",
+          "text_hi": "और cache",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बड़े partition",
+          "text_hi": "बड़े partition",
+          "is_correct": false
+        }
+      },
+      "explanation": "Compaction बिखरे holes को जोड़ता है।",
+      "explanation_hi": "Compaction बिखरे holes को जोड़ता है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Internal fragmentation का हल कौन सा है?",
+      "question_text_hi": "Internal fragmentation का हल कौन सा है?",
+      "options": {
+        "A": {
+          "text": "Variable partition या छोटे partitions का प्रयोग",
+          "text_hi": "Variable partition या छोटे partitions का प्रयोग",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Swapping",
+          "text_hi": "Swapping",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Compaction",
+          "text_hi": "Compaction",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Process के आकार के अनुसार जगह देने से partition के अंदर की बर्बादी घटती है।",
+      "explanation_hi": "Process के आकार के अनुसार जगह देने से partition के अंदर की बर्बादी घटती है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Next fit में खोज कहाँ से शुरू होती है?",
+      "question_text_hi": "Next fit में खोज कहाँ से शुरू होती है?",
+      "options": {
+        "A": {
+          "text": "सूची के आरंभ से",
+          "text_hi": "सूची के आरंभ से",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सबसे बड़े hole से",
+          "text_hi": "सबसे बड़े hole से",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सबसे छोटे hole से",
+          "text_hi": "सबसे छोटे hole से",
+          "is_correct": false
+        },
+        "D": {
+          "text": "पिछले आवंटन की जगह से",
+          "text_hi": "पिछले आवंटन की जगह से",
+          "is_correct": true
+        }
+      },
+      "explanation": "यह पिछली खोज की स्थिति से आगे बढ़ती है।",
+      "explanation_hi": "यह पिछली खोज की स्थिति से आगे बढ़ती है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Next fit का लाभ क्या है?",
+      "question_text_hi": "Next fit का लाभ क्या है?",
+      "options": {
+        "A": {
+          "text": "हर बार शुरुआत से खोजने से बचता है",
+          "text_hi": "हर बार शुरुआत से खोजने से बचता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "सबसे कम बचत देता है",
+          "text_hi": "सबसे कम बचत देता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सबसे बड़ा hole देता है",
+          "text_hi": "सबसे बड़ा hole देता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "इससे memory के शुरुआती भाग में छोटे holes जमा होने की प्रवृत्ति घटती है।",
+      "explanation_hi": "इससे memory के शुरुआती भाग में छोटे holes जमा होने की प्रवृत्ति घटती है।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "कौन सी strategy memory के आरंभ में छोटे holes जमा करने की प्रवृत्ति रखती है?",
+      "question_text_hi": "कौन सी strategy memory के आरंभ में छोटे holes जमा करने की प्रवृत्ति रखती है?",
+      "options": {
+        "A": {
+          "text": "Next fit",
+          "text_hi": "Next fit",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Worst fit",
+          "text_hi": "Worst fit",
+          "is_correct": false
+        },
+        "C": {
+          "text": "First fit",
+          "text_hi": "First fit",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "First fit हमेशा शुरू से खोजता है, इसलिए शुरुआती भाग टुकड़ों में बँटता जाता है।",
+      "explanation_hi": "First fit हमेशा शुरू से खोजता है, इसलिए शुरुआती भाग टुकड़ों में बँटता जाता है।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "50% rule किसके बारे में है?",
+      "question_text_hi": "50% rule किसके बारे में है?",
+      "options": {
+        "A": {
+          "text": "Paging",
+          "text_hi": "Paging",
+          "is_correct": false
+        },
+        "B": {
+          "text": "External fragmentation (हर 2N में से N block खोना)",
+          "text_hi": "External fragmentation (हर 2N में से N block खोना)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "CPU scheduling",
+          "text_hi": "CPU scheduling",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Deadlock",
+          "text_hi": "Deadlock",
+          "is_correct": false
+        }
+      },
+      "explanation": "First fit में N allocated blocks के साथ लगभग 0.5N blocks fragmentation में खोने की अनुभवजन्य बात।",
+      "explanation_hi": "First fit में N allocated blocks के साथ लगभग 0.5N blocks fragmentation में खोने की अनुभवजन्य बात।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Contiguous allocation में relocation और limit registers क्यों जरूरी हैं?",
+      "question_text_hi": "Contiguous allocation में relocation और limit registers क्यों जरूरी हैं?",
+      "options": {
+        "A": {
+          "text": "disk के लिए",
+          "text_hi": "disk के लिए",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Process की जगह और सीमा के संरक्षण के लिए",
+          "text_hi": "Process की जगह और सीमा के संरक्षण के लिए",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कोई जरूरत नहीं",
+          "text_hi": "कोई जरूरत नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU तेज़ करने के लिए",
+          "text_hi": "CPU तेज़ करने के लिए",
+          "is_correct": false
+        }
+      },
+      "explanation": "वे address translation और protection देते हैं।",
+      "explanation_hi": "वे address translation और protection देते हैं।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "medium",
+      "question_text": "Variable partition में process की जगह कौन तय करता है?",
+      "question_text_hi": "Variable partition में process की जगह कौन तय करता है?",
+      "options": {
+        "A": {
+          "text": "OS (allocation strategy से)",
+          "text_hi": "OS (allocation strategy से)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "यूजर",
+          "text_hi": "यूजर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        },
+        "D": {
+          "text": "compiler",
+          "text_hi": "compiler",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS first/best/worst fit जैसी नीति से hole चुनता है।",
+      "explanation_hi": "OS first/best/worst fit जैसी नीति से hole चुनता है।"
+    }
+  ]
+}

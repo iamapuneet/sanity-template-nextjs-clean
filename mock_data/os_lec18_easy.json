@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 18: Paging – Easy Practice (50 प्रश्न)",
+  "slug": "os-lec-18-paging-easy",
+  "description": "Paging पर Easy स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "easy",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1120,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Paging में process को किन बराबर टुकड़ों में बाँटा जाता है?",
+      "question_text_hi": "Paging में process को किन बराबर टुकड़ों में बाँटा जाता है?",
+      "options": {
+        "A": {
+          "text": "Holes",
+          "text_hi": "Holes",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Pages",
+          "text_hi": "Pages",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Frames",
+          "text_hi": "Frames",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Segments",
+          "text_hi": "Segments",
+          "is_correct": false
+        }
+      },
+      "explanation": "Process के बराबर आकार के टुकड़े pages कहलाते हैं।",
+      "explanation_hi": "Process के बराबर आकार के टुकड़े pages कहलाते हैं।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Paging में physical memory को किन बराबर टुकड़ों में बाँटा जाता है?",
+      "question_text_hi": "Paging में physical memory को किन बराबर टुकड़ों में बाँटा जाता है?",
+      "options": {
+        "A": {
+          "text": "Pages",
+          "text_hi": "Pages",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Holes",
+          "text_hi": "Holes",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Segments",
+          "text_hi": "Segments",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Frames",
+          "text_hi": "Frames",
+          "is_correct": true
+        }
+      },
+      "explanation": "Physical memory frames में बँटी होती है।",
+      "explanation_hi": "Physical memory frames में बँटी होती है।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Page size और frame size में क्या संबंध होता है?",
+      "question_text_hi": "Page size और frame size में क्या संबंध होता है?",
+      "options": {
+        "A": {
+          "text": "दोनों बराबर होते हैं",
+          "text_hi": "दोनों बराबर होते हैं",
+          "is_correct": true
+        },
+        "B": {
+          "text": "frame बड़ा होता है",
+          "text_hi": "frame बड़ा होता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "page बड़ा होता है",
+          "text_hi": "page बड़ा होता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई संबंध नहीं",
+          "text_hi": "कोई संबंध नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Paging में page size = frame size।",
+      "explanation_hi": "Paging में page size = frame size।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Paging किस प्रकार की allocation है?",
+      "question_text_hi": "Paging किस प्रकार की allocation है?",
+      "options": {
+        "A": {
+          "text": "Variable केवल",
+          "text_hi": "Variable केवल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Fixed केवल",
+          "text_hi": "Fixed केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Non-contiguous",
+          "text_hi": "Non-contiguous",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Contiguous",
+          "text_hi": "Contiguous",
+          "is_correct": false
+        }
+      },
+      "explanation": "Page किसी भी खाली frame में जा सकता है, इसलिए यह non-contiguous है।",
+      "explanation_hi": "Page किसी भी खाली frame में जा सकता है, इसलिए यह non-contiguous है।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Page table क्या बताता है?",
+      "question_text_hi": "Page table क्या बताता है?",
+      "options": {
+        "A": {
+          "text": "कौन सा page किस frame में है",
+          "text_hi": "कौन सा page किस frame में है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कौन सा hole कितना है",
+          "text_hi": "कौन सा hole कितना है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कौन सी file कहाँ है",
+          "text_hi": "कौन सी file कहाँ है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कौन सा process किस CPU पर है",
+          "text_hi": "कौन सा process किस CPU पर है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Page table page number से frame number का नक्शा देता है।",
+      "explanation_hi": "Page table page number से frame number का नक्शा देता है।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Paging में किस fragmentation की समस्या नहीं होती?",
+      "question_text_hi": "Paging में किस fragmentation की समस्या नहीं होती?",
+      "options": {
+        "A": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Internal fragmentation",
+          "text_hi": "Internal fragmentation",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोनों",
+          "text_hi": "दोनों",
+          "is_correct": false
+        },
+        "D": {
+          "text": "External fragmentation",
+          "text_hi": "External fragmentation",
+          "is_correct": true
+        }
+      },
+      "explanation": "Paging में external fragmentation नहीं होती।",
+      "explanation_hi": "Paging में external fragmentation नहीं होती।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Paging में internal fragmentation कहाँ हो सकती है?",
+      "question_text_hi": "Paging में internal fragmentation कहाँ हो सकती है?",
+      "options": {
+        "A": {
+          "text": "कहीं नहीं",
+          "text_hi": "कहीं नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "पहले page में",
+          "text_hi": "पहले page में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "आख़िरी page में",
+          "text_hi": "आख़िरी page में",
+          "is_correct": true
+        },
+        "D": {
+          "text": "हर page में पूरी",
+          "text_hi": "हर page में पूरी",
+          "is_correct": false
+        }
+      },
+      "explanation": "Process का आकार page size का गुणज न हो तो आख़िरी page में थोड़ी जगह बेकार जाती है।",
+      "explanation_hi": "Process का आकार page size का गुणज न हो तो आख़िरी page में थोड़ी जगह बेकार जाती है।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "आख़िरी page में औसत internal fragmentation कितना माना जाता है?",
+      "question_text_hi": "आख़िरी page में औसत internal fragmentation कितना माना जाता है?",
+      "options": {
+        "A": {
+          "text": "एक पूरा page",
+          "text_hi": "एक पूरा page",
+          "is_correct": false
+        },
+        "B": {
+          "text": "लगभग आधा page",
+          "text_hi": "लगभग आधा page",
+          "is_correct": true
+        },
+        "C": {
+          "text": "दो pages",
+          "text_hi": "दो pages",
+          "is_correct": false
+        },
+        "D": {
+          "text": "शून्य",
+          "text_hi": "शून्य",
+          "is_correct": false
+        }
+      },
+      "explanation": "औसतन अंतिम page का लगभग आधा हिस्सा बर्बाद होता है।",
+      "explanation_hi": "औसतन अंतिम page का लगभग आधा हिस्सा बर्बाद होता है।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Paging की एक कमी क्या है?",
+      "question_text_hi": "Paging की एक कमी क्या है?",
+      "options": {
+        "A": {
+          "text": "कोई कमी नहीं",
+          "text_hi": "कोई कमी नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Page table के कारण अतिरिक्त memory और extra access",
+          "text_hi": "Page table के कारण अतिरिक्त memory और extra access",
+          "is_correct": true
+        },
+        "C": {
+          "text": "External fragmentation",
+          "text_hi": "External fragmentation",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Non-contiguous होना",
+          "text_hi": "Non-contiguous होना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Page table memory खाता है और address translation में extra access लगता है।",
+      "explanation_hi": "Page table memory खाता है और address translation में extra access लगता है।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Logical address किन दो भागों से बनता है?",
+      "question_text_hi": "Logical address किन दो भागों से बनता है?",
+      "options": {
+        "A": {
+          "text": "Base और limit",
+          "text_hi": "Base और limit",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Tag और index",
+          "text_hi": "Tag और index",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Page number और page offset",
+          "text_hi": "Page number और page offset",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Frame number और segment",
+          "text_hi": "Frame number और segment",
+          "is_correct": false
+        }
+      },
+      "explanation": "Logical address = page number (p) + page offset (d)।",
+      "explanation_hi": "Logical address = page number (p) + page offset (d)।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Physical address किन दो भागों से बनता है?",
+      "question_text_hi": "Physical address किन दो भागों से बनता है?",
+      "options": {
+        "A": {
+          "text": "Base और limit",
+          "text_hi": "Base और limit",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Tag और index",
+          "text_hi": "Tag और index",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Page number और offset",
+          "text_hi": "Page number और offset",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Frame number और offset",
+          "text_hi": "Frame number और offset",
+          "is_correct": true
+        }
+      },
+      "explanation": "Physical address = frame number (f) + offset (d)।",
+      "explanation_hi": "Physical address = frame number (f) + offset (d)।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Page number किसकी index का काम करता है?",
+      "question_text_hi": "Page number किसकी index का काम करता है?",
+      "options": {
+        "A": {
+          "text": "Page table की",
+          "text_hi": "Page table की",
+          "is_correct": true
+        },
+        "B": {
+          "text": "cache की केवल",
+          "text_hi": "cache की केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "TLB की केवल",
+          "text_hi": "TLB की केवल",
+          "is_correct": false
+        },
+        "D": {
+          "text": "disk की",
+          "text_hi": "disk की",
+          "is_correct": false
+        }
+      },
+      "explanation": "Page number से page table में सही entry मिलती है।",
+      "explanation_hi": "Page number से page table में सही entry मिलती है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Page offset का उपयोग क्या है?",
+      "question_text_hi": "Page offset का उपयोग क्या है?",
+      "options": {
+        "A": {
+          "text": "page number बताना",
+          "text_hi": "page number बताना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "process बताना",
+          "text_hi": "process बताना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Page के भीतर बाइट की स्थिति बताना",
+          "text_hi": "Page के भीतर बाइट की स्थिति बताना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "frame number बताना",
+          "text_hi": "frame number बताना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Offset page या frame के अंदर की स्थिति है, जो translation में नहीं बदलती।",
+      "explanation_hi": "Offset page या frame के अंदर की स्थिति है, जो translation में नहीं बदलती।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "यदि logical address space 2^m और page size 2^n है, तो offset कितने bits का होगा?",
+      "question_text_hi": "यदि logical address space 2^m और page size 2^n है, तो offset कितने bits का होगा?",
+      "options": {
+        "A": {
+          "text": "m − n",
+          "text_hi": "m − n",
+          "is_correct": false
+        },
+        "B": {
+          "text": "n",
+          "text_hi": "n",
+          "is_correct": true
+        },
+        "C": {
+          "text": "m + n",
+          "text_hi": "m + n",
+          "is_correct": false
+        },
+        "D": {
+          "text": "m",
+          "text_hi": "m",
+          "is_correct": false
+        }
+      },
+      "explanation": "Offset के लिए n bits चाहिए।",
+      "explanation_hi": "Offset के लिए n bits चाहिए।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "यदि logical address space 2^m और page size 2^n है, तो page number कितने bits का होगा?",
+      "question_text_hi": "यदि logical address space 2^m और page size 2^n है, तो page number कितने bits का होगा?",
+      "options": {
+        "A": {
+          "text": "m − n",
+          "text_hi": "m − n",
+          "is_correct": true
+        },
+        "B": {
+          "text": "m",
+          "text_hi": "m",
+          "is_correct": false
+        },
+        "C": {
+          "text": "n",
+          "text_hi": "n",
+          "is_correct": false
+        },
+        "D": {
+          "text": "m + n",
+          "text_hi": "m + n",
+          "is_correct": false
+        }
+      },
+      "explanation": "Page number bits = m − n।",
+      "explanation_hi": "Page number bits = m − n।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "32-bit logical address और 4 KB page में offset कितने bits का होगा?",
+      "question_text_hi": "32-bit logical address और 4 KB page में offset कितने bits का होगा?",
+      "options": {
+        "A": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": false
+        },
+        "B": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": false
+        },
+        "C": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "D": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": true
+        }
+      },
+      "explanation": "4 KB = 2^12, इसलिए offset 12 bits।",
+      "explanation_hi": "4 KB = 2^12, इसलिए offset 12 bits।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "32-bit logical address और 4 KB page में page number कितने bits का होगा?",
+      "question_text_hi": "32-bit logical address और 4 KB page में page number कितने bits का होगा?",
+      "options": {
+        "A": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "B": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": false
+        },
+        "C": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": true
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '20' है। 32 − 12 = 20 bits।",
+      "explanation_hi": "सही उत्तर '20' है। 32 − 12 = 20 bits।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "32-bit logical address और 4 KB page में page table में कितने entries होंगे?",
+      "question_text_hi": "32-bit logical address और 4 KB page में page table में कितने entries होंगे?",
+      "options": {
+        "A": {
+          "text": "2^20",
+          "text_hi": "2^20",
+          "is_correct": true
+        },
+        "B": {
+          "text": "2^10",
+          "text_hi": "2^10",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2^12",
+          "text_hi": "2^12",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2^32",
+          "text_hi": "2^32",
+          "is_correct": false
+        }
+      },
+      "explanation": "Entries = 2^(page number bits) = 2^20।",
+      "explanation_hi": "Entries = 2^(page number bits) = 2^20।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "10 KB के process के लिए page size 4 KB हो तो कितने pages चाहिए?",
+      "question_text_hi": "10 KB के process के लिए page size 4 KB हो तो कितने pages चाहिए?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '3' है। ceil(10/4) = 3 pages।",
+      "explanation_hi": "सही उत्तर '3' है। ceil(10/4) = 3 pages।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Pages की संख्या निकालने का सूत्र क्या है?",
+      "question_text_hi": "Pages की संख्या निकालने का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "text": "page size − process size",
+          "text_hi": "page size − process size",
+          "is_correct": false
+        },
+        "B": {
+          "text": "process size × page size",
+          "text_hi": "process size × page size",
+          "is_correct": false
+        },
+        "C": {
+          "text": "process size + page size",
+          "text_hi": "process size + page size",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process size / page size (ऊपर की ओर पूर्णांक)",
+          "text_hi": "Process size / page size (ऊपर की ओर पूर्णांक)",
+          "is_correct": true
+        }
+      },
+      "explanation": "Pages = ceil(process size / page size)।",
+      "explanation_hi": "Pages = ceil(process size / page size)।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "TLB का पूरा नाम क्या है?",
+      "question_text_hi": "TLB का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Table Lookup Buffer",
+          "text_hi": "Table Lookup Buffer",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Translation Lookaside Buffer",
+          "text_hi": "Translation Lookaside Buffer",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Time Lookup Buffer",
+          "text_hi": "Time Lookup Buffer",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Translation Load Block",
+          "text_hi": "Translation Load Block",
+          "is_correct": false
+        }
+      },
+      "explanation": "TLB = Translation Lookaside Buffer।",
+      "explanation_hi": "TLB = Translation Lookaside Buffer।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "TLB क्या है?",
+      "question_text_hi": "TLB क्या है?",
+      "options": {
+        "A": {
+          "text": "एक नेटवर्क buffer",
+          "text_hi": "एक नेटवर्क buffer",
+          "is_correct": false
+        },
+        "B": {
+          "text": "एक बड़ी हार्ड डिस्क",
+          "text_hi": "एक बड़ी हार्ड डिस्क",
+          "is_correct": false
+        },
+        "C": {
+          "text": "एक प्रकार की ROM",
+          "text_hi": "एक प्रकार की ROM",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Page table के हाल के entries रखने वाली तेज़ cache",
+          "text_hi": "Page table के हाल के entries रखने वाली तेज़ cache",
+          "is_correct": true
+        }
+      },
+      "explanation": "TLB translation की गति बढ़ाने वाली छोटी तेज़ cache है।",
+      "explanation_hi": "TLB translation की गति बढ़ाने वाली छोटी तेज़ cache है।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "TLB में entry मिल जाना क्या कहलाता है?",
+      "question_text_hi": "TLB में entry मिल जाना क्या कहलाता है?",
+      "options": {
+        "A": {
+          "text": "Page fault",
+          "text_hi": "Page fault",
+          "is_correct": false
+        },
+        "B": {
+          "text": "TLB miss",
+          "text_hi": "TLB miss",
+          "is_correct": false
+        },
+        "C": {
+          "text": "TLB hit",
+          "text_hi": "TLB hit",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Trap",
+          "text_hi": "Trap",
+          "is_correct": false
+        }
+      },
+      "explanation": "Entry मिलने पर TLB hit होता है।",
+      "explanation_hi": "Entry मिलने पर TLB hit होता है।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "TLB में entry न मिलना क्या कहलाता है?",
+      "question_text_hi": "TLB में entry न मिलना क्या कहलाता है?",
+      "options": {
+        "A": {
+          "text": "TLB miss",
+          "text_hi": "TLB miss",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Segment fault",
+          "text_hi": "Segment fault",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Page hit",
+          "text_hi": "Page hit",
+          "is_correct": false
+        },
+        "D": {
+          "text": "TLB hit",
+          "text_hi": "TLB hit",
+          "is_correct": false
+        }
+      },
+      "explanation": "न मिलने पर TLB miss होता है।",
+      "explanation_hi": "न मिलने पर TLB miss होता है।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "TLB miss पर क्या करना पड़ता है?",
+      "question_text_hi": "TLB miss पर क्या करना पड़ता है?",
+      "options": {
+        "A": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "disk पर जाना हमेशा",
+          "text_hi": "disk पर जाना हमेशा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Memory में page table पढ़ना",
+          "text_hi": "Memory में page table पढ़ना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "process रोकना",
+          "text_hi": "process रोकना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Miss होने पर page table memory से पढ़ना पड़ता है।",
+      "explanation_hi": "Miss होने पर page table memory से पढ़ना पड़ता है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "EAT का पूरा नाम क्या है?",
+      "question_text_hi": "EAT का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Effective Address Table",
+          "text_hi": "Effective Address Table",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Efficient Access Table",
+          "text_hi": "Efficient Access Table",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Estimated Address Time",
+          "text_hi": "Estimated Address Time",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Effective Access Time",
+          "text_hi": "Effective Access Time",
+          "is_correct": true
+        }
+      },
+      "explanation": "EAT = Effective Access Time।",
+      "explanation_hi": "EAT = Effective Access Time।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "TLB के साथ single-level paging में EAT का सूत्र क्या है?",
+      "question_text_hi": "TLB के साथ single-level paging में EAT का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "text": "h × (ttlb + tmem) + (1 − h) × (ttlb + 2·tmem)",
+          "text_hi": "h × (ttlb + tmem) + (1 − h) × (ttlb + 2·tmem)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "h × tmem",
+          "text_hi": "h × tmem",
+          "is_correct": false
+        },
+        "C": {
+          "text": "h + (1 − h)",
+          "text_hi": "h + (1 − h)",
+          "is_correct": false
+        },
+        "D": {
+          "text": "ttlb + tmem",
+          "text_hi": "ttlb + tmem",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह सूत्र hit और miss दोनों स्थितियों की औसत देता है।",
+      "explanation_hi": "यह सूत्र hit और miss दोनों स्थितियों की औसत देता है।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "उदाहरण: h = 0.8, t_tlb = 20 ns, t_mem = 100 ns पर EAT कितना होगा?",
+      "question_text_hi": "उदाहरण: h = 0.8, t_tlb = 20 ns, t_mem = 100 ns पर EAT कितना होगा?",
+      "options": {
+        "A": {
+          "text": "100 ns",
+          "text_hi": "100 ns",
+          "is_correct": false
+        },
+        "B": {
+          "text": "140 ns",
+          "text_hi": "140 ns",
+          "is_correct": true
+        },
+        "C": {
+          "text": "220 ns",
+          "text_hi": "220 ns",
+          "is_correct": false
+        },
+        "D": {
+          "text": "120 ns",
+          "text_hi": "120 ns",
+          "is_correct": false
+        }
+      },
+      "explanation": "0.8×120 + 0.2×220 = 96 + 44 = 140 ns।",
+      "explanation_hi": "0.8×120 + 0.2×220 = 96 + 44 = 140 ns।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "TLB hit पर कुल memory access कितने होते हैं (single-level paging)?",
+      "question_text_hi": "TLB hit पर कुल memory access कितने होते हैं (single-level paging)?",
+      "options": {
+        "A": {
+          "text": "शून्य",
+          "text_hi": "शून्य",
+          "is_correct": false
+        },
+        "B": {
+          "text": "तीन",
+          "text_hi": "तीन",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दो",
+          "text_hi": "दो",
+          "is_correct": false
+        },
+        "D": {
+          "text": "एक (data के लिए)",
+          "text_hi": "एक (data के लिए)",
+          "is_correct": true
+        }
+      },
+      "explanation": "Hit पर page table नहीं पढ़ना पड़ता, केवल data memory access होता है।",
+      "explanation_hi": "Hit पर page table नहीं पढ़ना पड़ता, केवल data memory access होता है।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "TLB miss पर कुल memory access कितने होते हैं (single-level paging)?",
+      "question_text_hi": "TLB miss पर कुल memory access कितने होते हैं (single-level paging)?",
+      "options": {
+        "A": {
+          "text": "तीन",
+          "text_hi": "तीन",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दो (page table + data)",
+          "text_hi": "दो (page table + data)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "शून्य",
+          "text_hi": "शून्य",
+          "is_correct": false
+        },
+        "D": {
+          "text": "एक",
+          "text_hi": "एक",
+          "is_correct": false
+        }
+      },
+      "explanation": "Miss पर page table और फिर data, कुल दो access।",
+      "explanation_hi": "Miss पर page table और फिर data, कुल दो access।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Hit ratio का मान 1 के जितना पास हो, EAT पर क्या असर होगा?",
+      "question_text_hi": "Hit ratio का मान 1 के जितना पास हो, EAT पर क्या असर होगा?",
+      "options": {
+        "A": {
+          "text": "EAT कम होगा",
+          "text_hi": "EAT कम होगा",
+          "is_correct": true
+        },
+        "B": {
+          "text": "EAT बढ़ेगा",
+          "text_hi": "EAT बढ़ेगा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "शून्य होगा",
+          "text_hi": "शून्य होगा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई असर नहीं",
+          "text_hi": "कोई असर नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "अधिक hits का अर्थ कम बार page table पढ़ना है।",
+      "explanation_hi": "अधिक hits का अर्थ कम बार page table पढ़ना है।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Segmentation में process को किन टुकड़ों में बाँटा जाता है?",
+      "question_text_hi": "Segmentation में process को किन टुकड़ों में बाँटा जाता है?",
+      "options": {
+        "A": {
+          "text": "केवल holes",
+          "text_hi": "केवल holes",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल frames",
+          "text_hi": "केवल frames",
+          "is_correct": false
+        },
+        "C": {
+          "text": "तार्किक टुकड़े (code, data, stack)",
+          "text_hi": "तार्किक टुकड़े (code, data, stack)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "बराबर आकार के टुकड़े",
+          "text_hi": "बराबर आकार के टुकड़े",
+          "is_correct": false
+        }
+      },
+      "explanation": "Segmentation तार्किक विभाजन है।",
+      "explanation_hi": "Segmentation तार्किक विभाजन है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Segments के आकार कैसे होते हैं?",
+      "question_text_hi": "Segments के आकार कैसे होते हैं?",
+      "options": {
+        "A": {
+          "text": "सभी बराबर",
+          "text_hi": "सभी बराबर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हमेशा 1 KB",
+          "text_hi": "हमेशा 1 KB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "अलग-अलग",
+          "text_hi": "अलग-अलग",
+          "is_correct": true
+        },
+        "D": {
+          "text": "हमेशा 4 KB",
+          "text_hi": "हमेशा 4 KB",
+          "is_correct": false
+        }
+      },
+      "explanation": "Segments का आकार भिन्न-भिन्न हो सकता है।",
+      "explanation_hi": "Segments का आकार भिन्न-भिन्न हो सकता है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Paging किस प्रकार का बँटवारा है?",
+      "question_text_hi": "Paging किस प्रकार का बँटवारा है?",
+      "options": {
+        "A": {
+          "text": "दोनों",
+          "text_hi": "दोनों",
+          "is_correct": false
+        },
+        "B": {
+          "text": "भौतिक (physical)",
+          "text_hi": "भौतिक (physical)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "तार्किक (logical)",
+          "text_hi": "तार्किक (logical)",
+          "is_correct": false
+        }
+      },
+      "explanation": "Paging भौतिक बँटवारा है, segmentation तार्किक।",
+      "explanation_hi": "Paging भौतिक बँटवारा है, segmentation तार्किक।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Segmentation किस प्रकार का बँटवारा है?",
+      "question_text_hi": "Segmentation किस प्रकार का बँटवारा है?",
+      "options": {
+        "A": {
+          "text": "दोनों",
+          "text_hi": "दोनों",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "भौतिक (physical)",
+          "text_hi": "भौतिक (physical)",
+          "is_correct": false
+        },
+        "D": {
+          "text": "तार्किक (logical)",
+          "text_hi": "तार्किक (logical)",
+          "is_correct": true
+        }
+      },
+      "explanation": "Segmentation प्रोग्राम की तार्किक संरचना पर आधारित है।",
+      "explanation_hi": "Segmentation प्रोग्राम की तार्किक संरचना पर आधारित है।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "परीक्षा में कौन से numerical बार-बार पूछे जाते हैं?",
+      "question_text_hi": "परीक्षा में कौन से numerical बार-बार पूछे जाते हैं?",
+      "options": {
+        "A": {
+          "text": "Logical address के bits, TLB से EAT",
+          "text_hi": "Logical address के bits, TLB से EAT",
+          "is_correct": true
+        },
+        "B": {
+          "text": "CPU scheduling केवल",
+          "text_hi": "CPU scheduling केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "disk केवल",
+          "text_hi": "disk केवल",
+          "is_correct": false
+        },
+        "D": {
+          "text": "deadlock केवल",
+          "text_hi": "deadlock केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "शिक्षक के अनुसार page number/offset bits और EAT सबसे अधिक आते हैं।",
+      "explanation_hi": "शिक्षक के अनुसार page number/offset bits और EAT सबसे अधिक आते हैं।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "'Paging में कौन सी fragmentation होती है?' का उत्तर क्या है?",
+      "question_text_hi": "'Paging में कौन सी fragmentation होती है?' का उत्तर क्या है?",
+      "options": {
+        "A": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Internal (आख़िरी page में)",
+          "text_hi": "Internal (आख़िरी page में)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "दोनों बराबर",
+          "text_hi": "दोनों बराबर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "External",
+          "text_hi": "External",
+          "is_correct": false
+        }
+      },
+      "explanation": "Paging में केवल अंतिम page में internal fragmentation संभव है।",
+      "explanation_hi": "Paging में केवल अंतिम page में internal fragmentation संभव है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "कौन सी memory allocation में external fragmentation नहीं होती?",
+      "question_text_hi": "कौन सी memory allocation में external fragmentation नहीं होती?",
+      "options": {
+        "A": {
+          "text": "Variable partition",
+          "text_hi": "Variable partition",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Contiguous",
+          "text_hi": "Contiguous",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सभी में होती है",
+          "text_hi": "सभी में होती है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Paging",
+          "text_hi": "Paging",
+          "is_correct": true
+        }
+      },
+      "explanation": "Paging में बराबर आकार के frames होने से external fragmentation नहीं होती।",
+      "explanation_hi": "Paging में बराबर आकार के frames होने से external fragmentation नहीं होती।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Page table का आकार किस पर निर्भर करता है?",
+      "question_text_hi": "Page table का आकार किस पर निर्भर करता है?",
+      "options": {
+        "A": {
+          "text": "Entries की संख्या और प्रति entry का आकार",
+          "text_hi": "Entries की संख्या और प्रति entry का आकार",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल process का नाम",
+          "text_hi": "केवल process का नाम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल CPU",
+          "text_hi": "केवल CPU",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल disk",
+          "text_hi": "केवल disk",
+          "is_correct": false
+        }
+      },
+      "explanation": "आकार = entries × entry size।",
+      "explanation_hi": "आकार = entries × entry size।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Page table किसके लिए memory में रखा जाता है?",
+      "question_text_hi": "Page table किसके लिए memory में रखा जाता है?",
+      "options": {
+        "A": {
+          "text": "केवल disk के लिए",
+          "text_hi": "केवल disk के लिए",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल cache के लिए",
+          "text_hi": "केवल cache के लिए",
+          "is_correct": false
+        },
+        "C": {
+          "text": "हर process के लिए",
+          "text_hi": "हर process के लिए",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल OS के लिए",
+          "text_hi": "केवल OS के लिए",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर process का अपना page table होता है।",
+      "explanation_hi": "हर process का अपना page table होता है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "यदि page size बहुत छोटा हो, तो page table पर क्या असर होगा?",
+      "question_text_hi": "यदि page size बहुत छोटा हो, तो page table पर क्या असर होगा?",
+      "options": {
+        "A": {
+          "text": "Page table बड़ा होगा",
+          "text_hi": "Page table बड़ा होगा",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कोई असर नहीं",
+          "text_hi": "कोई असर नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "शून्य होगा",
+          "text_hi": "शून्य होगा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Page table छोटा होगा",
+          "text_hi": "Page table छोटा होगा",
+          "is_correct": false
+        }
+      },
+      "explanation": "छोटे pages से pages की संख्या और entries बढ़ती हैं।",
+      "explanation_hi": "छोटे pages से pages की संख्या और entries बढ़ती हैं।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "यदि page size बहुत बड़ा हो, तो किसकी बर्बादी बढ़ेगी?",
+      "question_text_hi": "यदि page size बहुत बड़ा हो, तो किसकी बर्बादी बढ़ेगी?",
+      "options": {
+        "A": {
+          "text": "Page table केवल",
+          "text_hi": "Page table केवल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU time",
+          "text_hi": "CPU time",
+          "is_correct": false
+        },
+        "C": {
+          "text": "External fragmentation",
+          "text_hi": "External fragmentation",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Internal fragmentation",
+          "text_hi": "Internal fragmentation",
+          "is_correct": true
+        }
+      },
+      "explanation": "बड़े pages में आख़िरी page की बर्बादी अधिक हो सकती है।",
+      "explanation_hi": "बड़े pages में आख़िरी page की बर्बादी अधिक हो सकती है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Page 3, frame 7 में है और page size 1000 बाइट है। logical 3×1000 + 40 का physical address क्या होगा?",
+      "question_text_hi": "Page 3, frame 7 में है और page size 1000 बाइट है। logical 3×1000 + 40 का physical address क्या होगा?",
+      "options": {
+        "A": {
+          "text": "3040",
+          "text_hi": "3040",
+          "is_correct": false
+        },
+        "B": {
+          "text": "7040",
+          "text_hi": "7040",
+          "is_correct": true
+        },
+        "C": {
+          "text": "7000",
+          "text_hi": "7000",
+          "is_correct": false
+        },
+        "D": {
+          "text": "10040",
+          "text_hi": "10040",
+          "is_correct": false
+        }
+      },
+      "explanation": "Frame 7 × 1000 + offset 40 = 7040।",
+      "explanation_hi": "Frame 7 × 1000 + offset 40 = 7040।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Page number और offset में से translation में कौन बदलता है?",
+      "question_text_hi": "Page number और offset में से translation में कौन बदलता है?",
+      "options": {
+        "A": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Offset",
+          "text_hi": "Offset",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Page number → frame number",
+          "text_hi": "Page number → frame number",
+          "is_correct": true
+        },
+        "D": {
+          "text": "दोनों",
+          "text_hi": "दोनों",
+          "is_correct": false
+        }
+      },
+      "explanation": "Offset वही रहता है; केवल page number को frame number से बदला जाता है।",
+      "explanation_hi": "Offset वही रहता है; केवल page number को frame number से बदला जाता है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Page table की entry में मुख्य रूप से क्या होता है?",
+      "question_text_hi": "Page table की entry में मुख्य रूप से क्या होता है?",
+      "options": {
+        "A": {
+          "text": "file का नाम",
+          "text_hi": "file का नाम",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Frame number",
+          "text_hi": "Frame number",
+          "is_correct": true
+        },
+        "C": {
+          "text": "disk का नाम",
+          "text_hi": "disk का नाम",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process का नाम",
+          "text_hi": "Process का नाम",
+          "is_correct": false
+        }
+      },
+      "explanation": "Entry में संबंधित page का frame number रहता है।",
+      "explanation_hi": "Entry में संबंधित page का frame number रहता है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Pages और frames का आकार 2 की घात क्यों रखा जाता है?",
+      "question_text_hi": "Pages और frames का आकार 2 की घात क्यों रखा जाता है?",
+      "options": {
+        "A": {
+          "text": "Address को सीधे bits में बाँटने के लिए",
+          "text_hi": "Address को सीधे bits में बाँटने के लिए",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कोई कारण नहीं",
+          "text_hi": "कोई कारण नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "disk की मांग",
+          "text_hi": "disk की मांग",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU की मांग",
+          "text_hi": "CPU की मांग",
+          "is_correct": false
+        }
+      },
+      "explanation": "2 की घात होने से page number और offset bits में अलग हो जाते हैं।",
+      "explanation_hi": "2 की घात होने से page number और offset bits में अलग हो जाते हैं।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Non-contiguous allocation का मतलब क्या है?",
+      "question_text_hi": "Non-contiguous allocation का मतलब क्या है?",
+      "options": {
+        "A": {
+          "text": "Process एक ही अखंड खंड में रहे",
+          "text_hi": "Process एक ही अखंड खंड में रहे",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Process disk पर रहे",
+          "text_hi": "Process disk पर रहे",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Process नहीं चले",
+          "text_hi": "Process नहीं चले",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process के हिस्से memory में अलग-अलग जगह रह सकते हैं",
+          "text_hi": "Process के हिस्से memory में अलग-अलग जगह रह सकते हैं",
+          "is_correct": true
+        }
+      },
+      "explanation": "Paging में pages बिखरे हुए frames में रखे जा सकते हैं।",
+      "explanation_hi": "Paging में pages बिखरे हुए frames में रखे जा सकते हैं।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Page table किस address को किसमें बदलने में मदद करता है?",
+      "question_text_hi": "Page table किस address को किसमें बदलने में मदद करता है?",
+      "options": {
+        "A": {
+          "text": "IP को MAC में",
+          "text_hi": "IP को MAC में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Physical को logical में केवल",
+          "text_hi": "Physical को logical में केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Logical को physical में",
+          "text_hi": "Logical को physical में",
+          "is_correct": true
+        },
+        "D": {
+          "text": "File को disk में",
+          "text_hi": "File को disk में",
+          "is_correct": false
+        }
+      },
+      "explanation": "Page table logical address को physical address में बदलने का साधन है।",
+      "explanation_hi": "Page table logical address को physical address में बदलने का साधन है।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "TLB किसके सहारे गति देता है?",
+      "question_text_hi": "TLB किसके सहारे गति देता है?",
+      "options": {
+        "A": {
+          "text": "हाल के translations को याद रखकर",
+          "text_hi": "हाल के translations को याद रखकर",
+          "is_correct": true
+        },
+        "B": {
+          "text": "disk को तेज़ करके",
+          "text_hi": "disk को तेज़ करके",
+          "is_correct": false
+        },
+        "C": {
+          "text": "memory बढ़ाकर",
+          "text_hi": "memory बढ़ाकर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU बदलकर",
+          "text_hi": "CPU बदलकर",
+          "is_correct": false
+        }
+      },
+      "explanation": "TLB हाल के page→frame mappings रखता है।",
+      "explanation_hi": "TLB हाल के page→frame mappings रखता है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "easy",
+      "question_text": "Logical address में 8 KB page का offset कितने bits का होगा?",
+      "question_text_hi": "Logical address में 8 KB page का offset कितने bits का होगा?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "D": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": true
+        }
+      },
+      "explanation": "8 KB = 2^13, इसलिए 13 bits।",
+      "explanation_hi": "8 KB = 2^13, इसलिए 13 bits।"
+    }
+  ]
+}

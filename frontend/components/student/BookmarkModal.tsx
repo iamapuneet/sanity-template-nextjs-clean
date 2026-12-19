@@ -1,5 +1,6 @@
 'use client'
 
+import QuestionMedia from '@/components/QuestionMedia'
 import React, { useState, useEffect, useMemo } from 'react'
 import Link from 'next/link'
 import { Icons } from '@/components/admin/Icons'
@@ -418,6 +419,7 @@ export default function BookmarkModal({
                           {b.question_text_hi || b.question_text}
                         </div>
                       )}
+                    <QuestionMedia media={(b as any).question_media} />
                   </div>
 
                   {/* Options Grid */}
@@ -503,6 +505,7 @@ export default function BookmarkModal({
                                 {b.explanation_hi || b.explanation}
                               </p>
                             )}
+                          <QuestionMedia media={(b as any).explanation_media} className="pt-1.5" />
                         </div>
                       )}
                     </div>

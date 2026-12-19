@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 4: प्रोसेस और प्रोसेस स्टेट्स – Hard Practice (50 प्रश्न)",
+  "slug": "os-lec-04-process-and-states-hard",
+  "description": "प्रोसेस और प्रोसेस स्टेट्स पर Hard स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "hard",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1106,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "कथन: (1) Ready → Running dispatcher करता है (2) Wait → Running सीधे संभव है (3) Running → Ready preemption में होता है। कौन से कथन सही हैं?",
+      "question_text_hi": "कथन: (1) Ready → Running dispatcher करता है (2) Wait → Running सीधे संभव है (3) Running → Ready preemption में होता है। कौन से कथन सही हैं?",
+      "options": {
+        "A": {
+          "text": "केवल 1 और 3",
+          "text_hi": "केवल 1 और 3",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल 1 और 2",
+          "text_hi": "केवल 1 और 2",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल 2 और 3",
+          "text_hi": "केवल 2 और 3",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1, 2 और 3",
+          "text_hi": "1, 2 और 3",
+          "is_correct": false
+        }
+      },
+      "explanation": "Wait से Running सीधे संभव नहीं है; Ready से Running dispatch और Running से Ready preemption होते हैं।",
+      "explanation_hi": "Wait से Running सीधे संभव नहीं है; Ready से Running dispatch और Running से Ready preemption होते हैं।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "5-state मॉडल में कितने संक्रमण ऐसे हैं जिनमें Running state शामिल है?",
+      "question_text_hi": "5-state मॉडल में कितने संक्रमण ऐसे हैं जिनमें Running state शामिल है?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        }
+      },
+      "explanation": "Ready→Running, Running→Ready, Running→Wait, Running→Terminated — कुल 4 संक्रमण Running से जुड़े हैं।",
+      "explanation_hi": "Ready→Running, Running→Ready, Running→Wait, Running→Terminated — कुल 4 संक्रमण Running से जुड़े हैं।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "5-state मॉडल में कितने संक्रमण Ready state में प्रवेश करते हैं?",
+      "question_text_hi": "5-state मॉडल में कितने संक्रमण Ready state में प्रवेश करते हैं?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "D": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        }
+      },
+      "explanation": "New→Ready, Running→Ready और Wait→Ready — तीन संक्रमण Ready में प्रवेश करते हैं।",
+      "explanation_hi": "New→Ready, Running→Ready और Wait→Ready — तीन संक्रमण Ready में प्रवेश करते हैं।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "किसी सिस्टम में 6 processes हैं और 2 CPU हैं। एक ही समय में Running की अधिकतम संख्या क्या है?",
+      "question_text_hi": "किसी सिस्टम में 6 processes हैं और 2 CPU हैं। एक ही समय में Running की अधिकतम संख्या क्या है?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        }
+      },
+      "explanation": "दो CPU होने से अधिकतम 2 processes एक साथ Running हो सकते हैं।",
+      "explanation_hi": "दो CPU होने से अधिकतम 2 processes एक साथ Running हो सकते हैं।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "एक सिस्टम में 6 processes और 2 CPU हैं तथा दोनों CPU पर process चल रहे हैं। Ready और Wait की अधिकतम कुल संख्या क्या होगी?",
+      "question_text_hi": "एक सिस्टम में 6 processes और 2 CPU हैं तथा दोनों CPU पर process चल रहे हैं। Ready और Wait की अधिकतम कुल संख्या क्या होगी?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "C": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल 6 में से 2 Running हैं, इसलिए Ready + Wait कुल अधिकतम 4।",
+      "explanation_hi": "कुल 6 में से 2 Running हैं, इसलिए Ready + Wait कुल अधिकतम 4।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "एक सिस्टम में 10 processes हैं और कोई process New या Terminated में नहीं है। कुल कितने processes Ready, Running या Wait में बँटे होंगे?",
+      "question_text_hi": "एक सिस्टम में 10 processes हैं और कोई process New या Terminated में नहीं है। कुल कितने processes Ready, Running या Wait में बँटे होंगे?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": true
+        },
+        "D": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        }
+      },
+      "explanation": "कोई process New/Terminated नहीं है, इसलिए सभी 10 इन्हीं तीन states में बँटे होंगे।",
+      "explanation_hi": "कोई process New/Terminated नहीं है, इसलिए सभी 10 इन्हीं तीन states में बँटे होंगे।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "एक सिस्टम में केवल 3 processes हैं, 1 CPU है और कोई process Wait में नहीं है। यदि एक Running है, तो Ready में कितने होंगे?",
+      "question_text_hi": "एक सिस्टम में केवल 3 processes हैं, 1 CPU है और कोई process Wait में नहीं है। यदि एक Running है, तो Ready में कितने होंगे?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        },
+        "B": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "D": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल 3 में से 1 Running है और Wait में कोई नहीं, इसलिए शेष 2 Ready।",
+      "explanation_hi": "कुल 3 में से 1 Running है और Wait में कोई नहीं, इसलिए शेष 2 Ready।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "यदि सभी processes I/O की प्रतीक्षा में Wait state में हों, तो CPU और Ready queue की स्थिति क्या होगी?",
+      "question_text_hi": "यदि सभी processes I/O की प्रतीक्षा में Wait state में हों, तो CPU और Ready queue की स्थिति क्या होगी?",
+      "options": {
+        "A": {
+          "text": "Ready queue भरी",
+          "text_hi": "Ready queue भरी",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दोनों बंद",
+          "text_hi": "दोनों बंद",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU व्यस्त",
+          "text_hi": "CPU व्यस्त",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU idle और Ready queue खाली",
+          "text_hi": "CPU idle और Ready queue खाली",
+          "is_correct": true
+        }
+      },
+      "explanation": "कोई process तैयार नहीं, इसलिए Ready queue खाली और CPU idle।",
+      "explanation_hi": "कोई process तैयार नहीं, इसलिए Ready queue खाली और CPU idle।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "7-state मॉडल में कौन सा संक्रमण संभव नहीं है?",
+      "question_text_hi": "7-state मॉडल में कौन सा संक्रमण संभव नहीं है?",
+      "options": {
+        "A": {
+          "text": "Wait → Suspended Wait",
+          "text_hi": "Wait → Suspended Wait",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Suspended Wait → Running",
+          "text_hi": "Suspended Wait → Running",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Suspended Ready → Ready",
+          "text_hi": "Suspended Ready → Ready",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Ready → Suspended Ready",
+          "text_hi": "Ready → Suspended Ready",
+          "is_correct": false
+        }
+      },
+      "explanation": "Suspended state वाला process पहले main memory में लौटकर Ready होता है; सीधे Running नहीं जाता।",
+      "explanation_hi": "Suspended state वाला process पहले main memory में लौटकर Ready होता है; सीधे Running नहीं जाता।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "7-state मॉडल में Suspended Wait से Wait में जाने का कारण क्या है?",
+      "question_text_hi": "7-state मॉडल में Suspended Wait से Wait में जाने का कारण क्या है?",
+      "options": {
+        "A": {
+          "text": "CPU मिलना",
+          "text_hi": "CPU मिलना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "process समाप्त",
+          "text_hi": "process समाप्त",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Swap in, जबकि प्रतीक्षित घटना अभी बाकी है",
+          "text_hi": "Swap in, जबकि प्रतीक्षित घटना अभी बाकी है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "नई process",
+          "text_hi": "नई process",
+          "is_correct": false
+        }
+      },
+      "explanation": "Swap in होकर process Wait में लौटता है यदि इवेंट पूरी तरह नहीं हुआ।",
+      "explanation_hi": "Swap in होकर process Wait में लौटता है यदि इवेंट पूरी तरह नहीं हुआ।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "7-state मॉडल के बारे में कौन सा कथन गलत है?",
+      "question_text_hi": "7-state मॉडल के बारे में कौन सा कथन गलत है?",
+      "options": {
+        "A": {
+          "text": "Suspended Ready process सीधे CPU पर चल सकता है",
+          "text_hi": "Suspended Ready process सीधे CPU पर चल सकता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Ready process main memory में होता है",
+          "text_hi": "Ready process main memory में होता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Wait process main memory में हो सकता है",
+          "text_hi": "Wait process main memory में हो सकता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Suspended processes secondary memory में होते हैं",
+          "text_hi": "Suspended processes secondary memory में होते हैं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Suspended Ready को पहले swap in होकर Ready होना पड़ता है।",
+      "explanation_hi": "Suspended Ready को पहले swap in होकर Ready होना पड़ता है।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "OS किस स्थिति में Ready process को भी swap out कर सकता है?",
+      "question_text_hi": "OS किस स्थिति में Ready process को भी swap out कर सकता है?",
+      "options": {
+        "A": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सभी processes terminated हों",
+          "text_hi": "सभी processes terminated हों",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU idle हो",
+          "text_hi": "CPU idle हो",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Memory बहुत कम हो और Wait processes उपलब्ध न हों",
+          "text_hi": "Memory बहुत कम हो और Wait processes उपलब्ध न हों",
+          "is_correct": true
+        }
+      },
+      "explanation": "यदि मेमोरी अत्यंत कम हो और Blocked processes पर्याप्त न हों, तो Ready को भी swap out किया जा सकता है।",
+      "explanation_hi": "यदि मेमोरी अत्यंत कम हो और Blocked processes पर्याप्त न हों, तो Ready को भी swap out किया जा सकता है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "एक process Running से Wait जाता है। CPU के लिए अगला process कौन सा घटक चुनेगा?",
+      "question_text_hi": "एक process Running से Wait जाता है। CPU के लिए अगला process कौन सा घटक चुनेगा?",
+      "options": {
+        "A": {
+          "text": "Short-term (CPU) scheduler",
+          "text_hi": "Short-term (CPU) scheduler",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Medium-term scheduler",
+          "text_hi": "Medium-term scheduler",
+          "is_correct": false
+        },
+        "C": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Long-term scheduler",
+          "text_hi": "Long-term scheduler",
+          "is_correct": false
+        }
+      },
+      "explanation": "CPU खाली होने पर अगला Ready process short-term scheduler चुनता है।",
+      "explanation_hi": "CPU खाली होने पर अगला Ready process short-term scheduler चुनता है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Process swapping का निर्णय कौन सा scheduler लेता है?",
+      "question_text_hi": "Process swapping का निर्णय कौन सा scheduler लेता है?",
+      "options": {
+        "A": {
+          "text": "Long-term scheduler",
+          "text_hi": "Long-term scheduler",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Medium-term scheduler",
+          "text_hi": "Medium-term scheduler",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Short-term scheduler",
+          "text_hi": "Short-term scheduler",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Medium-term scheduler processes को memory से हटाने/वापस लाने का काम करता है।",
+      "explanation_hi": "Medium-term scheduler processes को memory से हटाने/वापस लाने का काम करता है।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Long-term scheduler का संबंध किस state-संक्रमण से है?",
+      "question_text_hi": "Long-term scheduler का संबंध किस state-संक्रमण से है?",
+      "options": {
+        "A": {
+          "text": "Running → Wait",
+          "text_hi": "Running → Wait",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Wait → Ready",
+          "text_hi": "Wait → Ready",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Ready → Running",
+          "text_hi": "Ready → Running",
+          "is_correct": false
+        },
+        "D": {
+          "text": "New → Ready",
+          "text_hi": "New → Ready",
+          "is_correct": true
+        }
+      },
+      "explanation": "Long-term scheduler job pool से processes को Ready में admit करता है।",
+      "explanation_hi": "Long-term scheduler job pool से processes को Ready में admit करता है।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Process के exit करने पर कौन सा state-संक्रमण होता है?",
+      "question_text_hi": "Process के exit करने पर कौन सा state-संक्रमण होता है?",
+      "options": {
+        "A": {
+          "text": "Ready → Running",
+          "text_hi": "Ready → Running",
+          "is_correct": false
+        },
+        "B": {
+          "text": "New → Ready",
+          "text_hi": "New → Ready",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Running → Terminated",
+          "text_hi": "Running → Terminated",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Wait → Ready",
+          "text_hi": "Wait → Ready",
+          "is_correct": false
+        }
+      },
+      "explanation": "Process के समाप्त होने पर Running से Terminated का संक्रमण होता है।",
+      "explanation_hi": "Process के समाप्त होने पर Running से Terminated का संक्रमण होता है।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Ready queue में 5 processes हैं और CPU एक process चला रहा है। Ready और Running की संख्याएँ क्या होंगी?",
+      "question_text_hi": "Ready queue में 5 processes हैं और CPU एक process चला रहा है। Ready और Running की संख्याएँ क्या होंगी?",
+      "options": {
+        "A": {
+          "text": "Ready 0, Running 5",
+          "text_hi": "Ready 0, Running 5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Ready 5, Running 1",
+          "text_hi": "Ready 5, Running 1",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Ready 4, Running 2",
+          "text_hi": "Ready 4, Running 2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Ready 6, Running 0",
+          "text_hi": "Ready 6, Running 0",
+          "is_correct": false
+        }
+      },
+      "explanation": "Ready queue में 5 और CPU पर चलता हुआ 1 — दोनों अलग गिने जाते हैं।",
+      "explanation_hi": "Ready queue में 5 और CPU पर चलता हुआ 1 — दोनों अलग गिने जाते हैं।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Process P का program counter 100 पर था जब वह preempt हुआ। फिर से Running होने पर वह कहाँ से जारी रहेगा?",
+      "question_text_hi": "Process P का program counter 100 पर था जब वह preempt हुआ। फिर से Running होने पर वह कहाँ से जारी रहेगा?",
+      "options": {
+        "A": {
+          "text": "यादृच्छिक पते से",
+          "text_hi": "यादृच्छिक पते से",
+          "is_correct": false
+        },
+        "B": {
+          "text": "अंत से",
+          "text_hi": "अंत से",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0 से",
+          "text_hi": "0 से",
+          "is_correct": false
+        },
+        "D": {
+          "text": "PCB में सहेजे PC मान 100 से",
+          "text_hi": "PCB में सहेजे PC मान 100 से",
+          "is_correct": true
+        }
+      },
+      "explanation": "PCB में सहेजे PC से process वहीं से आगे चलता है जहाँ वह रुका था।",
+      "explanation_hi": "PCB में सहेजे PC से process वहीं से आगे चलता है जहाँ वह रुका था।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "एक ही program की दो instances P1 और P2 चल रही हैं। कौन सी चीज़ दोनों के लिए अलग-अलग होगी?",
+      "question_text_hi": "एक ही program की दो instances P1 और P2 चल रही हैं। कौन सी चीज़ दोनों के लिए अलग-अलग होगी?",
+      "options": {
+        "A": {
+          "text": "Stack, data और PCB",
+          "text_hi": "Stack, data और PCB",
+          "is_correct": true
+        },
+        "B": {
+          "text": "OS का kernel कोड",
+          "text_hi": "OS का kernel कोड",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Program का text कोड (संभवतः साझा)",
+          "text_hi": "Program का text कोड (संभवतः साझा)",
+          "is_correct": false
+        },
+        "D": {
+          "text": "डिस्क पर program फाइल",
+          "text_hi": "डिस्क पर program फाइल",
+          "is_correct": false
+        }
+      },
+      "explanation": "दोनों के stack, data section और PCB अलग होते हैं; कोड साझा हो सकता है।",
+      "explanation_hi": "दोनों के stack, data section और PCB अलग होते हैं; कोड साझा हो सकता है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "एक C प्रोग्राम में global 'int x = 5;' और function के अंदर 'int y = 3;' है। x और y क्रमशः कहाँ रहेंगे?",
+      "question_text_hi": "एक C प्रोग्राम में global 'int x = 5;' और function के अंदर 'int y = 3;' है। x और y क्रमशः कहाँ रहेंगे?",
+      "options": {
+        "A": {
+          "text": "Heap और Stack",
+          "text_hi": "Heap और Stack",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Text और Heap",
+          "text_hi": "Text और Heap",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Data section और Stack",
+          "text_hi": "Data section और Stack",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Stack और Data",
+          "text_hi": "Stack और Data",
+          "is_correct": false
+        }
+      },
+      "explanation": "ग्लोबल variable data section में और लोकल variable stack में रहता है।",
+      "explanation_hi": "ग्लोबल variable data section में और लोकल variable stack में रहता है।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "किसी function में लोकल pointer p = malloc(100) लिखा गया है। p और 100 बाइट का ब्लॉक क्रमशः कहाँ होंगे?",
+      "question_text_hi": "किसी function में लोकल pointer p = malloc(100) लिखा गया है। p और 100 बाइट का ब्लॉक क्रमशः कहाँ होंगे?",
+      "options": {
+        "A": {
+          "text": "दोनों data में",
+          "text_hi": "दोनों data में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दोनों heap में",
+          "text_hi": "दोनों heap में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "p stack में, 100 बाइट heap में",
+          "text_hi": "p stack में, 100 बाइट heap में",
+          "is_correct": true
+        },
+        "D": {
+          "text": "दोनों stack में",
+          "text_hi": "दोनों stack में",
+          "is_correct": false
+        }
+      },
+      "explanation": "Pointer variable (लोकल) stack पर रहता है और malloc से मिला ब्लॉक heap पर।",
+      "explanation_hi": "Pointer variable (लोकल) stack पर रहता है और malloc से मिला ब्लॉक heap पर।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "यदि process की stack लगातार बढ़ती जाए और अपनी सीमा पार कर ले, तो क्या होगा?",
+      "question_text_hi": "यदि process की stack लगातार बढ़ती जाए और अपनी सीमा पार कर ले, तो क्या होगा?",
+      "options": {
+        "A": {
+          "text": "BIOS बदल जाएगा",
+          "text_hi": "BIOS बदल जाएगा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Heap शून्य हो जाएगा",
+          "text_hi": "Heap शून्य हो जाएगा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Stack overflow",
+          "text_hi": "Stack overflow",
+          "is_correct": true
+        }
+      },
+      "explanation": "अत्यधिक recursion से stack की सीमा पार होने पर stack overflow होता है।",
+      "explanation_hi": "अत्यधिक recursion से stack की सीमा पार होने पर stack overflow होता है।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Wait queue और Ready queue में मुख्य अंतर क्या है?",
+      "question_text_hi": "Wait queue और Ready queue में मुख्य अंतर क्या है?",
+      "options": {
+        "A": {
+          "text": "Wait queue में I/O/event की प्रतीक्षा करने वाले, Ready queue में CPU की प्रतीक्षा करने वाले processes होते हैं",
+          "text_hi": "Wait queue में I/O/event की प्रतीक्षा करने वाले, Ready queue में CPU की प्रतीक्षा करने वाले processes होते हैं",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Wait queue में CPU मिलता है",
+          "text_hi": "Wait queue में CPU मिलता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोनों एक हैं",
+          "text_hi": "दोनों एक हैं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Ready queue में I/O की प्रतीक्षा वाले होते हैं",
+          "text_hi": "Ready queue में I/O की प्रतीक्षा वाले होते हैं",
+          "is_correct": false
+        }
+      },
+      "explanation": "दोनों queues का उद्देश्य अलग है।",
+      "explanation_hi": "दोनों queues का उद्देश्य अलग है।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "एक Running process fork() से child बनाता है। child किस मार्ग से चलना शुरू करता है?",
+      "question_text_hi": "एक Running process fork() से child बनाता है। child किस मार्ग से चलना शुरू करता है?",
+      "options": {
+        "A": {
+          "text": "केवल Wait में",
+          "text_hi": "केवल Wait में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "New से Ready में आकर, फिर dispatch होकर",
+          "text_hi": "New से Ready में आकर, फिर dispatch होकर",
+          "is_correct": true
+        },
+        "C": {
+          "text": "सीधे Running में बिना Ready के",
+          "text_hi": "सीधे Running में बिना Ready के",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सीधे Terminated में",
+          "text_hi": "सीधे Terminated में",
+          "is_correct": false
+        }
+      },
+      "explanation": "Child process बनता है, admit होकर Ready में पहुँचता है और scheduler के चुनने पर चलता है।",
+      "explanation_hi": "Child process बनता है, admit होकर Ready में पहुँचता है और scheduler के चुनने पर चलता है।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "एक सिस्टम में अचानक सारे processes Wait में चले गए। OS के लिए कौन सा कदम उचित है?",
+      "question_text_hi": "एक सिस्टम में अचानक सारे processes Wait में चले गए। OS के लिए कौन सा कदम उचित है?",
+      "options": {
+        "A": {
+          "text": "BIOS रीसेट",
+          "text_hi": "BIOS रीसेट",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कंप्यूटर बंद करना",
+          "text_hi": "कंप्यूटर बंद करना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU idle रखकर I/O पूरा होने का इंतजार",
+          "text_hi": "CPU idle रखकर I/O पूरा होने का इंतजार",
+          "is_correct": true
+        },
+        "D": {
+          "text": "सारे processes मिटाना",
+          "text_hi": "सारे processes मिटाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "चलाने लायक कुछ नहीं है, इसलिए OS I/O पूरा होने तक CPU खाली रखता है।",
+      "explanation_hi": "चलाने लायक कुछ नहीं है, इसलिए OS I/O पूरा होने तक CPU खाली रखता है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Process की state बदलने पर उसका PCB अद्यतन (update) होना क्यों जरूरी है?",
+      "question_text_hi": "Process की state बदलने पर उसका PCB अद्यतन (update) होना क्यों जरूरी है?",
+      "options": {
+        "A": {
+          "text": "ताकि कैश मिटे",
+          "text_hi": "ताकि कैश मिटे",
+          "is_correct": false
+        },
+        "B": {
+          "text": "ताकि OS जान सके कि process किस अवस्था में है",
+          "text_hi": "ताकि OS जान सके कि process किस अवस्था में है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "ताकि BIOS चले",
+          "text_hi": "ताकि BIOS चले",
+          "is_correct": false
+        },
+        "D": {
+          "text": "ताकि हार्डवेयर बदले",
+          "text_hi": "ताकि हार्डवेयर बदले",
+          "is_correct": false
+        }
+      },
+      "explanation": "PCB में process की state आदि सहेजी जाती है, जिससे OS उसे ट्रैक करता है।",
+      "explanation_hi": "PCB में process की state आदि सहेजी जाती है, जिससे OS उसे ट्रैक करता है।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "समाप्त हो चुका process, जिसकी entry parent द्वारा exit status पढ़े जाने तक बनी रहती है, क्या कहलाता है?",
+      "question_text_hi": "समाप्त हो चुका process, जिसकी entry parent द्वारा exit status पढ़े जाने तक बनी रहती है, क्या कहलाता है?",
+      "options": {
+        "A": {
+          "text": "Daemon",
+          "text_hi": "Daemon",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Orphan process",
+          "text_hi": "Orphan process",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Thread",
+          "text_hi": "Thread",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Zombie process",
+          "text_hi": "Zombie process",
+          "is_correct": true
+        }
+      },
+      "explanation": "Terminated होकर भी parent के wait() की प्रतीक्षा में PCB बनाए रखने वाला process zombie कहलाता है।",
+      "explanation_hi": "Terminated होकर भी parent के wait() की प्रतीक्षा में PCB बनाए रखने वाला process zombie कहलाता है।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "मेमोरी भर जाने पर नए process का New से Ready में admit होना किससे रुक सकता है?",
+      "question_text_hi": "मेमोरी भर जाने पर नए process का New से Ready में admit होना किससे रुक सकता है?",
+      "options": {
+        "A": {
+          "text": "Degree of multiprogramming की सीमा",
+          "text_hi": "Degree of multiprogramming की सीमा",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कंपाइलर",
+          "text_hi": "कंपाइलर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कीबोर्ड",
+          "text_hi": "कीबोर्ड",
+          "is_correct": false
+        },
+        "D": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        }
+      },
+      "explanation": "मेमोरी सीमित होने से long-term scheduler admit रोक सकता है।",
+      "explanation_hi": "मेमोरी सीमित होने से long-term scheduler admit रोक सकता है।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Terminated state के बाद किस घटना की संभावना नहीं रहती?",
+      "question_text_hi": "Terminated state के बाद किस घटना की संभावना नहीं रहती?",
+      "options": {
+        "A": {
+          "text": "संसाधनों का मुक्त होना",
+          "text_hi": "संसाधनों का मुक्त होना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "फिर से Running होना",
+          "text_hi": "फिर से Running होना",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Parent को exit status मिलना",
+          "text_hi": "Parent को exit status मिलना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "PCB का हटाया जाना",
+          "text_hi": "PCB का हटाया जाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Terminated process दोबारा Running नहीं हो सकता।",
+      "explanation_hi": "Terminated process दोबारा Running नहीं हो सकता।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "एक सिस्टम में 12 processes हैं: 3 Wait, 2 Suspended Wait, 1 Suspended Ready, 5 Ready और 1 Running। main memory में कितने processes हैं?",
+      "question_text_hi": "एक सिस्टम में 12 processes हैं: 3 Wait, 2 Suspended Wait, 1 Suspended Ready, 5 Ready और 1 Running। main memory में कितने processes हैं?",
+      "options": {
+        "A": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "B": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "C": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": true
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        }
+      },
+      "explanation": "Main memory में Wait (3) + Ready (5) + Running (1) = 9; suspended वाले (2 + 1 = 3) secondary में हैं।",
+      "explanation_hi": "Main memory में Wait (3) + Ready (5) + Running (1) = 9; suspended वाले (2 + 1 = 3) secondary में हैं।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "एक सिस्टम में 4 Wait, 1 Suspended Wait, 2 Suspended Ready, 3 Ready और 1 Running processes हैं। secondary memory में कितने processes होंगे?",
+      "question_text_hi": "एक सिस्टम में 4 Wait, 1 Suspended Wait, 2 Suspended Ready, 3 Ready और 1 Running processes हैं। secondary memory में कितने processes होंगे?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "B": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "D": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        }
+      },
+      "explanation": "Secondary में Suspended Wait (1) + Suspended Ready (2) = 3 processes।",
+      "explanation_hi": "Secondary में Suspended Wait (1) + Suspended Ready (2) = 3 processes।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "5-state मॉडल में 'Ready → Wait' संक्रमण क्यों नहीं होता?",
+      "question_text_hi": "5-state मॉडल में 'Ready → Wait' संक्रमण क्यों नहीं होता?",
+      "options": {
+        "A": {
+          "text": "क्योंकि Wait मौजूद नहीं",
+          "text_hi": "क्योंकि Wait मौजूद नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "क्योंकि यह हार्डवेयर नियम है",
+          "text_hi": "क्योंकि यह हार्डवेयर नियम है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "क्योंकि Ready में CPU है",
+          "text_hi": "क्योंकि Ready में CPU है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Ready process I/O नहीं माँग सकता क्योंकि वह चल ही नहीं रहा",
+          "text_hi": "Ready process I/O नहीं माँग सकता क्योंकि वह चल ही नहीं रहा",
+          "is_correct": true
+        }
+      },
+      "explanation": "I/O अनुरोध केवल चलते हुए (Running) process ही करता है।",
+      "explanation_hi": "I/O अनुरोध केवल चलते हुए (Running) process ही करता है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Wait → Ready संक्रमण को ट्रिगर कौन करता है?",
+      "question_text_hi": "Wait → Ready संक्रमण को ट्रिगर कौन करता है?",
+      "options": {
+        "A": {
+          "text": "I/O completion का इंटरप्ट",
+          "text_hi": "I/O completion का इंटरप्ट",
+          "is_correct": true
+        },
+        "B": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Compiler",
+          "text_hi": "Compiler",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Timer केवल",
+          "text_hi": "Timer केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "I/O पूरा होने पर interrupt आता है और OS process को Ready में डालता है।",
+      "explanation_hi": "I/O पूरा होने पर interrupt आता है और OS process को Ready में डालता है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "New state के बारे में कौन सा कथन सही है?",
+      "question_text_hi": "New state के बारे में कौन सा कथन सही है?",
+      "options": {
+        "A": {
+          "text": "New state CPU में रहती है",
+          "text_hi": "New state CPU में रहती है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "New state BIOS में रहती है",
+          "text_hi": "New state BIOS में रहती है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "New state registers में रहती है",
+          "text_hi": "New state registers में रहती है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "New state में program का भाग secondary memory में होता है",
+          "text_hi": "New state में program का भाग secondary memory में होता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "New state में process बन रहा होता है और उसका program अभी secondary memory में होता है।",
+      "explanation_hi": "New state में process बन रहा होता है और उसका program अभी secondary memory में होता है।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Dispatcher का कार्य किस संक्रमण से सबसे सीधे जुड़ा है?",
+      "question_text_hi": "Dispatcher का कार्य किस संक्रमण से सबसे सीधे जुड़ा है?",
+      "options": {
+        "A": {
+          "text": "Wait → Ready",
+          "text_hi": "Wait → Ready",
+          "is_correct": false
+        },
+        "B": {
+          "text": "New → Ready",
+          "text_hi": "New → Ready",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Ready → Running",
+          "text_hi": "Ready → Running",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Running → Terminated",
+          "text_hi": "Running → Terminated",
+          "is_correct": false
+        }
+      },
+      "explanation": "Dispatcher चुने गए process को CPU का नियंत्रण देता है।",
+      "explanation_hi": "Dispatcher चुने गए process को CPU का नियंत्रण देता है।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Dispatch latency का अर्थ क्या है?",
+      "question_text_hi": "Dispatch latency का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "बूट का समय",
+          "text_hi": "बूट का समय",
+          "is_correct": false
+        },
+        "B": {
+          "text": "एक process को रोककर दूसरे को शुरू करने में लगा समय",
+          "text_hi": "एक process को रोककर दूसरे को शुरू करने में लगा समय",
+          "is_correct": true
+        },
+        "C": {
+          "text": "I/O समय",
+          "text_hi": "I/O समय",
+          "is_correct": false
+        },
+        "D": {
+          "text": "प्रोग्राम compile का समय",
+          "text_hi": "प्रोग्राम compile का समय",
+          "is_correct": false
+        }
+      },
+      "explanation": "Dispatch latency में context switch का समय शामिल होता है।",
+      "explanation_hi": "Dispatch latency में context switch का समय शामिल होता है।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Process life cycle का कौन सा मार्ग सही है?",
+      "question_text_hi": "Process life cycle का कौन सा मार्ग सही है?",
+      "options": {
+        "A": {
+          "text": "New → Running → Ready → Terminated → Wait",
+          "text_hi": "New → Running → Ready → Terminated → Wait",
+          "is_correct": false
+        },
+        "B": {
+          "text": "New → Ready → Running → Wait → Ready → Running → Terminated",
+          "text_hi": "New → Ready → Running → Wait → Ready → Running → Terminated",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Ready → New → Wait → Running → Terminated",
+          "text_hi": "Ready → New → Wait → Running → Terminated",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Running → New → Ready → Wait",
+          "text_hi": "Running → New → Ready → Wait",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह वैध मार्ग है: admit, dispatch, I/O wait, I/O पूरा, फिर dispatch और अंत में terminate।",
+      "explanation_hi": "यह वैध मार्ग है: admit, dispatch, I/O wait, I/O पूरा, फिर dispatch और अंत में terminate।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "कौन सा process-मार्ग अवैध है?",
+      "question_text_hi": "कौन सा process-मार्ग अवैध है?",
+      "options": {
+        "A": {
+          "text": "New → Ready → Running → Wait → Ready → Running → Terminated",
+          "text_hi": "New → Ready → Running → Wait → Ready → Running → Terminated",
+          "is_correct": false
+        },
+        "B": {
+          "text": "New → Ready → Running → Terminated",
+          "text_hi": "New → Ready → Running → Terminated",
+          "is_correct": false
+        },
+        "C": {
+          "text": "New → Ready → Wait → Running",
+          "text_hi": "New → Ready → Wait → Running",
+          "is_correct": true
+        },
+        "D": {
+          "text": "New → Ready → Running → Ready → Running → Terminated",
+          "text_hi": "New → Ready → Running → Ready → Running → Terminated",
+          "is_correct": false
+        }
+      },
+      "explanation": "Ready से Wait और Wait से Running दोनों संक्रमण वैध नहीं हैं।",
+      "explanation_hi": "Ready से Wait और Wait से Running दोनों संक्रमण वैध नहीं हैं।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Processes की संख्या बहुत बढ़ाने पर swapping की आवश्यकता क्यों बढ़ती है?",
+      "question_text_hi": "Processes की संख्या बहुत बढ़ाने पर swapping की आवश्यकता क्यों बढ़ती है?",
+      "options": {
+        "A": {
+          "text": "कैश बड़ा होता है",
+          "text_hi": "कैश बड़ा होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU धीमा होता है",
+          "text_hi": "CPU धीमा होता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "BIOS छोटा होता है",
+          "text_hi": "BIOS छोटा होता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Main memory सीमित होती है",
+          "text_hi": "Main memory सीमित होती है",
+          "is_correct": true
+        }
+      },
+      "explanation": "अधिक processes को रखने के लिए RAM कम पड़ने पर कुछ को डिस्क पर भेजना पड़ता है।",
+      "explanation_hi": "अधिक processes को रखने के लिए RAM कम पड़ने पर कुछ को डिस्क पर भेजना पड़ता है।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Non-preemptive scheduling में 'Running → Ready' संक्रमण के बारे में क्या सत्य है?",
+      "question_text_hi": "Non-preemptive scheduling में 'Running → Ready' संक्रमण के बारे में क्या सत्य है?",
+      "options": {
+        "A": {
+          "text": "यह जबरन नहीं होता; process स्वयं CPU छोड़ता है",
+          "text_hi": "यह जबरन नहीं होता; process स्वयं CPU छोड़ता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "यह हर quantum पर होता है",
+          "text_hi": "यह हर quantum पर होता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "यह हमेशा होता है",
+          "text_hi": "यह हमेशा होता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "यह हर I/O पर होता है",
+          "text_hi": "यह हर I/O पर होता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Non-preemptive में process स्वयं I/O माँगने या समाप्त होने पर ही CPU छोड़ता है, जबरन नहीं।",
+      "explanation_hi": "Non-preemptive में process स्वयं I/O माँगने या समाप्त होने पर ही CPU छोड़ता है, जबरन नहीं।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Round Robin में एक process का quantum खत्म हुआ और वह अभी पूरा नहीं हुआ। वह कहाँ जाएगा?",
+      "question_text_hi": "Round Robin में एक process का quantum खत्म हुआ और वह अभी पूरा नहीं हुआ। वह कहाँ जाएगा?",
+      "options": {
+        "A": {
+          "text": "Wait queue",
+          "text_hi": "Wait queue",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Ready queue के अंत में",
+          "text_hi": "Ready queue के अंत में",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Terminated",
+          "text_hi": "Terminated",
+          "is_correct": false
+        },
+        "D": {
+          "text": "New",
+          "text_hi": "New",
+          "is_correct": false
+        }
+      },
+      "explanation": "Quantum समाप्त होने पर अधूरा process Ready queue के अंत में जाता है।",
+      "explanation_hi": "Quantum समाप्त होने पर अधूरा process Ready queue के अंत में जाता है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "CPU-bound और I/O-bound processes के संतुलित मिश्रण से क्या लाभ होता है?",
+      "question_text_hi": "CPU-bound और I/O-bound processes के संतुलित मिश्रण से क्या लाभ होता है?",
+      "options": {
+        "A": {
+          "text": "CPU और I/O दोनों का उपयोग बेहतर होता है",
+          "text_hi": "CPU और I/O दोनों का उपयोग बेहतर होता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "CPU हमेशा idle रहता है",
+          "text_hi": "CPU हमेशा idle रहता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल batch में होता है",
+          "text_hi": "केवल batch में होता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई लाभ नहीं",
+          "text_hi": "कोई लाभ नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "संतुलित मिश्रण से CPU और I/O डिवाइस दोनों व्यस्त रहते हैं।",
+      "explanation_hi": "संतुलित मिश्रण से CPU और I/O डिवाइस दोनों व्यस्त रहते हैं।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "कौन सा संक्रमण-समूह Medium-term scheduler से सबसे अधिक जुड़ा है?",
+      "question_text_hi": "कौन सा संक्रमण-समूह Medium-term scheduler से सबसे अधिक जुड़ा है?",
+      "options": {
+        "A": {
+          "text": "Ready → Running",
+          "text_hi": "Ready → Running",
+          "is_correct": false
+        },
+        "B": {
+          "text": "New → Ready",
+          "text_hi": "New → Ready",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Ready/Wait → Suspended Ready/Suspended Wait",
+          "text_hi": "Ready/Wait → Suspended Ready/Suspended Wait",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Running → Terminated",
+          "text_hi": "Running → Terminated",
+          "is_correct": false
+        }
+      },
+      "explanation": "Medium-term scheduler swapping यानी suspend/resume के संक्रमण संभालता है।",
+      "explanation_hi": "Medium-term scheduler swapping यानी suspend/resume के संक्रमण संभालता है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Process का 'text section' सामान्यतः read-only और साझा क्यों किया जा सकता है?",
+      "question_text_hi": "Process का 'text section' सामान्यतः read-only और साझा क्यों किया जा सकता है?",
+      "options": {
+        "A": {
+          "text": "कोड रोज बदलता है",
+          "text_hi": "कोड रोज बदलता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "text में डेटा बदलता है",
+          "text_hi": "text में डेटा बदलता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "text हार्डवेयर है",
+          "text_hi": "text हार्डवेयर है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोड निष्पादन में बदलता नहीं, इसलिए कई processes एक ही कोड साझा कर सकते हैं",
+          "text_hi": "कोड निष्पादन में बदलता नहीं, इसलिए कई processes एक ही कोड साझा कर सकते हैं",
+          "is_correct": true
+        }
+      },
+      "explanation": "निष्पादन के दौरान कोड नहीं बदलता, इसलिए मेमोरी बचाने के लिए साझा किया जा सकता है।",
+      "explanation_hi": "निष्पादन के दौरान कोड नहीं बदलता, इसलिए मेमोरी बचाने के लिए साझा किया जा सकता है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Process control में 'PID' क्या है?",
+      "question_text_hi": "Process control में 'PID' क्या है?",
+      "options": {
+        "A": {
+          "text": "हर process की अद्वितीय पहचान संख्या",
+          "text_hi": "हर process की अद्वितीय पहचान संख्या",
+          "is_correct": true
+        },
+        "B": {
+          "text": "प्रिंटर की संख्या",
+          "text_hi": "प्रिंटर की संख्या",
+          "is_correct": false
+        },
+        "C": {
+          "text": "RAM का पता",
+          "text_hi": "RAM का पता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "फाइल का नाम",
+          "text_hi": "फाइल का नाम",
+          "is_correct": false
+        }
+      },
+      "explanation": "PID हर process को दी गई यूनिक पहचान होती है।",
+      "explanation_hi": "PID हर process को दी गई यूनिक पहचान होती है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "Parent और child process के PID के बारे में क्या सही है?",
+      "question_text_hi": "Parent और child process के PID के बारे में क्या सही है?",
+      "options": {
+        "A": {
+          "text": "दोनों के PID समान होते हैं",
+          "text_hi": "दोनों के PID समान होते हैं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "parent का PID नहीं होता",
+          "text_hi": "parent का PID नहीं होता",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोनों के PID अलग होते हैं",
+          "text_hi": "दोनों के PID अलग होते हैं",
+          "is_correct": true
+        },
+        "D": {
+          "text": "child का PID नहीं होता",
+          "text_hi": "child का PID नहीं होता",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर process का अपना अलग PID होता है।",
+      "explanation_hi": "हर process का अपना अलग PID होता है।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "20 processes और 4 CPU वाले सिस्टम में सभी 4 CPU व्यस्त हैं और कोई process Wait में नहीं है। Ready में कितने processes होंगे?",
+      "question_text_hi": "20 processes और 4 CPU वाले सिस्टम में सभी 4 CPU व्यस्त हैं और कोई process Wait में नहीं है। Ready में कितने processes होंगे?",
+      "options": {
+        "A": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "B": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": true
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": false
+        }
+      },
+      "explanation": "चारों CPU व्यस्त हैं यानी 4 Running; शेष 20 − 4 = 16 processes Ready हैं।",
+      "explanation_hi": "चारों CPU व्यस्त हैं यानी 4 Running; शेष 20 − 4 = 16 processes Ready हैं।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "एक process Running है और उसी समय किसी दूसरे process के लिए I/O पूरा होने का इंटरप्ट आता है। दूसरा process किस संक्रमण से गुजरेगा?",
+      "question_text_hi": "एक process Running है और उसी समय किसी दूसरे process के लिए I/O पूरा होने का इंटरप्ट आता है। दूसरा process किस संक्रमण से गुजरेगा?",
+      "options": {
+        "A": {
+          "text": "Terminated",
+          "text_hi": "Terminated",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Wait से Running",
+          "text_hi": "Wait से Running",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Ready से Wait",
+          "text_hi": "Ready से Wait",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Wait से Ready",
+          "text_hi": "Wait से Ready",
+          "is_correct": true
+        }
+      },
+      "explanation": "इंटरप्ट पर दूसरा process Wait से Ready में आता है; Running process अपने आप नहीं बदलता।",
+      "explanation_hi": "इंटरप्ट पर दूसरा process Wait से Ready में आता है; Running process अपने आप नहीं बदलता।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "एक process Suspended Wait में है और उसकी प्रतीक्षित I/O घटना पूरी हो जाती है। उसकी नई state क्या होगी?",
+      "question_text_hi": "एक process Suspended Wait में है और उसकी प्रतीक्षित I/O घटना पूरी हो जाती है। उसकी नई state क्या होगी?",
+      "options": {
+        "A": {
+          "text": "Suspended Ready",
+          "text_hi": "Suspended Ready",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Wait",
+          "text_hi": "Wait",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Ready",
+          "text_hi": "Ready",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Running",
+          "text_hi": "Running",
+          "is_correct": false
+        }
+      },
+      "explanation": "घटना पूरी होने पर process अभी भी डिस्क पर है, इसलिए वह Suspended Wait से Suspended Ready में जाता है।",
+      "explanation_hi": "घटना पूरी होने पर process अभी भी डिस्क पर है, इसलिए वह Suspended Wait से Suspended Ready में जाता है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1106,
+      "difficulty": "hard",
+      "question_text": "1 CPU और 3 processes P1, P2, P3 हैं। P1 Running है, P2 I/O की प्रतीक्षा में है और P3 CPU की प्रतीक्षा में। P1 का quantum समाप्त हुआ और P3 को CPU मिला। अब तीनों की states क्रमशः क्या होंगी?",
+      "question_text_hi": "1 CPU और 3 processes P1, P2, P3 हैं। P1 Running है, P2 I/O की प्रतीक्षा में है और P3 CPU की प्रतीक्षा में। P1 का quantum समाप्त हुआ और P3 को CPU मिला। अब तीनों की states क्रमशः क्या होंगी?",
+      "options": {
+        "A": {
+          "text": "P1 Running, P2 Wait, P3 Ready",
+          "text_hi": "P1 Running, P2 Wait, P3 Ready",
+          "is_correct": false
+        },
+        "B": {
+          "text": "P1 Ready, P2 Running, P3 Wait",
+          "text_hi": "P1 Ready, P2 Running, P3 Wait",
+          "is_correct": false
+        },
+        "C": {
+          "text": "P1 Wait, P2 Ready, P3 Running",
+          "text_hi": "P1 Wait, P2 Ready, P3 Running",
+          "is_correct": false
+        },
+        "D": {
+          "text": "P1 Ready, P2 Wait, P3 Running",
+          "text_hi": "P1 Ready, P2 Wait, P3 Running",
+          "is_correct": true
+        }
+      },
+      "explanation": "Quantum खत्म होने पर P1 Ready में गया, P2 Wait में बना रहा और P3 को CPU मिलने से वह Running हुआ।",
+      "explanation_hi": "Quantum खत्म होने पर P1 Ready में गया, P2 Wait में बना रहा और P3 को CPU मिलने से वह Running हुआ।"
+    }
+  ]
+}

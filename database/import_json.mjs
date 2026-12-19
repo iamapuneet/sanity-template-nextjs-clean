@@ -7,6 +7,23 @@ function normalizeStr(str) {
   return String(str).trim().toLowerCase().replace(/[\s\-_]+/g, ' ')
 }
 
+// Optional rich media for a question/explanation: a data table and/or an image.
+// JSON keys on a question: table {caption?, headers[], rows[][]}, image (URL or /uploads path), image_caption,
+// explanation_table, explanation_image, explanation_image_caption.
+export function buildMedia(table, image, caption) {
+  const out = {}
+  if (table && Array.isArray(table.rows) && table.rows.length > 0) {
+    const headers = Array.isArray(table.headers) ? table.headers.map((h) => String(h ?? '')) : []
+    const rows = table.rows.map((r) => (Array.isArray(r) ? r : []).map((c) => String(c ?? '')))
+    out.table = { caption: table.caption ? String(table.caption) : undefined, headers, rows }
+  }
+  if (image && String(image).trim()) {
+    out.image = String(image).trim()
+    if (caption) out.image_caption = String(caption)
+  }
+  return Object.keys(out).length ? JSON.stringify(out) : null
+}
+
 function slugify(str) {
   return String(str || 'topic')
     .toLowerCase()
@@ -137,6 +154,8 @@ async function importMockJson(filePath) {
   const client = await pool.connect()
   try {
     await client.query(`ALTER TABLE assessments ADD COLUMN IF NOT EXISTS source VARCHAR(255) NULL;`)
+    await client.query(`ALTER TABLE questions ADD COLUMN IF NOT EXISTS question_media TEXT NULL;`)
+    await client.query(`ALTER TABLE questions ADD COLUMN IF NOT EXISTS explanation_media TEXT NULL;`)
     await client.query('BEGIN')
 
     // Load metadata
@@ -199,6 +218,8 @@ async function importMockJson(filePath) {
       const qMarks = q.marks !== undefined ? Number(q.marks) : marksPerQ
       const qNeg = q.negative_marks !== undefined ? Number(q.negative_marks) : negMarksPerQ
       const qDifficulty = normalizeDifficulty(q.difficulty || payload.difficulty_level).qDiff || defaultQDiff
+      const qMedia = buildMedia(q.table, q.image, q.image_caption)
+      const expMedia = buildMedia(q.explanation_table, q.explanation_image, q.explanation_image_caption)
       const langCode = qTextHi && qText !== qTextHi ? 'both' : qTextHi ? 'hi' : 'en'
 
       const existing = await client.query(
@@ -213,17 +234,18 @@ async function importMockJson(filePath) {
           `UPDATE questions
            SET topic_id = $1, question_text_hi = COALESCE($2, question_text_hi), explanation = COALESCE($3, explanation),
                explanation_hi = COALESCE($4, explanation_hi), difficulty = $5, status = 'approved',
-               language_code = $6, source = $7, default_marks = $8, default_negative_marks = $9, updated_at = NOW()
+               language_code = $6, source = $7, default_marks = $8, default_negative_marks = $9, updated_at = NOW(),
+               question_media = COALESCE($11, question_media), explanation_media = COALESCE($12, explanation_media)
            WHERE id = $10`,
-          [topicId, qTextHi, expEn, expHi, qDifficulty, langCode, sourceLabel, qMarks, qNeg, questionId]
+          [topicId, qTextHi, expEn, expHi, qDifficulty, langCode, sourceLabel, qMarks, qNeg, questionId, qMedia, expMedia]
         )
         await client.query(`DELETE FROM question_options WHERE question_id = $1`, [questionId])
         updated++
       } else {
         const qRes = await client.query(
           `INSERT INTO questions
-           (subject_id, topic_id, question_text, question_text_hi, question_type, difficulty, status, explanation, explanation_hi, last_asked_in, last_asked_date, default_marks, default_negative_marks, language_code, source, created_at)
-           VALUES ($1, $2, $3, $4, 'single_choice', $5, 'approved', $6, $7, $8, $9, $10, $11, $12, $13, NOW())
+           (subject_id, topic_id, question_text, question_text_hi, question_type, difficulty, status, explanation, explanation_hi, last_asked_in, last_asked_date, default_marks, default_negative_marks, language_code, source, created_at, question_media, explanation_media)
+           VALUES ($1, $2, $3, $4, 'single_choice', $5, 'approved', $6, $7, $8, $9, $10, $11, $12, $13, NOW(), $14, $15)
            RETURNING id`,
           [
             subjectId,
@@ -239,6 +261,8 @@ async function importMockJson(filePath) {
             qNeg,
             langCode,
             sourceLabel,
+            qMedia,
+            expMedia,
           ]
         )
         questionId = qRes.rows[0].id

@@ -1,5 +1,6 @@
 'use client'
 
+import QuestionMedia from '@/components/QuestionMedia'
 import React, { useEffect, useState, useMemo, use } from 'react'
 import Link from 'next/link'
 import { ResultPageSkeleton } from '@/app/components/Shimmer'
@@ -881,6 +882,7 @@ export default function ExamResultPage({ params }: { params: Promise<{ attemptId
                           {ans.question_text_hi}
                         </p>
                       )}
+                      <QuestionMedia media={ans.question_media} />
                     </div>
 
                     {/* Options List */}
@@ -937,6 +939,7 @@ export default function ExamResultPage({ params }: { params: Promise<{ attemptId
                                       {ans.explanation_hi}
                                     </p>
                                   )}
+                                  <QuestionMedia media={ans.explanation_media} className="pt-1.5" />
                                 </div>
                               )}
                             </div>

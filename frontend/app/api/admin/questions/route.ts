@@ -2,6 +2,9 @@ import { NextRequest, NextResponse } from 'next/server'
 import db from '@/lib/db'
 import { requireAdmin } from '@/lib/auth'
 
+// Label used for questions/tests that are not tagged with any coaching institute
+const STANDARD_SOURCE = 'ExamForge Standard'
+
 export async function GET(req: NextRequest) {
   const auth = await requireAdmin(req)
   if (auth.response) return auth.response
@@ -43,8 +46,13 @@ export async function GET(req: NextRequest) {
       params.push(language)
     }
     if (source && source !== 'all') {
-      whereClauses.push('LOWER(COALESCE(q.source, \'\')) = LOWER(?)')
-      params.push(source.trim())
+      if (source.trim() === STANDARD_SOURCE) {
+        // Questions with no coaching tag belong to the standard ExamForge bank
+        whereClauses.push(`(q.source IS NULL OR TRIM(q.source) = '' OR LOWER(q.source) = LOWER('${STANDARD_SOURCE}'))`)
+      } else {
+        whereClauses.push('LOWER(COALESCE(q.source, \'\')) = LOWER(?)')
+        params.push(source.trim())
+      }
     }
     if (search && search.trim()) {
       whereClauses.push('(q.question_text LIKE ? OR COALESCE(q.question_text_hi, \'\') LIKE ? OR q.explanation LIKE ? OR COALESCE(q.source, \'\') LIKE ?)')
@@ -76,6 +84,8 @@ export async function GET(req: NextRequest) {
         q.status,
         q.explanation,
         q.explanation_hi,
+        q.question_media,
+        q.explanation_media,
         q.default_marks,
         q.default_negative_marks,
         q.language_code,
@@ -90,7 +100,7 @@ export async function GET(req: NextRequest) {
       LEFT JOIN topics p1 ON t.parent_id = p1.id
       LEFT JOIN student_question_reports r ON q.id = r.question_id AND r.status = 'pending'
       ${whereSql}
-      GROUP BY q.id, q.subject_id, q.topic_id, q.question_text, q.question_text_hi, q.question_type, q.difficulty, q.status, q.explanation, q.explanation_hi, q.default_marks, q.default_negative_marks, q.language_code, q.source, q.created_at, s.name, t.name
+      GROUP BY q.id, q.subject_id, q.topic_id, q.question_text, q.question_text_hi, q.question_type, q.difficulty, q.status, q.explanation, q.explanation_hi, q.question_media, q.explanation_media, q.default_marks, q.default_negative_marks, q.language_code, q.source, q.created_at, s.name, t.name
       ORDER BY q.id DESC
       LIMIT ? OFFSET ?`,
       [...params, limit, offset]
@@ -124,9 +134,12 @@ export async function GET(req: NextRequest) {
       }
     }
 
-    // Distinct non-empty sources for filter dropdown
+    // Distinct sources for the Coaching / Source filter (untagged questions count as the standard bank)
     const [sourceRows]: any = await db.query(
-      `SELECT DISTINCT source, COUNT(*) as cnt FROM questions WHERE source IS NOT NULL AND TRIM(source) != '' GROUP BY source ORDER BY cnt DESC`
+      `SELECT COALESCE(NULLIF(TRIM(source), ''), '${STANDARD_SOURCE}') AS source, COUNT(*) AS cnt
+       FROM questions
+       GROUP BY COALESCE(NULLIF(TRIM(source), ''), '${STANDARD_SOURCE}')
+       ORDER BY cnt DESC`
     )
 
     return NextResponse.json({
@@ -142,6 +155,29 @@ export async function GET(req: NextRequest) {
     })
   } catch (error: any) {
     return NextResponse.json({ success: false, error: error.message }, { status: 500 })
+  }
+}
+
+// Accepts a media object {table?, image?, image_caption?} (or JSON string) and returns a JSON string / null.
+function toMediaJson(m: any): string | null {
+  if (!m) return null
+  try {
+    const o = typeof m === 'string' ? JSON.parse(m) : m
+    const out: any = {}
+    if (o?.table && Array.isArray(o.table.rows) && o.table.rows.length > 0) {
+      out.table = {
+        caption: o.table.caption ? String(o.table.caption) : undefined,
+        headers: Array.isArray(o.table.headers) ? o.table.headers.map((h: any) => String(h ?? '')) : [],
+        rows: o.table.rows.map((r: any) => (Array.isArray(r) ? r : []).map((c: any) => String(c ?? ''))),
+      }
+    }
+    if (o?.image && String(o.image).trim()) {
+      out.image = String(o.image).trim()
+      if (o.image_caption) out.image_caption = String(o.image_caption)
+    }
+    return Object.keys(out).length ? JSON.stringify(out) : null
+  } catch {
+    return null
   }
 }
 
@@ -163,6 +199,8 @@ export async function POST(req: NextRequest) {
       default_negative_marks = 0.25,
       language_code = 'en',
       source,
+      question_media,
+      explanation_media,
       options = [],
     } = body
 
@@ -176,8 +214,8 @@ export async function POST(req: NextRequest) {
 
     const [res]: any = await db.query(
       `INSERT INTO questions 
-       (subject_id, topic_id, question_text, question_type, difficulty, status, explanation, default_marks, default_negative_marks, language_code, source, created_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())`,
+       (subject_id, topic_id, question_text, question_type, difficulty, status, explanation, default_marks, default_negative_marks, language_code, source, question_media, explanation_media, created_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())`,
       [
         subject_id,
         topic_id,
@@ -189,7 +227,9 @@ export async function POST(req: NextRequest) {
         default_marks,
         default_negative_marks,
         language_code,
-        source || null,
+        typeof source === 'string' && source.trim() && source.trim() !== STANDARD_SOURCE ? source.trim() : null,
+        toMediaJson(question_media),
+        toMediaJson(explanation_media),
       ]
     )
 
@@ -228,6 +268,8 @@ export async function PUT(req: NextRequest) {
       default_negative_marks,
       language_code,
       source,
+      question_media,
+      explanation_media,
       options,
     } = body
 
@@ -246,7 +288,9 @@ export async function PUT(req: NextRequest) {
            default_marks = COALESCE(?, default_marks),
            default_negative_marks = COALESCE(?, default_negative_marks),
            language_code = COALESCE(?, language_code),
-           source = COALESCE(?, source),
+           ${source !== undefined ? 'source = ?,' : ''}
+           ${question_media !== undefined ? 'question_media = ?,' : ''}
+           ${explanation_media !== undefined ? 'explanation_media = ?,' : ''}
            updated_at = NOW()
        WHERE id = ?`,
       [
@@ -259,7 +303,12 @@ export async function PUT(req: NextRequest) {
         default_marks,
         default_negative_marks,
         language_code,
-        source,
+        // An empty / "ExamForge Standard" tag clears the coaching label
+        ...(source !== undefined
+          ? [typeof source === 'string' && source.trim() && source.trim() !== STANDARD_SOURCE ? source.trim() : null]
+          : []),
+        ...(question_media !== undefined ? [toMediaJson(question_media)] : []),
+        ...(explanation_media !== undefined ? [toMediaJson(explanation_media)] : []),
         id,
       ]
     )

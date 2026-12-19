@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 2: OS के लक्ष्य और कार्य – Easy Practice (50 प्रश्न)",
+  "slug": "os-lec-02-goals-and-functions-easy",
+  "description": "OS के लक्ष्य और कार्य पर Easy स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "easy",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1104,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "OS के दो मुख्य लक्ष्य कौन से माने जाते हैं?",
+      "question_text_hi": "OS के दो मुख्य लक्ष्य कौन से माने जाते हैं?",
+      "options": {
+        "A": {
+          "text": "Speed और Price",
+          "text_hi": "Speed और Price",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Convenience (सुविधा) और Efficiency (कुशलता)",
+          "text_hi": "Convenience (सुविधा) और Efficiency (कुशलता)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Storage और Printing",
+          "text_hi": "Storage और Printing",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Security और Hardware",
+          "text_hi": "Security और Hardware",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS का उद्देश्य कंप्यूटर को उपयोग में आसान बनाना (convenience) और संसाधनों का अच्छा उपयोग करना (efficiency) है।",
+      "explanation_hi": "OS का उद्देश्य कंप्यूटर को उपयोग में आसान बनाना (convenience) और संसाधनों का अच्छा उपयोग करना (efficiency) है।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "OS के 'Convenience' लक्ष्य का अर्थ क्या है?",
+      "question_text_hi": "OS के 'Convenience' लक्ष्य का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "कंप्यूटर यूजर के लिए उपयोग में आसान हो",
+          "text_hi": "कंप्यूटर यूजर के लिए उपयोग में आसान हो",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कंप्यूटर सस्ता हो",
+          "text_hi": "कंप्यूटर सस्ता हो",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कंप्यूटर में अधिक पोर्ट हों",
+          "text_hi": "कंप्यूटर में अधिक पोर्ट हों",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कंप्यूटर तेज़ बिजली ले",
+          "text_hi": "कंप्यूटर तेज़ बिजली ले",
+          "is_correct": false
+        }
+      },
+      "explanation": "Convenience का अर्थ है कि यूजर को कंप्यूटर चलाना सरल और सुविधाजनक लगे।",
+      "explanation_hi": "Convenience का अर्थ है कि यूजर को कंप्यूटर चलाना सरल और सुविधाजनक लगे।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "OS के 'Efficiency' लक्ष्य का अर्थ क्या है?",
+      "question_text_hi": "OS के 'Efficiency' लक्ष्य का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "इंटरनेट बढ़ाना",
+          "text_hi": "इंटरनेट बढ़ाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कंप्यूटर की कीमत घटाना",
+          "text_hi": "कंप्यूटर की कीमत घटाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "हार्डवेयर संसाधनों का सर्वोत्तम उपयोग",
+          "text_hi": "हार्डवेयर संसाधनों का सर्वोत्तम उपयोग",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल गेम चलाना",
+          "text_hi": "केवल गेम चलाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Efficiency में CPU, मेमोरी और I/O जैसे संसाधनों का अधिकतम और कुशल उपयोग शामिल है।",
+      "explanation_hi": "Efficiency में CPU, मेमोरी और I/O जैसे संसाधनों का अधिकतम और कुशल उपयोग शामिल है।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "CPU, मेमोरी, I/O डिवाइस और फाइलें OS के लिए क्या हैं?",
+      "question_text_hi": "CPU, मेमोरी, I/O डिवाइस और फाइलें OS के लिए क्या हैं?",
+      "options": {
+        "A": {
+          "text": "कंपाइलर",
+          "text_hi": "कंपाइलर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "प्रोटोकॉल",
+          "text_hi": "प्रोटोकॉल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "यूजर",
+          "text_hi": "यूजर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "संसाधन (resources)",
+          "text_hi": "संसाधन (resources)",
+          "is_correct": true
+        }
+      },
+      "explanation": "ये कंप्यूटर के संसाधन हैं जिन्हें OS प्रबंधित करता है।",
+      "explanation_hi": "ये कंप्यूटर के संसाधन हैं जिन्हें OS प्रबंधित करता है।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "Process क्या है?",
+      "question_text_hi": "Process क्या है?",
+      "options": {
+        "A": {
+          "text": "कंपाइलर",
+          "text_hi": "कंपाइलर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कीबोर्ड",
+          "text_hi": "कीबोर्ड",
+          "is_correct": false
+        },
+        "C": {
+          "text": "चलता हुआ प्रोग्राम",
+          "text_hi": "चलता हुआ प्रोग्राम",
+          "is_correct": true
+        },
+        "D": {
+          "text": "हार्ड डिस्क पर रखी फाइल",
+          "text_hi": "हार्ड डिस्क पर रखी फाइल",
+          "is_correct": false
+        }
+      },
+      "explanation": "Process निष्पादन में चल रहे प्रोग्राम को कहते हैं।",
+      "explanation_hi": "Process निष्पादन में चल रहे प्रोग्राम को कहते हैं।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "प्रोग्राम को बनाना, शेड्यूल करना और समाप्त करना OS का कौन सा कार्य है?",
+      "question_text_hi": "प्रोग्राम को बनाना, शेड्यूल करना और समाप्त करना OS का कौन सा कार्य है?",
+      "options": {
+        "A": {
+          "text": "Device management",
+          "text_hi": "Device management",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Memory management",
+          "text_hi": "Memory management",
+          "is_correct": false
+        },
+        "C": {
+          "text": "File management",
+          "text_hi": "File management",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process management",
+          "text_hi": "Process management",
+          "is_correct": true
+        }
+      },
+      "explanation": "यह process management का काम है।",
+      "explanation_hi": "यह process management का काम है।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "मुख्य मेमोरी का आवंटन और मुक्त करना OS का कौन सा कार्य है?",
+      "question_text_hi": "मुख्य मेमोरी का आवंटन और मुक्त करना OS का कौन सा कार्य है?",
+      "options": {
+        "A": {
+          "text": "Memory management",
+          "text_hi": "Memory management",
+          "is_correct": true
+        },
+        "B": {
+          "text": "File management",
+          "text_hi": "File management",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Security",
+          "text_hi": "Security",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process management",
+          "text_hi": "Process management",
+          "is_correct": false
+        }
+      },
+      "explanation": "Main memory का allocation और deallocation memory management कहलाता है।",
+      "explanation_hi": "Main memory का allocation और deallocation memory management कहलाता है।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "फाइल बनाना, सेव करना, नाम देना और सुरक्षित रखना OS का कौन सा कार्य है?",
+      "question_text_hi": "फाइल बनाना, सेव करना, नाम देना और सुरक्षित रखना OS का कौन सा कार्य है?",
+      "options": {
+        "A": {
+          "text": "Process management",
+          "text_hi": "Process management",
+          "is_correct": false
+        },
+        "B": {
+          "text": "File management",
+          "text_hi": "File management",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Memory management",
+          "text_hi": "Memory management",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Device management",
+          "text_hi": "Device management",
+          "is_correct": false
+        }
+      },
+      "explanation": "ये सभी file management के कार्य हैं।",
+      "explanation_hi": "ये सभी file management के कार्य हैं।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "ड्राइवर के जरिए इनपुट/आउटपुट डिवाइस को नियंत्रित करना OS का कौन सा कार्य है?",
+      "question_text_hi": "ड्राइवर के जरिए इनपुट/आउटपुट डिवाइस को नियंत्रित करना OS का कौन सा कार्य है?",
+      "options": {
+        "A": {
+          "text": "File management",
+          "text_hi": "File management",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Device (I/O) management",
+          "text_hi": "Device (I/O) management",
+          "is_correct": true
+        },
+        "C": {
+          "text": "User interface",
+          "text_hi": "User interface",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process management",
+          "text_hi": "Process management",
+          "is_correct": false
+        }
+      },
+      "explanation": "I/O उपकरणों का नियंत्रण device management में आता है।",
+      "explanation_hi": "I/O उपकरणों का नियंत्रण device management में आता है।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "अनधिकृत पहुँच को रोकना OS का कौन सा कार्य है?",
+      "question_text_hi": "अनधिकृत पहुँच को रोकना OS का कौन सा कार्य है?",
+      "options": {
+        "A": {
+          "text": "Printing",
+          "text_hi": "Printing",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Compilation",
+          "text_hi": "Compilation",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Security और protection",
+          "text_hi": "Security और protection",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Booting",
+          "text_hi": "Booting",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS अनधिकृत एक्सेस रोककर डेटा और संसाधनों की सुरक्षा करता है।",
+      "explanation_hi": "OS अनधिकृत एक्सेस रोककर डेटा और संसाधनों की सुरक्षा करता है।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "CLI या GUI उपलब्ध कराना OS का कौन सा कार्य है?",
+      "question_text_hi": "CLI या GUI उपलब्ध कराना OS का कौन सा कार्य है?",
+      "options": {
+        "A": {
+          "text": "फाइल कॉपी",
+          "text_hi": "फाइल कॉपी",
+          "is_correct": false
+        },
+        "B": {
+          "text": "बूट लोडिंग",
+          "text_hi": "बूट लोडिंग",
+          "is_correct": false
+        },
+        "C": {
+          "text": "मेमोरी आवंटन",
+          "text_hi": "मेमोरी आवंटन",
+          "is_correct": false
+        },
+        "D": {
+          "text": "User interface प्रदान करना",
+          "text_hi": "User interface प्रदान करना",
+          "is_correct": true
+        }
+      },
+      "explanation": "यूजर को कंप्यूटर से संवाद का माध्यम (CLI/GUI) देना OS का कार्य है।",
+      "explanation_hi": "यूजर को कंप्यूटर से संवाद का माध्यम (CLI/GUI) देना OS का कार्य है।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "CPU पहले कौन सा चरण करता है?",
+      "question_text_hi": "CPU पहले कौन सा चरण करता है?",
+      "options": {
+        "A": {
+          "text": "Instruction fetch",
+          "text_hi": "Instruction fetch",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Execute",
+          "text_hi": "Execute",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Decode",
+          "text_hi": "Decode",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Store",
+          "text_hi": "Store",
+          "is_correct": false
+        }
+      },
+      "explanation": "Instruction cycle में पहले fetch, फिर decode और फिर execute होता है।",
+      "explanation_hi": "Instruction cycle में पहले fetch, फिर decode और फिर execute होता है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "Instruction cycle का सही क्रम क्या है?",
+      "question_text_hi": "Instruction cycle का सही क्रम क्या है?",
+      "options": {
+        "A": {
+          "text": "Fetch → Execute → Decode",
+          "text_hi": "Fetch → Execute → Decode",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Fetch → Decode → Execute",
+          "text_hi": "Fetch → Decode → Execute",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Decode → Execute → Fetch",
+          "text_hi": "Decode → Execute → Fetch",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Execute → Fetch → Decode",
+          "text_hi": "Execute → Fetch → Decode",
+          "is_correct": false
+        }
+      },
+      "explanation": "CPU पहले निर्देश लाता है, फिर समझता है और फिर चलाता है।",
+      "explanation_hi": "CPU पहले निर्देश लाता है, फिर समझता है और फिर चलाता है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "मेमोरी की गति के आधार पर तेज़ से धीमी का सही क्रम क्या है?",
+      "question_text_hi": "मेमोरी की गति के आधार पर तेज़ से धीमी का सही क्रम क्या है?",
+      "options": {
+        "A": {
+          "text": "RAM → Register → Cache → Secondary",
+          "text_hi": "RAM → Register → Cache → Secondary",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Cache → Secondary → RAM → Register",
+          "text_hi": "Cache → Secondary → RAM → Register",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Register → Cache → RAM → Secondary memory",
+          "text_hi": "Register → Cache → RAM → Secondary memory",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Secondary memory → RAM → Cache → Register",
+          "text_hi": "Secondary memory → RAM → Cache → Register",
+          "is_correct": false
+        }
+      },
+      "explanation": "Register सबसे तेज़ और secondary memory सबसे धीमी होती है।",
+      "explanation_hi": "Register सबसे तेज़ और secondary memory सबसे धीमी होती है।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "सबसे तेज़ मेमोरी कौन सी है?",
+      "question_text_hi": "सबसे तेज़ मेमोरी कौन सी है?",
+      "options": {
+        "A": {
+          "text": "Register",
+          "text_hi": "Register",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Pen drive",
+          "text_hi": "Pen drive",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Hard disk",
+          "text_hi": "Hard disk",
+          "is_correct": false
+        },
+        "D": {
+          "text": "RAM",
+          "text_hi": "RAM",
+          "is_correct": false
+        }
+      },
+      "explanation": "CPU के भीतर रजिस्टर सबसे तेज़ पहुँचने वाली मेमोरी हैं।",
+      "explanation_hi": "CPU के भीतर रजिस्टर सबसे तेज़ पहुँचने वाली मेमोरी हैं।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "सबसे धीमी मेमोरी (इस सूची में) कौन सी है?",
+      "question_text_hi": "सबसे धीमी मेमोरी (इस सूची में) कौन सी है?",
+      "options": {
+        "A": {
+          "text": "Cache",
+          "text_hi": "Cache",
+          "is_correct": false
+        },
+        "B": {
+          "text": "RAM",
+          "text_hi": "RAM",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Register",
+          "text_hi": "Register",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Secondary memory",
+          "text_hi": "Secondary memory",
+          "is_correct": true
+        }
+      },
+      "explanation": "Secondary storage (डिस्क आदि) की पहुँच-गति सबसे कम होती है।",
+      "explanation_hi": "Secondary storage (डिस्क आदि) की पहुँच-गति सबसे कम होती है।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "Virtual memory का मुख्य लाभ क्या है?",
+      "question_text_hi": "Virtual memory का मुख्य लाभ क्या है?",
+      "options": {
+        "A": {
+          "text": "RAM से बड़ा प्रोग्राम भी चलाया जा सकता है",
+          "text_hi": "RAM से बड़ा प्रोग्राम भी चलाया जा सकता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "प्रिंटर तेज़ होता है",
+          "text_hi": "प्रिंटर तेज़ होता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "इंटरनेट तेज़ होता है",
+          "text_hi": "इंटरनेट तेज़ होता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "RAM सस्ती हो जाती है",
+          "text_hi": "RAM सस्ती हो जाती है",
+          "is_correct": false
+        }
+      },
+      "explanation": "डिस्क के हिस्से को RAM की तरह उपयोग कर बड़े प्रोग्राम चलाए जा सकते हैं।",
+      "explanation_hi": "डिस्क के हिस्से को RAM की तरह उपयोग कर बड़े प्रोग्राम चलाए जा सकते हैं।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "Virtual memory में RAM की तरह किसका हिस्सा उपयोग होता है?",
+      "question_text_hi": "Virtual memory में RAM की तरह किसका हिस्सा उपयोग होता है?",
+      "options": {
+        "A": {
+          "text": "ROM का",
+          "text_hi": "ROM का",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Registers का",
+          "text_hi": "Registers का",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Cache का",
+          "text_hi": "Cache का",
+          "is_correct": false
+        },
+        "D": {
+          "text": "डिस्क (secondary memory) का",
+          "text_hi": "डिस्क (secondary memory) का",
+          "is_correct": true
+        }
+      },
+      "explanation": "Virtual memory में हार्ड डिस्क का एक भाग RAM के विस्तार के रूप में उपयोग होता है।",
+      "explanation_hi": "Virtual memory में हार्ड डिस्क का एक भाग RAM के विस्तार के रूप में उपयोग होता है।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "FAT और NTFS क्या हैं?",
+      "question_text_hi": "FAT और NTFS क्या हैं?",
+      "options": {
+        "A": {
+          "text": "Compilers",
+          "text_hi": "Compilers",
+          "is_correct": false
+        },
+        "B": {
+          "text": "File systems",
+          "text_hi": "File systems",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Shells",
+          "text_hi": "Shells",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Processors",
+          "text_hi": "Processors",
+          "is_correct": false
+        }
+      },
+      "explanation": "FAT और NTFS फाइलों को डिस्क पर व्यवस्थित करने वाले file systems हैं।",
+      "explanation_hi": "FAT और NTFS फाइलों को डिस्क पर व्यवस्थित करने वाले file systems हैं।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "NTFS किस OS परिवार का प्रमुख file system है?",
+      "question_text_hi": "NTFS किस OS परिवार का प्रमुख file system है?",
+      "options": {
+        "A": {
+          "text": "Unix केवल",
+          "text_hi": "Unix केवल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Android केवल",
+          "text_hi": "Android केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Windows",
+          "text_hi": "Windows",
+          "is_correct": true
+        },
+        "D": {
+          "text": "MS-DOS केवल",
+          "text_hi": "MS-DOS केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "NTFS आधुनिक Windows का मुख्य file system है।",
+      "explanation_hi": "NTFS आधुनिक Windows का मुख्य file system है।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "OS का वह भाग जो हार्डवेयर से सीधे संवाद करता है?",
+      "question_text_hi": "OS का वह भाग जो हार्डवेयर से सीधे संवाद करता है?",
+      "options": {
+        "A": {
+          "text": "शेल",
+          "text_hi": "शेल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "एडिटर",
+          "text_hi": "एडिटर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कर्नल",
+          "text_hi": "कर्नल",
+          "is_correct": true
+        },
+        "D": {
+          "text": "ब्राउज़र",
+          "text_hi": "ब्राउज़र",
+          "is_correct": false
+        }
+      },
+      "explanation": "कर्नल हार्डवेयर से सीधे संवाद करता है।",
+      "explanation_hi": "कर्नल हार्डवेयर से सीधे संवाद करता है।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "यूजर की कमांड कर्नल तक पहुँचाने वाला भाग कौन सा है?",
+      "question_text_hi": "यूजर की कमांड कर्नल तक पहुँचाने वाला भाग कौन सा है?",
+      "options": {
+        "A": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        },
+        "B": {
+          "text": "शेल",
+          "text_hi": "शेल",
+          "is_correct": true
+        },
+        "C": {
+          "text": "POST",
+          "text_hi": "POST",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Linker",
+          "text_hi": "Linker",
+          "is_correct": false
+        }
+      },
+      "explanation": "शेल कमांड लेकर कर्नल तक पहुँचाता है।",
+      "explanation_hi": "शेल कमांड लेकर कर्नल तक पहुँचाता है।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "OS में दो बड़े हिस्से कौन से कहे जाते हैं जहाँ से सबसे अधिक प्रश्न आते हैं?",
+      "question_text_hi": "OS में दो बड़े हिस्से कौन से कहे जाते हैं जहाँ से सबसे अधिक प्रश्न आते हैं?",
+      "options": {
+        "A": {
+          "text": "Network और email",
+          "text_hi": "Network और email",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Security और boot",
+          "text_hi": "Security और boot",
+          "is_correct": false
+        },
+        "C": {
+          "text": "File और print management",
+          "text_hi": "File और print management",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process management और memory management",
+          "text_hi": "Process management और memory management",
+          "is_correct": true
+        }
+      },
+      "explanation": "परीक्षा में अधिकांश प्रश्न process और memory management से आते हैं।",
+      "explanation_hi": "परीक्षा में अधिकांश प्रश्न process और memory management से आते हैं।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "OS का कौन सा कार्य 'अनधिकृत उपयोगकर्ता' को रोकने से जुड़ा है?",
+      "question_text_hi": "OS का कौन सा कार्य 'अनधिकृत उपयोगकर्ता' को रोकने से जुड़ा है?",
+      "options": {
+        "A": {
+          "text": "Protection",
+          "text_hi": "Protection",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Paging",
+          "text_hi": "Paging",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Scheduling",
+          "text_hi": "Scheduling",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Compilation",
+          "text_hi": "Compilation",
+          "is_correct": false
+        }
+      },
+      "explanation": "Protection OS के संसाधनों तक अनधिकृत पहुँच रोकता है।",
+      "explanation_hi": "Protection OS के संसाधनों तक अनधिकृत पहुँच रोकता है।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "Process management में OS का क्या काम नहीं है?",
+      "question_text_hi": "Process management में OS का क्या काम नहीं है?",
+      "options": {
+        "A": {
+          "text": "फाइलों के नाम बदलना",
+          "text_hi": "फाइलों के नाम बदलना",
+          "is_correct": true
+        },
+        "B": {
+          "text": "प्रोसेस समाप्त करना",
+          "text_hi": "प्रोसेस समाप्त करना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "प्रोसेस शेड्यूल करना",
+          "text_hi": "प्रोसेस शेड्यूल करना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "प्रोसेस बनाना",
+          "text_hi": "प्रोसेस बनाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "फाइल का नाम बदलना file management का काम है।",
+      "explanation_hi": "फाइल का नाम बदलना file management का काम है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "मेमोरी प्रबंधन में OS क्या सुनिश्चित करता है?",
+      "question_text_hi": "मेमोरी प्रबंधन में OS क्या सुनिश्चित करता है?",
+      "options": {
+        "A": {
+          "text": "कोई प्रोसेस न चले",
+          "text_hi": "कोई प्रोसेस न चले",
+          "is_correct": false
+        },
+        "B": {
+          "text": "RAM मिटे",
+          "text_hi": "RAM मिटे",
+          "is_correct": false
+        },
+        "C": {
+          "text": "हर प्रोसेस को उसकी आवश्यक मेमोरी मिले",
+          "text_hi": "हर प्रोसेस को उसकी आवश्यक मेमोरी मिले",
+          "is_correct": true
+        },
+        "D": {
+          "text": "हर प्रोसेस को पूरी RAM मिले",
+          "text_hi": "हर प्रोसेस को पूरी RAM मिले",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS यह देखता है कि प्रोसेसों को मेमोरी मिलती और खाली होती रहे।",
+      "explanation_hi": "OS यह देखता है कि प्रोसेसों को मेमोरी मिलती और खाली होती रहे।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "Cache memory किसके बीच तेज़ बफर का काम करती है?",
+      "question_text_hi": "Cache memory किसके बीच तेज़ बफर का काम करती है?",
+      "options": {
+        "A": {
+          "text": "ROM और मॉनिटर",
+          "text_hi": "ROM और मॉनिटर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU और RAM",
+          "text_hi": "CPU और RAM",
+          "is_correct": true
+        },
+        "C": {
+          "text": "RAM और डिस्क",
+          "text_hi": "RAM और डिस्क",
+          "is_correct": false
+        },
+        "D": {
+          "text": "डिस्क और प्रिंटर",
+          "text_hi": "डिस्क और प्रिंटर",
+          "is_correct": false
+        }
+      },
+      "explanation": "Cache, CPU और main memory की गति के अंतर को कम करती है।",
+      "explanation_hi": "Cache, CPU और main memory की गति के अंतर को कम करती है।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "RAM का पूरा नाम क्या है?",
+      "question_text_hi": "RAM का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Read Access Memory",
+          "text_hi": "Read Access Memory",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Rapid Active Memory",
+          "text_hi": "Rapid Active Memory",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Remote Access Machine",
+          "text_hi": "Remote Access Machine",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Random Access Memory",
+          "text_hi": "Random Access Memory",
+          "is_correct": true
+        }
+      },
+      "explanation": "RAM = Random Access Memory।",
+      "explanation_hi": "RAM = Random Access Memory।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "ROM का पूरा नाम क्या है?",
+      "question_text_hi": "ROM का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Read Only Memory",
+          "text_hi": "Read Only Memory",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Random Only Memory",
+          "text_hi": "Random Only Memory",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Read Output Memory",
+          "text_hi": "Read Output Memory",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Rapid Open Memory",
+          "text_hi": "Rapid Open Memory",
+          "is_correct": false
+        }
+      },
+      "explanation": "ROM का पूरा रूप Read Only Memory है; इसमें डेटा सामान्यतः केवल पढ़ा जाता है और बिजली बंद होने पर भी बना रहता है।",
+      "explanation_hi": "ROM का पूरा रूप Read Only Memory है; इसमें डेटा सामान्यतः केवल पढ़ा जाता है और बिजली बंद होने पर भी बना रहता है।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "कौन सी मेमोरी non-volatile है?",
+      "question_text_hi": "कौन सी मेमोरी non-volatile है?",
+      "options": {
+        "A": {
+          "text": "Registers",
+          "text_hi": "Registers",
+          "is_correct": false
+        },
+        "B": {
+          "text": "ROM",
+          "text_hi": "ROM",
+          "is_correct": true
+        },
+        "C": {
+          "text": "RAM",
+          "text_hi": "RAM",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Cache",
+          "text_hi": "Cache",
+          "is_correct": false
+        }
+      },
+      "explanation": "ROM बिजली बंद होने पर भी डेटा रखती है।",
+      "explanation_hi": "ROM बिजली बंद होने पर भी डेटा रखती है।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "OS के लिए 'I/O device' का उदाहरण क्या है?",
+      "question_text_hi": "OS के लिए 'I/O device' का उदाहरण क्या है?",
+      "options": {
+        "A": {
+          "text": "रजिस्टर",
+          "text_hi": "रजिस्टर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कैश",
+          "text_hi": "कैश",
+          "is_correct": false
+        },
+        "C": {
+          "text": "RAM",
+          "text_hi": "RAM",
+          "is_correct": false
+        },
+        "D": {
+          "text": "प्रिंटर",
+          "text_hi": "प्रिंटर",
+          "is_correct": true
+        }
+      },
+      "explanation": "प्रिंटर इनपुट/आउटपुट डिवाइस है; शेष CPU/मेमोरी इकाइयाँ हैं।",
+      "explanation_hi": "प्रिंटर इनपुट/आउटपुट डिवाइस है; शेष CPU/मेमोरी इकाइयाँ हैं।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "Device driver का काम क्या है?",
+      "question_text_hi": "Device driver का काम क्या है?",
+      "options": {
+        "A": {
+          "text": "फाइलें मिटाना",
+          "text_hi": "फाइलें मिटाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "प्रोग्राम compile करना",
+          "text_hi": "प्रोग्राम compile करना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "OS को हार्डवेयर डिवाइस नियंत्रित करने में सहायता देना",
+          "text_hi": "OS को हार्डवेयर डिवाइस नियंत्रित करने में सहायता देना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "नेटवर्क बनाना",
+          "text_hi": "नेटवर्क बनाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Driver OS और हार्डवेयर के बीच अनुवादक है।",
+      "explanation_hi": "Driver OS और हार्डवेयर के बीच अनुवादक है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "File system का क्या उद्देश्य है?",
+      "question_text_hi": "File system का क्या उद्देश्य है?",
+      "options": {
+        "A": {
+          "text": "इंटरनेट चलाना",
+          "text_hi": "इंटरनेट चलाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कीबोर्ड सुधारना",
+          "text_hi": "कीबोर्ड सुधारना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU की गति बढ़ाना",
+          "text_hi": "CPU की गति बढ़ाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "डिस्क पर फाइलों को व्यवस्थित करना",
+          "text_hi": "डिस्क पर फाइलों को व्यवस्थित करना",
+          "is_correct": true
+        }
+      },
+      "explanation": "File system फाइलों के भंडारण और पहुँच को व्यवस्थित करता है।",
+      "explanation_hi": "File system फाइलों के भंडारण और पहुँच को व्यवस्थित करता है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "OS किस प्रकार संसाधनों के लिए मांग करने वाले प्रोग्रामों को संभालता है?",
+      "question_text_hi": "OS किस प्रकार संसाधनों के लिए मांग करने वाले प्रोग्रामों को संभालता है?",
+      "options": {
+        "A": {
+          "text": "हार्डवेयर हटाकर",
+          "text_hi": "हार्डवेयर हटाकर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "उन्हें मिटाकर",
+          "text_hi": "उन्हें मिटाकर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "आवंटन (allocation) करके",
+          "text_hi": "आवंटन (allocation) करके",
+          "is_correct": true
+        },
+        "D": {
+          "text": "BIOS बदलकर",
+          "text_hi": "BIOS बदलकर",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS संसाधनों का आवंटन और बँटवारा करता है।",
+      "explanation_hi": "OS संसाधनों का आवंटन और बँटवारा करता है।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "अपने डेटा को पासवर्ड से सुरक्षित रखना OS के किस कार्य से जुड़ा है?",
+      "question_text_hi": "अपने डेटा को पासवर्ड से सुरक्षित रखना OS के किस कार्य से जुड़ा है?",
+      "options": {
+        "A": {
+          "text": "Security",
+          "text_hi": "Security",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Booting",
+          "text_hi": "Booting",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Spooling",
+          "text_hi": "Spooling",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Paging",
+          "text_hi": "Paging",
+          "is_correct": false
+        }
+      },
+      "explanation": "पासवर्ड और अनुमति (permission) security का हिस्सा हैं।",
+      "explanation_hi": "पासवर्ड और अनुमति (permission) security का हिस्सा हैं।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "OS 'convenience' के लिए क्या उपलब्ध कराता है?",
+      "question_text_hi": "OS 'convenience' के लिए क्या उपलब्ध कराता है?",
+      "options": {
+        "A": {
+          "text": "तेज़ प्रोसेसर",
+          "text_hi": "तेज़ प्रोसेसर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "आसान यूजर इंटरफेस",
+          "text_hi": "आसान यूजर इंटरफेस",
+          "is_correct": true
+        },
+        "C": {
+          "text": "हार्डवेयर के पुर्जे",
+          "text_hi": "हार्डवेयर के पुर्जे",
+          "is_correct": false
+        },
+        "D": {
+          "text": "अधिक RAM",
+          "text_hi": "अधिक RAM",
+          "is_correct": false
+        }
+      },
+      "explanation": "सुविधा के लिए OS GUI/CLI जैसे आसान इंटरफेस देता है।",
+      "explanation_hi": "सुविधा के लिए OS GUI/CLI जैसे आसान इंटरफेस देता है।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "कंप्यूटर में प्रोग्राम को चलाने के लिए उसे कहाँ लोड किया जाता है?",
+      "question_text_hi": "कंप्यूटर में प्रोग्राम को चलाने के लिए उसे कहाँ लोड किया जाता है?",
+      "options": {
+        "A": {
+          "text": "Main memory",
+          "text_hi": "Main memory",
+          "is_correct": true
+        },
+        "B": {
+          "text": "प्रिंटर",
+          "text_hi": "प्रिंटर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "ROM",
+          "text_hi": "ROM",
+          "is_correct": false
+        },
+        "D": {
+          "text": "मॉनिटर",
+          "text_hi": "मॉनिटर",
+          "is_correct": false
+        }
+      },
+      "explanation": "चलने के लिए प्रोग्राम main memory में होना चाहिए।",
+      "explanation_hi": "चलने के लिए प्रोग्राम main memory में होना चाहिए।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "OS के कार्यों में कौन सा शामिल है?",
+      "question_text_hi": "OS के कार्यों में कौन सा शामिल है?",
+      "options": {
+        "A": {
+          "text": "वेब डिज़ाइन",
+          "text_hi": "वेब डिज़ाइन",
+          "is_correct": false
+        },
+        "B": {
+          "text": "ग्राफिक्स डिज़ाइन",
+          "text_hi": "ग्राफिक्स डिज़ाइन",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Error detection",
+          "text_hi": "Error detection",
+          "is_correct": true
+        },
+        "D": {
+          "text": "वीडियो एडिटिंग",
+          "text_hi": "वीडियो एडिटिंग",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS त्रुटियों का पता लगाना भी करता है।",
+      "explanation_hi": "OS त्रुटियों का पता लगाना भी करता है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "OS द्वारा संसाधनों के उपयोग का हिसाब (accounting) रखने का एक लाभ क्या है?",
+      "question_text_hi": "OS द्वारा संसाधनों के उपयोग का हिसाब (accounting) रखने का एक लाभ क्या है?",
+      "options": {
+        "A": {
+          "text": "इंटरनेट बढ़ता है",
+          "text_hi": "इंटरनेट बढ़ता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कितना और किसने संसाधन उपयोग किया इसका रिकॉर्ड मिलता है",
+          "text_hi": "कितना और किसने संसाधन उपयोग किया इसका रिकॉर्ड मिलता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "हार्डवेयर सस्ता होता है",
+          "text_hi": "हार्डवेयर सस्ता होता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "मॉनिटर बड़ा होता है",
+          "text_hi": "मॉनिटर बड़ा होता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Accounting से संसाधन उपयोग का रिकॉर्ड और बिलिंग/विश्लेषण संभव होता है।",
+      "explanation_hi": "Accounting से संसाधन उपयोग का रिकॉर्ड और बिलिंग/विश्लेषण संभव होता है।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "एक ही समय में कई प्रोग्रामों के बीच CPU बाँटना OS का कौन सा कार्य है?",
+      "question_text_hi": "एक ही समय में कई प्रोग्रामों के बीच CPU बाँटना OS का कौन सा कार्य है?",
+      "options": {
+        "A": {
+          "text": "Boot loading",
+          "text_hi": "Boot loading",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Printing",
+          "text_hi": "Printing",
+          "is_correct": false
+        },
+        "C": {
+          "text": "File compression",
+          "text_hi": "File compression",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process/CPU scheduling",
+          "text_hi": "Process/CPU scheduling",
+          "is_correct": true
+        }
+      },
+      "explanation": "CPU समय का बँटवारा process scheduling है।",
+      "explanation_hi": "CPU समय का बँटवारा process scheduling है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "फाइल का नाम, आकार और बनने का समय कहाँ संग्रहीत रहता है?",
+      "question_text_hi": "फाइल का नाम, आकार और बनने का समय कहाँ संग्रहीत रहता है?",
+      "options": {
+        "A": {
+          "text": "File system में (metadata के रूप में)",
+          "text_hi": "File system में (metadata के रूप में)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "BIOS में",
+          "text_hi": "BIOS में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Registers में",
+          "text_hi": "Registers में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Cache में",
+          "text_hi": "Cache में",
+          "is_correct": false
+        }
+      },
+      "explanation": "File system फाइल के metadata (नाम, आकार, तारीख) को रखता है।",
+      "explanation_hi": "File system फाइल के metadata (नाम, आकार, तारीख) को रखता है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "Windows कौन सा इंटरफेस देता है?",
+      "question_text_hi": "Windows कौन सा इंटरफेस देता है?",
+      "options": {
+        "A": {
+          "text": "केवल braille",
+          "text_hi": "केवल braille",
+          "is_correct": false
+        },
+        "B": {
+          "text": "GUI",
+          "text_hi": "GUI",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल CLI",
+          "text_hi": "केवल CLI",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल voice",
+          "text_hi": "केवल voice",
+          "is_correct": false
+        }
+      },
+      "explanation": "Windows GUI प्रदान करता है (CLI भी उपलब्ध है)।",
+      "explanation_hi": "Windows GUI प्रदान करता है (CLI भी उपलब्ध है)।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "कौन सा OS का कार्य नहीं है?",
+      "question_text_hi": "कौन सा OS का कार्य नहीं है?",
+      "options": {
+        "A": {
+          "text": "मेमोरी प्रबंधन",
+          "text_hi": "मेमोरी प्रबंधन",
+          "is_correct": false
+        },
+        "B": {
+          "text": "फाइल प्रबंधन",
+          "text_hi": "फाइल प्रबंधन",
+          "is_correct": false
+        },
+        "C": {
+          "text": "वेबसाइट डिज़ाइन करना",
+          "text_hi": "वेबसाइट डिज़ाइन करना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "प्रोसेस प्रबंधन",
+          "text_hi": "प्रोसेस प्रबंधन",
+          "is_correct": false
+        }
+      },
+      "explanation": "वेबसाइट डिज़ाइन यूजर/एप्लीकेशन का काम है।",
+      "explanation_hi": "वेबसाइट डिज़ाइन यूजर/एप्लीकेशन का काम है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "कर्नल क्या मैनेज करता है?",
+      "question_text_hi": "कर्नल क्या मैनेज करता है?",
+      "options": {
+        "A": {
+          "text": "केवल वॉलपेपर",
+          "text_hi": "केवल वॉलपेपर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल ईमेल",
+          "text_hi": "केवल ईमेल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल पासवर्ड",
+          "text_hi": "केवल पासवर्ड",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process, memory और device",
+          "text_hi": "Process, memory और device",
+          "is_correct": true
+        }
+      },
+      "explanation": "कर्नल निम्न-स्तरीय प्रबंधन — process, memory और device — करता है।",
+      "explanation_hi": "कर्नल निम्न-स्तरीय प्रबंधन — process, memory और device — करता है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "मेमोरी की एक परत जो CPU के भीतर होती है?",
+      "question_text_hi": "मेमोरी की एक परत जो CPU के भीतर होती है?",
+      "options": {
+        "A": {
+          "text": "Hard disk",
+          "text_hi": "Hard disk",
+          "is_correct": false
+        },
+        "B": {
+          "text": "RAM",
+          "text_hi": "RAM",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Register",
+          "text_hi": "Register",
+          "is_correct": true
+        },
+        "D": {
+          "text": "SSD",
+          "text_hi": "SSD",
+          "is_correct": false
+        }
+      },
+      "explanation": "Registers CPU के भीतर होते हैं।",
+      "explanation_hi": "Registers CPU के भीतर होते हैं।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "Secondary memory का उदाहरण कौन सा है?",
+      "question_text_hi": "Secondary memory का उदाहरण कौन सा है?",
+      "options": {
+        "A": {
+          "text": "Cache",
+          "text_hi": "Cache",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Register",
+          "text_hi": "Register",
+          "is_correct": false
+        },
+        "C": {
+          "text": "RAM",
+          "text_hi": "RAM",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Hard disk",
+          "text_hi": "Hard disk",
+          "is_correct": true
+        }
+      },
+      "explanation": "Hard disk, SSD आदि secondary memory हैं।",
+      "explanation_hi": "Hard disk, SSD आदि secondary memory हैं।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "OS का क्या अर्थ 'resource allocator' से है?",
+      "question_text_hi": "OS का क्या अर्थ 'resource allocator' से है?",
+      "options": {
+        "A": {
+          "text": "वह केवल हार्डवेयर बेचता है",
+          "text_hi": "वह केवल हार्डवेयर बेचता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "वह संसाधनों का बँटवारा करता है",
+          "text_hi": "वह संसाधनों का बँटवारा करता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "वह केवल वायरस हटाता है",
+          "text_hi": "वह केवल वायरस हटाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "वह इंटरनेट देता है",
+          "text_hi": "वह इंटरनेट देता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Resource allocator के रूप में OS CPU, मेमोरी और I/O बाँटता है।",
+      "explanation_hi": "Resource allocator के रूप में OS CPU, मेमोरी और I/O बाँटता है।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "OS का 'control program' रूप क्या नियंत्रित करता है?",
+      "question_text_hi": "OS का 'control program' रूप क्या नियंत्रित करता है?",
+      "options": {
+        "A": {
+          "text": "यूजर प्रोग्रामों का निष्पादन और I/O",
+          "text_hi": "यूजर प्रोग्रामों का निष्पादन और I/O",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल कीबोर्ड",
+          "text_hi": "केवल कीबोर्ड",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल RAM की कीमत",
+          "text_hi": "केवल RAM की कीमत",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल प्रिंटर का रंग",
+          "text_hi": "केवल प्रिंटर का रंग",
+          "is_correct": false
+        }
+      },
+      "explanation": "Control program के रूप में OS प्रोग्रामों के चलने और I/O उपकरणों को नियंत्रित करता है।",
+      "explanation_hi": "Control program के रूप में OS प्रोग्रामों के चलने और I/O उपकरणों को नियंत्रित करता है।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "OS द्वारा फाइलों का संगठित भंडारण किस कार्य में आता है?",
+      "question_text_hi": "OS द्वारा फाइलों का संगठित भंडारण किस कार्य में आता है?",
+      "options": {
+        "A": {
+          "text": "Process management",
+          "text_hi": "Process management",
+          "is_correct": false
+        },
+        "B": {
+          "text": "File management",
+          "text_hi": "File management",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Booting",
+          "text_hi": "Booting",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Device management",
+          "text_hi": "Device management",
+          "is_correct": false
+        }
+      },
+      "explanation": "फाइलें डिस्क पर व्यवस्थित रखना और उन्हें उपलब्ध कराना file management है।",
+      "explanation_hi": "फाइलें डिस्क पर व्यवस्थित रखना और उन्हें उपलब्ध कराना file management है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1104,
+      "difficulty": "easy",
+      "question_text": "OS के लिए 'job' या 'task' को CPU देना किस पर निर्भर करता है?",
+      "question_text_hi": "OS के लिए 'job' या 'task' को CPU देना किस पर निर्भर करता है?",
+      "options": {
+        "A": {
+          "text": "Partitioning",
+          "text_hi": "Partitioning",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Linking",
+          "text_hi": "Linking",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Scheduling",
+          "text_hi": "Scheduling",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Formatting",
+          "text_hi": "Formatting",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह तय करना कि CPU किस प्रोसेस को कब मिलेगा, scheduling कहलाता है।",
+      "explanation_hi": "यह तय करना कि CPU किस प्रोसेस को कब मिलेगा, scheduling कहलाता है।"
+    }
+  ]
+}

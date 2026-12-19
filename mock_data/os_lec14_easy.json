@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 14: Logical Address बनाम Physical Address – Easy Practice (50 प्रश्न)",
+  "slug": "os-lec-14-logical-vs-physical-address-easy",
+  "description": "Logical Address बनाम Physical Address पर Easy स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "easy",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1116,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Memory management की जरूरत क्यों पड़ती है?",
+      "question_text_hi": "Memory management की जरूरत क्यों पड़ती है?",
+      "options": {
+        "A": {
+          "text": "कई processes के बीच memory का उचित बँटवारा और सुरक्षा के लिए",
+          "text_hi": "कई processes के बीच memory का उचित बँटवारा और सुरक्षा के लिए",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल disk भरने के लिए",
+          "text_hi": "केवल disk भरने के लिए",
+          "is_correct": false
+        },
+        "C": {
+          "text": "keyboard चलाने के लिए",
+          "text_hi": "keyboard चलाने के लिए",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल CPU तेज़ करने के लिए",
+          "text_hi": "केवल CPU तेज़ करने के लिए",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS तय करता है कि किस process को कहाँ और कितनी memory मिले और एक का डेटा दूसरे से सुरक्षित रहे।",
+      "explanation_hi": "OS तय करता है कि किस process को कहाँ और कितनी memory मिले और एक का डेटा दूसरे से सुरक्षित रहे।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "CPU को process चलाने के लिए वह कहाँ चाहिए?",
+      "question_text_hi": "CPU को process चलाने के लिए वह कहाँ चाहिए?",
+      "options": {
+        "A": {
+          "text": "केवल cache में",
+          "text_hi": "केवल cache में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Main memory में",
+          "text_hi": "Main memory में",
+          "is_correct": true
+        },
+        "C": {
+          "text": "नेटवर्क में",
+          "text_hi": "नेटवर्क में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल disk में",
+          "text_hi": "केवल disk में",
+          "is_correct": false
+        }
+      },
+      "explanation": "Execution के लिए process का main memory में होना जरूरी है।",
+      "explanation_hi": "Execution के लिए process का main memory में होना जरूरी है।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Logical address को और किस नाम से जाना जाता है?",
+      "question_text_hi": "Logical address को और किस नाम से जाना जाता है?",
+      "options": {
+        "A": {
+          "text": "Absolute address",
+          "text_hi": "Absolute address",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Real address",
+          "text_hi": "Real address",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Virtual address",
+          "text_hi": "Virtual address",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Hardware address",
+          "text_hi": "Hardware address",
+          "is_correct": false
+        }
+      },
+      "explanation": "Logical address को virtual address भी कहते हैं।",
+      "explanation_hi": "Logical address को virtual address भी कहते हैं।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "CPU द्वारा बनाया गया address क्या कहलाता है?",
+      "question_text_hi": "CPU द्वारा बनाया गया address क्या कहलाता है?",
+      "options": {
+        "A": {
+          "text": "Hardware address",
+          "text_hi": "Hardware address",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Physical address",
+          "text_hi": "Physical address",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Absolute address",
+          "text_hi": "Absolute address",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Logical address",
+          "text_hi": "Logical address",
+          "is_correct": true
+        }
+      },
+      "explanation": "CPU जो address बनाता है, वह logical (virtual) address होता है।",
+      "explanation_hi": "CPU जो address बनाता है, वह logical (virtual) address होता है।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Memory unit द्वारा देखा जाने वाला असली address क्या कहलाता है?",
+      "question_text_hi": "Memory unit द्वारा देखा जाने वाला असली address क्या कहलाता है?",
+      "options": {
+        "A": {
+          "text": "Physical address",
+          "text_hi": "Physical address",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Logical address",
+          "text_hi": "Logical address",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Symbolic address",
+          "text_hi": "Symbolic address",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Virtual address",
+          "text_hi": "Virtual address",
+          "is_correct": false
+        }
+      },
+      "explanation": "Main memory का असली पता physical address है।",
+      "explanation_hi": "Main memory का असली पता physical address है।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Logical address किस प्रकार का पता है?",
+      "question_text_hi": "Logical address किस प्रकार का पता है?",
+      "options": {
+        "A": {
+          "text": "network का पता",
+          "text_hi": "network का पता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "disk का पता",
+          "text_hi": "disk का पता",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Memory का असली स्थान",
+          "text_hi": "Memory का असली स्थान",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process का अपना काल्पनिक पता",
+          "text_hi": "Process का अपना काल्पनिक पता",
+          "is_correct": true
+        }
+      },
+      "explanation": "Logical address process की दृष्टि से काल्पनिक पता है।",
+      "explanation_hi": "Logical address process की दृष्टि से काल्पनिक पता है।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Physical address किस प्रकार का पता है?",
+      "question_text_hi": "Physical address किस प्रकार का पता है?",
+      "options": {
+        "A": {
+          "text": "नेटवर्क पता",
+          "text_hi": "नेटवर्क पता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "फाइल का नाम",
+          "text_hi": "फाइल का नाम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Memory में वास्तविक स्थान",
+          "text_hi": "Memory में वास्तविक स्थान",
+          "is_correct": true
+        },
+        "D": {
+          "text": "काल्पनिक पता",
+          "text_hi": "काल्पनिक पता",
+          "is_correct": false
+        }
+      },
+      "explanation": "Physical address main memory का वास्तविक स्थान दर्शाता है।",
+      "explanation_hi": "Physical address main memory का वास्तविक स्थान दर्शाता है।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Logical Address Space क्या है?",
+      "question_text_hi": "Logical Address Space क्या है?",
+      "options": {
+        "A": {
+          "text": "CPU की गति",
+          "text_hi": "CPU की गति",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सभी logical addresses का समूह",
+          "text_hi": "सभी logical addresses का समूह",
+          "is_correct": true
+        },
+        "C": {
+          "text": "सभी physical addresses का समूह",
+          "text_hi": "सभी physical addresses का समूह",
+          "is_correct": false
+        },
+        "D": {
+          "text": "disk का आकार",
+          "text_hi": "disk का आकार",
+          "is_correct": false
+        }
+      },
+      "explanation": "Process द्वारा बनाए जा सकने वाले सभी logical addresses का समूह।",
+      "explanation_hi": "Process द्वारा बनाए जा सकने वाले सभी logical addresses का समूह।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Physical Address Space क्या है?",
+      "question_text_hi": "Physical Address Space क्या है?",
+      "options": {
+        "A": {
+          "text": "सभी physical addresses का समूह",
+          "text_hi": "सभी physical addresses का समूह",
+          "is_correct": true
+        },
+        "B": {
+          "text": "सभी logical addresses का समूह",
+          "text_hi": "सभी logical addresses का समूह",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नेटवर्क का आकार",
+          "text_hi": "नेटवर्क का आकार",
+          "is_correct": false
+        },
+        "D": {
+          "text": "फाइलों की सूची",
+          "text_hi": "फाइलों की सूची",
+          "is_correct": false
+        }
+      },
+      "explanation": "Main memory के सभी वास्तविक पतों का समूह।",
+      "explanation_hi": "Main memory के सभी वास्तविक पतों का समूह।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "यूजर किस address को देख सकता है?",
+      "question_text_hi": "यूजर किस address को देख सकता है?",
+      "options": {
+        "A": {
+          "text": "दोनों सीधे",
+          "text_hi": "दोनों सीधे",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Physical address",
+          "text_hi": "Physical address",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Logical address",
+          "text_hi": "Logical address",
+          "is_correct": true
+        }
+      },
+      "explanation": "यूजर logical address देख सकता है, physical address सीधे नहीं।",
+      "explanation_hi": "यूजर logical address देख सकता है, physical address सीधे नहीं।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "यूजर किस address को सीधे नहीं देख सकता?",
+      "question_text_hi": "यूजर किस address को सीधे नहीं देख सकता?",
+      "options": {
+        "A": {
+          "text": "Symbolic address",
+          "text_hi": "Symbolic address",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Physical address",
+          "text_hi": "Physical address",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Logical address",
+          "text_hi": "Logical address",
+          "is_correct": false
+        }
+      },
+      "explanation": "Physical address यूजर के लिए सीधे दिखाई नहीं देता।",
+      "explanation_hi": "Physical address यूजर के लिए सीधे दिखाई नहीं देता।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "MMU का पूरा नाम क्या है?",
+      "question_text_hi": "MMU का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Machine Management Unit",
+          "text_hi": "Machine Management Unit",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Main Memory Unit",
+          "text_hi": "Main Memory Unit",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Memory Management Unit",
+          "text_hi": "Memory Management Unit",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Multi Memory Unit",
+          "text_hi": "Multi Memory Unit",
+          "is_correct": false
+        }
+      },
+      "explanation": "MMU = Memory Management Unit।",
+      "explanation_hi": "MMU = Memory Management Unit।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "MMU क्या करता है?",
+      "question_text_hi": "MMU क्या करता है?",
+      "options": {
+        "A": {
+          "text": "फाइलें बनाता है",
+          "text_hi": "फाइलें बनाता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नेटवर्क चलाता है",
+          "text_hi": "नेटवर्क चलाता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Logical address को physical address में बदलता है",
+          "text_hi": "Logical address को physical address में बदलता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "BIOS चलाता है",
+          "text_hi": "BIOS चलाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "MMU runtime पर logical को physical address में बदलता है।",
+      "explanation_hi": "MMU runtime पर logical को physical address में बदलता है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "MMU क्या है?",
+      "question_text_hi": "MMU क्या है?",
+      "options": {
+        "A": {
+          "text": "एक फाइल",
+          "text_hi": "एक फाइल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "एक हार्डवेयर",
+          "text_hi": "एक हार्डवेयर",
+          "is_correct": true
+        },
+        "C": {
+          "text": "एक सॉफ़्टवेयर प्रोग्राम",
+          "text_hi": "एक सॉफ़्टवेयर प्रोग्राम",
+          "is_correct": false
+        },
+        "D": {
+          "text": "एक नेटवर्क",
+          "text_hi": "एक नेटवर्क",
+          "is_correct": false
+        }
+      },
+      "explanation": "MMU (Memory Management Unit) एक हार्डवेयर इकाई है, सॉफ़्टवेयर प्रोग्राम नहीं, जो address translation करती है।",
+      "explanation_hi": "MMU (Memory Management Unit) एक हार्डवेयर इकाई है, सॉफ़्टवेयर प्रोग्राम नहीं, जो address translation करती है।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Address का रूपांतरण (translation) कब होता है?",
+      "question_text_hi": "Address का रूपांतरण (translation) कब होता है?",
+      "options": {
+        "A": {
+          "text": "Runtime (प्रोग्राम चलते समय)",
+          "text_hi": "Runtime (प्रोग्राम चलते समय)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल shutdown पर",
+          "text_hi": "केवल shutdown पर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल compile के समय",
+          "text_hi": "केवल compile के समय",
+          "is_correct": false
+        }
+      },
+      "explanation": "MMU प्रोग्राम के execution के दौरान रूपांतरण करता है।",
+      "explanation_hi": "MMU प्रोग्राम के execution के दौरान रूपांतरण करता है।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Relocation register को और किस नाम से जाना जाता है?",
+      "question_text_hi": "Relocation register को और किस नाम से जाना जाता है?",
+      "options": {
+        "A": {
+          "text": "Limit register",
+          "text_hi": "Limit register",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Index register",
+          "text_hi": "Index register",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Status register",
+          "text_hi": "Status register",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Base register",
+          "text_hi": "Base register",
+          "is_correct": true
+        }
+      },
+      "explanation": "Relocation register को base register भी कहते हैं।",
+      "explanation_hi": "Relocation register को base register भी कहते हैं।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Physical address का सूत्र क्या है?",
+      "question_text_hi": "Physical address का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "text": "Logical address × Relocation",
+          "text_hi": "Logical address × Relocation",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Relocation register + Logical address",
+          "text_hi": "Relocation register + Logical address",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Relocation register − Logical address",
+          "text_hi": "Relocation register − Logical address",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Logical address / Limit",
+          "text_hi": "Logical address / Limit",
+          "is_correct": false
+        }
+      },
+      "explanation": "Physical address = base + logical।",
+      "explanation_hi": "Physical address = base + logical।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Base = 14000 और Logical = 346 हो तो Physical address क्या होगा?",
+      "question_text_hi": "Base = 14000 और Logical = 346 हो तो Physical address क्या होगा?",
+      "options": {
+        "A": {
+          "text": "346",
+          "text_hi": "346",
+          "is_correct": false
+        },
+        "B": {
+          "text": "13654",
+          "text_hi": "13654",
+          "is_correct": false
+        },
+        "C": {
+          "text": "14000",
+          "text_hi": "14000",
+          "is_correct": false
+        },
+        "D": {
+          "text": "14346",
+          "text_hi": "14346",
+          "is_correct": true
+        }
+      },
+      "explanation": "Physical address = Relocation register + Logical address = 14000 + 346 = 14346।",
+      "explanation_hi": "Physical address = Relocation register + Logical address = 14000 + 346 = 14346।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Limit register क्या दर्शाता है?",
+      "question_text_hi": "Limit register क्या दर्शाता है?",
+      "options": {
+        "A": {
+          "text": "CPU की गति",
+          "text_hi": "CPU की गति",
+          "is_correct": false
+        },
+        "B": {
+          "text": "disk का आकार",
+          "text_hi": "disk का आकार",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Process का आकार",
+          "text_hi": "Process का आकार",
+          "is_correct": true
+        },
+        "D": {
+          "text": "RAM की कीमत",
+          "text_hi": "RAM की कीमत",
+          "is_correct": false
+        }
+      },
+      "explanation": "Limit register process के आकार (वैध logical सीमा) को दर्शाता है।",
+      "explanation_hi": "Limit register process के आकार (वैध logical सीमा) को दर्शाता है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "यदि logical address Limit के बराबर या अधिक हो तो क्या होता है?",
+      "question_text_hi": "यदि logical address Limit के बराबर या अधिक हो तो क्या होता है?",
+      "options": {
+        "A": {
+          "text": "Trap (अवैध एक्सेस) और OS error",
+          "text_hi": "Trap (अवैध एक्सेस) और OS error",
+          "is_correct": true
+        },
+        "B": {
+          "text": "वैध पहुँच",
+          "text_hi": "वैध पहुँच",
+          "is_correct": false
+        },
+        "C": {
+          "text": "memory बढ़ती है",
+          "text_hi": "memory बढ़ती है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU बंद",
+          "text_hi": "CPU बंद",
+          "is_correct": false
+        }
+      },
+      "explanation": "Limit से बाहर का address अवैध है और trap पैदा करता है।",
+      "explanation_hi": "Limit से बाहर का address अवैध है और trap पैदा करता है।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Limit register से कौन सी सुविधा मिलती है?",
+      "question_text_hi": "Limit register से कौन सी सुविधा मिलती है?",
+      "options": {
+        "A": {
+          "text": "Memory protection",
+          "text_hi": "Memory protection",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Paging",
+          "text_hi": "Paging",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Swapping",
+          "text_hi": "Swapping",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU scheduling",
+          "text_hi": "CPU scheduling",
+          "is_correct": false
+        }
+      },
+      "explanation": "Limit से process अपनी सीमा से बाहर की memory नहीं छू सकता।",
+      "explanation_hi": "Limit से process अपनी सीमा से बाहर की memory नहीं छू सकता।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Symbolic address क्या है?",
+      "question_text_hi": "Symbolic address क्या है?",
+      "options": {
+        "A": {
+          "text": "Compile के बाद की दूरी",
+          "text_hi": "Compile के बाद की दूरी",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Source code के नाम (जैसे variable x)",
+          "text_hi": "Source code के नाम (जैसे variable x)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "disk का पता",
+          "text_hi": "disk का पता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Memory का असली पता",
+          "text_hi": "Memory का असली पता",
+          "is_correct": false
+        }
+      },
+      "explanation": "Source code में नामों से दिया गया पता symbolic है।",
+      "explanation_hi": "Source code में नामों से दिया गया पता symbolic है।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Relative/Logical address क्या है?",
+      "question_text_hi": "Relative/Logical address क्या है?",
+      "options": {
+        "A": {
+          "text": "source code के नाम",
+          "text_hi": "source code के नाम",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नेटवर्क पता",
+          "text_hi": "नेटवर्क पता",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Compile के बाद की आपसी दूरी",
+          "text_hi": "Compile के बाद की आपसी दूरी",
+          "is_correct": true
+        },
+        "D": {
+          "text": "असली memory का पता",
+          "text_hi": "असली memory का पता",
+          "is_correct": false
+        }
+      },
+      "explanation": "Compile के बाद program के भीतर का relative offset।",
+      "explanation_hi": "Compile के बाद program के भीतर का relative offset।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Absolute/Physical address क्या है?",
+      "question_text_hi": "Absolute/Physical address क्या है?",
+      "options": {
+        "A": {
+          "text": "variable का नाम",
+          "text_hi": "variable का नाम",
+          "is_correct": false
+        },
+        "B": {
+          "text": "file path",
+          "text_hi": "file path",
+          "is_correct": false
+        },
+        "C": {
+          "text": "काल्पनिक पता",
+          "text_hi": "काल्पनिक पता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "असली memory का पता",
+          "text_hi": "असली memory का पता",
+          "is_correct": true
+        }
+      },
+      "explanation": "यह main memory का वास्तविक स्थान है।",
+      "explanation_hi": "यह main memory का वास्तविक स्थान है।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "n-bit logical address से कुल कितने addresses मिलते हैं?",
+      "question_text_hi": "n-bit logical address से कुल कितने addresses मिलते हैं?",
+      "options": {
+        "A": {
+          "text": "2n",
+          "text_hi": "2n",
+          "is_correct": false
+        },
+        "B": {
+          "text": "n^2",
+          "text_hi": "n^2",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2^n",
+          "text_hi": "2^n",
+          "is_correct": true
+        },
+        "D": {
+          "text": "n + 1",
+          "text_hi": "n + 1",
+          "is_correct": false
+        }
+      },
+      "explanation": "n bits से 2^n विभिन्न addresses बनते हैं।",
+      "explanation_hi": "n bits से 2^n विभिन्न addresses बनते हैं।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "16-bit address से कितने addresses मिलते हैं?",
+      "question_text_hi": "16-bit address से कितने addresses मिलते हैं?",
+      "options": {
+        "A": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2^32",
+          "text_hi": "2^32",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2^8",
+          "text_hi": "2^8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2^16 = 64K",
+          "text_hi": "2^16 = 64K",
+          "is_correct": true
+        }
+      },
+      "explanation": "2^16 = 65536 = 64K addresses।",
+      "explanation_hi": "2^16 = 65536 = 64K addresses।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "8-bit address से कितने addresses मिलते हैं?",
+      "question_text_hi": "8-bit address से कितने addresses मिलते हैं?",
+      "options": {
+        "A": {
+          "text": "64",
+          "text_hi": "64",
+          "is_correct": false
+        },
+        "B": {
+          "text": "256",
+          "text_hi": "256",
+          "is_correct": true
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "512",
+          "text_hi": "512",
+          "is_correct": false
+        }
+      },
+      "explanation": "n-bit address से 2^n addresses बनते हैं, इसलिए 8 bits से 2^8 = 256 addresses।",
+      "explanation_hi": "n-bit address से 2^n addresses बनते हैं, इसलिए 8 bits से 2^8 = 256 addresses।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "10-bit address से कितने addresses मिलते हैं?",
+      "question_text_hi": "10-bit address से कितने addresses मिलते हैं?",
+      "options": {
+        "A": {
+          "text": "1024",
+          "text_hi": "1024",
+          "is_correct": true
+        },
+        "B": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "C": {
+          "text": "100",
+          "text_hi": "100",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2048",
+          "text_hi": "2048",
+          "is_correct": false
+        }
+      },
+      "explanation": "n-bit address से 2^n addresses बनते हैं, इसलिए 10 bits से 2^10 = 1024 = 1K addresses।",
+      "explanation_hi": "n-bit address से 2^n addresses बनते हैं, इसलिए 10 bits से 2^10 = 1024 = 1K addresses।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "12-bit address से कितने addresses मिलते हैं?",
+      "question_text_hi": "12-bit address से कितने addresses मिलते हैं?",
+      "options": {
+        "A": {
+          "text": "4096",
+          "text_hi": "4096",
+          "is_correct": true
+        },
+        "B": {
+          "text": "1024",
+          "text_hi": "1024",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2048",
+          "text_hi": "2048",
+          "is_correct": false
+        },
+        "D": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        }
+      },
+      "explanation": "n-bit address से 2^n addresses बनते हैं, इसलिए 12 bits से 2^12 = 4096 = 4K addresses।",
+      "explanation_hi": "n-bit address से 2^n addresses बनते हैं, इसलिए 12 bits से 2^12 = 4096 = 4K addresses।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "20-bit address से कितने addresses मिलते हैं?",
+      "question_text_hi": "20-bit address से कितने addresses मिलते हैं?",
+      "options": {
+        "A": {
+          "text": "64 K",
+          "text_hi": "64 K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1 M (1048576)",
+          "text_hi": "1 M (1048576)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "1 K",
+          "text_hi": "1 K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": false
+        }
+      },
+      "explanation": "n-bit address से 2^n addresses बनते हैं, इसलिए 20 bits से 2^20 = 1048576 = 1M addresses।",
+      "explanation_hi": "n-bit address से 2^n addresses बनते हैं, इसलिए 20 bits से 2^20 = 1048576 = 1M addresses।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "32-bit address से कितने addresses मिलते हैं?",
+      "question_text_hi": "32-bit address से कितने addresses मिलते हैं?",
+      "options": {
+        "A": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1 M",
+          "text_hi": "1 M",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4 G (2^32)",
+          "text_hi": "4 G (2^32)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "64 K",
+          "text_hi": "64 K",
+          "is_correct": false
+        }
+      },
+      "explanation": "n-bit address से 2^n addresses बनते हैं, इसलिए 32 bits से 2^32 = 4 G addresses।",
+      "explanation_hi": "n-bit address से 2^n addresses बनते हैं, इसलिए 32 bits से 2^32 = 4 G addresses।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "परीक्षा में सीधे पूछा जाने वाला प्रश्न 'CPU कौन सा address बनाता है?' का उत्तर क्या है?",
+      "question_text_hi": "परीक्षा में सीधे पूछा जाने वाला प्रश्न 'CPU कौन सा address बनाता है?' का उत्तर क्या है?",
+      "options": {
+        "A": {
+          "text": "Hardware address",
+          "text_hi": "Hardware address",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Absolute address",
+          "text_hi": "Absolute address",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Physical address",
+          "text_hi": "Physical address",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Logical address",
+          "text_hi": "Logical address",
+          "is_correct": true
+        }
+      },
+      "explanation": "CPU हमेशा logical address बनाता है।",
+      "explanation_hi": "CPU हमेशा logical address बनाता है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "परीक्षा में सीधे पूछा जाने वाला प्रश्न 'MMU क्या करता है?' का उत्तर क्या है?",
+      "question_text_hi": "परीक्षा में सीधे पूछा जाने वाला प्रश्न 'MMU क्या करता है?' का उत्तर क्या है?",
+      "options": {
+        "A": {
+          "text": "CPU चलाता है",
+          "text_hi": "CPU चलाता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नेटवर्क जोड़ता है",
+          "text_hi": "नेटवर्क जोड़ता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "disk भरता है",
+          "text_hi": "disk भरता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Logical को physical address में बदलता है",
+          "text_hi": "Logical को physical address में बदलता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "MMU की मूल भूमिका runtime पर logical address को physical address में बदलना है; यही परीक्षा में सीधे पूछा जाता है।",
+      "explanation_hi": "MMU की मूल भूमिका runtime पर logical address को physical address में बदलना है; यही परीक्षा में सीधे पूछा जाता है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "परीक्षा में कौन सा numerical अक्सर आता है?",
+      "question_text_hi": "परीक्षा में कौन सा numerical अक्सर आता है?",
+      "options": {
+        "A": {
+          "text": "Base + logical का",
+          "text_hi": "Base + logical का",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कीबोर्ड का आकार",
+          "text_hi": "कीबोर्ड का आकार",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU का रंग",
+          "text_hi": "CPU का रंग",
+          "is_correct": false
+        },
+        "D": {
+          "text": "BIOS का नाम",
+          "text_hi": "BIOS का नाम",
+          "is_correct": false
+        }
+      },
+      "explanation": "Base register जोड़कर physical address निकालने वाला numerical आता है।",
+      "explanation_hi": "Base register जोड़कर physical address निकालने वाला numerical आता है।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Memory management में OS क्या तय करता है?",
+      "question_text_hi": "Memory management में OS क्या तय करता है?",
+      "options": {
+        "A": {
+          "text": "disk का नाम",
+          "text_hi": "disk का नाम",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नेटवर्क की गति",
+          "text_hi": "नेटवर्क की गति",
+          "is_correct": false
+        },
+        "C": {
+          "text": "किस process को कहाँ और कितनी memory मिले",
+          "text_hi": "किस process को कहाँ और कितनी memory मिले",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कीबोर्ड का रंग",
+          "text_hi": "कीबोर्ड का रंग",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह memory manager का मुख्य कार्य है।",
+      "explanation_hi": "यह memory manager का मुख्य कार्य है।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Process का डेटा दूसरे process से सुरक्षित रखने का साधन कौन सा है?",
+      "question_text_hi": "Process का डेटा दूसरे process से सुरक्षित रखने का साधन कौन सा है?",
+      "options": {
+        "A": {
+          "text": "Swapping",
+          "text_hi": "Swapping",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Memory protection (limit/base)",
+          "text_hi": "Memory protection (limit/base)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Fragmentation",
+          "text_hi": "Fragmentation",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU scheduling",
+          "text_hi": "CPU scheduling",
+          "is_correct": false
+        }
+      },
+      "explanation": "Base और limit registers मिलकर सुरक्षा देते हैं।",
+      "explanation_hi": "Base और limit registers मिलकर सुरक्षा देते हैं।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Limit register का मान 1000 है तो वैध logical addresses कौन से हैं?",
+      "question_text_hi": "Limit register का मान 1000 है तो वैध logical addresses कौन से हैं?",
+      "options": {
+        "A": {
+          "text": "1 से 1000",
+          "text_hi": "1 से 1000",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0 से 999",
+          "text_hi": "0 से 999",
+          "is_correct": true
+        },
+        "C": {
+          "text": "1000 से 2000",
+          "text_hi": "1000 से 2000",
+          "is_correct": false
+        },
+        "D": {
+          "text": "0 से 1000",
+          "text_hi": "0 से 1000",
+          "is_correct": false
+        }
+      },
+      "explanation": "Logical address Limit से कम होना चाहिए, यानी 0 से 999।",
+      "explanation_hi": "Logical address Limit से कम होना चाहिए, यानी 0 से 999।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Logical address 0 का physical address क्या होगा यदि base 5000 है?",
+      "question_text_hi": "Logical address 0 का physical address क्या होगा यदि base 5000 है?",
+      "options": {
+        "A": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "B": {
+          "text": "5001",
+          "text_hi": "5001",
+          "is_correct": false
+        },
+        "C": {
+          "text": "5000",
+          "text_hi": "5000",
+          "is_correct": true
+        },
+        "D": {
+          "text": "4999",
+          "text_hi": "4999",
+          "is_correct": false
+        }
+      },
+      "explanation": "Physical = base + logical = 5000 + 0 = 5000, यानी logical 0 सीधे base पर पहुँचता है।",
+      "explanation_hi": "Physical = base + logical = 5000 + 0 = 5000, यानी logical 0 सीधे base पर पहुँचता है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Relocation register का मान बदलने से क्या बदल जाता है?",
+      "question_text_hi": "Relocation register का मान बदलने से क्या बदल जाता है?",
+      "options": {
+        "A": {
+          "text": "process का कोड",
+          "text_hi": "process का कोड",
+          "is_correct": false
+        },
+        "B": {
+          "text": "process का नाम",
+          "text_hi": "process का नाम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "process का logical address",
+          "text_hi": "process का logical address",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process का physical स्थान",
+          "text_hi": "Process का physical स्थान",
+          "is_correct": true
+        }
+      },
+      "explanation": "Base बदलने से वही logical address अलग physical स्थान पर पहुँचेगा।",
+      "explanation_hi": "Base बदलने से वही logical address अलग physical स्थान पर पहुँचेगा।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Logical addresses 0 से शुरू होकर किस पर निर्भर रहते हैं?",
+      "question_text_hi": "Logical addresses 0 से शुरू होकर किस पर निर्भर रहते हैं?",
+      "options": {
+        "A": {
+          "text": "Process का अपना आकार",
+          "text_hi": "Process का अपना आकार",
+          "is_correct": true
+        },
+        "B": {
+          "text": "CPU की गति",
+          "text_hi": "CPU की गति",
+          "is_correct": false
+        },
+        "C": {
+          "text": "physical memory का आकार केवल",
+          "text_hi": "physical memory का आकार केवल",
+          "is_correct": false
+        },
+        "D": {
+          "text": "disk",
+          "text_hi": "disk",
+          "is_correct": false
+        }
+      },
+      "explanation": "Logical address space process के आकार पर निर्भर है।",
+      "explanation_hi": "Logical address space process के आकार पर निर्भर है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Compile-time binding में address कैसे तय होता है?",
+      "question_text_hi": "Compile-time binding में address कैसे तय होता है?",
+      "options": {
+        "A": {
+          "text": "कंपाइल के समय ही absolute address तय हो जाता है",
+          "text_hi": "कंपाइल के समय ही absolute address तय हो जाता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "load के बाद",
+          "text_hi": "load के बाद",
+          "is_correct": false
+        },
+        "D": {
+          "text": "runtime पर",
+          "text_hi": "runtime पर",
+          "is_correct": false
+        }
+      },
+      "explanation": "Compile-time binding में process का स्थान पहले से ज्ञात होता है।",
+      "explanation_hi": "Compile-time binding में process का स्थान पहले से ज्ञात होता है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Runtime binding में address कब तय होता है?",
+      "question_text_hi": "Runtime binding में address कब तय होता है?",
+      "options": {
+        "A": {
+          "text": "compile के समय",
+          "text_hi": "compile के समय",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Execution के दौरान",
+          "text_hi": "Execution के दौरान",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "load के समय केवल",
+          "text_hi": "load के समय केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "Runtime binding में MMU जैसे हार्डवेयर से address execution के समय बदले जाते हैं।",
+      "explanation_hi": "Runtime binding में MMU जैसे हार्डवेयर से address execution के समय बदले जाते हैं।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "MMU की उपस्थिति से क्या संभव होता है?",
+      "question_text_hi": "MMU की उपस्थिति से क्या संभव होता है?",
+      "options": {
+        "A": {
+          "text": "CPU बंद होता है",
+          "text_hi": "CPU बंद होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई process नहीं चलता",
+          "text_hi": "कोई process नहीं चलता",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Process को memory में कहीं भी रखा जा सकता है",
+          "text_hi": "Process को memory में कहीं भी रखा जा सकता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "process स्थिर रहता है",
+          "text_hi": "process स्थिर रहता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Relocation register बदलकर process को अलग स्थान पर चलाया जा सकता है।",
+      "explanation_hi": "Relocation register बदलकर process को अलग स्थान पर चलाया जा सकता है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Logical और physical address में सबसे बड़ा अंतर क्या है?",
+      "question_text_hi": "Logical और physical address में सबसे बड़ा अंतर क्या है?",
+      "options": {
+        "A": {
+          "text": "logical memory में है",
+          "text_hi": "logical memory में है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "physical CPU बनाता है",
+          "text_hi": "physical CPU बनाता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोनों समान",
+          "text_hi": "दोनों समान",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Logical CPU बनाता है; physical memory unit देखता है",
+          "text_hi": "Logical CPU बनाता है; physical memory unit देखता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "यही दोनों में मूल अंतर है।",
+      "explanation_hi": "यही दोनों में मूल अंतर है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Address binding का क्या अर्थ है?",
+      "question_text_hi": "Address binding का क्या अर्थ है?",
+      "options": {
+        "A": {
+          "text": "Program के पते को memory के वास्तविक पते से जोड़ना",
+          "text_hi": "Program के पते को memory के वास्तविक पते से जोड़ना",
+          "is_correct": true
+        },
+        "B": {
+          "text": "CPU जोड़ना",
+          "text_hi": "CPU जोड़ना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "फाइलें जोड़ना",
+          "text_hi": "फाइलें जोड़ना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नेटवर्क जोड़ना",
+          "text_hi": "नेटवर्क जोड़ना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Binding में logical/symbolic पतों को physical पतों से जोड़ा जाता है।",
+      "explanation_hi": "Binding में logical/symbolic पतों को physical पतों से जोड़ा जाता है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "यदि logical address 346 हो और Limit 300 हो, तो क्या होगा?",
+      "question_text_hi": "यदि logical address 346 हो और Limit 300 हो, तो क्या होगा?",
+      "options": {
+        "A": {
+          "text": "CPU बंद",
+          "text_hi": "CPU बंद",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई त्रुटि नहीं",
+          "text_hi": "कोई त्रुटि नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "वैध पहुँच",
+          "text_hi": "वैध पहुँच",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Trap, क्योंकि 346 ≥ 300",
+          "text_hi": "Trap, क्योंकि 346 ≥ 300",
+          "is_correct": true
+        }
+      },
+      "explanation": "Logical address Limit से अधिक है, इसलिए अवैध।",
+      "explanation_hi": "Logical address Limit से अधिक है, इसलिए अवैध।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "MMU में किस register का उपयोग physical address निकालने के लिए होता है?",
+      "question_text_hi": "MMU में किस register का उपयोग physical address निकालने के लिए होता है?",
+      "options": {
+        "A": {
+          "text": "Status register",
+          "text_hi": "Status register",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Relocation (base) register",
+          "text_hi": "Relocation (base) register",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Stack pointer",
+          "text_hi": "Stack pointer",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Program counter",
+          "text_hi": "Program counter",
+          "is_correct": false
+        }
+      },
+      "explanation": "MMU base register का मान logical address में जोड़कर physical address बनाता है।",
+      "explanation_hi": "MMU base register का मान logical address में जोड़कर physical address बनाता है।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Logical address को CPU से memory तक पहुँचते समय कौन बदलता है?",
+      "question_text_hi": "Logical address को CPU से memory तक पहुँचते समय कौन बदलता है?",
+      "options": {
+        "A": {
+          "text": "Keyboard controller",
+          "text_hi": "Keyboard controller",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Compiler",
+          "text_hi": "Compiler",
+          "is_correct": false
+        },
+        "C": {
+          "text": "MMU",
+          "text_hi": "MMU",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Assembler",
+          "text_hi": "Assembler",
+          "is_correct": false
+        }
+      },
+      "explanation": "MMU हार्डवेयर यह बदलाव करता है।",
+      "explanation_hi": "MMU हार्डवेयर यह बदलाव करता है।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "यदि base register 0 हो तो physical और logical address में क्या संबंध होगा?",
+      "question_text_hi": "यदि base register 0 हो तो physical और logical address में क्या संबंध होगा?",
+      "options": {
+        "A": {
+          "text": "दोनों समान होंगे",
+          "text_hi": "दोनों समान होंगे",
+          "is_correct": true
+        },
+        "B": {
+          "text": "physical दोगुना होगा",
+          "text_hi": "physical दोगुना होगा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "physical शून्य होगा",
+          "text_hi": "physical शून्य होगा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई संबंध नहीं",
+          "text_hi": "कोई संबंध नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Base 0 होने पर physical = 0 + logical = logical।",
+      "explanation_hi": "Base 0 होने पर physical = 0 + logical = logical।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1116,
+      "difficulty": "easy",
+      "question_text": "Memory protection का उद्देश्य क्या है?",
+      "question_text_hi": "Memory protection का उद्देश्य क्या है?",
+      "options": {
+        "A": {
+          "text": "नेटवर्क जोड़ना",
+          "text_hi": "नेटवर्क जोड़ना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "एक process का दूसरे के डेटा तक पहुँचना रोकना",
+          "text_hi": "एक process का दूसरे के डेटा तक पहुँचना रोकना",
+          "is_correct": true
+        },
+        "C": {
+          "text": "disk बढ़ाना",
+          "text_hi": "disk बढ़ाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU तेज़ करना",
+          "text_hi": "CPU तेज़ करना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Protection से process अपने address space में ही सीमित रहता है।",
+      "explanation_hi": "Protection से process अपने address space में ही सीमित रहता है।"
+    }
+  ]
+}

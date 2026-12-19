@@ -1,0 +1,154 @@
+# Lecture 18: Paging, Page Table, TLB, EAT
+# ---------------- EASY (50) ----------------
+E|Paging में process को किन बराबर टुकड़ों में बाँटा जाता है?|Pages|Frames|Segments|Holes|Process के बराबर आकार के टुकड़े pages कहलाते हैं।
+E|Paging में physical memory को किन बराबर टुकड़ों में बाँटा जाता है?|Frames|Pages|Segments|Holes|Physical memory frames में बँटी होती है।
+E|Page size और frame size में क्या संबंध होता है?|दोनों बराबर होते हैं|page बड़ा होता है|frame बड़ा होता है|कोई संबंध नहीं|Paging में page size = frame size।
+E|Paging किस प्रकार की allocation है?|Non-contiguous|Contiguous|Fixed केवल|Variable केवल|Page किसी भी खाली frame में जा सकता है, इसलिए यह non-contiguous है।
+E|Page table क्या बताता है?|कौन सा page किस frame में है|कौन सा process किस CPU पर है|कौन सी file कहाँ है|कौन सा hole कितना है|Page table page number से frame number का नक्शा देता है।
+E|Paging में किस fragmentation की समस्या नहीं होती?|External fragmentation|Internal fragmentation|दोनों|कोई नहीं|Paging में external fragmentation नहीं होती।
+E|Paging में internal fragmentation कहाँ हो सकती है?|आख़िरी page में|हर page में पूरी|पहले page में|कहीं नहीं|Process का आकार page size का गुणज न हो तो आख़िरी page में थोड़ी जगह बेकार जाती है।
+E|आख़िरी page में औसत internal fragmentation कितना माना जाता है?|लगभग आधा page|एक पूरा page|शून्य|दो pages|औसतन अंतिम page का लगभग आधा हिस्सा बर्बाद होता है।
+E|Paging की एक कमी क्या है?|Page table के कारण अतिरिक्त memory और extra access|External fragmentation|Non-contiguous होना|कोई कमी नहीं|Page table memory खाता है और address translation में extra access लगता है।
+E|Logical address किन दो भागों से बनता है?|Page number और page offset|Frame number और segment|Base और limit|Tag और index|Logical address = page number (p) + page offset (d)।
+E|Physical address किन दो भागों से बनता है?|Frame number और offset|Page number और offset|Base और limit|Tag और index|Physical address = frame number (f) + offset (d)।
+E|Page number किसकी index का काम करता है?|Page table की|TLB की केवल|disk की|cache की केवल|Page number से page table में सही entry मिलती है।
+E|Page offset का उपयोग क्या है?|Page के भीतर बाइट की स्थिति बताना|page number बताना|frame number बताना|process बताना|Offset page या frame के अंदर की स्थिति है, जो translation में नहीं बदलती।
+E|यदि logical address space 2^m और page size 2^n है, तो offset कितने bits का होगा?|n|m|m − n|m + n|Offset के लिए n bits चाहिए।
+E|यदि logical address space 2^m और page size 2^n है, तो page number कितने bits का होगा?|m − n|n|m|m + n|Page number bits = m − n।
+E|32-bit logical address और 4 KB page में offset कितने bits का होगा?|12|10|20|32|4 KB = 2^12, इसलिए offset 12 bits।
+E|32-bit logical address और 4 KB page में page number कितने bits का होगा?|20|12|32|10|सही उत्तर '20' है। 32 − 12 = 20 bits।
+E|32-bit logical address और 4 KB page में page table में कितने entries होंगे?|2^20|2^12|2^32|2^10|Entries = 2^(page number bits) = 2^20।
+E|10 KB के process के लिए page size 4 KB हो तो कितने pages चाहिए?|3|2|4|10|सही उत्तर '3' है। ceil(10/4) = 3 pages।
+E|Pages की संख्या निकालने का सूत्र क्या है?|Process size / page size (ऊपर की ओर पूर्णांक)|process size × page size|page size − process size|process size + page size|Pages = ceil(process size / page size)।
+E|TLB का पूरा नाम क्या है?|Translation Lookaside Buffer|Table Lookup Buffer|Translation Load Block|Time Lookup Buffer|TLB = Translation Lookaside Buffer।
+E|TLB क्या है?|Page table के हाल के entries रखने वाली तेज़ cache|एक बड़ी हार्ड डिस्क|एक प्रकार की ROM|एक नेटवर्क buffer|TLB translation की गति बढ़ाने वाली छोटी तेज़ cache है।
+E|TLB में entry मिल जाना क्या कहलाता है?|TLB hit|TLB miss|Page fault|Trap|Entry मिलने पर TLB hit होता है।
+E|TLB में entry न मिलना क्या कहलाता है?|TLB miss|TLB hit|Page hit|Segment fault|न मिलने पर TLB miss होता है।
+E|TLB miss पर क्या करना पड़ता है?|Memory में page table पढ़ना|process रोकना|disk पर जाना हमेशा|कुछ नहीं|Miss होने पर page table memory से पढ़ना पड़ता है।
+E|EAT का पूरा नाम क्या है?|Effective Access Time|Efficient Access Table|Estimated Address Time|Effective Address Table|EAT = Effective Access Time।
+E|TLB के साथ single-level paging में EAT का सूत्र क्या है?|h × (ttlb + tmem) + (1 − h) × (ttlb + 2·tmem)|h × tmem|ttlb + tmem|h + (1 − h)|यह सूत्र hit और miss दोनों स्थितियों की औसत देता है।
+E|उदाहरण: h = 0.8, t_tlb = 20 ns, t_mem = 100 ns पर EAT कितना होगा?|140 ns|120 ns|220 ns|100 ns|0.8×120 + 0.2×220 = 96 + 44 = 140 ns।
+E|TLB hit पर कुल memory access कितने होते हैं (single-level paging)?|एक (data के लिए)|दो|तीन|शून्य|Hit पर page table नहीं पढ़ना पड़ता, केवल data memory access होता है।
+E|TLB miss पर कुल memory access कितने होते हैं (single-level paging)?|दो (page table + data)|एक|तीन|शून्य|Miss पर page table और फिर data, कुल दो access।
+E|Hit ratio का मान 1 के जितना पास हो, EAT पर क्या असर होगा?|EAT कम होगा|EAT बढ़ेगा|कोई असर नहीं|शून्य होगा|अधिक hits का अर्थ कम बार page table पढ़ना है।
+E|Segmentation में process को किन टुकड़ों में बाँटा जाता है?|तार्किक टुकड़े (code, data, stack)|बराबर आकार के टुकड़े|केवल frames|केवल holes|Segmentation तार्किक विभाजन है।
+E|Segments के आकार कैसे होते हैं?|अलग-अलग|सभी बराबर|हमेशा 4 KB|हमेशा 1 KB|Segments का आकार भिन्न-भिन्न हो सकता है।
+E|Paging किस प्रकार का बँटवारा है?|भौतिक (physical)|तार्किक (logical)|दोनों|कोई नहीं|Paging भौतिक बँटवारा है, segmentation तार्किक।
+E|Segmentation किस प्रकार का बँटवारा है?|तार्किक (logical)|भौतिक (physical)|दोनों|कोई नहीं|Segmentation प्रोग्राम की तार्किक संरचना पर आधारित है।
+E|परीक्षा में कौन से numerical बार-बार पूछे जाते हैं?|Logical address के bits, TLB से EAT|CPU scheduling केवल|deadlock केवल|disk केवल|शिक्षक के अनुसार page number/offset bits और EAT सबसे अधिक आते हैं।
+E|'Paging में कौन सी fragmentation होती है?' का उत्तर क्या है?|Internal (आख़िरी page में)|External|दोनों बराबर|कोई नहीं|Paging में केवल अंतिम page में internal fragmentation संभव है।
+E|कौन सी memory allocation में external fragmentation नहीं होती?|Paging|Variable partition|Contiguous|सभी में होती है|Paging में बराबर आकार के frames होने से external fragmentation नहीं होती।
+E|Page table का आकार किस पर निर्भर करता है?|Entries की संख्या और प्रति entry का आकार|केवल CPU|केवल disk|केवल process का नाम|आकार = entries × entry size।
+E|Page table किसके लिए memory में रखा जाता है?|हर process के लिए|केवल OS के लिए|केवल disk के लिए|केवल cache के लिए|हर process का अपना page table होता है।
+E|यदि page size बहुत छोटा हो, तो page table पर क्या असर होगा?|Page table बड़ा होगा|Page table छोटा होगा|कोई असर नहीं|शून्य होगा|छोटे pages से pages की संख्या और entries बढ़ती हैं।
+E|यदि page size बहुत बड़ा हो, तो किसकी बर्बादी बढ़ेगी?|Internal fragmentation|External fragmentation|Page table केवल|CPU time|बड़े pages में आख़िरी page की बर्बादी अधिक हो सकती है।
+E|Page 3, frame 7 में है और page size 1000 बाइट है। logical 3×1000 + 40 का physical address क्या होगा?|7040|3040|7000|10040|Frame 7 × 1000 + offset 40 = 7040।
+E|Page number और offset में से translation में कौन बदलता है?|Page number → frame number|Offset|दोनों|कोई नहीं|Offset वही रहता है; केवल page number को frame number से बदला जाता है।
+E|Page table की entry में मुख्य रूप से क्या होता है?|Frame number|Process का नाम|file का नाम|disk का नाम|Entry में संबंधित page का frame number रहता है।
+E|Pages और frames का आकार 2 की घात क्यों रखा जाता है?|Address को सीधे bits में बाँटने के लिए|कोई कारण नहीं|CPU की मांग|disk की मांग|2 की घात होने से page number और offset bits में अलग हो जाते हैं।
+E|Non-contiguous allocation का मतलब क्या है?|Process के हिस्से memory में अलग-अलग जगह रह सकते हैं|Process एक ही अखंड खंड में रहे|Process disk पर रहे|Process नहीं चले|Paging में pages बिखरे हुए frames में रखे जा सकते हैं।
+E|Page table किस address को किसमें बदलने में मदद करता है?|Logical को physical में|Physical को logical में केवल|File को disk में|IP को MAC में|Page table logical address को physical address में बदलने का साधन है।
+E|TLB किसके सहारे गति देता है?|हाल के translations को याद रखकर|disk को तेज़ करके|CPU बदलकर|memory बढ़ाकर|TLB हाल के page→frame mappings रखता है।
+E|Logical address में 8 KB page का offset कितने bits का होगा?|13|12|10|8|8 KB = 2^13, इसलिए 13 bits।
+# ---------------- MEDIUM (50) ----------------
+M|किसी सिस्टम में 20-bit logical address और page size 2 KB है। page offset के लिए कितने bits चाहिए?|11|12|10|9|Page size 2^11 होने से offset = 11 bits।
+M|किसी सिस्टम में 28-bit logical address और page size 4 KB है। page number के लिए कितने bits चाहिए?|16|12|17|15|Page number bits = m − n = 28 − 12 = 16।
+M|24-bit logical address और page size 1 KB वाले सिस्टम में page table में कितने entries होंगे?|16K|32K|8K|1K|Entries = 2^(m−n) = 2^14 = 16K।
+M|42 KB के process के लिए page size 8 KB हो तो कितने pages चाहिए?|6|5|7|8|सही उत्तर '6' है। Pages = ceil(42/8) = 6।
+M|25 KB के process को 2 KB के pages में बाँटने पर आख़िरी page में internal fragmentation कितना (KB में) होगा?|1|2|3|4|आख़िरी page में बर्बादी = pages × page size − process size = 26 − 25 = 1 KB।
+M|TLB hit ratio 0.75, TLB access time 30 ns और memory access time 200 ns है। (single-level paging) Effective Access Time (EAT) कितना होगा (ns में)?|280|250|272.5|230|EAT = h(ttlb + tmem) + (1 − h)(ttlb + 2·tmem) = 0.75×230 + 0.25×430 = 280 ns।
+M|Page size 2048 बाइट है। Page table में page 6 → frame 15 है। logical address 13894 का physical address क्या होगा?|32326|13894|30720|44614|Logical = 13894 = 6×2048 + 1606 → page 6, offset 1606; physical = 15×2048 + 1606 = 32326।
+M|किसी सिस्टम में physical memory 64 KB है और page size 4 KB है। कुल कितने frames होंगे?|16|32|8|4K|Frames = physical memory / page size = 2^16/2^12 = 2^4 = 16।
+M|28-bit logical address, page size 1 KB और प्रति page table entry 8 बाइट हैं। single-level page table का आकार क्या होगा?|2 MB|4 MB|1 MB|256 KB|Page table आकार = entries × entry size = 2^18 × 8 बाइट = 2 MB।
+M|किसी सिस्टम में 40-bit logical address और page size 2 KB है। page offset के लिए कितने bits चाहिए?|11|12|10|29|Page size 2^11 होने से offset = 11 bits।
+M|किसी सिस्टम में 40-bit logical address और page size 2 KB है। page number के लिए कितने bits चाहिए?|29|11|30|28|Page number bits = m − n = 40 − 11 = 29।
+M|24-bit logical address और page size 2 KB वाले सिस्टम में page table में कितने entries होंगे?|8K|16K|4K|2K|Entries = 2^(m−n) = 2^13 = 8K।
+M|25 KB के process के लिए page size 4 KB हो तो कितने pages चाहिए?|7|6|8|9|सही उत्तर '7' है। Pages = ceil(25/4) = 7।
+M|30 KB के process को 8 KB के pages में बाँटने पर आख़िरी page में internal fragmentation कितना (KB में) होगा?|2|6|3|4|आख़िरी page में बर्बादी = pages × page size − process size = 32 − 30 = 2 KB।
+M|TLB hit ratio 0.95, TLB access time 30 ns और memory access time 50 ns है। (single-level paging) Effective Access Time (EAT) कितना होगा (ns में)?|82.5|52.5|81|80|EAT = h(ttlb + tmem) + (1 − h)(ttlb + 2·tmem) = 0.95×80 + 0.05×130 = 82.5 ns।
+M|Page size 1024 बाइट है। Page table में page 5 → frame 18 है। logical address 5614 का physical address क्या होगा?|18926|5614|18432|24046|Logical = 5614 = 5×1024 + 494 → page 5, offset 494; physical = 18×1024 + 494 = 18926।
+M|किसी सिस्टम में physical memory 64 GB है और page size 4 KB है। कुल कितने frames होंगे?|16M|32M|8M|4K|Frames = physical memory / page size = 2^36/2^12 = 2^24 = 16M।
+M|28-bit logical address, page size 8 KB और प्रति page table entry 4 बाइट हैं। single-level page table का आकार क्या होगा?|128 KB|256 KB|64 KB|32 KB|Page table आकार = entries × entry size = 2^15 × 4 बाइट = 128 KB।
+M|किसी सिस्टम में 32-bit logical address और page size 2 KB है। page offset के लिए कितने bits चाहिए?|11|12|10|21|Page size 2^11 होने से offset = 11 bits।
+M|किसी सिस्टम में 20-bit logical address और page size 1 KB है। page number के लिए कितने bits चाहिए?|10|11|9|20|Page number bits = m − n = 20 − 10 = 10।
+M|28-bit logical address और page size 4 KB वाले सिस्टम में page table में कितने entries होंगे?|64K|128K|32K|4K|Entries = 2^(m−n) = 2^16 = 64K।
+M|5 KB के process के लिए page size 2 KB हो तो कितने pages चाहिए?|3|2|4|5|सही उत्तर '3' है। Pages = ceil(5/2) = 3।
+M|5 KB के process को 4 KB के pages में बाँटने पर आख़िरी page में internal fragmentation कितना (KB में) होगा?|3|1|4|5|आख़िरी page में बर्बादी = pages × page size − process size = 8 − 5 = 3 KB।
+M|TLB hit ratio 0.8, TLB access time 30 ns और memory access time 200 ns है। (single-level paging) Effective Access Time (EAT) कितना होगा (ns में)?|270|240|264|230|EAT = h(ttlb + tmem) + (1 − h)(ttlb + 2·tmem) = 0.8×230 + 0.2×430 = 270 ns।
+M|Page size 4096 बाइट है। Page table में page 7 → frame 31 है। logical address 29276 का physical address क्या होगा?|127580|29276|126976|156252|Logical = 29276 = 7×4096 + 604 → page 7, offset 604; physical = 31×4096 + 604 = 127580।
+M|किसी सिस्टम में physical memory 16 MB है और page size 1 KB है। कुल कितने frames होंगे?|16K|32K|8K|1K|Frames = physical memory / page size = 2^24/2^10 = 2^14 = 16K।
+M|36-bit logical address, page size 2 KB और प्रति page table entry 8 बाइट हैं। single-level page table का आकार क्या होगा?|256 MB|512 MB|128 MB|32 MB|Page table आकार = entries × entry size = 2^25 × 8 बाइट = 256 MB।
+M|Paging में process का आकार 10 KB और page size 4 KB है। कुल कितने KB memory आवंटित होगी?|12 KB|10 KB|8 KB|16 KB|सही उत्तर '12 KB' है। 3 pages × 4 KB = 12 KB।
+M|10 KB process और 4 KB page में आख़िरी page में कितना internal fragmentation होगा?|2 KB|4 KB|0|1 KB|सही उत्तर '2 KB' है। 3 × 4 − 10 = 2 KB।
+M|Page size 1 KB और process 5.5 KB है। कितने pages चाहिए?|6|5|7|5.5|सही उत्तर '6' है। ceil(5.5) = 6 pages।
+M|Page table में page 2 → frame 5 है और page size 100 बाइट। logical address 235 का physical address क्या होगा?|535|235|335|635|235 = 2×100 + 35; physical = 5×100 + 35 = 535।
+M|Page size 256 बाइट है। logical address 1000 का page number और offset क्या होगा?|3 और 232|4 और 0|3 और 256|2 और 488|सही उत्तर '3 और 232' है। 1000 = 3×256 + 232।
+M|Page size 512 बाइट है। logical address 1300 का page number क्या होगा?|2|3|1|0|1300 / 512 = 2.54, इसलिए page number 2।
+M|Page size 512 बाइट है। logical address 1300 का offset क्या होगा?|276|512|1300|0|सही उत्तर '276' है। 1300 − 2×512 = 276।
+M|TLB hit ratio 100% हो तो single-level paging में EAT किसके बराबर होगा?|ttlb + tmem|ttlb + 2·tmem|2·tmem|tmem|सब hit पर EAT = ttlb + tmem।
+M|TLB hit ratio 0% हो तो single-level paging में EAT किसके बराबर होगा?|ttlb + 2·tmem|ttlb + tmem|tmem|2·tmem|सब miss पर EAT = ttlb + 2tmem।
+M|यदि TLB access time शून्य मान लें, h = 0.9, tmem = 100 ns हो तो EAT क्या होगा?|110 ns|100 ns|200 ns|90 ns|EAT = 0.9×100 + 0.1×200 = 110 ns।
+M|कौन सी memory सबसे छोटी और तेज़ translation cache के रूप में उपयोग होती है?|TLB|RAM|Disk|ROM|TLB छोटी और तेज़ cache है।
+M|यदि page size दोगुना किया जाए तो offset bits पर क्या असर होगा?|1 बढ़ जाएगा|1 घट जाएगा|समान रहेगा|दोगुना होगा|Page size 2^n से 2^(n+1) होने पर offset n+1 bits।
+M|यदि page size दोगुना किया जाए तो page table के entries पर क्या असर होगा?|आधे हो जाएँगे|दोगुने हो जाएँगे|समान रहेंगे|चार गुने होंगे|Pages की संख्या आधी हो जाती है।
+M|एक process 16 KB का है और page size 4 KB। कितने entries page table में चाहिए?|4|16|2|8|16/4 = 4 pages, इसलिए 4 entries।
+M|Frames की संख्या 64 है और page size 1 KB है। physical memory कितनी है?|64 KB|1 KB|6 KB|1 MB|सही उत्तर '64 KB' है। 64 × 1 KB = 64 KB।
+M|Frame number के लिए 8 bits और offset 10 bits हो तो physical address कितने bits का होगा?|18|8|10|80|Physical address = frame bits + offset bits = 8 + 10 = 18।
+M|Page number 6 bits और offset 10 bits हो तो logical address कितने bits का होगा?|16|6|10|60|सही उत्तर '16' है। 6 + 10 = 16 bits।
+M|Logical address 16 bits और page size 1 KB है। कितने pages तक का process बन सकता है?|64|16|1024|10|2^(16−10) = 2^6 = 64 pages।
+M|Segmentation और paging में मूल अंतर क्या है?|Paging समान आकार के भौतिक टुकड़े; segmentation अलग आकार के तार्किक टुकड़े|दोनों समान|Paging तार्किक है|Segmentation समान आकार की है|यही दोनों का मुख्य अंतर है।
+M|Segmentation में external fragmentation हो सकती है या नहीं?|हाँ|नहीं|कभी नहीं|केवल paging में|Segments के आकार अलग होने से external fragmentation संभव है।
+M|Paging में कितने memory accesses सामान्यतः बिना TLB के लगते हैं (single-level)?|दो|एक|तीन|शून्य|एक page table के लिए और एक data के लिए।
+M|Page table का base address किसमें रखा जाता है?|Page Table Base Register (PTBR)|Program counter|Stack pointer|Status register|PTBR page table की शुरुआत को इंगित करता है।
+M|Page table अत्यधिक बड़े होने की समस्या कम करने के लिए कौन सी तकनीक उपयोग होती है?|Multi-level (hierarchical) paging|Compaction|Swapping केवल|कोई नहीं|बहुस्तरीय page table छोटे हिस्सों में बँटा होता है।
+# ---------------- HARD (50) ----------------
+H|किसी सिस्टम में 36-bit logical address और page size 16 KB है। page offset के लिए कितने bits चाहिए?|14|15|13|22|Page size 2^14 होने से offset = 14 bits।
+H|किसी सिस्टम में 32-bit logical address और page size 1 KB है। page number के लिए कितने bits चाहिए?|22|10|23|21|Page number bits = m − n = 32 − 10 = 22।
+H|25 KB के process के लिए page size 8 KB हो तो कितने pages चाहिए?|4|3|5|6|सही उत्तर '4' है। Pages = ceil(25/8) = 4।
+H|10 KB के process को 8 KB के pages में बाँटने पर आख़िरी page में internal fragmentation कितना (KB में) होगा?|6|2|7|8|आख़िरी page में बर्बादी = pages × page size − process size = 16 − 10 = 6 KB।
+H|TLB hit ratio 0.98, TLB access time 20 ns और memory access time 100 ns है। (single-level paging) Effective Access Time (EAT) कितना होगा (ns में)?|122|102|121.6|120|EAT = h(ttlb + tmem) + (1 − h)(ttlb + 2·tmem) = 0.98×120 + 0.02×220 = 122 ns।
+H|Page size 4096 बाइट है। Page table में page 8 → frame 39 है। logical address 35962 का physical address क्या होगा?|162938|35962|159744|195706|Logical = 35962 = 8×4096 + 3194 → page 8, offset 3194; physical = 39×4096 + 3194 = 162938।
+H|28-bit logical address, page size 4 KB और प्रति page table entry 4 बाइट हैं। single-level page table का आकार क्या होगा?|256 KB|512 KB|128 KB|64 KB|Page table आकार = entries × entry size = 2^16 × 4 बाइट = 256 KB।
+H|किसी सिस्टम में 24-bit logical address और page size 16 KB है। page number के लिए कितने bits चाहिए?|10|14|11|9|Page number bits = m − n = 24 − 14 = 10।
+H|36-bit logical address और page size 2 KB वाले सिस्टम में page table में कितने entries होंगे?|32M|64M|16M|2K|Entries = 2^(m−n) = 2^25 = 32M।
+H|13 KB के process के लिए page size 8 KB हो तो कितने pages चाहिए?|2|1|3|4|सही उत्तर '2' है। Pages = ceil(13/8) = 2।
+H|TLB hit ratio 0.5, TLB access time 30 ns और memory access time 50 ns है। (single-level paging) Effective Access Time (EAT) कितना होगा (ns में)?|105|75|90|80|EAT = h(ttlb + tmem) + (1 − h)(ttlb + 2·tmem) = 0.5×80 + 0.5×130 = 105 ns।
+H|Page size 512 बाइट है। Page table में page 7 → frame 12 है। logical address 3608 का physical address क्या होगा?|6168|3608|6144|9752|Logical = 3608 = 7×512 + 24 → page 7, offset 24; physical = 12×512 + 24 = 6168।
+H|किसी सिस्टम में physical memory 256 MB है और page size 2 KB है। कुल कितने frames होंगे?|128K|256K|64K|2K|Frames = physical memory / page size = 2^28/2^11 = 2^17 = 128K।
+H|36-bit logical address, page size 8 KB और प्रति page table entry 8 बाइट हैं। single-level page table का आकार क्या होगा?|64 MB|128 MB|32 MB|8 MB|Page table आकार = entries × entry size = 2^23 × 8 बाइट = 64 MB।
+H|किसी सिस्टम में 28-bit logical address और page size 8 KB है। page offset के लिए कितने bits चाहिए?|13|14|12|15|Page size 2^13 होने से offset = 13 bits।
+H|किसी सिस्टम में 36-bit logical address और page size 512 बाइट है। page number के लिए कितने bits चाहिए?|27|9|28|26|Page number bits = m − n = 36 − 9 = 27।
+H|36-bit logical address और page size 16 KB वाले सिस्टम में page table में कितने entries होंगे?|4M|8M|2M|16K|Entries = 2^(m−n) = 2^22 = 4M।
+H|10 KB के process के लिए page size 8 KB हो तो कितने pages चाहिए?|2|1|3|4|सही उत्तर '2' है। Pages = ceil(10/8) = 2।
+H|50 KB के process को 8 KB के pages में बाँटने पर आख़िरी page में internal fragmentation कितना (KB में) होगा?|6|2|7|8|आख़िरी page में बर्बादी = pages × page size − process size = 56 − 50 = 6 KB।
+H|TLB hit ratio 0.75, TLB access time 20 ns और memory access time 100 ns है। (single-level paging) Effective Access Time (EAT) कितना होगा (ns में)?|145|125|140|120|EAT = h(ttlb + tmem) + (1 − h)(ttlb + 2·tmem) = 0.75×120 + 0.25×220 = 145 ns।
+H|Page size 1024 बाइट है। Page table में page 9 → frame 19 है। logical address 10043 का physical address क्या होगा?|20283|10043|19456|29499|Logical = 10043 = 9×1024 + 827 → page 9, offset 827; physical = 19×1024 + 827 = 20283।
+H|24-bit logical address, page size 1 KB और प्रति page table entry 2 बाइट हैं। single-level page table का आकार क्या होगा?|32 KB|64 KB|16 KB|16 MB|Page table आकार = entries × entry size = 2^14 × 2 बाइट = 32 KB।
+H|32-bit logical address, 4 KB page और 4 बाइट प्रति page table entry है। single-level page table का आकार क्या होगा?|4 MB|1 MB|2 MB|16 MB|2^20 entries × 4 बाइट = 4 MB।
+H|32-bit logical address, 4 KB page और 4 बाइट प्रति entry है। page table को memory में रखने के लिए कितने pages (frames) चाहिए?|1024|256|4096|512|4 MB / 4 KB = 1024 pages।
+H|Hit ratio 0.9, TLB 20 ns, memory 100 ns है। EAT कितना होगा?|130 ns|120 ns|140 ns|100 ns|0.9×120 + 0.1×220 = 108 + 22 = 130 ns।
+H|किसी सिस्टम में EAT 130 ns है, memory access time 100 ns और TLB time 0 है। hit ratio क्या है?|0.7|0.9|0.5|0.3|EAT = 100 h + 200(1−h) = 200 − 100h = 130 ⇒ h = 0.7।
+H|TLB time 20 ns और memory 100 ns है। यदि EAT 140 ns चाहिए, तो hit ratio कितना चाहिए?|0.8|0.9|0.7|0.5|EAT = 20 + 100 + 100(1−h) = 220 − 100h = 140 ⇒ h = 0.8।
+H|Page size 4 KB है। process का आकार 17 KB है। आख़िरी page में कितना internal fragmentation होगा?|3 KB|1 KB|4 KB|0|ceil(17/4) = 5 pages = 20 KB; बर्बादी 20 − 17 = 3 KB।
+H|Logical address 24 bits, page size 2 KB और प्रति entry 4 बाइट हैं। page table का आकार क्या होगा?|32 KB|8 MB|16 KB|4 MB|Page size 2 KB = 2^11, इसलिए entries = 2^(24−11) = 2^13 = 8K; आकार = 8K × 4 बाइट = 32 KB।
+H|Page size 8 KB है। एक process 100 KB का है और प्रति entry 4 बाइट हैं। इसका (सिर्फ़ उपयोग किए pages का) page table कितना होगा?|52 बाइट|100 बाइट|13 बाइट|200 बाइट|ceil(100/8) = 13 pages; 13 × 4 = 52 बाइट।
+H|Segmentation और paging की fragmentation के बारे में कौन सा कथन सही है?|Paging में बर्बादी का कारण अंतिम page है, segmentation में बिखरे holes|Segmentation में internal fragmentation अधिक होती है|दोनों में केवल internal|दोनों में केवल external|Paging internal (अंतिम page), segmentation external fragmentation के लिए प्रसिद्ध है।
+H|Paging के संदर्भ में कौन सा कथन गलत है?|Paging में external fragmentation होती है|Paging non-contiguous है|Page size = frame size|Page table page→frame mapping देता है|Paging में external fragmentation नहीं होती; पहला कथन गलत है।
+H|Paging में translation के दौरान offset में क्या होता है?|कोई बदलाव नहीं|उसे जोड़ा जाता है|उसे घटाया जाता है|उसे गुणा किया जाता है|Offset page और frame दोनों में समान रहता है।
+H|Logical address 20 bits है और physical address 24 bits। page size 1 KB है। page table की entry में कम से कम कितने bits frame number के लिए चाहिए?|14|10|20|24|Frames = 2^24/2^10 = 2^14, इसलिए 14 bits।
+H|Logical address 20 bits, page size 1 KB। page table में कितने entries होंगे?|1024|256|2048|20|सही उत्तर '1024' है। 2^(20−10) = 2^10 = 1024।
+H|दो-स्तरीय paging का मुख्य उद्देश्य क्या है?|बड़े page table को छोटे हिस्सों में बाँटना|page size बढ़ाना|TLB हटाना|memory घटाना|यह page table की बड़ी size की समस्या कम करता है।
+H|Paging में पहले से बने page table की किसी entry को TLB में रखने का मुख्य उद्देश्य क्या है?|बार-बार memory से page table पढ़ने से बचना|process को disk पर भेजना|frame घटाना|page size बदलना|TLB में रखी entry से page table का extra memory access बच जाता है।
+H|Hit ratio 0.8, TLB 10 ns और memory 100 ns हो तो EAT क्या होगा?|130 ns|120 ns|110 ns|140 ns|0.8×110 + 0.2×210 = 88 + 42 = 130 ns।
+H|TLB hit ratio 0.5, TLB 0 ns, memory 100 ns। EAT कितना होगा?|150 ns|100 ns|200 ns|50 ns|0.5×100 + 0.5×200 = 150 ns।
+H|एक process के 5 pages frames 8, 3, 11, 2, 9 में क्रम से रखे हैं (page 0→8, 1→3, 2→11, 3→2, 4→9)। page size 100 बाइट। logical address 342 का physical address क्या होगा?|242|342|1142|842|342 = 3×100 + 42; page 3 → frame 2; physical = 2×100 + 42 = 242।
+H|Page table में page 0→8, 1→3, 2→11, 3→2, 4→9 है और page size 100 बाइट है। logical address 105 का physical address क्या होगा?|305|105|805|1105|105 = 1×100 + 5; page 1 → frame 3; physical = 3×100 + 5 = 305।
+H|Page size 1 KB हो तो logical address 3000 का page number और offset क्या होगा?|2 और 952|3 और 0|2 और 1024|3 और 952|सही उत्तर '2 और 952' है। 3000 = 2×1024 + 952।
+H|Page size 4 KB हो तो logical address 10000 का page number और offset क्या होगा?|2 और 1808|2 और 1000|3 और 0|1 और 4096|सही उत्तर '2 और 1808' है। 10000 = 2×4096 + 1808।
+H|Page size 2^n और offset bits का सही संबंध क्या है?|offset bits = log2(page size)|offset bits = page size|offset bits = 2 × page size|offset bits = page size / 2|सही उत्तर 'offset bits = log2(page size)' है। n = log2(2^n)।
+H|Logical address 36 bits, page size 16 KB है। page number कितने bits का होगा?|22|14|36|18|16 KB = 2^14, इसलिए 36 − 14 = 22 bits।
+H|Physical memory 4 GB और page size 4 KB है। कुल कितने frames होंगे?|2^20|2^12|2^32|2^10|2^32 / 2^12 = 2^20 frames।
+H|Frame number का आकार 20 bits और page size 4 KB हो तो physical address कितने bits का होगा?|32|20|12|24|सही उत्तर '32' है। 20 + 12 = 32 bits।
+H|यदि page table entry में 20 bits frame number और 12 bits अन्य flags हैं, तो entry का आकार कितना होगा?|4 बाइट|2 बाइट|8 बाइट|1 बाइट|20 + 12 = 32 bits = 4 बाइट।
+H|Paging में memory protection के लिए page table entry में आम तौर पर क्या bits होते हैं?|Valid/invalid और read/write bits|केवल process नाम|केवल frame नाम|कोई bits नहीं|Valid bit और protection bits unauthorized access रोकते हैं।
+H|Valid-invalid bit 'invalid' होने पर क्या होता है?|Page process के logical address space में नहीं है; trap होता है|page तेज़ी से मिलता है|कुछ नहीं|process बड़ा होता है|Invalid entry पर OS को trap जाता है।

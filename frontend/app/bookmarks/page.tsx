@@ -1,5 +1,6 @@
 'use client'
 
+import QuestionMedia from '@/components/QuestionMedia'
 import React, { useEffect, useState, useMemo, Suspense } from 'react'
 import Link from 'next/link'
 import { useRouter, useSearchParams } from 'next/navigation'
@@ -637,6 +638,7 @@ function BookmarksPageContent() {
                         {b.question_text_hi}
                       </p>
                     )}
+                    <QuestionMedia media={(b as any).question_media} />
                   </div>
 
                   {/* Options */}
@@ -749,6 +751,7 @@ function BookmarksPageContent() {
                           {(langMode === 'both' || langMode === 'hi') && b.explanation_hi && (
                             <p className="text-blue-200/90">{b.explanation_hi}</p>
                           )}
+                          <QuestionMedia media={(b as any).explanation_media} className="pt-1.5" />
                         </div>
                       )}
                     </div>

@@ -9,6 +9,22 @@ interface OptionInput {
   is_correct: boolean
 }
 
+function buildMedia(table: any, image?: string, caption?: string): string | null {
+  const out: any = {}
+  if (table && Array.isArray(table.rows) && table.rows.length > 0) {
+    out.table = {
+      caption: table.caption ? String(table.caption) : undefined,
+      headers: Array.isArray(table.headers) ? table.headers.map((h: any) => String(h ?? '')) : [],
+      rows: table.rows.map((r: any) => (Array.isArray(r) ? r : []).map((c: any) => String(c ?? ''))),
+    }
+  }
+  if (image && String(image).trim()) {
+    out.image = String(image).trim()
+    if (caption) out.image_caption = String(caption)
+  }
+  return Object.keys(out).length ? JSON.stringify(out) : null
+}
+
 interface QuestionInput {
   subject_code?: string
   subject_name?: string
@@ -19,6 +35,14 @@ interface QuestionInput {
   question_text_hi?: string
   explanation?: string
   explanation_hi?: string
+  /** Optional data table: { caption?, headers[], rows[][] } */
+  table?: { caption?: string; headers?: string[]; rows: (string | number)[][] }
+  /** Optional image URL or /uploads/... path */
+  image?: string
+  image_caption?: string
+  explanation_table?: { caption?: string; headers?: string[]; rows: (string | number)[][] }
+  explanation_image?: string
+  explanation_image_caption?: string
   last_asked_in?: string | null
   last_asked_date?: string | null
   difficulty?: 'easy' | 'medium' | 'hard'
@@ -317,6 +341,8 @@ export async function POST(req: NextRequest) {
     // -------------------------------------------------------------
     // ACTION: 'import' (Insert into Database within Transaction)
     // -------------------------------------------------------------
+    await client.query('ALTER TABLE questions ADD COLUMN IF NOT EXISTS question_media TEXT NULL')
+    await client.query('ALTER TABLE questions ADD COLUMN IF NOT EXISTS explanation_media TEXT NULL')
     await client.query('BEGIN')
 
     const slug = `${payload.title
@@ -367,8 +393,8 @@ export async function POST(req: NextRequest) {
       // Insert into questions table
       const insertQQuery = `
         INSERT INTO questions 
-        (subject_id, topic_id, question_text, question_text_hi, question_type, difficulty, status, explanation, explanation_hi, last_asked_in, last_asked_date, default_marks, default_negative_marks, language_code, source, created_at)
-        VALUES ($1, $2, $3, $4, 'single_choice', $5, 'approved', $6, $7, $8, $9, $10, $11, 'both', $12, NOW())
+        (subject_id, topic_id, question_text, question_text_hi, question_type, difficulty, status, explanation, explanation_hi, last_asked_in, last_asked_date, default_marks, default_negative_marks, language_code, source, created_at, question_media, explanation_media)
+        VALUES ($1, $2, $3, $4, 'single_choice', $5, 'approved', $6, $7, $8, $9, $10, $11, 'both', $12, NOW(), $13, $14)
         RETURNING id
       `
       const qRes = await client.query(insertQQuery, [
@@ -384,6 +410,8 @@ export async function POST(req: NextRequest) {
         questionMarks,
         questionNegMarks,
         sourceName,
+        buildMedia(q.table, q.image, q.image_caption),
+        buildMedia(q.explanation_table, q.explanation_image, q.explanation_image_caption),
       ])
 
       const questionId = qRes.rows[0].id

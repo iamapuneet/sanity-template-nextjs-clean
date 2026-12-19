@@ -1,0 +1,154 @@
+# Lecture 9: LRTF, HRRN, Multilevel Queue, Starvation, User/Kernel mode, fork()
+# ---------------- EASY (50) ----------------
+E|LJF scheduling में CPU किसे पहले मिलता है?|सबसे बड़े burst time वाले को|सबसे छोटे burst time वाले को|सबसे पहले आए को|सबसे कम priority वाले को|LJF = Longest Job First, यानी सबसे लंबे burst time वाला पहले।
+E|LRTF का पूरा नाम क्या है?|Longest Remaining Time First|Last Run Time First|Longest Response Time First|Low Ready Task First|LRTF = Longest Remaining Time First।
+E|LRTF किसका preemptive रूप है?|LJF का|SJF का|FCFS का|HRRN का|LRTF, LJF का preemptive version है।
+E|LJF/LRTF में किस प्रकार के processes starve हो सकते हैं?|छोटे burst time वाले|बड़े burst time वाले|सभी नहीं|कोई नहीं|बड़े jobs आते रहें तो छोटे jobs को CPU नहीं मिल पाता।
+E|HRRN का पूरा नाम क्या है?|Highest Response Ratio Next|Highest Ready Run Next|High Response Rate Now|Hybrid Round Robin Next|HRRN = Highest Response Ratio Next।
+E|Response Ratio का सूत्र क्या है?|(WT + BT)/BT|(BT + AT)/BT|(WT − BT)/BT|BT/(WT + BT)|Response Ratio = (Waiting Time + Burst Time) / Burst Time।
+E|HRRN में किसे पहले CPU मिलता है?|जिसका response ratio सबसे अधिक हो|जिसका ratio सबसे कम हो|जो सबसे पहले आया|जिसकी priority सबसे कम हो|HRRN में उच्चतम response ratio वाला process चुना जाता है।
+E|HRRN किस प्रकार की scheduling है?|Non-preemptive|Preemptive|Time-sharing|Real-time|HRRN non-preemptive है; एक बार चुने जाने पर process अपना पूरा CPU burst चलाता है।
+E|HRRN में starvation क्यों नहीं होता?|इंतजार बढ़ने पर response ratio बढ़ता है|क्योंकि BT घटता है|क्योंकि CPU तेज़ है|क्योंकि preemption है|Waiting time बढ़ने पर ratio बढ़ता जाता है, इसलिए लंबे इंतजार वाले को अंततः CPU मिल जाता है।
+E|HRRN का response ratio कम से कम कितना हो सकता है?|1|0|−1|0.5|WT ≥ 0 है, इसलिए (WT + BT)/BT ≥ 1।
+E|नए आए process का waiting time शून्य हो तो उसका HRRN response ratio क्या होगा?|1|0|अनंत|BT|Waiting time 0 होने पर ratio = (0 + BT)/BT = 1, जो HRRN का न्यूनतम संभव मान है।
+E|HRRN में waiting time बढ़ने पर response ratio कैसे बदलता है?|बढ़ता है|घटता है|स्थिर रहता है|शून्य हो जाता है|WT बढ़ने पर अंश बढ़ता है, इसलिए ratio बढ़ता है।
+E|HRRN किन दो बातों का ध्यान रखता है?|Waiting time और burst time|AT और नाम|Priority और रंग|Memory और disk|Response ratio WT और BT दोनों पर निर्भर है।
+E|Multilevel queue scheduling में ready queue कैसी होती है?|कई queues में बँटी हुई|केवल एक|खाली|disk पर|इसमें ready queue कई अलग queues में विभाजित होती है।
+E|Multilevel queue में हर queue की क्या विशेषता हो सकती है?|अलग priority या प्रकार और अपना algorithm|एक ही algorithm सबके लिए|कोई algorithm नहीं|केवल FCFS|हर queue का अपना scheduling algorithm हो सकता है।
+E|Multilevel queue की मुख्य समस्या क्या है?|ऊँची queue हमेशा busy रहे तो नीची queue के processes starve हो सकते हैं|सभी queue बंद हो जाती हैं|memory भरती है|CPU बंद होता है|ऊँची priority की queue नीची को CPU नहीं देती।
+E|CPU scheduling में 'Starvation' शब्द का क्या अर्थ है?|Process को CPU के लिए बहुत लंबा या अनंत इंतजार|CPU का बंद होना|memory का भरना|file का खो जाना|Starvation में process को CPU बहुत देर तक नहीं मिलता।
+E|Aging क्या है?|देर से प्रतीक्षा कर रहे process की priority बढ़ाना|priority घटाना|process मिटाना|CPU बंद करना|Aging से starvation की समस्या का समाधान होता है।
+E|Non-preemptive SJF में कौन सी समस्या हो सकती है?|लंबे jobs में starvation|कोई समस्या नहीं|सभी processes में deadlock|CPU बंद होना|SJF में छोटे jobs आते रहने पर लंबे jobs को CPU नहीं मिल पाता, यानी starvation हो सकता है।
+E|SRTF (preemptive SJF) में किस प्रकार के processes के भूखे रह जाने की आशंका है?|लंबे remaining time वाले|छोटे remaining time वाले|सभी नहीं|कोई नहीं|छोटे remaining time वाले processes आते रहने पर लंबे processes को CPU नहीं मिल पाता।
+E|Priority scheduling में starvation किस प्रकार के processes के साथ होता है?|कम priority वाले|अधिक priority वाले|सभी समान|कोई नहीं|उच्च priority processes के आते रहने से कम priority वाले processes को CPU नहीं मिल पाता।
+E|FCFS scheduling में starvation की स्थिति के बारे में सही कथन कौन सा है?|नहीं होता, हर process को क्रम से बारी मिलती है|हमेशा होता है|केवल बड़े process में|केवल छोटे process में|FCFS में हर process को अपने आने के क्रम से CPU मिलता है, इसलिए starvation नहीं होता।
+E|Round Robin में starvation के बारे में सही कथन कौन सा है?|नहीं होता, सभी को बारी-बारी से quantum मिलता है|हमेशा होता है|केवल बड़े process में|केवल छोटे process में|RR में हर process को बारी-बारी से time quantum मिलता है, इसलिए starvation नहीं होता।
+E|FCFS की कौन सी समस्या प्रसिद्ध है?|Convoy effect|Starvation|Thrashing|Deadlock|FCFS में convoy effect होता है, starvation नहीं।
+E|User mode में क्या चलता है?|आम प्रोग्राम (सीमित एक्सेस)|OS का kernel|BIOS|हार्डवेयर driver केवल|User mode में सामान्य application programs सीमित अधिकारों के साथ चलते हैं।
+E|Kernel mode में क्या चलता है?|OS (पूरे हार्डवेयर एक्सेस के साथ)|आम प्रोग्राम केवल|केवल browser|केवल game|Kernel mode में OS का कोड चलता है, जिसे हार्डवेयर का पूरा एक्सेस होता है।
+E|Privileged instructions कहाँ चलती हैं?|केवल kernel mode में|केवल user mode में|दोनों में|कहीं नहीं|Privileged instructions केवल kernel mode में चलने की अनुमति होती है।
+E|User program को हार्डवेयर चाहिए तो वह क्या करता है?|System call करता है|सीधे हार्डवेयर छूता है|OS बंद करता है|BIOS चलाता है|System call से user mode से kernel mode में जाकर OS सेवा लेता है।
+E|System call के बाद CPU किस मोड में जाता है?|Kernel mode में|User mode में ही रहता है|बंद हो जाता है|Safe mode में|System call से mode user से kernel में बदलता है।
+E|fork() system call क्या बनाता है?|नया child process|नई फाइल|नया OS|नया disk|fork() एक नया child process बनाता है जो parent की प्रति होता है।
+E|fork() के सफल होने पर child को क्या return मिलता है?|0|child का PID|−1|1|child process को fork() से 0 मिलता है।
+E|fork() के सफल होने पर parent को क्या return मिलता है?|Child का PID|0|−1|parent का PID|Parent को नए child का PID मिलता है।
+E|fork() के विफल होने पर क्या return होता है?|−1|0|1|PID|fork() विफल होने पर −1 लौटाता है।
+E|fork() के बाद का कोड कौन चलाता है?|Parent और child दोनों|केवल parent|केवल child|कोई नहीं|दोनों processes fork() के बाद का कोड चलाते हैं।
+E|लगातार 1 fork() के बाद कुल कितने processes होते हैं (parent सहित)?|2|1|3|4|एक fork() से मूल process और उसका एक child मिलाकर कुल 2^1 = 2 processes हो जाते हैं।
+E|लगातार 2 fork() के बाद कुल कितने processes होते हैं?|4|2|3|8|दो लगातार fork() से हर बार processes की संख्या दोगुनी होती है, यानी 2^2 = 4 processes।
+E|लगातार 3 fork() के बाद कुल कितने processes होते हैं?|8|6|4|3|तीन लगातार fork() से हर बार processes दोगुने होते हैं, यानी 2^3 = 8 processes।
+E|लगातार n fork() के बाद कुल processes का सूत्र क्या है?|2^n|n^2|2n|n + 1|हर fork() प्रत्येक मौजूदा process को दोगुना कर देता है, इसलिए कुल 2^n।
+E|लगातार n fork() के बाद child processes (parent के अलावा) की संख्या क्या है?|2^n − 1|2^n|n|2n|कुल 2^n में से मूल parent हटाने पर 2^n − 1 child।
+E|3 fork() के बाद 'Hello' print कितनी बार होगा?|8 बार|3 बार|6 बार|4 बार|हर process Hello छापेगा और कुल 8 processes हैं।
+E|n बार चलने वाले for loop में fork() हो तो कितने नए child बनते हैं?|2^n − 1|2^n|n|2n|Loop में fork() लगातार fork() जैसा ही प्रभाव देता है।
+E|System call का उदाहरण कौन सा है?|fork()|printf formatting|variable declaration|comment|fork() एक process बनाने वाला system call है।
+E|Mode bit किसके बीच अंतर बताता है?|User mode और kernel mode|ON और OFF पावर|RAM और ROM|AT और BT|Mode bit से हार्डवेयर पहचानता है कि कोड user mode में चल रहा है या kernel mode में।
+E|I/O instructions सामान्यतः कैसी होती हैं?|Privileged|Unprivileged|मना की गई|अमान्य|I/O निर्देश privileged होते हैं और user mode में सीधे नहीं चलते।
+E|User mode में कोई privileged instruction चलाने पर क्या होता है?|Trap (अपवाद) होकर OS को नियंत्रण मिलता है|वह सफल चलती है|कंप्यूटर बंद|कुछ नहीं|अनधिकृत निर्देश पर हार्डवेयर trap पैदा करता है।
+E|परीक्षा में fork() से जुड़ा कौन सा प्रश्न बार-बार आता है?|कुल processes की गिनती|fork() का रंग|BIOS का नाम|फाइल का आकार|fork() की गिनती वाले सवाल बहुत बार पूछे जाते हैं।
+E|HRRN में पहली बार चुने जाते समय सबसे अधिक ratio वाला process कैसे तय होता है?|(WT + BT)/BT की तुलना से|नाम से|PID से|AT से|हर बार सभी ready processes के ratio की तुलना कर सबसे बड़ा चुना जाता है।
+E|LJF में दो processes का BT बराबर हो तो किसे चुनते हैं?|जो पहले आया|जो बाद में आया|जिसका PID बड़ा|जिसकी priority कम|BT बराबर होने पर tie-break के लिए arrival time देखा जाता है।
+E|fork() से बना child process किसकी कॉपी होता है?|Parent की|BIOS की|File की|Disk की|child, parent के code, data आदि की प्रति होता है।
+E|Multilevel queue का एक सामान्य उदाहरण कौन सा है?|System, interactive और batch queues|केवल एक queue|कोई queue नहीं|केवल disk queue|प्रकार के आधार पर processes को अलग-अलग queues में रखा जाता है।
+# ---------------- MEDIUM (50) ----------------
+M|P1 (AT 0, BT 3), P2 (AT 4, BT 2), P3 (AT 1, BT 6) हैं। HRRN में P3 का Completion Time कितना होगा?|9|11|10|8|Gantt chart: P1(0–3) → P3(3–9) → P2(9–11)। इसलिए P3 का CT = 9, TAT = 8, WT = 2, RT = 2; माँगा गया Completion Time = 9।
+M|P1 (AT 0, BT 4), P2 (AT 1, BT 2), P3 (AT 1, BT 5) हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?|9|11|10|8|Gantt chart: P1(0–4) → P3(4–9) → P2(9–11)। इसलिए P3 का CT = 9, TAT = 8, WT = 3, RT = 3; माँगा गया Completion Time = 9।
+M|P1 (AT 0, BT 1), P2 (AT 2, BT 4), P3 (AT 4, BT 6) हैं। HRRN में P3 का Completion Time कितना होगा?|12|13|14|11|Gantt chart: P1(0–1) → idle(1–2) → P2(2–6) → P3(6–12)। इसलिए P3 का CT = 12, TAT = 8, WT = 2, RT = 2; माँगा गया Completion Time = 12।
+M|P1 (AT 0, BT 1), P2 (AT 1, BT 4), P3 (AT 1, BT 3) हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?|8|4|9|10|Gantt chart: P1(0–1) → P2(1–5) → P3(5–8)। इसलिए P3 का CT = 8, TAT = 7, WT = 4, RT = 4; माँगा गया Completion Time = 8।
+M|P1 (AT 0, BT 5), P2 (AT 4, BT 6), P3 (AT 1, BT 1) हैं। HRRN में P2 का Waiting Time कितना होगा?|2|1|3|4|Gantt chart: P1(0–5) → P3(5–6) → P2(6–12)। इसलिए P2 का CT = 12, TAT = 8, WT = 2, RT = 2; माँगा गया Waiting Time = 2।
+M|P1 (AT 0, BT 4), P2 (AT 0, BT 1), P3 (AT 4, BT 6) हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?|7|5.33|4.33|8|Gantt chart: P1(0–4) → P3(4–10) → P2(10–11)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 4, P2 का TAT = 11, P3 का TAT = 6; औसत = 21/3 = 7।
+M|P1 (AT 0, BT 6), P2 (AT 1, BT 4), P3 (AT 1, BT 1) हैं। HRRN में P3 का Waiting Time कितना होगा?|5|9|0|6|Gantt chart: P1(0–6) → P3(6–7) → P2(7–11)। इसलिए P3 का CT = 7, TAT = 6, WT = 5, RT = 5; माँगा गया Waiting Time = 5।
+M|P1 (AT 0, BT 5), P2 (AT 3, BT 3), P3 (AT 1, BT 1) हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?|3|2.33|1.33|4|Gantt chart: P1(0–5) → P2(5–8) → P3(8–9)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 2, P3 का WT = 7; औसत = 9/3 = 3।
+M|P1 (AT 0, BT 5), P2 (AT 2, BT 4), P3 (AT 2, BT 6) हैं। HRRN में P2 का Completion Time कितना होगा?|9|15|10|11|Gantt chart: P1(0–5) → P2(5–9) → P3(9–15)। इसलिए P2 का CT = 9, TAT = 7, WT = 3, RT = 3; माँगा गया Completion Time = 9।
+M|P1 (AT 0, BT 5), P2 (AT 3, BT 1), P3 (AT 3, BT 2) हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?|4.67|4.33|4|5.67|Gantt chart: P1(0–5) → P3(5–7) → P2(7–8)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 5, P2 का TAT = 5, P3 का TAT = 4; औसत = 14/3 = 4.67।
+M|HRRN में समय t पर P का waiting time 6 और burst time 3 है। उसका response ratio कितना है?|3|2|1.5|6|Response Ratio = (Waiting Time + Burst Time)/Burst Time = (6 + 3)/3 = 3।
+M|HRRN में एक process का waiting time 4 और burst time 2 है। Response ratio कितना है?|3|2|4|6|Response Ratio = (Waiting Time + Burst Time)/Burst Time = (4 + 2)/2 = 3।
+M|HRRN में P1 (WT 2, BT 4) और P2 (WT 3, BT 2) हैं। किसे चुना जाएगा?|P2 (ratio 2.5)|P1 (ratio 1.5)|दोनों समान|कोई नहीं|P1 का ratio (2 + 4)/4 = 1.5 और P2 का (3 + 2)/2 = 2.5; P2 का ratio अधिक है।
+M|HRRN में P1 (WT 8, BT 8) और P2 (WT 1, BT 1) हैं। किसे चुना जाएगा?|दोनों का ratio 2 है (tie, AT से तय)|P1|P2 केवल|कोई नहीं|P1 का (8 + 8)/8 = 2 और P2 का (1 + 1)/1 = 2; दोनों बराबर हैं, इसलिए tie-break लगेगा।
+M|HRRN में छोटे BT वाले process का response ratio waiting time के साथ कैसे बदलता है?|तेज़ी से बढ़ता है|धीरे-धीरे घटता है|स्थिर रहता है|शून्य रहता है|छोटे BT से भाग देने पर WT का प्रभाव बड़ा होता है, इसलिए ratio तेज़ी से बढ़ता है।
+M|HRRN किन दो algorithms की अच्छाइयों को मिलाता है?|SJF जैसा छोटे job को वरीयता और aging जैसा इंतजार का ध्यान|केवल FCFS|केवल Round Robin|केवल Priority|छोटे BT का और लंबे WT का दोनों का लाभ ratio में दिखता है।
+M|लगातार 4 fork() के बाद कुल processes कितने होंगे?|16|8|4|12|चार लगातार fork() से processes हर बार दोगुने होते हैं, इसलिए कुल 2^4 = 16।
+M|लगातार 5 fork() के बाद कुल processes कितने होंगे?|32|10|16|25|पाँच लगातार fork() से processes हर बार दोगुने होते हैं, इसलिए कुल 2^5 = 32।
+M|लगातार 4 fork() के बाद child processes की संख्या कितनी है?|15|16|8|4|कुल 2^4 = 16 processes में से मूल parent को घटाने पर child = 16 − 1 = 15।
+M|for (i = 0; i < 3; i++) fork(); के बाद कुल processes कितने होंगे?|8|3|6|4|Loop में हर iteration पर fork() सभी मौजूदा processes को दोगुना करता है: 2^3 = 8।
+M|for (i = 0; i < 4; i++) fork(); के बाद नए बने child processes कितने होंगे?|15|16|4|8|Loop में 4 बार fork() चलता है, इसलिए कुल 16 processes और नए child 2^4 − 1 = 15।
+M|fork(); fork(); printf("Hi"); में "Hi" कितनी बार छपेगा?|4|2|3|8|दो fork() से कुल 4 processes बनते हैं।
+M|fork(); printf("A"); fork(); printf("B"); में "A" और "B" क्रमशः कितनी बार छपेंगे?|A 2 बार, B 4 बार|A 4 बार, B 4 बार|A 2 बार, B 2 बार|A 1 बार, B 4 बार|पहले fork() के बाद 2 processes 'A' छापते हैं, फिर दूसरे fork() के बाद 4 processes 'B' छापते हैं।
+M|if (fork() == 0) printf("Child"); else printf("Parent"); में कुल कितने शब्द छपेंगे?|2 (एक Child, एक Parent)|1|3|0|Child को 0 मिलता है और वह 'Child' छापता है; parent को non-zero मिलता है और वह 'Parent' छापता है।
+M|fork() के बाद child process का PID, parent के PID से कैसा होता है?|अलग होता है|समान होता है|हमेशा 0|हमेशा −1|हर process का अपना अद्वितीय PID होता है।
+M|fork() में child को 0 return होने का क्या उपयोग है?|कोड में child और parent की शाखाएँ अलग करना|child को मिटाना|parent को रोकना|CPU बंद करना|return value से प्रोग्राम पहचानता है कि वह child है या parent।
+M|fork() && fork() में कुल कितने processes बनते हैं?|3|4|2|5|Parent (non-zero) दूसरा fork() चलाता है, child (0) short-circuit से बच जाता है; कुल 3 processes।
+M|fork() ‖ fork() में कुल कितने processes बनते हैं?|3|4|2|5|Child (0) दूसरा fork() चलाता है, parent (non-zero) बच जाता है; कुल 3 processes।
+M|fork() && fork() && fork() में कुल कितने processes बनते हैं?|4|8|3|5|हर अगले fork() को केवल true वाला (parent-शाखा) चलाता है; कुल 4 processes बनते हैं।
+M|fork() ‖ fork() ‖ fork() में कुल कितने processes बनते हैं?|4|8|3|5|हर अगले fork() को केवल false (child) शाखा चलाती है; कुल 4 processes।
+M|if (fork()) fork(); के बाद कुल कितने processes हैं?|3|2|4|8|Parent दोनों fork() चलाता है (2 child) और पहला child दूसरा fork() नहीं चलाता, इसलिए कुल 3।
+M|User mode से kernel mode में जाने का सामान्य तरीका कौन सा है?|System call (trap)|कीबोर्ड दबाना|फाइल खोलना|BIOS चलाना|System call या interrupt/trap से mode बदलता है।
+M|User mode में सीधे चलाई जाने वाली निम्न में से कौन सी instruction privileged मानी जाती है?|I/O instruction|Add instruction|Move register|Compare|I/O निर्देश सीधे हार्डवेयर से संबंधित हैं, इसलिए इन्हें चलाने की अनुमति केवल kernel mode में होती है।
+M|Hardware timer का मान सेट करने की instruction किस श्रेणी की मानी जाती है?|Timer set करना|Add instruction|Comparison|Jump|Timer नियंत्रित करना केवल kernel कर सकता है, इसलिए यह एक privileged instruction है।
+M|System call का मुख्य उद्देश्य क्या है?|User program और OS के बीच इंटरफ़ेस|फाइल का रंग बदलना|BIOS लिखना|CPU ठंडा करना|System call से user program OS की सेवाएँ माँगता है।
+M|Multilevel queue में processes का queues के बीच स्थानांतरण सामान्यतः कैसा होता है?|स्थायी रूप से एक ही queue में रहते हैं|हर क्षण बदलते हैं|कभी नहीं बनाए जाते|हमेशा अंतिम queue में जाते हैं|Multilevel queue में process स्थायी रूप से किसी एक queue में रखा जाता है।
+M|Multilevel feedback queue में Multilevel queue से मुख्य अंतर क्या है?|Processes queues के बीच आ-जा सकते हैं|Processes कभी नहीं बदलते|कोई queue नहीं होती|केवल FCFS होता है|Feedback queue में processes का व्यवहार देखकर उन्हें ऊपर-नीचे queues में भेजा जाता है।
+M|Aging का उपयोग किस scheduling में सबसे अधिक होता है?|Priority scheduling|FCFS|RR|HRRN|Priority scheduling में starvation रोकने के लिए aging उपयोगी है।
+M|SJF, SRTF, LJF और HRRN में से कौन सा algorithm starvation से मुक्त माना जाता है?|HRRN|SJF|SRTF|LJF|HRRN, waiting time बढ़ने से ratio बढ़ने के कारण starvation से मुक्त है।
+M|यदि 3 processes P1, P2, P3 बिना इंतजार के आए हों और BT 2, 4, 8 हों, तो HRRN में पहली बार किसे चुना जाएगा (सभी AT = 0, tie में P1)?|P1 (सबका ratio 1, tie में P1)|P3|P2|कोई नहीं|सभी का WT = 0 है, इसलिए ratio = 1 बराबर है; tie में arrival/क्रम से P1 चुना जाएगा।
+M|HRRN algorithm के बारे में कौन सा कथन सही है?|HRRN में लंबे समय से इंतजार कर रहे job का ratio बढ़ता जाता है|HRRN preemptive है|HRRN में starvation होता है|HRRN में ratio घटता है|इंतजार के साथ ratio में वृद्धि HRRN का मूल सिद्धांत है।
+M|fork() सफल होने पर कितने processes दोनों शाखाओं (parent और child) में कोड आगे चलाते हैं?|2|1|3|0|दोनों parent और child fork() के बाद का कोड चलाते हैं।
+M|एक for loop में i = 0 से 2 तक if (fork() == 0) break; है। कुल processes (मूल सहित) कितने होंगे?|4|8|3|6|हर iteration में parent एक child बनाता है और वह child break होकर loop छोड़ देता है; इसलिए parent + 3 children = 4।
+M|fork(); fork(); fork(); के बाद कुल child processes कितने हैं?|7|8|3|6|कुल 8 processes में से मूल parent हटाने पर 7 child।
+M|fork(); fork(); fork(); fork(); के बाद कुल processes कितने होंगे?|16|8|4|15|चार fork() पर 2^4 = 16 processes।
+M|HRRN में P (WT 5, BT 5) का response ratio कितना है?|2|1|5|0.5|Response Ratio = (Waiting Time + Burst Time)/Burst Time = (5 + 5)/5 = 2।
+M|HRRN में P (WT 10, BT 2) का response ratio कितना है?|6|5|12|2|Response Ratio = (Waiting Time + Burst Time)/Burst Time = (10 + 2)/2 = 6।
+M|HRRN और SJF में से कौन लंबे समय से इंतजार कर रहे लंबे job को CPU अंततः दिला देता है?|HRRN|SJF|दोनों नहीं|केवल SRTF|HRRN का ratio WT के साथ बढ़ता जाता है, जबकि SJF केवल BT देखता है।
+M|System call से kernel mode में जाने के बाद काम पूरा होने पर CPU कहाँ लौटता है?|User mode में|Safe mode में|BIOS में|Shutdown में|सेवा पूरी होने पर नियंत्रण वापस user mode में लौटता है।
+M|Multilevel queue में 'system processes' की queue की priority सामान्यतः कैसी होती है?|सबसे ऊँची|सबसे नीची|शून्य|कोई नहीं|System processes सबसे महत्वपूर्ण होते हैं, इसलिए उनकी queue की priority सर्वोच्च रखी जाती है।
+H|fork() && fork() ‖ fork() में कुल कितने processes बनते हैं (&& की precedence ‖ से अधिक है)?|5|3|4|8|(fork() && fork()) ‖ fork(): पहले भाग से 3 outcomes में से 1 true और 2 false, false वाले तीसरा fork() चलाते हैं; कुल 1 + 2 × 2 = 5।
+H|fork() ‖ fork() && fork() में कुल कितने processes बनते हैं?|4|3|5|6|fork() ‖ (fork() && fork()): parent true रहता है; child false दूसरा भाग चलाता है, जिससे 3 outcomes में कुल 1 + 3 = 4 processes।
+H|(fork() && fork()) ‖ (fork() && fork()) में कुल कितने processes बनते हैं?|7|4|8|5|पहले भाग से 3 processes: 1 true, 2 false; 2 false वाले प्रत्येक दूसरा भाग चलाते हैं (3 processes); कुल 1 + 2 × 3 = 7।
+H|(fork() ‖ fork()) && (fork() ‖ fork()) में कुल कितने processes बनते हैं?|7|4|8|9|पहले भाग से 3 processes (2 true, 1 false); 2 true वाले दूसरा भाग चलाते हैं (3 processes); कुल 1 + 2 × 3 = 7।
+H|fork(); if (fork()) fork(); के बाद कुल कितने processes होंगे?|6|3|4|8|पहला fork() 2 processes बनाता है; if (fork()) fork(); हर process के लिए 3 बनाता है; कुल 2 × 3 = 6।
+H|if (fork()) fork(); if (fork()) fork(); के बाद कुल कितने processes होंगे?|9|6|4|8|हर if (fork()) fork(); एक process से 3 बनाता है; दो ऐसे कथनों से 3 × 3 = 9।
+H|for (i = 0; i < 2; i++) fork(); fork(); के बाद कुल processes कितने होंगे?|8|6|4|5|Loop से 4 processes और फिर एक अतिरिक्त fork() से 4 × 2 = 8।
+H|for (i = 0; i < n; i++) { if (fork() == 0) break; } में n = 5 हो तो कुल processes (मूल सहित) कितने होंगे?|6|32|5|10|हर iteration में केवल parent आगे बढ़ता है, इसलिए parent + 5 children = 6।
+H|printf("A"); fork(); printf("B"); fork(); printf("C"); में 'A', 'B', 'C' क्रमशः कितनी बार छपेंगे?|1, 2, 4|1, 1, 1|2, 4, 8|1, 2, 2|A fork() से पहले 1 बार, B पहले fork() के बाद 2 processes से 2 बार, C दूसरे fork() के बाद 4 processes से 4 बार।
+H|एक program में 3 fork() बिना शर्त के हैं और अंत में printf("X") है। कुल कितने X छपेंगे और कुल child कितने बने?|8 और 7|8 और 8|7 और 7|3 और 3|2^3 = 8 processes और 7 child (8 − 1)।
+H|HRRN में समय 5 पर P2 (AT 1, BT 3) का response ratio कितना है?|2.33|1.33|1.38|3|WT = 5 − 1 = 4; (4 + 3)/3 = 7/3 ≈ 2.33।
+H|HRRN में समय 5 पर P3 (AT 2, BT 8) का response ratio लगभग कितना है?|1.38|2.33|1.33|0.38|WT = 5 − 2 = 3; (3 + 8)/8 = 11/8 ≈ 1.38।
+H|HRRN में समय 5 पर P4 (AT 3, BT 6) का response ratio लगभग कितना है?|1.33|1.38|2.33|2|WT = 5 − 3 = 2; (2 + 6)/6 = 8/6 ≈ 1.33।
+H|HRRN में समय 8 पर P3 (AT 2, BT 8) और P4 (AT 3, BT 6) के ratio क्रमशः क्या हैं?|1.75 और 1.83|1.38 और 1.33|1.5 और 1.5|2 और 2|P3: (6 + 8)/8 = 1.75; P4: (5 + 6)/6 ≈ 1.83।
+H|समय 8 पर HRRN P3 (AT 2, BT 8) और P4 (AT 3, BT 6) में से किसे चुनेगा?|P4 (ratio ≈ 1.83)|P3 (ratio 1.75)|दोनों बराबर|कोई नहीं|P4 का ratio P3 से अधिक है, इसलिए P4 चुना जाएगा।
+H|कुल कितने algorithms (FCFS, SJF, SRTF, LJF, LRTF, Priority, RR, HRRN, Multilevel queue) में starvation संभव है?|6|3|9|4|SJF, SRTF, LJF, LRTF, Priority और Multilevel queue में starvation संभव है; FCFS, RR, HRRN में नहीं।
+H|कौन सा जोड़ा दोनों preemptive algorithms का है?|SRTF और LRTF|SJF और LJF|FCFS और HRRN|SJF और HRRN|SRTF और LRTF क्रमशः SJF और LJF के preemptive रूप हैं।
+H|कौन सा जोड़ा दोनों non-preemptive algorithms का है?|SJF और HRRN|SRTF और LRTF|Round Robin और SRTF|Preemptive Priority और RR|मूल SJF और HRRN non-preemptive हैं।
+H|कौन सा algorithm 'waiting time' और 'burst time' दोनों को मिलाकर निर्णय लेता है?|HRRN|FCFS|SJF|LJF|Response ratio (WT + BT)/BT दोनों का उपयोग करता है।
+H|Privileged instruction को user mode में चलाने की कोशिश होने पर किसे नियंत्रण मिलता है?|Operating System (trap handler)|कोई नहीं|BIOS|Compiler|अनधिकृत निर्देश पर trap होता है और OS नियंत्रण संभालता है।
+H|User mode और kernel mode का अलगाव किस उद्देश्य से है?|सुरक्षा और स्थिरता, ताकि user program हार्डवेयर से छेड़छाड़ न कर सके|CPU को धीमा करने के लिए|फाइलों को बड़ा करने के लिए|नेटवर्क के लिए|Mode विभाजन से user programs की गलतियाँ पूरे सिस्टम को प्रभावित नहीं कर पातीं।
+H|fork() का विफल होना (−1 return) किस कारण से हो सकता है?|Process table भर जाने या संसाधन न मिलने से|CPU तेज़ होने से|memory घटने से केवल|BIOS बदलने से|प्रक्रिया सीमा या संसाधन की कमी होने पर fork() विफल होता है।
+H|यदि fork() बार-बार बिना शर्त चलता रहे (fork bomb), तो क्या परिणाम होता है?|Processes तेज़ी से बढ़कर सिस्टम के संसाधन खत्म कर देते हैं|सिस्टम तेज़ होता है|कुछ नहीं होता|disk साफ हो जाती है|हर fork() processes की संख्या दोगुनी करता है, इसलिए संसाधन जल्दी समाप्त हो जाते हैं।
+H|multilevel queue में नीची queue के processes को CPU कब मिलता है, यदि ऊँची queue में processes हों (strict priority)?|तब जब ऊँची queue खाली हो जाए|हमेशा पहले|कभी नहीं मिलता|केवल रात में|Strict priority में नीची queue तभी चलती है जब सभी ऊँची queues खाली हों।
+H|multilevel queue में starvation से बचने का एक तरीका क्या है?|Queues के बीच time-slicing (समय बाँटना)|ऊँची queue को और बड़ा करना|नीची queue हटाना|CPU रोकना|हर queue को CPU समय का हिस्सा देने से नीची queues भी चल पाती हैं।
+H|P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। HRRN में औसत Turnaround Time कितना होगा?|10.75|11.25|13.25|10.5|Gantt chart: P1(0–5) → P2(5–8) → P4(8–14) → P3(14–22)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 5, P2 का TAT = 7, P3 का TAT = 20, P4 का TAT = 11; औसत = 43/4 = 10.75।
+H|P1 (AT 0, BT 9), P2 (AT 5, BT 5), P3 (AT 2, BT 2), P4 (AT 4, BT 4) हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?|7.5|6|3.5|8.5|Gantt chart: P1(0–9) → P2(9–14) → P4(14–18) → P3(18–20)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 4, P3 का WT = 16, P4 का WT = 10; औसत = 30/4 = 7.5।
+H|P1 (AT 0, BT 3), P2 (AT 3, BT 8), P3 (AT 4, BT 2), P4 (AT 4, BT 1) हैं। HRRN में P3 का Waiting Time कितना होगा?|8|7|1|9|Gantt chart: P1(0–3) → P2(3–11) → P4(11–12) → P3(12–14)। इसलिए P3 का CT = 14, TAT = 10, WT = 8, RT = 8; माँगा गया Waiting Time = 8।
+H|P1 (AT 0, BT 7), P2 (AT 6, BT 5), P3 (AT 6, BT 8), P4 (AT 2, BT 4) हैं। LJF (Longest Job First) में P3 का Waiting Time कितना होगा?|1|10|2|3|Gantt chart: P1(0–7) → P3(7–15) → P2(15–20) → P4(20–24)। इसलिए P3 का CT = 15, TAT = 9, WT = 1, RT = 1; माँगा गया Waiting Time = 1।
+H|P1 (AT 0, BT 4), P2 (AT 1, BT 7), P3 (AT 3, BT 8), P4 (AT 4, BT 3) हैं। HRRN में P4 का Waiting Time कितना होगा?|7|15|0|8|Gantt chart: P1(0–4) → P2(4–11) → P4(11–14) → P3(14–22)। इसलिए P4 का CT = 14, TAT = 10, WT = 7, RT = 7; माँगा गया Waiting Time = 7।
+H|P1 (AT 0, BT 9), P2 (AT 3, BT 6), P3 (AT 1, BT 1), P4 (AT 3, BT 5), P5 (AT 3, BT 2) हैं। LJF (Longest Job First) में P2 का Waiting Time कितना होगा?|6|7|14|8|Gantt chart: P1(0–9) → P2(9–15) → P4(15–20) → P5(20–22) → P3(22–23)। इसलिए P2 का CT = 15, TAT = 12, WT = 6, RT = 6; माँगा गया Waiting Time = 6।
+H|P1 (AT 0, BT 6), P2 (AT 2, BT 7), P3 (AT 1, BT 5), P4 (AT 3, BT 8), P5 (AT 4, BT 3) हैं। HRRN में P4 का Waiting Time कितना होगा?|18|15|3|19|Gantt chart: P1(0–6) → P3(6–11) → P5(11–14) → P2(14–21) → P4(21–29)। इसलिए P4 का CT = 29, TAT = 26, WT = 18, RT = 18; माँगा गया Waiting Time = 18।
+H|P1 (AT 0, BT 5), P2 (AT 1, BT 8), P3 (AT 3, BT 7), P4 (AT 3, BT 2), P5 (AT 0, BT 1) हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?|10.6|7.8|4.6|5.6|Gantt chart: P1(0–5) → P2(5–13) → P3(13–20) → P4(20–22) → P5(22–23)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 4, P3 का WT = 10, P4 का WT = 17, P5 का WT = 22; औसत = 53/5 = 10.6।
+H|P1 (AT 0, BT 9), P2 (AT 4, BT 7), P3 (AT 3, BT 8), P4 (AT 3, BT 4) हैं। HRRN में P4 का Turnaround Time कितना होगा?|10|18|25|4|Gantt chart: P1(0–9) → P4(9–13) → P2(13–20) → P3(20–28)। इसलिए P4 का CT = 13, TAT = 10, WT = 6, RT = 6; माँगा गया Turnaround Time = 10।
+H|P1 (AT 0, BT 1), P2 (AT 4, BT 5), P3 (AT 3, BT 9), P4 (AT 3, BT 4) हैं। LJF (Longest Job First) में P3 का Turnaround Time कितना होगा?|9|18|10|11|Gantt chart: P1(0–1) → idle(1–3) → P3(3–12) → P2(12–17) → P4(17–21)। इसलिए P3 का CT = 12, TAT = 9, WT = 0, RT = 0; माँगा गया Turnaround Time = 9।
+H|P1 (AT 0, BT 5), P2 (AT 5, BT 7), P3 (AT 7, BT 2), P4 (AT 4, BT 4) हैं। HRRN में औसत Waiting Time कितना होगा?|2.25|3.5|4.25|3.25|Gantt chart: P1(0–5) → P4(5–9) → P3(9–11) → P2(11–18)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 6, P3 का WT = 2, P4 का WT = 1; औसत = 9/4 = 2.25।
+H|P1 (AT 0, BT 3), P2 (AT 4, BT 1), P3 (AT 2, BT 8), P4 (AT 7, BT 7), P5 (AT 6, BT 4) हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?|7|4.6|3|8|Gantt chart: P1(0–3) → P3(3–11) → P4(11–18) → P5(18–22) → P2(22–23)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 18, P3 का WT = 1, P4 का WT = 4, P5 का WT = 12; औसत = 35/5 = 7।
+H|P1 (AT 0, BT 4), P2 (AT 2, BT 6), P3 (AT 7, BT 9), P4 (AT 7, BT 1) हैं। HRRN में औसत Waiting Time कितना होगा?|2.25|4.25|1.75|3.25|Gantt chart: P1(0–4) → P2(4–10) → P4(10–11) → P3(11–20)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 2, P3 का WT = 4, P4 का WT = 3; औसत = 9/4 = 2.25।
+H|P1 (AT 0, BT 2), P2 (AT 7, BT 9), P3 (AT 4, BT 3), P4 (AT 0, BT 6) हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?|5.5|2.5|2.25|6.5|Gantt chart: P4(0–6) → P3(6–9) → P2(9–18) → P1(18–20)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 18, P2 का WT = 2, P3 का WT = 2, P4 का WT = 0; औसत = 22/4 = 5.5।
+H|P1 (AT 0, BT 5), P2 (AT 5, BT 2), P3 (AT 1, BT 9), P4 (AT 7, BT 7) हैं। HRRN में औसत Turnaround Time कितना होगा?|11.25|9|12.5|12.25|Gantt chart: P1(0–5) → P3(5–14) → P2(14–16) → P4(16–23)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 5, P2 का TAT = 11, P3 का TAT = 13, P4 का TAT = 16; औसत = 45/4 = 11.25।
+H|P1 (AT 0, BT 1), P2 (AT 5, BT 9), P3 (AT 7, BT 5), P4 (AT 7, BT 8) हैं। LJF (Longest Job First) में P2 का Turnaround Time कितना होगा?|9|14|10|11|Gantt chart: P1(0–1) → idle(1–5) → P2(5–14) → P4(14–22) → P3(22–27)। इसलिए P2 का CT = 14, TAT = 9, WT = 0, RT = 0; माँगा गया Turnaround Time = 9।
+H|P1 (AT 0, BT 6), P2 (AT 4, BT 8), P3 (AT 6, BT 1), P4 (AT 4, BT 3), P5 (AT 7, BT 9) हैं। HRRN में P3 का Completion Time कितना होगा?|10|18|7|27|Gantt chart: P1(0–6) → P4(6–9) → P3(9–10) → P2(10–18) → P5(18–27)। इसलिए P3 का CT = 10, TAT = 4, WT = 3, RT = 3; माँगा गया Completion Time = 10।
+H|P1 (AT 0, BT 7), P2 (AT 4, BT 1), P3 (AT 3, BT 3), P4 (AT 1, BT 4) हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?|6|4.5|4.75|3|Gantt chart: P1(0–7) → P4(7–11) → P3(11–14) → P2(14–15)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 10, P3 का WT = 8, P4 का WT = 6; औसत = 24/4 = 6।
+H|P1 (AT 0, BT 5), P2 (AT 7, BT 9), P3 (AT 1, BT 7), P4 (AT 2, BT 3) हैं। HRRN में P4 का Waiting Time कितना होगा?|3|10|19|4|Gantt chart: P1(0–5) → P4(5–8) → P3(8–15) → P2(15–24)। इसलिए P4 का CT = 8, TAT = 6, WT = 3, RT = 3; माँगा गया Waiting Time = 3।
+H|P1 (AT 0, BT 8), P2 (AT 6, BT 6), P3 (AT 2, BT 9), P4 (AT 3, BT 2) हैं। LJF (Longest Job First) में P3 का Turnaround Time कितना होगा?|15|23|17|16|Gantt chart: P1(0–8) → P3(8–17) → P2(17–23) → P4(23–25)। इसलिए P3 का CT = 17, TAT = 15, WT = 6, RT = 6; माँगा गया Turnaround Time = 15।
+
+H|HRRN में एक process का waiting time 9 और burst time 3 है। उसका response ratio कितना है?|4|3|9|12|Response Ratio = (WT + BT)/BT = (9 + 3)/3 = 4।
+H|fork(); fork() && fork(); के बाद कुल processes कितने होंगे?|6|4|8|3|पहला fork() 2 processes बनाता है और fork() && fork() हर process के लिए 3 बनाता है; कुल 2 × 3 = 6।
+H|if (fork() == 0) { fork(); } में कुल कितने processes (मूल सहित) बनेंगे?|3|2|4|8|मूल process एक child बनाता है; केवल वह child if-ब्लॉक में जाकर एक और child बनाता है; कुल 3।
+H|if (fork() == 0) { if (fork() == 0) fork(); } में कुल कितने processes (मूल सहित) बनेंगे?|4|3|2|8|मूल से child C1; C1 के भीतर fork() से C2 बनता है; C2 को 0 मिलने पर वह C3 बनाता है; कुल मूल + C1 + C2 + C3 = 4।
+H|AT = 0 पर तीन processes के BT 2, 9, 5 हैं। LJF (non-preemptive) में निष्पादन क्रम क्या होगा?|P2, P3, P1|P1, P3, P2|P1, P2, P3|P3, P2, P1|LJF में सबसे बड़ा BT पहले: 9 (P2), फिर 5 (P3), फिर 2 (P1)।

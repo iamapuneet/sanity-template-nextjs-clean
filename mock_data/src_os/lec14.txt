@@ -1,0 +1,154 @@
+# Lecture 14: Logical vs Physical Address, MMU, Relocation और Limit register
+# ---------------- EASY (50) ----------------
+E|Memory management की जरूरत क्यों पड़ती है?|कई processes के बीच memory का उचित बँटवारा और सुरक्षा के लिए|केवल CPU तेज़ करने के लिए|केवल disk भरने के लिए|keyboard चलाने के लिए|OS तय करता है कि किस process को कहाँ और कितनी memory मिले और एक का डेटा दूसरे से सुरक्षित रहे।
+E|CPU को process चलाने के लिए वह कहाँ चाहिए?|Main memory में|केवल disk में|केवल cache में|नेटवर्क में|Execution के लिए process का main memory में होना जरूरी है।
+E|Logical address को और किस नाम से जाना जाता है?|Virtual address|Real address|Absolute address|Hardware address|Logical address को virtual address भी कहते हैं।
+E|CPU द्वारा बनाया गया address क्या कहलाता है?|Logical address|Physical address|Absolute address|Hardware address|CPU जो address बनाता है, वह logical (virtual) address होता है।
+E|Memory unit द्वारा देखा जाने वाला असली address क्या कहलाता है?|Physical address|Logical address|Virtual address|Symbolic address|Main memory का असली पता physical address है।
+E|Logical address किस प्रकार का पता है?|Process का अपना काल्पनिक पता|Memory का असली स्थान|disk का पता|network का पता|Logical address process की दृष्टि से काल्पनिक पता है।
+E|Physical address किस प्रकार का पता है?|Memory में वास्तविक स्थान|काल्पनिक पता|नेटवर्क पता|फाइल का नाम|Physical address main memory का वास्तविक स्थान दर्शाता है।
+E|Logical Address Space क्या है?|सभी logical addresses का समूह|सभी physical addresses का समूह|disk का आकार|CPU की गति|Process द्वारा बनाए जा सकने वाले सभी logical addresses का समूह।
+E|Physical Address Space क्या है?|सभी physical addresses का समूह|सभी logical addresses का समूह|नेटवर्क का आकार|फाइलों की सूची|Main memory के सभी वास्तविक पतों का समूह।
+E|यूजर किस address को देख सकता है?|Logical address|Physical address|दोनों सीधे|कोई नहीं|यूजर logical address देख सकता है, physical address सीधे नहीं।
+E|यूजर किस address को सीधे नहीं देख सकता?|Physical address|Logical address|Symbolic address|कोई नहीं|Physical address यूजर के लिए सीधे दिखाई नहीं देता।
+E|MMU का पूरा नाम क्या है?|Memory Management Unit|Main Memory Unit|Machine Management Unit|Multi Memory Unit|MMU = Memory Management Unit।
+E|MMU क्या करता है?|Logical address को physical address में बदलता है|फाइलें बनाता है|नेटवर्क चलाता है|BIOS चलाता है|MMU runtime पर logical को physical address में बदलता है।
+E|MMU क्या है?|एक हार्डवेयर|एक सॉफ़्टवेयर प्रोग्राम|एक फाइल|एक नेटवर्क|MMU (Memory Management Unit) एक हार्डवेयर इकाई है, सॉफ़्टवेयर प्रोग्राम नहीं, जो address translation करती है।
+E|Address का रूपांतरण (translation) कब होता है?|Runtime (प्रोग्राम चलते समय)|केवल compile के समय|केवल shutdown पर|कभी नहीं|MMU प्रोग्राम के execution के दौरान रूपांतरण करता है।
+E|Relocation register को और किस नाम से जाना जाता है?|Base register|Limit register|Index register|Status register|Relocation register को base register भी कहते हैं।
+E|Physical address का सूत्र क्या है?|Relocation register + Logical address|Relocation register − Logical address|Logical address × Relocation|Logical address / Limit|Physical address = base + logical।
+E|Base = 14000 और Logical = 346 हो तो Physical address क्या होगा?|14346|13654|14000|346|Physical address = Relocation register + Logical address = 14000 + 346 = 14346।
+E|Limit register क्या दर्शाता है?|Process का आकार|CPU की गति|disk का आकार|RAM की कीमत|Limit register process के आकार (वैध logical सीमा) को दर्शाता है।
+E|यदि logical address Limit के बराबर या अधिक हो तो क्या होता है?|Trap (अवैध एक्सेस) और OS error|वैध पहुँच|CPU बंद|memory बढ़ती है|Limit से बाहर का address अवैध है और trap पैदा करता है।
+E|Limit register से कौन सी सुविधा मिलती है?|Memory protection|CPU scheduling|Paging|Swapping|Limit से process अपनी सीमा से बाहर की memory नहीं छू सकता।
+E|Symbolic address क्या है?|Source code के नाम (जैसे variable x)|Memory का असली पता|Compile के बाद की दूरी|disk का पता|Source code में नामों से दिया गया पता symbolic है।
+E|Relative/Logical address क्या है?|Compile के बाद की आपसी दूरी|source code के नाम|असली memory का पता|नेटवर्क पता|Compile के बाद program के भीतर का relative offset।
+E|Absolute/Physical address क्या है?|असली memory का पता|काल्पनिक पता|variable का नाम|file path|यह main memory का वास्तविक स्थान है।
+E|n-bit logical address से कुल कितने addresses मिलते हैं?|2^n|n^2|2n|n + 1|n bits से 2^n विभिन्न addresses बनते हैं।
+E|16-bit address से कितने addresses मिलते हैं?|2^16 = 64K|2^8|2^32|16|2^16 = 65536 = 64K addresses।
+E|8-bit address से कितने addresses मिलते हैं?|256|8|64|512|n-bit address से 2^n addresses बनते हैं, इसलिए 8 bits से 2^8 = 256 addresses।
+E|10-bit address से कितने addresses मिलते हैं?|1024|10|100|2048|n-bit address से 2^n addresses बनते हैं, इसलिए 10 bits से 2^10 = 1024 = 1K addresses।
+E|12-bit address से कितने addresses मिलते हैं?|4096|12|1024|2048|n-bit address से 2^n addresses बनते हैं, इसलिए 12 bits से 2^12 = 4096 = 4K addresses।
+E|20-bit address से कितने addresses मिलते हैं?|1 M (1048576)|20|1 K|64 K|n-bit address से 2^n addresses बनते हैं, इसलिए 20 bits से 2^20 = 1048576 = 1M addresses।
+E|32-bit address से कितने addresses मिलते हैं?|4 G (2^32)|32|64 K|1 M|n-bit address से 2^n addresses बनते हैं, इसलिए 32 bits से 2^32 = 4 G addresses।
+E|परीक्षा में सीधे पूछा जाने वाला प्रश्न 'CPU कौन सा address बनाता है?' का उत्तर क्या है?|Logical address|Physical address|Absolute address|Hardware address|CPU हमेशा logical address बनाता है।
+E|परीक्षा में सीधे पूछा जाने वाला प्रश्न 'MMU क्या करता है?' का उत्तर क्या है?|Logical को physical address में बदलता है|CPU चलाता है|disk भरता है|नेटवर्क जोड़ता है|MMU की मूल भूमिका runtime पर logical address को physical address में बदलना है; यही परीक्षा में सीधे पूछा जाता है।
+E|परीक्षा में कौन सा numerical अक्सर आता है?|Base + logical का|CPU का रंग|BIOS का नाम|कीबोर्ड का आकार|Base register जोड़कर physical address निकालने वाला numerical आता है।
+E|Memory management में OS क्या तय करता है?|किस process को कहाँ और कितनी memory मिले|कीबोर्ड का रंग|नेटवर्क की गति|disk का नाम|यह memory manager का मुख्य कार्य है।
+E|Process का डेटा दूसरे process से सुरक्षित रखने का साधन कौन सा है?|Memory protection (limit/base)|CPU scheduling|Swapping|Fragmentation|Base और limit registers मिलकर सुरक्षा देते हैं।
+E|Limit register का मान 1000 है तो वैध logical addresses कौन से हैं?|0 से 999|1 से 1000|0 से 1000|1000 से 2000|Logical address Limit से कम होना चाहिए, यानी 0 से 999।
+E|Logical address 0 का physical address क्या होगा यदि base 5000 है?|5000|0|5001|4999|Physical = base + logical = 5000 + 0 = 5000, यानी logical 0 सीधे base पर पहुँचता है।
+E|Relocation register का मान बदलने से क्या बदल जाता है?|Process का physical स्थान|process का logical address|process का कोड|process का नाम|Base बदलने से वही logical address अलग physical स्थान पर पहुँचेगा।
+E|Logical addresses 0 से शुरू होकर किस पर निर्भर रहते हैं?|Process का अपना आकार|physical memory का आकार केवल|CPU की गति|disk|Logical address space process के आकार पर निर्भर है।
+E|Compile-time binding में address कैसे तय होता है?|कंपाइल के समय ही absolute address तय हो जाता है|runtime पर|load के बाद|कभी नहीं|Compile-time binding में process का स्थान पहले से ज्ञात होता है।
+E|Runtime binding में address कब तय होता है?|Execution के दौरान|compile के समय|load के समय केवल|कभी नहीं|Runtime binding में MMU जैसे हार्डवेयर से address execution के समय बदले जाते हैं।
+E|MMU की उपस्थिति से क्या संभव होता है?|Process को memory में कहीं भी रखा जा सकता है|process स्थिर रहता है|कोई process नहीं चलता|CPU बंद होता है|Relocation register बदलकर process को अलग स्थान पर चलाया जा सकता है।
+E|Logical और physical address में सबसे बड़ा अंतर क्या है?|Logical CPU बनाता है; physical memory unit देखता है|दोनों समान|physical CPU बनाता है|logical memory में है|यही दोनों में मूल अंतर है।
+E|Address binding का क्या अर्थ है?|Program के पते को memory के वास्तविक पते से जोड़ना|फाइलें जोड़ना|नेटवर्क जोड़ना|CPU जोड़ना|Binding में logical/symbolic पतों को physical पतों से जोड़ा जाता है।
+E|यदि logical address 346 हो और Limit 300 हो, तो क्या होगा?|Trap, क्योंकि 346 ≥ 300|वैध पहुँच|CPU बंद|कोई त्रुटि नहीं|Logical address Limit से अधिक है, इसलिए अवैध।
+# ---------------- MEDIUM (50) ----------------
+M|Relocation (base) register में 5100 है और CPU 125 का logical address बनाता है। Physical address क्या होगा?|5225|4975|637|125|Physical address = Relocation register + Logical address = 5100 + 125 = 5225।
+M|किसी process का Limit register 4000 और Relocation register 20000 है। CPU logical address 2000 बनाता है। क्या होगा?|वैध पता; physical address 22000|Trap (अवैध पहुँच) और OS error|वैध पता; physical address 24000|वैध पता; physical address 2000|Logical address Limit से कम है, इसलिए वैध है और physical = 20000 + 2000 = 22000।
+M|किसी सिस्टम में logical address 12 bit का है। Logical Address Space में कुल कितने addresses होंगे?|4096|144|24|2048|n bit के address से 2^n addresses मिलते हैं: 2^12 = 4096।
+M|किसी सिस्टम में logical address space 4 KB (byte-addressable) का है। Logical address में कम से कम कितने bits चाहिए?|12|11|13|24|4 KB = 2^12 बाइट, इसलिए n = 12 bits चाहिए।
+M|Relocation (base) register में 2000 है और CPU 431 का logical address बनाता है। Physical address क्या होगा?|2431|1569|862|431|Physical address = Relocation register + Logical address = 2000 + 431 = 2431।
+M|किसी process का Limit register 2048 है। वैध logical addresses की अधिकतम संख्या (सबसे बड़ा वैध address) क्या होगी?|2047|2048|2049|1024|Logical addresses 0 से Limit − 1 तक वैध हैं, इसलिए सबसे बड़ा वैध address = 2048 − 1 = 2047।
+M|किसी सिस्टम में physical memory में 2^26 स्थान हैं और प्रत्येक स्थान 1 बाइट का है। कुल memory का आकार क्या होगा?|64 MB|32 MB|128 MB|256 MB|कुल आकार = 2^26 बाइट = 64 MB।
+M|किसी सिस्टम की physical memory 2 MB है (byte-addressable)। Physical address में कितने bits होंगे?|21|20|22|42|2 MB = 2^21 बाइट, इसलिए 21 bits का physical address चाहिए।
+M|एक process को base 2000 और limit 1000 के साथ memory में रखा गया है। वह किस physical address-सीमा (पहला से अंतिम address) में है?|2000 से 2999|2000 से 3000|2001 से 3000|2000 से 3001|Process 2000 से शुरू होकर 1000 स्थान लेता है, इसलिए अंतिम address 2000 + 1000 − 1 = 2999।
+M|Relocation (base) register में 20500 है और CPU 388 का logical address बनाता है। Physical address क्या होगा?|20888|20112|7954|388|Physical address = Relocation register + Logical address = 20500 + 388 = 20888।
+M|किसी process का Limit register 1200 और Relocation register 8000 है। CPU logical address 1250 बनाता है। क्या होगा?|Trap (अवैध पहुँच) और OS error|वैध पता; physical address 9250|वैध पता; physical address 9200|वैध पता; physical address 1250|Logical address 1250 ≥ Limit 1200, इसलिए trap होता है और OS error देता है।
+M|किसी सिस्टम में logical address 11 bit का है। Logical Address Space में कुल कितने addresses होंगे?|2048|121|22|1024|n bit के address से 2^n addresses मिलते हैं: 2^11 = 2048।
+M|किसी सिस्टम में logical address space 256 KB (byte-addressable) का है। Logical address में कम से कम कितने bits चाहिए?|18|17|19|36|256 KB = 2^18 बाइट, इसलिए n = 18 bits चाहिए।
+M|Relocation (base) register में 5000 है और CPU 868 का logical address बनाता है। Physical address क्या होगा?|5868|4132|4340|868|Physical address = Relocation register + Logical address = 5000 + 868 = 5868।
+M|किसी process का Limit register 4096 है। वैध logical addresses की अधिकतम संख्या (सबसे बड़ा वैध address) क्या होगी?|4095|4096|4097|2048|Logical addresses 0 से Limit − 1 तक वैध हैं, इसलिए सबसे बड़ा वैध address = 4096 − 1 = 4095।
+M|किसी सिस्टम में physical memory में 2^24 स्थान हैं और प्रत्येक स्थान 1 बाइट का है। कुल memory का आकार क्या होगा?|16 MB|8 MB|32 MB|64 MB|कुल आकार = 2^24 बाइट = 16 MB।
+M|किसी सिस्टम की physical memory 1 MB है (byte-addressable)। Physical address में कितने bits होंगे?|20|19|21|40|1 MB = 2^20 बाइट, इसलिए 20 bits का physical address चाहिए।
+M|एक process को base 5000 और limit 1000 के साथ memory में रखा गया है। वह किस physical address-सीमा (पहला से अंतिम address) में है?|5000 से 5999|5000 से 6000|5001 से 6000|5000 से 6001|Process 5000 से शुरू होकर 1000 स्थान लेता है, इसलिए अंतिम address 5000 + 1000 − 1 = 5999।
+M|Relocation (base) register में 3100 है और CPU 316 का logical address बनाता है। Physical address क्या होगा?|3416|2784|979|316|Physical address = Relocation register + Logical address = 3100 + 316 = 3416।
+M|किसी process का Limit register 4000 और Relocation register 14000 है। CPU logical address 3999 बनाता है। क्या होगा?|वैध पता; physical address 17999|Trap (अवैध पहुँच) और OS error|वैध पता; physical address 18000|वैध पता; physical address 3999|Logical address Limit से कम है, इसलिए वैध है और physical = 14000 + 3999 = 17999।
+E|MMU में किस register का उपयोग physical address निकालने के लिए होता है?|Relocation (base) register|Program counter|Stack pointer|Status register|MMU base register का मान logical address में जोड़कर physical address बनाता है।
+E|Logical address को CPU से memory तक पहुँचते समय कौन बदलता है?|MMU|Compiler|Assembler|Keyboard controller|MMU हार्डवेयर यह बदलाव करता है।
+E|यदि base register 0 हो तो physical और logical address में क्या संबंध होगा?|दोनों समान होंगे|physical दोगुना होगा|physical शून्य होगा|कोई संबंध नहीं|Base 0 होने पर physical = 0 + logical = logical।
+E|Memory protection का उद्देश्य क्या है?|एक process का दूसरे के डेटा तक पहुँचना रोकना|CPU तेज़ करना|disk बढ़ाना|नेटवर्क जोड़ना|Protection से process अपने address space में ही सीमित रहता है।
+M|Process का आकार 2000 बाइट है (Limit = 2000)। logical address 1999 वैध है या अवैध?|वैध|अवैध|कहा नहीं जा सकता|केवल base से तय होगा|वैध सीमा 0 से 1999 है, इसलिए 1999 वैध है।
+M|Limit = 2000 है। logical address 2000 वैध है या अवैध?|अवैध (trap)|वैध|कहा नहीं जा सकता|वैध यदि base बड़ा हो|Logical address ≥ Limit होने पर trap होता है।
+M|Base = 10000, Limit = 500 है। logical address 499 का physical address क्या है?|10499|10500|499|9501|वैध है (499 < 500); physical = 10000 + 499 = 10499।
+M|Base = 10000, Limit = 500 है। logical address 500 पर क्या होगा?|Trap|physical 10500|physical 500|कुछ नहीं|500 ≥ Limit है, इसलिए trap।
+M|Logical और physical address के संदर्भ में 'virtual address' किसके समान है?|Logical address|Physical address|Absolute address|Hardware address|Virtual और logical दोनों नाम एक ही धारणा के हैं।
+M|Process का आकार 4 KB है। Logical address space में कितने addresses होंगे (byte-addressable)?|4096|4000|4|1024|4 KB = 4 × 1024 = 4096 बाइट।
+M|8 KB के process के लिए byte-addressable logical address में कम से कम कितने bits चाहिए?|13|8|12|14|8 KB = 2^13 बाइट, इसलिए 13 bits।
+M|64 KB के address space के लिए कितने bits चाहिए (byte-addressable)?|16|6|64|10|64 KB = 2^16 बाइट, इसलिए 16 bits।
+M|1 MB के address space के लिए कितने bits चाहिए (byte-addressable)?|20|10|16|24|1 MB = 2^20 बाइट, इसलिए 20 bits।
+M|4 GB के address space के लिए कितने bits चाहिए (byte-addressable)?|32|30|36|40|4 GB = 2^32 बाइट, इसलिए 32 bits।
+M|यदि logical address 24-bit है तो कुल addressable स्थान (byte-addressable) कितना होगा?|16 MB|16 KB|1 GB|4 MB|2^24 = 16 M बाइट = 16 MB।
+M|Physical address 30-bit है तो अधिकतम physical memory (byte-addressable) कितनी हो सकती है?|1 GB|1 MB|4 GB|512 MB|30-bit physical address से 2^30 बाइट addressable होते हैं, जो 1 GB के बराबर है।
+M|Logical address space 2^16 और physical address space 2^20 है। कौन बड़ा है?|Physical address space|Logical address space|दोनों समान|कहा नहीं जा सकता|2^20 > 2^16, इसलिए physical बड़ा है।
+M|Logical और physical address के बारे में कौन सा कथन सही है?|Logical address CPU बनाता है और physical memory unit देखता है|Logical address memory unit देखता है|Physical address CPU बनाता है|दोनों केवल disk पर|यही दोनों की मूल परिभाषा है: CPU logical address बनाता है और memory unit physical address देखती है।
+M|Compile-time binding के बाद program को दूसरे स्थान पर चलाने में क्या कठिनाई है?|दोबारा compile करना पड़ सकता है|कोई कठिनाई नहीं|CPU बंद होता है|memory बढ़ती है|Absolute address कंपाइल के समय तय होने से स्थान बदलने पर दोबारा compile करना पड़ता है।
+M|Runtime binding के लिए क्या आवश्यक है?|MMU जैसा हार्डवेयर|कोई हार्डवेयर नहीं|दो CPU|अधिक disk|Execution के समय address बदलने के लिए हार्डवेयर समर्थन चाहिए।
+M|Base register में 3000 है। logical 0 से 99 तक के लिए physical addresses की सीमा क्या होगी?|3000 से 3099|3001 से 3100|0 से 99|3000 से 3100|0 + 3000 = 3000 और 99 + 3000 = 3099।
+M|Relocation register की भूमिका किस सुविधा के लिए महत्वपूर्ण है?|Process को memory में कहीं भी रखना (relocation)|process को रोकना|disk को तेज़ करना|CPU को ठंडा करना|Base बदलकर वही कोड किसी भी स्थान पर चल सकता है।
+M|Limit register में 0 हो तो क्या होगा?|कोई logical address वैध नहीं होगा|सभी वैध होंगे|केवल 0 वैध|कुछ नहीं|Logical < 0 कोई मान नहीं होता, इसलिए कोई पता वैध नहीं होगा।
+M|Hardware में address trap होने पर OS क्या करता है?|Error देकर process को रोकता/त्रुटि संभालता है|process तेज़ करता है|memory बढ़ाता है|कुछ नहीं करता|अवैध एक्सेस पर OS को नियंत्रण मिलता है और वह error संभालता है।
+M|Memory protection में 'trap' का अर्थ क्या है?|अवैध एक्सेस पर hardware द्वारा OS को दिया गया interrupt/अपवाद|एक फाइल|एक नेटवर्क पैकेट|एक प्रिंट कमांड|Trap एक सॉफ़्टवेयर-जैसा interrupt है जो त्रुटि पर OS को बुलाता है।
+M|यदि दो processes का base और limit अलग-अलग क्षेत्र दर्शाते हैं, तो क्या होगा?|वे एक-दूसरे की memory में नहीं जा पाएँगे|वे एक ही memory साझा करेंगे|कोई process नहीं चलेगा|CPU बंद होगा|अलग-अलग base/limit से हर process अपने क्षेत्र में सीमित रहता है।
+M|Logical address space और physical address space का आकार हमेशा बराबर होना क्यों जरूरी नहीं है?|क्योंकि मैपिंग (जैसे paging/virtual memory) से logical, physical से बड़ा भी हो सकता है|क्योंकि दोनों हमेशा बराबर होते हैं|क्योंकि CPU तेज़ है|क्योंकि disk है|Virtual memory में logical space physical से बड़ा हो सकता है।
+M|Absolute address कब बनता है?|जब logical address को base से जोड़कर physical बन जाए|compile के पहले|कभी नहीं|केवल नेटवर्क पर|Absolute address का अर्थ वास्तविक memory का पता है।
+M|Symbolic address से physical address तक का सही क्रम क्या है?|Symbolic → Logical (relative) → Physical (absolute)|Physical → Logical → Symbolic|Logical → Symbolic → Physical|कोई क्रम नहीं|Binding चरणों का यही सामान्य क्रम है।
+# ---------------- HARD (50) ----------------
+H|Relocation (base) register में 5000 है और CPU 553 का logical address बनाता है। Physical address क्या होगा?|5553|4447|2765|553|Physical address = Relocation register + Logical address = 5000 + 553 = 5553।
+H|किसी process का Limit register 1000 और Relocation register 5000 है। CPU logical address 999 बनाता है। क्या होगा?|वैध पता; physical address 5999|Trap (अवैध पहुँच) और OS error|वैध पता; physical address 6000|वैध पता; physical address 999|Logical address Limit से कम है, इसलिए वैध है और physical = 5000 + 999 = 5999।
+H|किसी सिस्टम में logical address space 2 MB (byte-addressable) का है। Logical address में कम से कम कितने bits चाहिए?|21|20|22|42|2 MB = 2^21 बाइट, इसलिए n = 21 bits चाहिए।
+H|Relocation (base) register में 5000 है और CPU 366 का logical address बनाता है। Physical address क्या होगा?|5366|4634|1830|366|Physical address = Relocation register + Logical address = 5000 + 366 = 5366।
+H|किसी process का Limit register 1024 है। वैध logical addresses की अधिकतम संख्या (सबसे बड़ा वैध address) क्या होगी?|1023|1024|1025|512|Logical addresses 0 से Limit − 1 तक वैध हैं, इसलिए सबसे बड़ा वैध address = 1024 − 1 = 1023।
+H|किसी सिस्टम में physical memory में 2^23 स्थान हैं और प्रत्येक स्थान 1 बाइट का है। कुल memory का आकार क्या होगा?|8 MB|4 MB|16 MB|32 MB|कुल आकार = 2^23 बाइट = 8 MB।
+H|किसी सिस्टम की physical memory 8 MB है (byte-addressable)। Physical address में कितने bits होंगे?|23|22|24|46|8 MB = 2^23 बाइट, इसलिए 23 bits का physical address चाहिए।
+H|एक process को base 5000 और limit 2000 के साथ memory में रखा गया है। वह किस physical address-सीमा (पहला से अंतिम address) में है?|5000 से 6999|5000 से 7000|5001 से 7000|5000 से 7001|Process 5000 से शुरू होकर 2000 स्थान लेता है, इसलिए अंतिम address 5000 + 2000 − 1 = 6999।
+H|Relocation (base) register में 8100 है और CPU 254 का logical address बनाता है। Physical address क्या होगा?|8354|7846|2057|254|Physical address = Relocation register + Logical address = 8100 + 254 = 8354।
+H|किसी process का Limit register 1000 और Relocation register 14000 है। CPU logical address 1050 बनाता है। क्या होगा?|Trap (अवैध पहुँच) और OS error|वैध पता; physical address 15050|वैध पता; physical address 15000|वैध पता; physical address 1050|Logical address 1050 ≥ Limit 1000, इसलिए trap होता है और OS error देता है।
+H|किसी सिस्टम में logical address 18 bit का है। Logical Address Space में कुल कितने addresses होंगे?|262144|324|36|131072|n bit के address से 2^n addresses मिलते हैं: 2^18 = 262144।
+H|किसी सिस्टम में logical address space 128 KB (byte-addressable) का है। Logical address में कम से कम कितने bits चाहिए?|17|16|18|34|128 KB = 2^17 बाइट, इसलिए n = 17 bits चाहिए।
+H|Relocation (base) register में 8500 है और CPU 450 का logical address बनाता है। Physical address क्या होगा?|8950|8050|3825|450|Physical address = Relocation register + Logical address = 8500 + 450 = 8950।
+H|किसी process का Limit register 512 है। वैध logical addresses की अधिकतम संख्या (सबसे बड़ा वैध address) क्या होगी?|511|512|513|256|Logical addresses 0 से Limit − 1 तक वैध हैं, इसलिए सबसे बड़ा वैध address = 512 − 1 = 511।
+H|किसी सिस्टम में physical memory में 2^21 स्थान हैं और प्रत्येक स्थान 1 बाइट का है। कुल memory का आकार क्या होगा?|2 MB|1 MB|4 MB|8 MB|कुल आकार = 2^21 बाइट = 2 MB।
+H|किसी सिस्टम की physical memory 64 MB है (byte-addressable)। Physical address में कितने bits होंगे?|26|25|27|52|64 MB = 2^26 बाइट, इसलिए 26 bits का physical address चाहिए।
+H|एक process को base 8000 और limit 2000 के साथ memory में रखा गया है। वह किस physical address-सीमा (पहला से अंतिम address) में है?|8000 से 9999|8000 से 10000|8001 से 10000|8000 से 10001|Process 8000 से शुरू होकर 2000 स्थान लेता है, इसलिए अंतिम address 8000 + 2000 − 1 = 9999।
+H|Relocation (base) register में 2250 है और CPU 598 का logical address बनाता है। Physical address क्या होगा?|2848|1652|1345|598|Physical address = Relocation register + Logical address = 2250 + 598 = 2848।
+H|किसी process का Limit register 1200 और Relocation register 20000 है। CPU logical address 1400 बनाता है। क्या होगा?|Trap (अवैध पहुँच) और OS error|वैध पता; physical address 21400|वैध पता; physical address 21200|वैध पता; physical address 1400|Logical address 1400 ≥ Limit 1200, इसलिए trap होता है और OS error देता है।
+H|एक process Base = 12000, Limit = 4000 के साथ चलता है। logical address 3999 का physical address क्या है?|15999|16000|3999|12000|3999 < 4000 वैध है; physical = 12000 + 3999 = 15999।
+H|Base = 12000, Limit = 4000 के साथ logical address 4000 पर क्या होगा?|Trap|physical 16000|physical 4000|कुछ नहीं|4000 ≥ Limit है, इसलिए trap।
+H|Base = 5000, Limit = 1000 के साथ physical address 5800 किस logical address से बना?|800|5800|1000|6800|Logical = Physical − Base = 5800 − 5000 = 800।
+H|Physical address 25000 है और Base 20000 है। संबंधित logical address क्या होगा?|5000|45000|20000|25000|Logical = 25000 − 20000 = 5000।
+H|Process P1: Base 3000, Limit 1000। Process P2: Base 4000, Limit 500। क्या P1 का कोई वैध address P2 के क्षेत्र में पहुँच सकता है?|नहीं, क्योंकि P1 का क्षेत्र 3000 से 3999 है और P2 का 4000 से 4499|हाँ|कहा नहीं जा सकता|केवल limit के कारण|P1 अधिकतम 3999 तक ही पहुँच सकता है, जबकि P2 4000 से शुरू होता है।
+H|Process P1: Base 3000, Limit 1500। Process P2: Base 4000, Limit 500। क्या दोनों के क्षेत्र टकराते हैं?|हाँ, 4000 से 4499 तक|नहीं|कहा नहीं जा सकता|केवल P1 के कारण|P1 का क्षेत्र 3000 से 4499 है और P2 का 4000 से 4499, इसलिए 4000–4499 अतिव्यापी (overlap) है।
+H|MMU में Limit check पहले होता है या base जोड़ना?|पहले limit जाँच, फिर base जोड़कर physical address|पहले base जोड़ना|दोनों साथ|कोई जाँच नहीं|वैधता जाँचने के बाद ही physical address बनाया जाता है।
+H|Logical address 16-bit और physical address 24-bit है। Logical address space कितनी है?|64 KB|16 MB|1 MB|4 MB|16-bit logical address से 2^16 बाइट addressable होते हैं, जो 64 KB के बराबर है।
+H|Logical address 16-bit और physical address 24-bit है। Physical address space कितनी है?|16 MB|64 KB|1 MB|4 GB|24-bit physical address से 2^24 बाइट addressable होते हैं, जो 16 MB के बराबर है।
+H|Logical address 32-bit और physical address 28-bit है। भौतिक memory अधिकतम कितनी होगी?|256 MB|4 GB|16 MB|1 GB|28-bit physical address से 2^28 बाइट addressable होते हैं, जो 256 MB के बराबर है।
+H|Logical address space 4 GB और physical memory 1 GB है। यह सेटअप किस ओर संकेत करता है?|Virtual memory/paging जैसी तकनीक का उपयोग|कोई समस्या|CPU खराब|BIOS खराब|Logical space physical से बड़ा होना virtual memory के कारण ही संभव है।
+H|Word-addressable सिस्टम में प्रत्येक word 4 बाइट का है और address 16-bit है। कुल memory कितनी addressable है?|256 KB|64 KB|1 MB|16 KB|2^16 words × 4 बाइट = 262144 बाइट = 256 KB।
+H|Word-addressable सिस्टम में प्रत्येक word 2 बाइट का है और address 12-bit है। कुल memory कितनी है?|8 KB|4 KB|16 KB|2 KB|2^12 × 2 = 8192 बाइट = 8 KB।
+H|Byte-addressable सिस्टम में 2^20 बाइट की memory के लिए कितने address bits चाहिए?|20|16|24|10|2^20 बाइट के लिए 20 bits।
+H|एक सिस्टम में 40-bit physical address है। कितनी memory addressable है (byte-addressable)?|1 TB|1 GB|1 PB|4 GB|40-bit physical address से 2^40 बाइट addressable होते हैं, जो 1 TB के बराबर है।
+H|Logical address में 3 अतिरिक्त bits जोड़ने पर Logical Address Space कितनी गुना हो जाती है?|8 गुना|3 गुना|6 गुना|9 गुना|हर अतिरिक्त bit से space दोगुनी होती है, इसलिए 2^3 = 8 गुना।
+H|Logical address में 1 bit कम करने पर Logical Address Space कितनी रह जाती है?|आधी|दोगुनी|चौथाई|वही|1 bit कम होने पर 2^(n−1), यानी आधी।
+H|Runtime relocation के संदर्भ में MMU के बारे में कौन सा कथन सही है?|MMU के बिना runtime relocation कठिन है|MMU केवल disk चलाता है|MMU का काम CPU scheduling है|MMU का काम नेटवर्क है|MMU के हार्डवेयर समर्थन से ही runtime पर address बदलना संभव होता है।
+H|Base और Limit registers को बदलने का अधिकार किसे होना चाहिए?|केवल OS (privileged instruction)|कोई भी user process|केवल compiler|केवल disk|ये protection के लिए महत्वपूर्ण हैं, इसलिए इन्हें केवल kernel mode में बदला जा सकता है।
+H|यदि user process स्वयं Base register बदल सके तो क्या खतरा है?|वह दूसरे process की memory तक पहुँच सकता है|कुछ नहीं|CPU तेज़ होगा|memory बढ़ेगी|Base बदलकर वह अपने क्षेत्र से बाहर की memory पढ़/लिख सकता है।
+H|Dynamic loading में कोई routine कब load होती है?|जब पहली बार बुलाई जाती है|हमेशा शुरू में|कभी नहीं|केवल shutdown पर|Dynamic loading में routine की आवश्यकता पड़ने पर ही memory में लाया जाता है।
+H|Logical address के संदर्भ में 'offset' का अर्थ क्या है?|Process के आरंभ से दूरी|disk का पता|नेटवर्क पता|फाइल का नाम|Logical address प्रायः process की शुरुआत से offset होता है।
+H|यदि दो process का logical address 100 समान हो, तो क्या उनके physical address समान होंगे?|नहीं, क्योंकि उनके base अलग-अलग होंगे|हाँ हमेशा|कहा नहीं जा सकता|केवल limit समान हो तो|Physical = base + logical है, इसलिए अलग base पर अलग physical address बनेंगे।
+H|Base register का मान 0 और Limit 1000 है। physical address 1000 पर पहुँचने की कोशिश क्या दर्शाएगी?|Logical 1000 ≥ limit होने पर trap|वैध पहुँच|कोई त्रुटि नहीं|CPU बंद|Logical 1000 सीमा से बाहर है।
+H|MMU कितनी बार address बदलता है?|हर memory-reference पर|केवल एक बार|कभी नहीं|केवल boot पर|हर memory access पर logical address physical में बदला जाता है।
+H|Memory management में relocation का सबसे बड़ा लाभ क्या है?|Process को memory में किसी भी स्थान पर चलाया जा सकना|CPU गति बढ़ना|disk बड़ी होना|नेटवर्क तेज़ होना|Base बदलकर process को आसानी से स्थानांतरित किया जा सकता है।
+H|इनमें से कौन physical address से संबंधित नहीं है?|Symbolic name जैसे x|Memory unit द्वारा देखा जाना|main memory का वास्तविक स्थान|absolute address|Symbolic name source-level नाम है, physical address नहीं।
+H|कौन सा विकल्प Logical → Physical रूपांतरण का सही सूत्र है?|Physical = Base + Logical (यदि Logical < Limit)|Physical = Limit − Logical|Physical = Base × Logical|Physical = Logical / Base|यही relocation + limit आधारित सरल योजना है।
+M|Process का Limit register 3000 है। logical address 2999 का क्या होगा?|वैध पहुँच|trap|कहा नहीं जा सकता|वैध केवल base बड़ा हो|Logical address 2999, Limit 3000 से कम है, इसलिए यह वैध पहुँच है और trap नहीं होगा।
+M|Base = 7000 हो तो logical 1 से 3 तक के physical addresses क्या होंगे?|7001, 7002, 7003|1, 2, 3|7000, 7001, 7002|6999, 6998, 6997|हर logical address में 7000 जोड़ें: 7001, 7002, 7003।
+M|Base = 10 और logical = 10 हो तो physical address क्या होगा?|20|10|100|0|Physical address = Relocation register + Logical address = 10 + 10 = 20।
+M|Logical address space की 2^14 addresses के लिए कितने bits चाहिए?|14|7|28|16|2^14 addresses के लिए 14 bits पर्याप्त हैं।
+M|Logical address space 2^10 और base 2000 हो तो अधिकतम physical address क्या होगा (सबसे बड़ा logical = 1023)?|3023|3024|2000|1023|Physical = base + सबसे बड़ा logical = 2000 + 1023 = 3023।
+H|Logical address 0 से Limit − 1 तक वैध हैं। यदि limit = 1 हो तो कितने addresses वैध हैं?|1|0|2|अनंत|केवल logical address 0 वैध है।
+H|Base register बदलने पर process के logical addresses पर क्या असर पड़ता है?|कोई असर नहीं, केवल physical स्थान बदलता है|logical बदल जाते हैं|process समाप्त|कोई process नहीं चलेगा|Logical addresses process के अंदरूनी हैं और base बदलने से अप्रभावित रहते हैं।
+H|दो processes के base क्रमशः 1000 और 2000 हैं और दोनों के logical address 50 हैं। उनके physical addresses क्या होंगे?|1050 और 2050|50 और 50|1000 और 2000|2050 और 1050|हर process का physical = उसका base + 50।

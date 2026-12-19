@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 3: ऑपरेटिंग सिस्टम के प्रकार – Medium Practice (50 प्रश्न)",
+  "slug": "os-lec-03-types-of-os-medium",
+  "description": "ऑपरेटिंग सिस्टम के प्रकार पर Medium स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "medium",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1105,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "एक Batch सिस्टम में किसी job को CPU पर 2 सेकंड और I/O पर 8 सेकंड लगते हैं (क्रमिक रूप से)। इस दौरान CPU कितने प्रतिशत समय idle रहेगा?",
+      "question_text_hi": "एक Batch सिस्टम में किसी job को CPU पर 2 सेकंड और I/O पर 8 सेकंड लगते हैं (क्रमिक रूप से)। इस दौरान CPU कितने प्रतिशत समय idle रहेगा?",
+      "options": {
+        "A": {
+          "text": "10%",
+          "text_hi": "10%",
+          "is_correct": false
+        },
+        "B": {
+          "text": "20%",
+          "text_hi": "20%",
+          "is_correct": false
+        },
+        "C": {
+          "text": "80%",
+          "text_hi": "80%",
+          "is_correct": true
+        },
+        "D": {
+          "text": "25%",
+          "text_hi": "25%",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल 10 सेकंड में CPU केवल 2 सेकंड काम करता है, idle समय 8/10 = 80% है।",
+      "explanation_hi": "कुल 10 सेकंड में CPU केवल 2 सेकंड काम करता है, idle समय 8/10 = 80% है।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "एक सिस्टम में 6 घंटे में 180 jobs पूरे हुए। Throughput कितना है?",
+      "question_text_hi": "एक सिस्टम में 6 घंटे में 180 jobs पूरे हुए। Throughput कितना है?",
+      "options": {
+        "A": {
+          "text": "6 jobs प्रति घंटा",
+          "text_hi": "6 jobs प्रति घंटा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "180 jobs प्रति घंटा",
+          "text_hi": "180 jobs प्रति घंटा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "36 jobs प्रति घंटा",
+          "text_hi": "36 jobs प्रति घंटा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "30 jobs प्रति घंटा",
+          "text_hi": "30 jobs प्रति घंटा",
+          "is_correct": true
+        }
+      },
+      "explanation": "Throughput = 180/6 = 30 jobs प्रति घंटा।",
+      "explanation_hi": "Throughput = 180/6 = 30 jobs प्रति घंटा।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "किसी सिस्टम में 10 jobs 5 मिनट में पूरे हुए। Throughput कितना है?",
+      "question_text_hi": "किसी सिस्टम में 10 jobs 5 मिनट में पूरे हुए। Throughput कितना है?",
+      "options": {
+        "A": {
+          "text": "50 jobs प्रति मिनट",
+          "text_hi": "50 jobs प्रति मिनट",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2 jobs प्रति मिनट",
+          "text_hi": "2 jobs प्रति मिनट",
+          "is_correct": true
+        },
+        "C": {
+          "text": "0.5 jobs प्रति मिनट",
+          "text_hi": "0.5 jobs प्रति मिनट",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5 jobs प्रति मिनट",
+          "text_hi": "5 jobs प्रति मिनट",
+          "is_correct": false
+        }
+      },
+      "explanation": "10/5 = 2 jobs प्रति मिनट।",
+      "explanation_hi": "10/5 = 2 jobs प्रति मिनट।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "हर प्रोसेस अपना 80% समय I/O में बिताता है। यदि memory में 4 प्रोसेस हों, तो CPU utilization (1 − pⁿ) लगभग कितना होगा?",
+      "question_text_hi": "हर प्रोसेस अपना 80% समय I/O में बिताता है। यदि memory में 4 प्रोसेस हों, तो CPU utilization (1 − pⁿ) लगभग कितना होगा?",
+      "options": {
+        "A": {
+          "text": "59%",
+          "text_hi": "59%",
+          "is_correct": true
+        },
+        "B": {
+          "text": "41%",
+          "text_hi": "41%",
+          "is_correct": false
+        },
+        "C": {
+          "text": "96%",
+          "text_hi": "96%",
+          "is_correct": false
+        },
+        "D": {
+          "text": "80%",
+          "text_hi": "80%",
+          "is_correct": false
+        }
+      },
+      "explanation": "1 − 0.8⁴ = 1 − 0.4096 = 0.5904, यानी लगभग 59%।",
+      "explanation_hi": "1 − 0.8⁴ = 1 − 0.4096 = 0.5904, यानी लगभग 59%।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "हर प्रोसेस 50% समय I/O करता है। memory में 3 प्रोसेस हों तो CPU utilization कितना होगा?",
+      "question_text_hi": "हर प्रोसेस 50% समय I/O करता है। memory में 3 प्रोसेस हों तो CPU utilization कितना होगा?",
+      "options": {
+        "A": {
+          "text": "87.5%",
+          "text_hi": "87.5%",
+          "is_correct": true
+        },
+        "B": {
+          "text": "75%",
+          "text_hi": "75%",
+          "is_correct": false
+        },
+        "C": {
+          "text": "50%",
+          "text_hi": "50%",
+          "is_correct": false
+        },
+        "D": {
+          "text": "12.5%",
+          "text_hi": "12.5%",
+          "is_correct": false
+        }
+      },
+      "explanation": "1 − 0.5³ = 1 − 0.125 = 0.875, यानी 87.5%।",
+      "explanation_hi": "1 − 0.5³ = 1 − 0.125 = 0.875, यानी 87.5%।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "हर प्रोसेस 90% समय I/O में रहता है और memory में 2 प्रोसेस हैं। CPU utilization कितना होगा?",
+      "question_text_hi": "हर प्रोसेस 90% समय I/O में रहता है और memory में 2 प्रोसेस हैं। CPU utilization कितना होगा?",
+      "options": {
+        "A": {
+          "text": "81%",
+          "text_hi": "81%",
+          "is_correct": false
+        },
+        "B": {
+          "text": "90%",
+          "text_hi": "90%",
+          "is_correct": false
+        },
+        "C": {
+          "text": "19%",
+          "text_hi": "19%",
+          "is_correct": true
+        },
+        "D": {
+          "text": "10%",
+          "text_hi": "10%",
+          "is_correct": false
+        }
+      },
+      "explanation": "1 − 0.9² = 1 − 0.81 = 0.19 = 19%।",
+      "explanation_hi": "1 − 0.9² = 1 − 0.81 = 0.19 = 19%।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "हर प्रोसेस 60% समय I/O में रहता है। degree of multiprogramming 5 हो तो CPU utilization लगभग कितना होगा?",
+      "question_text_hi": "हर प्रोसेस 60% समय I/O में रहता है। degree of multiprogramming 5 हो तो CPU utilization लगभग कितना होगा?",
+      "options": {
+        "A": {
+          "text": "40%",
+          "text_hi": "40%",
+          "is_correct": false
+        },
+        "B": {
+          "text": "60%",
+          "text_hi": "60%",
+          "is_correct": false
+        },
+        "C": {
+          "text": "7.8%",
+          "text_hi": "7.8%",
+          "is_correct": false
+        },
+        "D": {
+          "text": "92.2%",
+          "text_hi": "92.2%",
+          "is_correct": true
+        }
+      },
+      "explanation": "1 − 0.6⁵ = 1 − 0.07776 = 0.92224 ≈ 92.2%।",
+      "explanation_hi": "1 − 0.6⁵ = 1 − 0.07776 = 0.92224 ≈ 92.2%।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "यदि प्रोसेसों की संख्या (degree of multiprogramming) बढ़ाई जाए, तो CPU utilization सामान्यतः क्या होता है?",
+      "question_text_hi": "यदि प्रोसेसों की संख्या (degree of multiprogramming) बढ़ाई जाए, तो CPU utilization सामान्यतः क्या होता है?",
+      "options": {
+        "A": {
+          "text": "हमेशा शून्य",
+          "text_hi": "हमेशा शून्य",
+          "is_correct": false
+        },
+        "B": {
+          "text": "बढ़ता है (एक सीमा तक)",
+          "text_hi": "बढ़ता है (एक सीमा तक)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "घटता है",
+          "text_hi": "घटता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "अपरिवर्तित",
+          "text_hi": "अपरिवर्तित",
+          "is_correct": false
+        }
+      },
+      "explanation": "1 − pⁿ n बढ़ने पर बढ़ता है, पर सीमा के बाद memory की समस्या से लाभ घट सकता है।",
+      "explanation_hi": "1 − pⁿ n बढ़ने पर बढ़ता है, पर सीमा के बाद memory की समस्या से लाभ घट सकता है।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "एक Time-sharing सिस्टम में 10 यूजर हैं और time quantum 100 ms है। स्विचिंग ओवरहेड शून्य मानें तो एक यूजर को दोबारा CPU कितनी देर बाद मिलेगा (सभी व्यस्त हों)?",
+      "question_text_hi": "एक Time-sharing सिस्टम में 10 यूजर हैं और time quantum 100 ms है। स्विचिंग ओवरहेड शून्य मानें तो एक यूजर को दोबारा CPU कितनी देर बाद मिलेगा (सभी व्यस्त हों)?",
+      "options": {
+        "A": {
+          "text": "1000 ms",
+          "text_hi": "1000 ms",
+          "is_correct": true
+        },
+        "B": {
+          "text": "1100 ms",
+          "text_hi": "1100 ms",
+          "is_correct": false
+        },
+        "C": {
+          "text": "100 ms",
+          "text_hi": "100 ms",
+          "is_correct": false
+        },
+        "D": {
+          "text": "10 ms",
+          "text_hi": "10 ms",
+          "is_correct": false
+        }
+      },
+      "explanation": "10 यूजर × 100 ms = 1000 ms में एक पूरा चक्र पूरा होता है।",
+      "explanation_hi": "10 यूजर × 100 ms = 1000 ms में एक पूरा चक्र पूरा होता है।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "एक time-sharing सिस्टम में 10 यूजर हैं, quantum 100 ms है और हर context switch में 10 ms लगते हैं। एक पूरे चक्र का समय कितना होगा?",
+      "question_text_hi": "एक time-sharing सिस्टम में 10 यूजर हैं, quantum 100 ms है और हर context switch में 10 ms लगते हैं। एक पूरे चक्र का समय कितना होगा?",
+      "options": {
+        "A": {
+          "text": "1010 ms",
+          "text_hi": "1010 ms",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1200 ms",
+          "text_hi": "1200 ms",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1100 ms",
+          "text_hi": "1100 ms",
+          "is_correct": true
+        },
+        "D": {
+          "text": "1000 ms",
+          "text_hi": "1000 ms",
+          "is_correct": false
+        }
+      },
+      "explanation": "10 × (100 + 10) = 1100 ms।",
+      "explanation_hi": "10 × (100 + 10) = 1100 ms।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Time-sharing में time quantum बहुत छोटा रखने पर कौन सी समस्या बढ़ती है?",
+      "question_text_hi": "Time-sharing में time quantum बहुत छोटा रखने पर कौन सी समस्या बढ़ती है?",
+      "options": {
+        "A": {
+          "text": "मेमोरी का बढ़ना",
+          "text_hi": "मेमोरी का बढ़ना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Context switching का ओवरहेड",
+          "text_hi": "Context switching का ओवरहेड",
+          "is_correct": true
+        },
+        "C": {
+          "text": "CPU idle समय बढ़ना",
+          "text_hi": "CPU idle समय बढ़ना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "प्रिंटर का रुकना",
+          "text_hi": "प्रिंटर का रुकना",
+          "is_correct": false
+        }
+      },
+      "explanation": "बहुत छोटे quantum पर बार-बार switching से ओवरहेड बढ़ता है।",
+      "explanation_hi": "बहुत छोटे quantum पर बार-बार switching से ओवरहेड बढ़ता है।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Time quantum बहुत बड़ा कर दें तो time-sharing का व्यवहार किसके निकट होने लगता है?",
+      "question_text_hi": "Time quantum बहुत बड़ा कर दें तो time-sharing का व्यवहार किसके निकट होने लगता है?",
+      "options": {
+        "A": {
+          "text": "Embedded जैसा",
+          "text_hi": "Embedded जैसा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Distributed जैसा",
+          "text_hi": "Distributed जैसा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Real-time जैसा",
+          "text_hi": "Real-time जैसा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "FCFS/Batch जैसा",
+          "text_hi": "FCFS/Batch जैसा",
+          "is_correct": true
+        }
+      },
+      "explanation": "बहुत बड़े quantum में हर प्रोसेस पूरा चलकर ही हटता है, यानी व्यवहार FCFS जैसा हो जाता है।",
+      "explanation_hi": "बहुत बड़े quantum में हर प्रोसेस पूरा चलकर ही हटता है, यानी व्यवहार FCFS जैसा हो जाता है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Multiprogramming और Time-sharing में मुख्य अंतर क्या है?",
+      "question_text_hi": "Multiprogramming और Time-sharing में मुख्य अंतर क्या है?",
+      "options": {
+        "A": {
+          "text": "Time-sharing में हर job को निश्चित time slice मिलता है",
+          "text_hi": "Time-sharing में हर job को निश्चित time slice मिलता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Multiprogramming में कई CPU होते हैं",
+          "text_hi": "Multiprogramming में कई CPU होते हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Time-sharing में केवल एक job होती है",
+          "text_hi": "Time-sharing में केवल एक job होती है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "दोनों में कोई अंतर नहीं",
+          "text_hi": "दोनों में कोई अंतर नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Time-sharing, multiprogramming के साथ निश्चित time quantum जोड़कर अच्छा response देता है।",
+      "explanation_hi": "Time-sharing, multiprogramming के साथ निश्चित time quantum जोड़कर अच्छा response देता है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Multiprogramming का मुख्य लक्ष्य CPU utilization है, तो Time-sharing का मुख्य लक्ष्य क्या है?",
+      "question_text_hi": "Multiprogramming का मुख्य लक्ष्य CPU utilization है, तो Time-sharing का मुख्य लक्ष्य क्या है?",
+      "options": {
+        "A": {
+          "text": "Deadline चूकना",
+          "text_hi": "Deadline चूकना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Throughput घटाना",
+          "text_hi": "Throughput घटाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Memory घटाना",
+          "text_hi": "Memory घटाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Response time घटाना",
+          "text_hi": "Response time घटाना",
+          "is_correct": true
+        }
+      },
+      "explanation": "Time-sharing interactive यूजर को तेज़ प्रतिक्रिया देने पर केंद्रित है।",
+      "explanation_hi": "Time-sharing interactive यूजर को तेज़ प्रतिक्रिया देने पर केंद्रित है।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Batch OS में CPU idle time अधिक क्यों होता है?",
+      "question_text_hi": "Batch OS में CPU idle time अधिक क्यों होता है?",
+      "options": {
+        "A": {
+          "text": "CPU बहुत धीमा होता है",
+          "text_hi": "CPU बहुत धीमा होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "यूजर interact करता है",
+          "text_hi": "यूजर interact करता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "I/O के दौरान CPU दूसरी job नहीं चला पाता",
+          "text_hi": "I/O के दौरान CPU दूसरी job नहीं चला पाता",
+          "is_correct": true
+        },
+        "D": {
+          "text": "मेमोरी अधिक होती है",
+          "text_hi": "मेमोरी अधिक होती है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Batch में एक समय में एक ही job चलती है, इसलिए I/O पर CPU खाली रहता है।",
+      "explanation_hi": "Batch में एक समय में एक ही job चलती है, इसलिए I/O पर CPU खाली रहता है।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "किस OS प्रकार में 'degree of multiprogramming' की धारणा सबसे प्रासंगिक है?",
+      "question_text_hi": "किस OS प्रकार में 'degree of multiprogramming' की धारणा सबसे प्रासंगिक है?",
+      "options": {
+        "A": {
+          "text": "Hard RTOS केवल",
+          "text_hi": "Hard RTOS केवल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Multiprogramming",
+          "text_hi": "Multiprogramming",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Embedded",
+          "text_hi": "Embedded",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Single-tasking",
+          "text_hi": "Single-tasking",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह memory में एक साथ मौजूद jobs की संख्या से संबंधित है।",
+      "explanation_hi": "यह memory में एक साथ मौजूद jobs की संख्या से संबंधित है।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Multiprocessor सिस्टम और Multiprogramming में सही अंतर क्या है?",
+      "question_text_hi": "Multiprocessor सिस्टम और Multiprogramming में सही अंतर क्या है?",
+      "options": {
+        "A": {
+          "text": "Multiprocessor में कई CPU होते हैं, multiprogramming में एक CPU पर कई jobs",
+          "text_hi": "Multiprocessor में कई CPU होते हैं, multiprogramming में एक CPU पर कई jobs",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Multiprogramming में कई CPU होते हैं",
+          "text_hi": "Multiprogramming में कई CPU होते हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोनों एक हैं",
+          "text_hi": "दोनों एक हैं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Multiprocessor में केवल एक CPU होता है",
+          "text_hi": "Multiprocessor में केवल एक CPU होता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Multiprocessor हार्डवेयर पर आधारित (कई CPU), multiprogramming OS तकनीक है।",
+      "explanation_hi": "Multiprocessor हार्डवेयर पर आधारित (कई CPU), multiprogramming OS तकनीक है।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "दो समान CPU वाले multiprocessor सिस्टम से आदर्श स्थिति में लगभग कितनी गुना throughput की अपेक्षा की जाती है?",
+      "question_text_hi": "दो समान CPU वाले multiprocessor सिस्टम से आदर्श स्थिति में लगभग कितनी गुना throughput की अपेक्षा की जाती है?",
+      "options": {
+        "A": {
+          "text": "4 गुना",
+          "text_hi": "4 गुना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "बिल्कुल नहीं बढ़ेगा",
+          "text_hi": "बिल्कुल नहीं बढ़ेगा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2 गुना तक (व्यवहार में कम)",
+          "text_hi": "2 गुना तक (व्यवहार में कम)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "10 गुना",
+          "text_hi": "10 गुना",
+          "is_correct": false
+        }
+      },
+      "explanation": "आदर्श रूप से दो CPU दुगुना काम कर सकते हैं, पर ओवरहेड से व्यवहार में 2 गुना से कम मिलता है।",
+      "explanation_hi": "आदर्श रूप से दो CPU दुगुना काम कर सकते हैं, पर ओवरहेड से व्यवहार में 2 गुना से कम मिलता है।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Symmetric multiprocessing (SMP) में क्या होता है?",
+      "question_text_hi": "Symmetric multiprocessing (SMP) में क्या होता है?",
+      "options": {
+        "A": {
+          "text": "कोई CPU OS नहीं चलाता",
+          "text_hi": "कोई CPU OS नहीं चलाता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सभी CPU समान रूप से OS चला सकते हैं",
+          "text_hi": "सभी CPU समान रूप से OS चला सकते हैं",
+          "is_correct": true
+        },
+        "C": {
+          "text": "एक ही CPU OS चलाता है",
+          "text_hi": "एक ही CPU OS चलाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल GPU काम करता है",
+          "text_hi": "केवल GPU काम करता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "SMP में सभी प्रोसेसर समान अधिकार रखते हैं और OS हर CPU पर चल सकता है।",
+      "explanation_hi": "SMP में सभी प्रोसेसर समान अधिकार रखते हैं और OS हर CPU पर चल सकता है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Asymmetric multiprocessing में कैसी व्यवस्था होती है?",
+      "question_text_hi": "Asymmetric multiprocessing में कैसी व्यवस्था होती है?",
+      "options": {
+        "A": {
+          "text": "कोई master नहीं",
+          "text_hi": "कोई master नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सभी CPU समान",
+          "text_hi": "सभी CPU समान",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल एक CPU",
+          "text_hi": "केवल एक CPU",
+          "is_correct": false
+        },
+        "D": {
+          "text": "एक master CPU दूसरों को काम बाँटता है",
+          "text_hi": "एक master CPU दूसरों को काम बाँटता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "इसमें मुख्य (master) प्रोसेसर कार्य बाँटता है और अन्य (slave) उसके अनुसार चलते हैं।",
+      "explanation_hi": "इसमें मुख्य (master) प्रोसेसर कार्य बाँटता है और अन्य (slave) उसके अनुसार चलते हैं।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "एक अस्पताल का वेंटिलेटर जिसमें समय पर कार्य करना अनिवार्य है, किस OS प्रकार का उदाहरण है?",
+      "question_text_hi": "एक अस्पताल का वेंटिलेटर जिसमें समय पर कार्य करना अनिवार्य है, किस OS प्रकार का उदाहरण है?",
+      "options": {
+        "A": {
+          "text": "Time-sharing",
+          "text_hi": "Time-sharing",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Hard real-time",
+          "text_hi": "Hard real-time",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Soft real-time",
+          "text_hi": "Soft real-time",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Batch",
+          "text_hi": "Batch",
+          "is_correct": false
+        }
+      },
+      "explanation": "जीवन-रक्षक उपकरण में deadline चूकना घातक है, इसलिए hard real-time।",
+      "explanation_hi": "जीवन-रक्षक उपकरण में deadline चूकना घातक है, इसलिए hard real-time।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "ऑनलाइन वीडियो कॉल में कभी-कभी फ्रेम ड्रॉप हो जाते हैं पर कॉल चलती रहती है। यह किसका उदाहरण है?",
+      "question_text_hi": "ऑनलाइन वीडियो कॉल में कभी-कभी फ्रेम ड्रॉप हो जाते हैं पर कॉल चलती रहती है। यह किसका उदाहरण है?",
+      "options": {
+        "A": {
+          "text": "Soft real-time",
+          "text_hi": "Soft real-time",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Embedded केवल",
+          "text_hi": "Embedded केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Batch",
+          "text_hi": "Batch",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Hard real-time",
+          "text_hi": "Hard real-time",
+          "is_correct": false
+        }
+      },
+      "explanation": "हल्की देरी/हानि सहन करना soft real-time की पहचान है।",
+      "explanation_hi": "हल्की देरी/हानि सहन करना soft real-time की पहचान है।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "एयरबैग सिस्टम को बिना देरी के खुलना होता है। यह किसका उदाहरण है?",
+      "question_text_hi": "एयरबैग सिस्टम को बिना देरी के खुलना होता है। यह किसका उदाहरण है?",
+      "options": {
+        "A": {
+          "text": "Soft real-time",
+          "text_hi": "Soft real-time",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Batch",
+          "text_hi": "Batch",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Network OS",
+          "text_hi": "Network OS",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Hard real-time",
+          "text_hi": "Hard real-time",
+          "is_correct": true
+        }
+      },
+      "explanation": "सुरक्षा-संवेदी कार्य में समय सीमा अनिवार्य है, यह hard real-time है।",
+      "explanation_hi": "सुरक्षा-संवेदी कार्य में समय सीमा अनिवार्य है, यह hard real-time है।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "RTOS में सबसे महत्वपूर्ण मापदंड क्या है?",
+      "question_text_hi": "RTOS में सबसे महत्वपूर्ण मापदंड क्या है?",
+      "options": {
+        "A": {
+          "text": "अधिकतम GUI",
+          "text_hi": "अधिकतम GUI",
+          "is_correct": false
+        },
+        "B": {
+          "text": "अधिकतम रंग",
+          "text_hi": "अधिकतम रंग",
+          "is_correct": false
+        },
+        "C": {
+          "text": "समय पर निष्पादन (predictability)",
+          "text_hi": "समय पर निष्पादन (predictability)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "अधिकतम storage",
+          "text_hi": "अधिकतम storage",
+          "is_correct": false
+        }
+      },
+      "explanation": "RTOS में समय पर और पूर्वानुमेय निष्पादन सबसे महत्वपूर्ण होता है।",
+      "explanation_hi": "RTOS में समय पर और पूर्वानुमेय निष्पादन सबसे महत्वपूर्ण होता है।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Network OS और Distributed OS में मुख्य अंतर क्या है?",
+      "question_text_hi": "Network OS और Distributed OS में मुख्य अंतर क्या है?",
+      "options": {
+        "A": {
+          "text": "दोनों समान हैं",
+          "text_hi": "दोनों समान हैं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Distributed में कोई नेटवर्क नहीं होता",
+          "text_hi": "Distributed में कोई नेटवर्क नहीं होता",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Distributed OS में कई कंप्यूटर एक एकल सिस्टम जैसे दिखते हैं",
+          "text_hi": "Distributed OS में कई कंप्यूटर एक एकल सिस्टम जैसे दिखते हैं",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Network OS में केवल एक कंप्यूटर होता है",
+          "text_hi": "Network OS में केवल एक कंप्यूटर होता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Distributed OS में उपयोगकर्ता को लगता है कि पूरा सिस्टम एक है (transparency), जबकि Network OS में मशीनें अलग-अलग दिखती हैं।",
+      "explanation_hi": "Distributed OS में उपयोगकर्ता को लगता है कि पूरा सिस्टम एक है (transparency), जबकि Network OS में मशीनें अलग-अलग दिखती हैं।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Embedded OS की एक विशेषता क्या है?",
+      "question_text_hi": "Embedded OS की एक विशेषता क्या है?",
+      "options": {
+        "A": {
+          "text": "केवल सर्वर के लिए",
+          "text_hi": "केवल सर्वर के लिए",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सीमित संसाधन और विशेष कार्य के लिए डिज़ाइन",
+          "text_hi": "सीमित संसाधन और विशेष कार्य के लिए डिज़ाइन",
+          "is_correct": true
+        },
+        "C": {
+          "text": "असीमित मेमोरी",
+          "text_hi": "असीमित मेमोरी",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सभी कार्य के लिए सामान्य",
+          "text_hi": "सभी कार्य के लिए सामान्य",
+          "is_correct": false
+        }
+      },
+      "explanation": "Embedded OS छोटे, विशेष-उद्देश्य वाले उपकरणों के अनुरूप होता है।",
+      "explanation_hi": "Embedded OS छोटे, विशेष-उद्देश्य वाले उपकरणों के अनुरूप होता है।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "OS-प्रकार और उदाहरण का कौन सा जोड़ा सही है (1)?",
+      "question_text_hi": "OS-प्रकार और उदाहरण का कौन सा जोड़ा सही है (1)?",
+      "options": {
+        "A": {
+          "text": "Windows Server – Network OS",
+          "text_hi": "Windows Server – Network OS",
+          "is_correct": true
+        },
+        "B": {
+          "text": "MS-DOS – Distributed OS",
+          "text_hi": "MS-DOS – Distributed OS",
+          "is_correct": false
+        },
+        "C": {
+          "text": "ATM – Time-sharing केवल",
+          "text_hi": "ATM – Time-sharing केवल",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Pacemaker – Batch OS",
+          "text_hi": "Pacemaker – Batch OS",
+          "is_correct": false
+        }
+      },
+      "explanation": "Windows Server नेटवर्क संसाधनों के प्रबंधन हेतु है।",
+      "explanation_hi": "Windows Server नेटवर्क संसाधनों के प्रबंधन हेतु है।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "OS-प्रकार और उदाहरण का कौन सा जोड़ा सही है (2)?",
+      "question_text_hi": "OS-प्रकार और उदाहरण का कौन सा जोड़ा सही है (2)?",
+      "options": {
+        "A": {
+          "text": "Windows 10 – Hard RTOS",
+          "text_hi": "Windows 10 – Hard RTOS",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Linux – Single-tasking केवल",
+          "text_hi": "Linux – Single-tasking केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "MS-DOS – Multi-user",
+          "text_hi": "MS-DOS – Multi-user",
+          "is_correct": false
+        },
+        "D": {
+          "text": "FreeRTOS – Real-time OS",
+          "text_hi": "FreeRTOS – Real-time OS",
+          "is_correct": true
+        }
+      },
+      "explanation": "FreeRTOS एक real-time OS है।",
+      "explanation_hi": "FreeRTOS एक real-time OS है।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Single-user OS और Multi-user OS में मुख्य अंतर क्या है?",
+      "question_text_hi": "Single-user OS और Multi-user OS में मुख्य अंतर क्या है?",
+      "options": {
+        "A": {
+          "text": "Multi-user में कोई यूजर नहीं",
+          "text_hi": "Multi-user में कोई यूजर नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दोनों समान हैं",
+          "text_hi": "दोनों समान हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Single-user में कई यूजर होते हैं",
+          "text_hi": "Single-user में कई यूजर होते हैं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Multi-user में एक साथ कई यूजर के खाते/सेवाएँ चल सकती हैं",
+          "text_hi": "Multi-user में एक साथ कई यूजर के खाते/सेवाएँ चल सकती हैं",
+          "is_correct": true
+        }
+      },
+      "explanation": "Multi-user OS एक साथ कई उपयोगकर्ताओं को सेवा देता है।",
+      "explanation_hi": "Multi-user OS एक साथ कई उपयोगकर्ताओं को सेवा देता है।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "एक बैंक सर्वर कई शाखाओं के यूजरों को एक साथ सेवा देता है। यहाँ कौन सी विशेषता आवश्यक है?",
+      "question_text_hi": "एक बैंक सर्वर कई शाखाओं के यूजरों को एक साथ सेवा देता है। यहाँ कौन सी विशेषता आवश्यक है?",
+      "options": {
+        "A": {
+          "text": "Multi-user और multitasking",
+          "text_hi": "Multi-user और multitasking",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Single-tasking",
+          "text_hi": "Single-tasking",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई विशेषता नहीं",
+          "text_hi": "कोई विशेषता नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Batch केवल",
+          "text_hi": "Batch केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "कई यूजर और कई कार्य एक साथ संभालने के लिए multi-user और multitasking चाहिए।",
+      "explanation_hi": "कई यूजर और कई कार्य एक साथ संभालने के लिए multi-user और multitasking चाहिए।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Batch प्रोसेसिंग किस प्रकार के कार्यों के लिए उपयुक्त है?",
+      "question_text_hi": "Batch प्रोसेसिंग किस प्रकार के कार्यों के लिए उपयुक्त है?",
+      "options": {
+        "A": {
+          "text": "गेम खेलना",
+          "text_hi": "गेम खेलना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "लाइव चैट",
+          "text_hi": "लाइव चैट",
+          "is_correct": false
+        },
+        "C": {
+          "text": "बड़े, दोहराए जाने वाले, बिना इंटरैक्शन के कार्य (जैसे बिलिंग, पेरोल)",
+          "text_hi": "बड़े, दोहराए जाने वाले, बिना इंटरैक्शन के कार्य (जैसे बिलिंग, पेरोल)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "वीडियो कॉल",
+          "text_hi": "वीडियो कॉल",
+          "is_correct": false
+        }
+      },
+      "explanation": "वेतन/बिल जैसे बड़े बैच कार्य बिना यूजर इंटरैक्शन के चलाए जा सकते हैं।",
+      "explanation_hi": "वेतन/बिल जैसे बड़े बैच कार्य बिना यूजर इंटरैक्शन के चलाए जा सकते हैं।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Interactive कार्य के लिए कौन सा OS प्रकार उपयुक्त है?",
+      "question_text_hi": "Interactive कार्य के लिए कौन सा OS प्रकार उपयुक्त है?",
+      "options": {
+        "A": {
+          "text": "Offline batch",
+          "text_hi": "Offline batch",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Time-sharing",
+          "text_hi": "Time-sharing",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Batch",
+          "text_hi": "Batch",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Hard real-time केवल",
+          "text_hi": "Hard real-time केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "Interactive उपयोग में तुरंत response चाहिए, जो time-sharing देता है।",
+      "explanation_hi": "Interactive उपयोग में तुरंत response चाहिए, जो time-sharing देता है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Throughput बढ़ाने का एक तरीका कौन सा है?",
+      "question_text_hi": "Throughput बढ़ाने का एक तरीका कौन सा है?",
+      "options": {
+        "A": {
+          "text": "jobs घटाना",
+          "text_hi": "jobs घटाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "RAM घटाना",
+          "text_hi": "RAM घटाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU idle समय बढ़ाना",
+          "text_hi": "CPU idle समय बढ़ाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU idle समय घटाना",
+          "text_hi": "CPU idle समय घटाना",
+          "is_correct": true
+        }
+      },
+      "explanation": "CPU को व्यस्त रखने से प्रति इकाई समय अधिक jobs पूरे होते हैं।",
+      "explanation_hi": "CPU को व्यस्त रखने से प्रति इकाई समय अधिक jobs पूरे होते हैं।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Multiprogramming के बारे में कौन सा कथन सही है?",
+      "question_text_hi": "Multiprogramming के बारे में कौन सा कथन सही है?",
+      "options": {
+        "A": {
+          "text": "इसमें memory की जरूरत नहीं",
+          "text_hi": "इसमें memory की जरूरत नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "इसमें CPU बंद रहता है",
+          "text_hi": "इसमें CPU बंद रहता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "इसमें memory management की आवश्यकता बढ़ जाती है",
+          "text_hi": "इसमें memory management की आवश्यकता बढ़ जाती है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "इसमें एक ही job होती है",
+          "text_hi": "इसमें एक ही job होती है",
+          "is_correct": false
+        }
+      },
+      "explanation": "कई jobs memory में रखने के लिए अच्छी memory management आवश्यक है।",
+      "explanation_hi": "कई jobs memory में रखने के लिए अच्छी memory management आवश्यक है।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Multiprogramming में एक job I/O समाप्त होने पर वापस कहाँ जाती है?",
+      "question_text_hi": "Multiprogramming में एक job I/O समाप्त होने पर वापस कहाँ जाती है?",
+      "options": {
+        "A": {
+          "text": "Ready queue में",
+          "text_hi": "Ready queue में",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Printer में",
+          "text_hi": "Printer में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "BIOS में",
+          "text_hi": "BIOS में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "ROM में",
+          "text_hi": "ROM में",
+          "is_correct": false
+        }
+      },
+      "explanation": "I/O पूरा होने पर job फिर CPU के लिए ready queue में आ जाती है।",
+      "explanation_hi": "I/O पूरा होने पर job फिर CPU के लिए ready queue में आ जाती है।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "OS प्रकारों के बारे में कौन सा कथन गलत है?",
+      "question_text_hi": "OS प्रकारों के बारे में कौन सा कथन गलत है?",
+      "options": {
+        "A": {
+          "text": "Time-sharing में response अच्छा होता है",
+          "text_hi": "Time-sharing में response अच्छा होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Batch OS में यूजर interactive होता है",
+          "text_hi": "Batch OS में यूजर interactive होता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Multiprocessor में कई CPU होते हैं",
+          "text_hi": "Multiprocessor में कई CPU होते हैं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "RTOS में deadline महत्वपूर्ण है",
+          "text_hi": "RTOS में deadline महत्वपूर्ण है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Batch OS में चलने के दौरान यूजर इंटरैक्शन नहीं होता।",
+      "explanation_hi": "Batch OS में चलने के दौरान यूजर इंटरैक्शन नहीं होता।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Multitasking और Multiprocessing में अंतर कौन सा है?",
+      "question_text_hi": "Multitasking और Multiprocessing में अंतर कौन सा है?",
+      "options": {
+        "A": {
+          "text": "कोई अंतर नहीं",
+          "text_hi": "कोई अंतर नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दोनों में केवल एक कार्य होता है",
+          "text_hi": "दोनों में केवल एक कार्य होता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Multitasking में कई कार्य एक CPU पर बाँटे जा सकते हैं, multiprocessing में कई CPU होते हैं",
+          "text_hi": "Multitasking में कई कार्य एक CPU पर बाँटे जा सकते हैं, multiprocessing में कई CPU होते हैं",
+          "is_correct": true
+        },
+        "D": {
+          "text": "दोनों में कई CPU होते हैं",
+          "text_hi": "दोनों में कई CPU होते हैं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Multitasking सॉफ्टवेयर तकनीक है; multiprocessing के लिए एक से अधिक CPU चाहिए।",
+      "explanation_hi": "Multitasking सॉफ्टवेयर तकनीक है; multiprocessing के लिए एक से अधिक CPU चाहिए।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Hard और soft real-time में मूल अंतर क्या है?",
+      "question_text_hi": "Hard और soft real-time में मूल अंतर क्या है?",
+      "options": {
+        "A": {
+          "text": "दोनों एक हैं",
+          "text_hi": "दोनों एक हैं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Hard में deadline नहीं होती",
+          "text_hi": "Hard में deadline नहीं होती",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Soft में कोई deadline नहीं होती",
+          "text_hi": "Soft में कोई deadline नहीं होती",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Hard में deadline चूकना असहनीय है, soft में कुछ देरी सहन होती है",
+          "text_hi": "Hard में deadline चूकना असहनीय है, soft में कुछ देरी सहन होती है",
+          "is_correct": true
+        }
+      },
+      "explanation": "Hard में deadline अनिवार्य और सख्त, जबकि soft में लचीली होती है।",
+      "explanation_hi": "Hard में deadline अनिवार्य और सख्त, जबकि soft में लचीली होती है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "एक कंप्यूटर में 4 cores हैं। यह किस अवधारणा के निकट है?",
+      "question_text_hi": "एक कंप्यूटर में 4 cores हैं। यह किस अवधारणा के निकट है?",
+      "options": {
+        "A": {
+          "text": "Batch",
+          "text_hi": "Batch",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Multiprocessing (parallel)",
+          "text_hi": "Multiprocessing (parallel)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Single-tasking",
+          "text_hi": "Single-tasking",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Embedded केवल",
+          "text_hi": "Embedded केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "एक से अधिक core होने पर कई कार्य सचमुच समानांतर चल सकते हैं।",
+      "explanation_hi": "एक से अधिक core होने पर कई कार्य सचमुच समानांतर चल सकते हैं।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "कौन सा OS प्रकार सबसे अधिक 'transparency' पर बल देता है?",
+      "question_text_hi": "कौन सा OS प्रकार सबसे अधिक 'transparency' पर बल देता है?",
+      "options": {
+        "A": {
+          "text": "Distributed OS",
+          "text_hi": "Distributed OS",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Embedded OS",
+          "text_hi": "Embedded OS",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Batch OS",
+          "text_hi": "Batch OS",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Single-user OS",
+          "text_hi": "Single-user OS",
+          "is_correct": false
+        }
+      },
+      "explanation": "Distributed OS संसाधनों की अवस्थिति को यूजर से छिपाकर एकल सिस्टम का रूप देता है।",
+      "explanation_hi": "Distributed OS संसाधनों की अवस्थिति को यूजर से छिपाकर एकल सिस्टम का रूप देता है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Distributed OS का एक लाभ क्या है?",
+      "question_text_hi": "Distributed OS का एक लाभ क्या है?",
+      "options": {
+        "A": {
+          "text": "कोई नेटवर्क आवश्यक नहीं",
+          "text_hi": "कोई नेटवर्क आवश्यक नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कम सुरक्षा",
+          "text_hi": "कम सुरक्षा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल एक कंप्यूटर का उपयोग",
+          "text_hi": "केवल एक कंप्यूटर का उपयोग",
+          "is_correct": false
+        },
+        "D": {
+          "text": "संसाधनों का साझा उपयोग और भरोसेमंदी",
+          "text_hi": "संसाधनों का साझा उपयोग और भरोसेमंदी",
+          "is_correct": true
+        }
+      },
+      "explanation": "कई मशीनों के संसाधन साझा किए जा सकते हैं और एक के विफल होने पर काम जारी रह सकता है।",
+      "explanation_hi": "कई मशीनों के संसाधन साझा किए जा सकते हैं और एक के विफल होने पर काम जारी रह सकता है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Embedded OS में सामान्यतः किस पर ध्यान दिया जाता है?",
+      "question_text_hi": "Embedded OS में सामान्यतः किस पर ध्यान दिया जाता है?",
+      "options": {
+        "A": {
+          "text": "गेम ग्राफिक्स",
+          "text_hi": "गेम ग्राफिक्स",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कम मेमोरी और कम बिजली में विशेष कार्य",
+          "text_hi": "कम मेमोरी और कम बिजली में विशेष कार्य",
+          "is_correct": true
+        },
+        "C": {
+          "text": "असीमित फाइलें",
+          "text_hi": "असीमित फाइलें",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बड़ा GUI",
+          "text_hi": "बड़ा GUI",
+          "is_correct": false
+        }
+      },
+      "explanation": "Embedded सिस्टम सीमित संसाधन में निश्चित कार्य करने के लिए बनाए जाते हैं।",
+      "explanation_hi": "Embedded सिस्टम सीमित संसाधन में निश्चित कार्य करने के लिए बनाए जाते हैं।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Job और process में सबसे उचित संबंध क्या है?",
+      "question_text_hi": "Job और process में सबसे उचित संबंध क्या है?",
+      "options": {
+        "A": {
+          "text": "Job कार्य है, process उसका चलता रूप",
+          "text_hi": "Job कार्य है, process उसका चलता रूप",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Process केवल RAM है",
+          "text_hi": "Process केवल RAM है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Job और process विपरीत हैं",
+          "text_hi": "Job और process विपरीत हैं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Job केवल CPU है",
+          "text_hi": "Job केवल CPU है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Job कंप्यूटर को दिया गया काम है; उसके निष्पादन से process बनते हैं।",
+      "explanation_hi": "Job कंप्यूटर को दिया गया काम है; उसके निष्पादन से process बनते हैं।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "कौन सी स्थिति CPU idle time बढ़ाती है?",
+      "question_text_hi": "कौन सी स्थिति CPU idle time बढ़ाती है?",
+      "options": {
+        "A": {
+          "text": "CPU तेज़ हो",
+          "text_hi": "CPU तेज़ हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कैश बड़ा हो",
+          "text_hi": "कैश बड़ा हो",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सभी प्रोसेस I/O पर प्रतीक्षा में हों",
+          "text_hi": "सभी प्रोसेस I/O पर प्रतीक्षा में हों",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कई तैयार प्रोसेस हों",
+          "text_hi": "कई तैयार प्रोसेस हों",
+          "is_correct": false
+        }
+      },
+      "explanation": "जब चलाने योग्य कोई तैयार प्रोसेस नहीं होता, CPU खाली रहता है।",
+      "explanation_hi": "जब चलाने योग्य कोई तैयार प्रोसेस नहीं होता, CPU खाली रहता है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Multiprogramming में OS को कौन सा निर्णय लेना पड़ता है?",
+      "question_text_hi": "Multiprogramming में OS को कौन सा निर्णय लेना पड़ता है?",
+      "options": {
+        "A": {
+          "text": "कौन सी job memory में लाई जाए और कौन सी CPU पाए",
+          "text_hi": "कौन सी job memory में लाई जाए और कौन सी CPU पाए",
+          "is_correct": true
+        },
+        "B": {
+          "text": "यूजर का नाम",
+          "text_hi": "यूजर का नाम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "बैटरी का आकार",
+          "text_hi": "बैटरी का आकार",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कंप्यूटर का रंग",
+          "text_hi": "कंप्यूटर का रंग",
+          "is_correct": false
+        }
+      },
+      "explanation": "Job scheduling और CPU scheduling दोनों की आवश्यकता होती है।",
+      "explanation_hi": "Job scheduling और CPU scheduling दोनों की आवश्यकता होती है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "ऑनलाइन टिकट बुकिंग सिस्टम में सबसे उपयुक्त प्रकार कौन सा है?",
+      "question_text_hi": "ऑनलाइन टिकट बुकिंग सिस्टम में सबसे उपयुक्त प्रकार कौन सा है?",
+      "options": {
+        "A": {
+          "text": "Embedded केवल",
+          "text_hi": "Embedded केवल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Single-tasking",
+          "text_hi": "Single-tasking",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Multi-user time-sharing/transaction processing",
+          "text_hi": "Multi-user time-sharing/transaction processing",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Batch केवल",
+          "text_hi": "Batch केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "कई यूजर एक साथ तेज़ response की अपेक्षा करते हैं।",
+      "explanation_hi": "कई यूजर एक साथ तेज़ response की अपेक्षा करते हैं।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "एक सिस्टम में प्रोसेस 20% समय I/O में रहता है (p = 0.2) और मेमोरी में 3 प्रोसेस हैं। CPU utilization कितना होगा?",
+      "question_text_hi": "एक सिस्टम में प्रोसेस 20% समय I/O में रहता है (p = 0.2) और मेमोरी में 3 प्रोसेस हैं। CPU utilization कितना होगा?",
+      "options": {
+        "A": {
+          "text": "80%",
+          "text_hi": "80%",
+          "is_correct": false
+        },
+        "B": {
+          "text": "99.2%",
+          "text_hi": "99.2%",
+          "is_correct": true
+        },
+        "C": {
+          "text": "20%",
+          "text_hi": "20%",
+          "is_correct": false
+        },
+        "D": {
+          "text": "60%",
+          "text_hi": "60%",
+          "is_correct": false
+        }
+      },
+      "explanation": "1 − 0.2³ = 1 − 0.008 = 0.992 = 99.2%।",
+      "explanation_hi": "1 − 0.2³ = 1 − 0.008 = 0.992 = 99.2%।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "p = 0.75 और n = 2 हो तो CPU utilization कितना होगा?",
+      "question_text_hi": "p = 0.75 और n = 2 हो तो CPU utilization कितना होगा?",
+      "options": {
+        "A": {
+          "text": "56.25%",
+          "text_hi": "56.25%",
+          "is_correct": false
+        },
+        "B": {
+          "text": "75%",
+          "text_hi": "75%",
+          "is_correct": false
+        },
+        "C": {
+          "text": "25%",
+          "text_hi": "25%",
+          "is_correct": false
+        },
+        "D": {
+          "text": "43.75%",
+          "text_hi": "43.75%",
+          "is_correct": true
+        }
+      },
+      "explanation": "1 − 0.75² = 1 − 0.5625 = 0.4375 = 43.75%।",
+      "explanation_hi": "1 − 0.75² = 1 − 0.5625 = 0.4375 = 43.75%।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "Hard real-time सिस्टम की सबसे उपयुक्त पहचान कौन सी है?",
+      "question_text_hi": "Hard real-time सिस्टम की सबसे उपयुक्त पहचान कौन सी है?",
+      "options": {
+        "A": {
+          "text": "Deadline का कोई महत्व नहीं",
+          "text_hi": "Deadline का कोई महत्व नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Deadline चूकना सिस्टम की विफलता है",
+          "text_hi": "Deadline चूकना सिस्टम की विफलता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "यूजर इंटरैक्शन अनिवार्य",
+          "text_hi": "यूजर इंटरैक्शन अनिवार्य",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल बड़े सर्वर में",
+          "text_hi": "केवल बड़े सर्वर में",
+          "is_correct": false
+        }
+      },
+      "explanation": "Hard RTOS में समय-सीमा चूकना विफलता के बराबर माना जाता है।",
+      "explanation_hi": "Hard RTOS में समय-सीमा चूकना विफलता के बराबर माना जाता है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "medium",
+      "question_text": "कौन सा OS-प्रकार 'अधिकतम CPU utilization' का लक्ष्य रखता है, पर interactive response की गारंटी नहीं देता?",
+      "question_text_hi": "कौन सा OS-प्रकार 'अधिकतम CPU utilization' का लक्ष्य रखता है, पर interactive response की गारंटी नहीं देता?",
+      "options": {
+        "A": {
+          "text": "Multiprogramming",
+          "text_hi": "Multiprogramming",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Time-sharing",
+          "text_hi": "Time-sharing",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Hard RTOS",
+          "text_hi": "Hard RTOS",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Embedded",
+          "text_hi": "Embedded",
+          "is_correct": false
+        }
+      },
+      "explanation": "Multiprogramming CPU idle घटाता है, पर time slice न होने से interactive response की गारंटी नहीं मिलती।",
+      "explanation_hi": "Multiprogramming CPU idle घटाता है, पर time slice न होने से interactive response की गारंटी नहीं मिलती।"
+    }
+  ]
+}

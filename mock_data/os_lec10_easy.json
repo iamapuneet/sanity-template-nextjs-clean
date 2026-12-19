@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 10: Process Synchronization – Easy Practice (50 प्रश्न)",
+  "slug": "os-lec-10-process-synchronization-easy",
+  "description": "Process Synchronization पर Easy स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "easy",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1112,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Independent process किसे कहते हैं?",
+      "question_text_hi": "Independent process किसे कहते हैं?",
+      "options": {
+        "A": {
+          "text": "जो दूसरे processes से डेटा शेयर करता है",
+          "text_hi": "जो दूसरे processes से डेटा शेयर करता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जो हमेशा child होता है",
+          "text_hi": "जो हमेशा child होता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "जो बिना CPU चलता है",
+          "text_hi": "जो बिना CPU चलता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जो दूसरे processes से डेटा शेयर नहीं करता",
+          "text_hi": "जो दूसरे processes से डेटा शेयर नहीं करता",
+          "is_correct": true
+        }
+      },
+      "explanation": "Independent process का निष्पादन दूसरे processes से प्रभावित नहीं होता और वह डेटा शेयर नहीं करता।",
+      "explanation_hi": "Independent process का निष्पादन दूसरे processes से प्रभावित नहीं होता और वह डेटा शेयर नहीं करता।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Cooperative process किसे कहते हैं?",
+      "question_text_hi": "Cooperative process किसे कहते हैं?",
+      "options": {
+        "A": {
+          "text": "जो दूसरे processes के साथ डेटा या resource शेयर करता है",
+          "text_hi": "जो दूसरे processes के साथ डेटा या resource शेयर करता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "जो अकेला चलता है",
+          "text_hi": "जो अकेला चलता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "जो CPU नहीं लेता",
+          "text_hi": "जो CPU नहीं लेता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जो केवल kernel में चलता है",
+          "text_hi": "जो केवल kernel में चलता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Cooperative process दूसरे processes के साथ डेटा, कोड या resource साझा करके काम करता है।",
+      "explanation_hi": "Cooperative process दूसरे processes के साथ डेटा, कोड या resource साझा करके काम करता है।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Process synchronization की आवश्यकता कब पड़ती है?",
+      "question_text_hi": "Process synchronization की आवश्यकता कब पड़ती है?",
+      "options": {
+        "A": {
+          "text": "जब CPU बंद हो",
+          "text_hi": "जब CPU बंद हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जब कई cooperative processes एक ही shared resource इस्तेमाल करें",
+          "text_hi": "जब कई cooperative processes एक ही shared resource इस्तेमाल करें",
+          "is_correct": true
+        },
+        "C": {
+          "text": "जब केवल एक process हो",
+          "text_hi": "जब केवल एक process हो",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जब कोई resource न हो",
+          "text_hi": "जब कोई resource न हो",
+          "is_correct": false
+        }
+      },
+      "explanation": "साझा resource पर एक साथ पहुँच से डेटा गलत हो सकता है, इसलिए नियंत्रण चाहिए।",
+      "explanation_hi": "साझा resource पर एक साथ पहुँच से डेटा गलत हो सकता है, इसलिए नियंत्रण चाहिए।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Shared resource का उदाहरण कौन सा है?",
+      "question_text_hi": "Shared resource का उदाहरण कौन सा है?",
+      "options": {
+        "A": {
+          "text": "BIOS का नाम",
+          "text_hi": "BIOS का नाम",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU का रंग",
+          "text_hi": "CPU का रंग",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Shared variable या file",
+          "text_hi": "Shared variable या file",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कीबोर्ड का आकार",
+          "text_hi": "कीबोर्ड का आकार",
+          "is_correct": false
+        }
+      },
+      "explanation": "Variable, file, object जैसी चीज़ें processes के बीच साझा हो सकती हैं।",
+      "explanation_hi": "Variable, file, object जैसी चीज़ें processes के बीच साझा हो सकती हैं।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Synchronization का मुख्य उद्देश्य क्या है?",
+      "question_text_hi": "Synchronization का मुख्य उद्देश्य क्या है?",
+      "options": {
+        "A": {
+          "text": "file मिटाना",
+          "text_hi": "file मिटाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "memory बढ़ाना",
+          "text_hi": "memory बढ़ाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU को तेज़ करना",
+          "text_hi": "CPU को तेज़ करना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Shared डेटा तक पहुँच को नियंत्रित करना",
+          "text_hi": "Shared डेटा तक पहुँच को नियंत्रित करना",
+          "is_correct": true
+        }
+      },
+      "explanation": "Synchronization से shared डेटा की सुसंगतता (consistency) बनी रहती है।",
+      "explanation_hi": "Synchronization से shared डेटा की सुसंगतता (consistency) बनी रहती है।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Critical section क्या है?",
+      "question_text_hi": "Critical section क्या है?",
+      "options": {
+        "A": {
+          "text": "memory का एक भाग",
+          "text_hi": "memory का एक भाग",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU का एक भाग",
+          "text_hi": "CPU का एक भाग",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोड का वह हिस्सा जिसमें shared resource इस्तेमाल होता है",
+          "text_hi": "कोड का वह हिस्सा जिसमें shared resource इस्तेमाल होता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "disk का एक भाग",
+          "text_hi": "disk का एक भाग",
+          "is_correct": false
+        }
+      },
+      "explanation": "Critical section वह कोड-खंड है जहाँ shared resource तक पहुँच होती है।",
+      "explanation_hi": "Critical section वह कोड-खंड है जहाँ shared resource तक पहुँच होती है।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Critical section में एक समय में कितने processes जा सकते हैं?",
+      "question_text_hi": "Critical section में एक समय में कितने processes जा सकते हैं?",
+      "options": {
+        "A": {
+          "text": "तीन",
+          "text_hi": "तीन",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल एक",
+          "text_hi": "केवल एक",
+          "is_correct": true
+        },
+        "C": {
+          "text": "सभी",
+          "text_hi": "सभी",
+          "is_correct": false
+        },
+        "D": {
+          "text": "दो",
+          "text_hi": "दो",
+          "is_correct": false
+        }
+      },
+      "explanation": "मुख्य नियम है कि एक समय में critical section में अधिकतम एक process हो।",
+      "explanation_hi": "मुख्य नियम है कि एक समय में critical section में अधिकतम एक process हो।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Cooperative process की बनावट में कितने sections होते हैं?",
+      "question_text_hi": "Cooperative process की बनावट में कितने sections होते हैं?",
+      "options": {
+        "A": {
+          "text": "चार",
+          "text_hi": "चार",
+          "is_correct": true
+        },
+        "B": {
+          "text": "तीन",
+          "text_hi": "तीन",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दो",
+          "text_hi": "दो",
+          "is_correct": false
+        },
+        "D": {
+          "text": "पाँच",
+          "text_hi": "पाँच",
+          "is_correct": false
+        }
+      },
+      "explanation": "Entry, critical, exit और remainder: चार sections।",
+      "explanation_hi": "Entry, critical, exit और remainder: चार sections।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Cooperative process की बनावट में पहला section कौन सा है?",
+      "question_text_hi": "Cooperative process की बनावट में पहला section कौन सा है?",
+      "options": {
+        "A": {
+          "text": "Exit section",
+          "text_hi": "Exit section",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Remainder section",
+          "text_hi": "Remainder section",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Critical section",
+          "text_hi": "Critical section",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Entry section",
+          "text_hi": "Entry section",
+          "is_correct": true
+        }
+      },
+      "explanation": "Process पहले entry section में अनुमति माँगता है।",
+      "explanation_hi": "Process पहले entry section में अनुमति माँगता है।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Entry section का कार्य क्या है?",
+      "question_text_hi": "Entry section का कार्य क्या है?",
+      "options": {
+        "A": {
+          "text": "CPU रोकना",
+          "text_hi": "CPU रोकना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "memory मिटाना",
+          "text_hi": "memory मिटाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Critical section में प्रवेश की अनुमति लेना",
+          "text_hi": "Critical section में प्रवेश की अनुमति लेना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "process समाप्त करना",
+          "text_hi": "process समाप्त करना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Entry section में process critical section में जाने की अनुमति माँगता है।",
+      "explanation_hi": "Entry section में process critical section में जाने की अनुमति माँगता है।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Exit section का कार्य क्या है?",
+      "question_text_hi": "Exit section का कार्य क्या है?",
+      "options": {
+        "A": {
+          "text": "Critical section छोड़ने की सूचना देना (lock छोड़ना)",
+          "text_hi": "Critical section छोड़ने की सूचना देना (lock छोड़ना)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "CPU शुरू करना",
+          "text_hi": "CPU शुरू करना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "memory भरना",
+          "text_hi": "memory भरना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नया process बनाना",
+          "text_hi": "नया process बनाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Exit section में process बताता है कि उसने critical section छोड़ दिया है।",
+      "explanation_hi": "Exit section में process बताता है कि उसने critical section छोड़ दिया है।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Remainder section में क्या होता है?",
+      "question_text_hi": "Remainder section में क्या होता है?",
+      "options": {
+        "A": {
+          "text": "lock छोड़ना",
+          "text_hi": "lock छोड़ना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "बाकी कोड जिसमें shared resource नहीं छुआ जाता",
+          "text_hi": "बाकी कोड जिसमें shared resource नहीं छुआ जाता",
+          "is_correct": true
+        },
+        "C": {
+          "text": "lock लेना",
+          "text_hi": "lock लेना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "critical कोड",
+          "text_hi": "critical कोड",
+          "is_correct": false
+        }
+      },
+      "explanation": "Remainder section में shared resource का उपयोग नहीं होता।",
+      "explanation_hi": "Remainder section में shared resource का उपयोग नहीं होता।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Race condition क्या है?",
+      "question_text_hi": "Race condition क्या है?",
+      "options": {
+        "A": {
+          "text": "CPU का तेज़ चलना",
+          "text_hi": "CPU का तेज़ चलना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कई processes एक shared डेटा को एक साथ बदलें और नतीजा execution क्रम पर निर्भर हो",
+          "text_hi": "कई processes एक shared डेटा को एक साथ बदलें और नतीजा execution क्रम पर निर्भर हो",
+          "is_correct": true
+        },
+        "C": {
+          "text": "दो processes का दौड़ लगाना",
+          "text_hi": "दो processes का दौड़ लगाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "disk का भरना",
+          "text_hi": "disk का भरना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Race condition में परिणाम processes के execution के क्रम पर निर्भर होता है।",
+      "explanation_hi": "Race condition में परिणाम processes के execution के क्रम पर निर्भर होता है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Race condition से बचाव कैसे होता है?",
+      "question_text_hi": "Race condition से बचाव कैसे होता है?",
+      "options": {
+        "A": {
+          "text": "Critical section में एक समय में अधिकतम एक process रखकर",
+          "text_hi": "Critical section में एक समय में अधिकतम एक process रखकर",
+          "is_correct": true
+        },
+        "B": {
+          "text": "RAM बढ़ाकर",
+          "text_hi": "RAM बढ़ाकर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "processes बढ़ाकर",
+          "text_hi": "processes बढ़ाकर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU बदलकर",
+          "text_hi": "CPU बदलकर",
+          "is_correct": false
+        }
+      },
+      "explanation": "Mutual exclusion से race condition टल जाती है।",
+      "explanation_hi": "Mutual exclusion से race condition टल जाती है।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Race condition का परिणाम क्या हो सकता है?",
+      "question_text_hi": "Race condition का परिणाम क्या हो सकता है?",
+      "options": {
+        "A": {
+          "text": "file साफ होना",
+          "text_hi": "file साफ होना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU तेज़ होना",
+          "text_hi": "CPU तेज़ होना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "डेटा गलत या असंगत होना",
+          "text_hi": "डेटा गलत या असंगत होना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "memory बढ़ना",
+          "text_hi": "memory बढ़ना",
+          "is_correct": false
+        }
+      },
+      "explanation": "साझा डेटा पर अनियंत्रित पहुँच से गलत परिणाम आ सकते हैं।",
+      "explanation_hi": "साझा डेटा पर अनियंत्रित पहुँच से गलत परिणाम आ सकते हैं।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "एक अच्छे synchronization solution में कितनी शर्तें होनी चाहिए?",
+      "question_text_hi": "एक अच्छे synchronization solution में कितनी शर्तें होनी चाहिए?",
+      "options": {
+        "A": {
+          "text": "दो",
+          "text_hi": "दो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "पाँच",
+          "text_hi": "पाँच",
+          "is_correct": false
+        },
+        "C": {
+          "text": "चार",
+          "text_hi": "चार",
+          "is_correct": false
+        },
+        "D": {
+          "text": "तीन",
+          "text_hi": "तीन",
+          "is_correct": true
+        }
+      },
+      "explanation": "Mutual exclusion, Progress और Bounded waiting: तीन शर्तें।",
+      "explanation_hi": "Mutual exclusion, Progress और Bounded waiting: तीन शर्तें।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Mutual exclusion का अर्थ क्या है?",
+      "question_text_hi": "Mutual exclusion का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "कोई process नहीं",
+          "text_hi": "कोई process नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Critical section में एक समय में केवल एक process",
+          "text_hi": "Critical section में एक समय में केवल एक process",
+          "is_correct": true
+        },
+        "C": {
+          "text": "सभी processes एक साथ",
+          "text_hi": "सभी processes एक साथ",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल दो processes",
+          "text_hi": "केवल दो processes",
+          "is_correct": false
+        }
+      },
+      "explanation": "Mutual exclusion का अर्थ है कि अंदर एक समय में सिर्फ एक process हो।",
+      "explanation_hi": "Mutual exclusion का अर्थ है कि अंदर एक समय में सिर्फ एक process हो।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Progress की शर्त क्या कहती है?",
+      "question_text_hi": "Progress की शर्त क्या कहती है?",
+      "options": {
+        "A": {
+          "text": "सभी रुके रहें",
+          "text_hi": "सभी रुके रहें",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU रुक जाए",
+          "text_hi": "CPU रुक जाए",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई process अंदर नहीं जाए",
+          "text_hi": "कोई process अंदर नहीं जाए",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Section खाली हो और processes इंतजार में हों तो किसी को अंदर जाने देना चाहिए",
+          "text_hi": "Section खाली हो और processes इंतजार में हों तो किसी को अंदर जाने देना चाहिए",
+          "is_correct": true
+        }
+      },
+      "explanation": "फैसला हमेशा के लिए टाला नहीं जाना चाहिए; किसी इच्छुक process को अवसर मिलना चाहिए।",
+      "explanation_hi": "फैसला हमेशा के लिए टाला नहीं जाना चाहिए; किसी इच्छुक process को अवसर मिलना चाहिए।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Bounded waiting की शर्त क्या कहती है?",
+      "question_text_hi": "Bounded waiting की शर्त क्या कहती है?",
+      "options": {
+        "A": {
+          "text": "कोई सीमा नहीं",
+          "text_hi": "कोई सीमा नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई भी हमेशा इंतजार करे",
+          "text_hi": "कोई भी हमेशा इंतजार करे",
+          "is_correct": false
+        },
+        "C": {
+          "text": "अंदर जाने के इंतजार की एक सीमा हो",
+          "text_hi": "अंदर जाने के इंतजार की एक सीमा हो",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल एक process चले",
+          "text_hi": "केवल एक process चले",
+          "is_correct": false
+        }
+      },
+      "explanation": "किसी process को अनिश्चित काल तक रुकना न पड़े, इंतजार की सीमा तय हो।",
+      "explanation_hi": "किसी process को अनिश्चित काल तक रुकना न पड़े, इंतजार की सीमा तय हो।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Bounded waiting किस समस्या से बचाती है?",
+      "question_text_hi": "Bounded waiting किस समस्या से बचाती है?",
+      "options": {
+        "A": {
+          "text": "Starvation से",
+          "text_hi": "Starvation से",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Deadlock न होने से",
+          "text_hi": "Deadlock न होने से",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Swap से",
+          "text_hi": "Swap से",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Compilation से",
+          "text_hi": "Compilation से",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह सुनिश्चित करती है कि कोई process हमेशा के लिए प्रवेश से वंचित न रहे।",
+      "explanation_hi": "यह सुनिश्चित करती है कि कोई process हमेशा के लिए प्रवेश से वंचित न रहे।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "कौन सी शर्त बताती है कि कोई process lock लेकर 10-12 घंटे के लिए गायब नहीं हो सकता?",
+      "question_text_hi": "कौन सी शर्त बताती है कि कोई process lock लेकर 10-12 घंटे के लिए गायब नहीं हो सकता?",
+      "options": {
+        "A": {
+          "text": "Race condition",
+          "text_hi": "Race condition",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Remainder",
+          "text_hi": "Remainder",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Bounded waiting",
+          "text_hi": "Bounded waiting",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": false
+        }
+      },
+      "explanation": "इंतजार करने वाले processes की प्रतीक्षा सीमित होनी चाहिए।",
+      "explanation_hi": "इंतजार करने वाले processes की प्रतीक्षा सीमित होनी चाहिए।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Mutex का पूरा रूप क्या है?",
+      "question_text_hi": "Mutex का पूरा रूप क्या है?",
+      "options": {
+        "A": {
+          "text": "Main Exclusive",
+          "text_hi": "Main Exclusive",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Multiple Exit",
+          "text_hi": "Multiple Exit",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Multi Execute",
+          "text_hi": "Multi Execute",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Mutual Exclusion lock",
+          "text_hi": "Mutual Exclusion lock",
+          "is_correct": true
+        }
+      },
+      "explanation": "Mutex = Mutual Exclusion lock का संक्षिप्त रूप।",
+      "explanation_hi": "Mutex = Mutual Exclusion lock का संक्षिप्त रूप।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Mutex की कितनी states होती हैं?",
+      "question_text_hi": "Mutex की कितनी states होती हैं?",
+      "options": {
+        "A": {
+          "text": "दो (locked और unlocked)",
+          "text_hi": "दो (locked और unlocked)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "एक",
+          "text_hi": "एक",
+          "is_correct": false
+        },
+        "C": {
+          "text": "चार",
+          "text_hi": "चार",
+          "is_correct": false
+        },
+        "D": {
+          "text": "तीन",
+          "text_hi": "तीन",
+          "is_correct": false
+        }
+      },
+      "explanation": "Mutex या तो locked है या unlocked।",
+      "explanation_hi": "Mutex या तो locked है या unlocked।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Mutex की states को अक्सर किन मानों से दिखाया जाता है?",
+      "question_text_hi": "Mutex की states को अक्सर किन मानों से दिखाया जाता है?",
+      "options": {
+        "A": {
+          "text": "2 और 3",
+          "text_hi": "2 और 3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1 और 0",
+          "text_hi": "1 और 0",
+          "is_correct": true
+        },
+        "C": {
+          "text": "A और B",
+          "text_hi": "A और B",
+          "is_correct": false
+        },
+        "D": {
+          "text": "X और Y",
+          "text_hi": "X और Y",
+          "is_correct": false
+        }
+      },
+      "explanation": "Locked/unlocked को अक्सर 1 और 0 से दर्शाया जाता है।",
+      "explanation_hi": "Locked/unlocked को अक्सर 1 और 0 से दर्शाया जाता है।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Process critical section में जाने से पहले mutex के साथ क्या करता है?",
+      "question_text_hi": "Process critical section में जाने से पहले mutex के साथ क्या करता है?",
+      "options": {
+        "A": {
+          "text": "नया बनाता है",
+          "text_hi": "नया बनाता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Unlock करता है",
+          "text_hi": "Unlock करता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "मिटाता है",
+          "text_hi": "मिटाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Lock लेता है",
+          "text_hi": "Lock लेता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "Entry पर process lock acquire करता है।",
+      "explanation_hi": "Entry पर process lock acquire करता है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Process critical section से बाहर आकर mutex के साथ क्या करता है?",
+      "question_text_hi": "Process critical section से बाहर आकर mutex के साथ क्या करता है?",
+      "options": {
+        "A": {
+          "text": "मिटाता है",
+          "text_hi": "मिटाता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Lock लेता है",
+          "text_hi": "Lock लेता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Unlock करता है",
+          "text_hi": "Unlock करता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Exit पर process lock release (unlock) करता है।",
+      "explanation_hi": "Exit पर process lock release (unlock) करता है।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "wait() system call में parent क्या करता है?",
+      "question_text_hi": "wait() system call में parent क्या करता है?",
+      "options": {
+        "A": {
+          "text": "child को मार देता है",
+          "text_hi": "child को मार देता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Child के खत्म होने तक रुकता है",
+          "text_hi": "Child के खत्म होने तक रुकता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "नया child बनाता है",
+          "text_hi": "नया child बनाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU छोड़ देता है हमेशा के लिए",
+          "text_hi": "CPU छोड़ देता है हमेशा के लिए",
+          "is_correct": false
+        }
+      },
+      "explanation": "wait() में parent तब तक रुकता है जब तक child समाप्त न हो।",
+      "explanation_hi": "wait() में parent तब तक रुकता है जब तक child समाप्त न हो।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "wait() से parent को child की क्या जानकारी मिलती है?",
+      "question_text_hi": "wait() से parent को child की क्या जानकारी मिलती है?",
+      "options": {
+        "A": {
+          "text": "Exit state (status)",
+          "text_hi": "Exit state (status)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Child का रंग",
+          "text_hi": "Child का रंग",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Child का नाम केवल",
+          "text_hi": "Child का नाम केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "Parent को child की exit state मिल जाती है।",
+      "explanation_hi": "Parent को child की exit state मिल जाती है।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Context switch time क्या है?",
+      "question_text_hi": "Context switch time क्या है?",
+      "options": {
+        "A": {
+          "text": "boot समय",
+          "text_hi": "boot समय",
+          "is_correct": false
+        },
+        "B": {
+          "text": "process बनाने का समय",
+          "text_hi": "process बनाने का समय",
+          "is_correct": false
+        },
+        "C": {
+          "text": "एक process की state सेव करने और दूसरे की लोड करने का समय",
+          "text_hi": "एक process की state सेव करने और दूसरे की लोड करने का समय",
+          "is_correct": true
+        },
+        "D": {
+          "text": "file सेव करने का समय",
+          "text_hi": "file सेव करने का समय",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह process बदलने का वह समय है जो उपयोगी कार्य नहीं करता।",
+      "explanation_hi": "यह process बदलने का वह समय है जो उपयोगी कार्य नहीं करता।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "'सबसे कम औसत waiting time' वाला algorithm कौन सा माना जाता है?",
+      "question_text_hi": "'सबसे कम औसत waiting time' वाला algorithm कौन सा माना जाता है?",
+      "options": {
+        "A": {
+          "text": "SJF (preemptive हो तो SRTF)",
+          "text_hi": "SJF (preemptive हो तो SRTF)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "FCFS",
+          "text_hi": "FCFS",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Round Robin",
+          "text_hi": "Round Robin",
+          "is_correct": false
+        },
+        "D": {
+          "text": "LJF",
+          "text_hi": "LJF",
+          "is_correct": false
+        }
+      },
+      "explanation": "SJF/SRTF औसत waiting time को न्यूनतम करते हैं।",
+      "explanation_hi": "SJF/SRTF औसत waiting time को न्यूनतम करते हैं।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Process synchronization के संदर्भ में दोहराव: privileged instructions किस मोड में चलाई जा सकती हैं?",
+      "question_text_hi": "Process synchronization के संदर्भ में दोहराव: privileged instructions किस मोड में चलाई जा सकती हैं?",
+      "options": {
+        "A": {
+          "text": "किसी में नहीं",
+          "text_hi": "किसी में नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल kernel mode में",
+          "text_hi": "केवल kernel mode में",
+          "is_correct": true
+        },
+        "C": {
+          "text": "दोनों में",
+          "text_hi": "दोनों में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल user mode में",
+          "text_hi": "केवल user mode में",
+          "is_correct": false
+        }
+      },
+      "explanation": "Privileged निर्देशों को चलाने की अनुमति केवल kernel mode में होती है।",
+      "explanation_hi": "Privileged निर्देशों को चलाने की अनुमति केवल kernel mode में होती है।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Print statement कितनी बार चलता है (fork आधारित सवालों में)?",
+      "question_text_hi": "Print statement कितनी बार चलता है (fork आधारित सवालों में)?",
+      "options": {
+        "A": {
+          "text": "हमेशा दो बार",
+          "text_hi": "हमेशा दो बार",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हमेशा एक बार",
+          "text_hi": "हमेशा एक बार",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जितने processes उस तक पहुँचें उतनी बार",
+          "text_hi": "जितने processes उस तक पहुँचें उतनी बार",
+          "is_correct": true
+        }
+      },
+      "explanation": "हर process जो उस statement तक पहुँचता है, उसे एक बार execute करता है।",
+      "explanation_hi": "हर process जो उस statement तक पहुँचता है, उसे एक बार execute करता है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "fork() वाले प्रश्नों में सावधानी क्यों जरूरी है?",
+      "question_text_hi": "fork() वाले प्रश्नों में सावधानी क्यों जरूरी है?",
+      "options": {
+        "A": {
+          "text": "कोई कठिनाई नहीं",
+          "text_hi": "कोई कठिनाई नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "प्रश्न की भाषा बदलकर पूछी जाती है",
+          "text_hi": "प्रश्न की भाषा बदलकर पूछी जाती है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "प्रश्न नहीं आते",
+          "text_hi": "प्रश्न नहीं आते",
+          "is_correct": false
+        },
+        "D": {
+          "text": "उत्तर हमेशा समान होता है",
+          "text_hi": "उत्तर हमेशा समान होता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "एक ही बात को अलग शब्दों में पूछा जा सकता है, इसलिए धीरे पढ़कर सोचें।",
+      "explanation_hi": "एक ही बात को अलग शब्दों में पूछा जा सकता है, इसलिए धीरे पढ़कर सोचें।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "दो processes एक ही variable counter को बढ़ाते हैं, तो यह किस चीज़ का उदाहरण हो सकता है?",
+      "question_text_hi": "दो processes एक ही variable counter को बढ़ाते हैं, तो यह किस चीज़ का उदाहरण हो सकता है?",
+      "options": {
+        "A": {
+          "text": "Race condition",
+          "text_hi": "Race condition",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Swapping",
+          "text_hi": "Swapping",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Deadlock",
+          "text_hi": "Deadlock",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Paging",
+          "text_hi": "Paging",
+          "is_correct": false
+        }
+      },
+      "explanation": "साझा variable पर अनियंत्रित अद्यतन race condition का उदाहरण है।",
+      "explanation_hi": "साझा variable पर अनियंत्रित अद्यतन race condition का उदाहरण है।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Mutual exclusion किसकी रक्षा करता है?",
+      "question_text_hi": "Mutual exclusion किसकी रक्षा करता है?",
+      "options": {
+        "A": {
+          "text": "CPU की",
+          "text_hi": "CPU की",
+          "is_correct": false
+        },
+        "B": {
+          "text": "disk की केवल",
+          "text_hi": "disk की केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "memory की केवल",
+          "text_hi": "memory की केवल",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Shared डेटा/critical section की",
+          "text_hi": "Shared डेटा/critical section की",
+          "is_correct": true
+        }
+      },
+      "explanation": "Mutual exclusion से critical section में एक समय में एक ही process रहता है, जिससे डेटा सुरक्षित रहता है।",
+      "explanation_hi": "Mutual exclusion से critical section में एक समय में एक ही process रहता है, जिससे डेटा सुरक्षित रहता है।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Critical section समस्या का उद्देश्य क्या है?",
+      "question_text_hi": "Critical section समस्या का उद्देश्य क्या है?",
+      "options": {
+        "A": {
+          "text": "memory बढ़ाना",
+          "text_hi": "memory बढ़ाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU बदलना",
+          "text_hi": "CPU बदलना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "ऐसा प्रोटोकॉल बनाना जिससे processes सुरक्षित रूप से shared डेटा बाँट सकें",
+          "text_hi": "ऐसा प्रोटोकॉल बनाना जिससे processes सुरक्षित रूप से shared डेटा बाँट सकें",
+          "is_correct": true
+        },
+        "D": {
+          "text": "disk बनाना",
+          "text_hi": "disk बनाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Critical section problem में processes के बीच सुरक्षित सहयोग का प्रोटोकॉल चाहिए।",
+      "explanation_hi": "Critical section problem में processes के बीच सुरक्षित सहयोग का प्रोटोकॉल चाहिए।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Synchronization के बिना shared variable पर काम करने का जोखिम क्या है?",
+      "question_text_hi": "Synchronization के बिना shared variable पर काम करने का जोखिम क्या है?",
+      "options": {
+        "A": {
+          "text": "CPU का ठंडा होना",
+          "text_hi": "CPU का ठंडा होना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Inconsistent (असंगत) डेटा",
+          "text_hi": "Inconsistent (असंगत) डेटा",
+          "is_correct": true
+        },
+        "C": {
+          "text": "तेज़ चलना",
+          "text_hi": "तेज़ चलना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "memory का बढ़ना",
+          "text_hi": "memory का बढ़ना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Race condition से डेटा असंगत हो सकता है।",
+      "explanation_hi": "Race condition से डेटा असंगत हो सकता है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Lock लेने के बाद process क्या कर सकता है?",
+      "question_text_hi": "Lock लेने के बाद process क्या कर सकता है?",
+      "options": {
+        "A": {
+          "text": "Critical section में प्रवेश",
+          "text_hi": "Critical section में प्रवेश",
+          "is_correct": true
+        },
+        "B": {
+          "text": "CPU छोड़ना केवल",
+          "text_hi": "CPU छोड़ना केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Terminate",
+          "text_hi": "Terminate",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Lock पाने के बाद process critical section में जाता है।",
+      "explanation_hi": "Lock पाने के बाद process critical section में जाता है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "यदि lock पहले से locked है, तो नया process क्या करेगा?",
+      "question_text_hi": "यदि lock पहले से locked है, तो नया process क्या करेगा?",
+      "options": {
+        "A": {
+          "text": "सीधे अंदर जाएगा",
+          "text_hi": "सीधे अंदर जाएगा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "मिटाएगा",
+          "text_hi": "मिटाएगा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "lock तोड़ देगा",
+          "text_hi": "lock तोड़ देगा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "इंतजार करेगा",
+          "text_hi": "इंतजार करेगा",
+          "is_correct": true
+        }
+      },
+      "explanation": "Locked होने पर नया process तब तक रुकता है जब तक lock unlocked न हो।",
+      "explanation_hi": "Locked होने पर नया process तब तक रुकता है जब तक lock unlocked न हो।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Mutex की दो states में से 'locked' का अर्थ क्या है?",
+      "question_text_hi": "Mutex की दो states में से 'locked' का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "critical section खाली है",
+          "text_hi": "critical section खाली है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई process नहीं है",
+          "text_hi": "कोई process नहीं है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई process critical section में है",
+          "text_hi": "कोई process critical section में है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "lock नष्ट हुआ",
+          "text_hi": "lock नष्ट हुआ",
+          "is_correct": false
+        }
+      },
+      "explanation": "Locked का अर्थ है कि resource/critical section किसी process के पास है।",
+      "explanation_hi": "Locked का अर्थ है कि resource/critical section किसी process के पास है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Mutex की 'unlocked' state का अर्थ क्या है?",
+      "question_text_hi": "Mutex की 'unlocked' state का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "Critical section खाली है",
+          "text_hi": "Critical section खाली है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "lock टूट गया",
+          "text_hi": "lock टूट गया",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Critical section भरा है",
+          "text_hi": "Critical section भरा है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU बंद है",
+          "text_hi": "CPU बंद है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Unlocked का अर्थ है कि कोई भी process lock ले सकता है।",
+      "explanation_hi": "Unlocked का अर्थ है कि कोई भी process lock ले सकता है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "कौन सा process 'Independent' कहलाएगा?",
+      "question_text_hi": "कौन सा process 'Independent' कहलाएगा?",
+      "options": {
+        "A": {
+          "text": "जो kernel में हो",
+          "text_hi": "जो kernel में हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जिसका परिणाम दूसरे processes पर निर्भर न हो",
+          "text_hi": "जिसका परिणाम दूसरे processes पर निर्भर न हो",
+          "is_correct": true
+        },
+        "C": {
+          "text": "जो दूसरे के डेटा पर निर्भर हो",
+          "text_hi": "जो दूसरे के डेटा पर निर्भर हो",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जो disk उपयोग करे",
+          "text_hi": "जो disk उपयोग करे",
+          "is_correct": false
+        }
+      },
+      "explanation": "Independent process दूसरों से प्रभावित नहीं होता।",
+      "explanation_hi": "Independent process दूसरों से प्रभावित नहीं होता।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Critical section की समस्या में 'Progress' शर्त का एक लाभ क्या है?",
+      "question_text_hi": "Critical section की समस्या में 'Progress' शर्त का एक लाभ क्या है?",
+      "options": {
+        "A": {
+          "text": "कोई लाभ नहीं",
+          "text_hi": "कोई लाभ नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "processes हमेशा रुकें",
+          "text_hi": "processes हमेशा रुकें",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Section खाली रहते हुए भी processes अनिश्चित काल तक रुके न रहें",
+          "text_hi": "Section खाली रहते हुए भी processes अनिश्चित काल तक रुके न रहें",
+          "is_correct": true
+        },
+        "D": {
+          "text": "CPU बंद हो",
+          "text_hi": "CPU बंद हो",
+          "is_correct": false
+        }
+      },
+      "explanation": "Progress से बेवजह की प्रतीक्षा या deadlock-जैसी स्थिति टलती है।",
+      "explanation_hi": "Progress से बेवजह की प्रतीक्षा या deadlock-जैसी स्थिति टलती है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Process synchronization की परीक्षा में सीधे पूछे जाने वाले प्रश्नों का एक उदाहरण कौन सा है?",
+      "question_text_hi": "Process synchronization की परीक्षा में सीधे पूछे जाने वाले प्रश्नों का एक उदाहरण कौन सा है?",
+      "options": {
+        "A": {
+          "text": "CPU का आकार",
+          "text_hi": "CPU का आकार",
+          "is_correct": false
+        },
+        "B": {
+          "text": "BIOS का पता",
+          "text_hi": "BIOS का पता",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कीबोर्ड का रंग",
+          "text_hi": "कीबोर्ड का रंग",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Race condition क्या है",
+          "text_hi": "Race condition क्या है",
+          "is_correct": true
+        }
+      },
+      "explanation": "Race condition, critical section और तीन शर्तें बार-बार पूछे जाते हैं।",
+      "explanation_hi": "Race condition, critical section और तीन शर्तें बार-बार पूछे जाते हैं।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Critical section के बारे में सीधा प्रश्न 'एक समय में कितने process जा सकते हैं?' का उत्तर क्या है?",
+      "question_text_hi": "Critical section के बारे में सीधा प्रश्न 'एक समय में कितने process जा सकते हैं?' का उत्तर क्या है?",
+      "options": {
+        "A": {
+          "text": "Critical section में एक समय में कितने process जा सकते हैं",
+          "text_hi": "Critical section में एक समय में कितने process जा सकते हैं",
+          "is_correct": true
+        },
+        "B": {
+          "text": "monitor का आकार",
+          "text_hi": "monitor का आकार",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU का ब्रांड",
+          "text_hi": "CPU का ब्रांड",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कीबोर्ड का प्रकार",
+          "text_hi": "कीबोर्ड का प्रकार",
+          "is_correct": false
+        }
+      },
+      "explanation": "Critical section में एक समय में केवल एक process प्रवेश कर सकता है, यही mutual exclusion का आधार है।",
+      "explanation_hi": "Critical section में एक समय में केवल एक process प्रवेश कर सकता है, यही mutual exclusion का आधार है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Random test की सलाह क्यों दी गई थी?",
+      "question_text_hi": "Random test की सलाह क्यों दी गई थी?",
+      "options": {
+        "A": {
+          "text": "क्योंकि परीक्षा रद्द है",
+          "text_hi": "क्योंकि परीक्षा रद्द है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "क्योंकि कोई कारण नहीं",
+          "text_hi": "क्योंकि कोई कारण नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "अपने नोट्स से दोहराने के लिए",
+          "text_hi": "अपने नोट्स से दोहराने के लिए",
+          "is_correct": true
+        },
+        "D": {
+          "text": "क्योंकि कोई विषय नहीं है",
+          "text_hi": "क्योंकि कोई विषय नहीं है",
+          "is_correct": false
+        }
+      },
+      "explanation": "शिक्षक ने random test की बात कहकर नोट्स से दोहराने को कहा।",
+      "explanation_hi": "शिक्षक ने random test की बात कहकर नोट्स से दोहराने को कहा।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Cooperative processes के बीच जानकारी साझा करने का एक तरीका क्या है?",
+      "question_text_hi": "Cooperative processes के बीच जानकारी साझा करने का एक तरीका क्या है?",
+      "options": {
+        "A": {
+          "text": "कीबोर्ड",
+          "text_hi": "कीबोर्ड",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Shared memory",
+          "text_hi": "Shared memory",
+          "is_correct": true
+        },
+        "C": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU का रंग",
+          "text_hi": "CPU का रंग",
+          "is_correct": false
+        }
+      },
+      "explanation": "Shared memory और message passing सहयोग के सामान्य तरीके हैं।",
+      "explanation_hi": "Shared memory और message passing सहयोग के सामान्य तरीके हैं।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Entry और exit sections मिलकर क्या सुनिश्चित करते हैं?",
+      "question_text_hi": "Entry और exit sections मिलकर क्या सुनिश्चित करते हैं?",
+      "options": {
+        "A": {
+          "text": "process मिटाना",
+          "text_hi": "process मिटाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "memory भरना",
+          "text_hi": "memory भरना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU बंद करना",
+          "text_hi": "CPU बंद करना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Critical section में सुरक्षित प्रवेश और निकास",
+          "text_hi": "Critical section में सुरक्षित प्रवेश और निकास",
+          "is_correct": true
+        }
+      },
+      "explanation": "ये sections critical section के चारों ओर नियंत्रण प्रदान करते हैं।",
+      "explanation_hi": "ये sections critical section के चारों ओर नियंत्रण प्रदान करते हैं।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Mutex का उपयोग किस समस्या के समाधान के लिए होता है?",
+      "question_text_hi": "Mutex का उपयोग किस समस्या के समाधान के लिए होता है?",
+      "options": {
+        "A": {
+          "text": "Critical section समस्या (mutual exclusion)",
+          "text_hi": "Critical section समस्या (mutual exclusion)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Disk की कमी",
+          "text_hi": "Disk की कमी",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Memory की कमी",
+          "text_hi": "Memory की कमी",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU की कमी",
+          "text_hi": "CPU की कमी",
+          "is_correct": false
+        }
+      },
+      "explanation": "Mutex lock से critical section में एक समय में एक ही process प्रवेश करता है।",
+      "explanation_hi": "Mutex lock से critical section में एक समय में एक ही process प्रवेश करता है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "easy",
+      "question_text": "Critical section में प्रवेश से पहले process को किस बात का ध्यान रखना चाहिए?",
+      "question_text_hi": "Critical section में प्रवेश से पहले process को किस बात का ध्यान रखना चाहिए?",
+      "options": {
+        "A": {
+          "text": "कि memory खाली हो",
+          "text_hi": "कि memory खाली हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कि disk भरी हो",
+          "text_hi": "कि disk भरी हो",
+          "is_correct": false
+        },
+        "C": {
+          "text": "यह कि कोई दूसरा process अंदर न हो",
+          "text_hi": "यह कि कोई दूसरा process अंदर न हो",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कि CPU बंद हो",
+          "text_hi": "कि CPU बंद हो",
+          "is_correct": false
+        }
+      },
+      "explanation": "अंदर पहले से कोई process होने पर प्रवेश करने से race condition बन सकती है।",
+      "explanation_hi": "अंदर पहले से कोई process होने पर प्रवेश करने से race condition बन सकती है।"
+    }
+  ]
+}
