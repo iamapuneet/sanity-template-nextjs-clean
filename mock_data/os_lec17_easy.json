@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 17: Contiguous Memory Allocation – Easy Practice (50 प्रश्न)",
+  "slug": "os-lec-17-contiguous-allocation-easy",
+  "description": "Contiguous Memory Allocation पर Easy स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "easy",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1119,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Contiguous memory allocation में हर process को memory में क्या मिलता है?",
+      "question_text_hi": "Contiguous memory allocation में हर process को memory में क्या मिलता है?",
+      "options": {
+        "A": {
+          "text": "कई बिखरे हिस्से",
+          "text_hi": "कई बिखरे हिस्से",
+          "is_correct": false
+        },
+        "B": {
+          "text": "एक ही लगातार (अखंड) हिस्सा",
+          "text_hi": "एक ही लगातार (अखंड) हिस्सा",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल disk का हिस्सा",
+          "text_hi": "केवल disk का हिस्सा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई हिस्सा नहीं",
+          "text_hi": "कोई हिस्सा नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "इसमें प्रत्येक process memory के एक सतत खंड में रखा जाता है।",
+      "explanation_hi": "इसमें प्रत्येक process memory के एक सतत खंड में रखा जाता है।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Contiguous allocation की दो मुख्य विधियाँ कौन सी हैं?",
+      "question_text_hi": "Contiguous allocation की दो मुख्य विधियाँ कौन सी हैं?",
+      "options": {
+        "A": {
+          "text": "Fixed partition और Variable partition",
+          "text_hi": "Fixed partition और Variable partition",
+          "is_correct": true
+        },
+        "B": {
+          "text": "FIFO और LRU",
+          "text_hi": "FIFO और LRU",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Paging और Segmentation",
+          "text_hi": "Paging और Segmentation",
+          "is_correct": false
+        },
+        "D": {
+          "text": "FCFS और SJF",
+          "text_hi": "FCFS और SJF",
+          "is_correct": false
+        }
+      },
+      "explanation": "Contiguous allocation में fixed (static) और variable (dynamic) partition आते हैं।",
+      "explanation_hi": "Contiguous allocation में fixed (static) और variable (dynamic) partition आते हैं।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Fixed partition को और किस नाम से जाना जाता है?",
+      "question_text_hi": "Fixed partition को और किस नाम से जाना जाता है?",
+      "options": {
+        "A": {
+          "text": "Dynamic partition",
+          "text_hi": "Dynamic partition",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Virtual partition",
+          "text_hi": "Virtual partition",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Static partition",
+          "text_hi": "Static partition",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Logical partition",
+          "text_hi": "Logical partition",
+          "is_correct": false
+        }
+      },
+      "explanation": "Fixed partition का दूसरा नाम static partition है।",
+      "explanation_hi": "Fixed partition का दूसरा नाम static partition है।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Variable partition को और किस नाम से जाना जाता है?",
+      "question_text_hi": "Variable partition को और किस नाम से जाना जाता है?",
+      "options": {
+        "A": {
+          "text": "Paged partition",
+          "text_hi": "Paged partition",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Fixed partition",
+          "text_hi": "Fixed partition",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Static partition",
+          "text_hi": "Static partition",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Dynamic partition",
+          "text_hi": "Dynamic partition",
+          "is_correct": true
+        }
+      },
+      "explanation": "Variable partition को dynamic partition भी कहते हैं।",
+      "explanation_hi": "Variable partition को dynamic partition भी कहते हैं।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Fixed partition में memory कैसे बँटी होती है?",
+      "question_text_hi": "Fixed partition में memory कैसे बँटी होती है?",
+      "options": {
+        "A": {
+          "text": "पहले से तय साइज़ के हिस्सों में",
+          "text_hi": "पहले से तय साइज़ के हिस्सों में",
+          "is_correct": true
+        },
+        "B": {
+          "text": "process के आकार के अनुसार बाद में",
+          "text_hi": "process के आकार के अनुसार बाद में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई बँटवारा नहीं",
+          "text_hi": "कोई बँटवारा नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "हर बार नया",
+          "text_hi": "हर बार नया",
+          "is_correct": false
+        }
+      },
+      "explanation": "Fixed partition में partitions की संख्या और आकार पहले से तय होते हैं।",
+      "explanation_hi": "Fixed partition में partitions की संख्या और आकार पहले से तय होते हैं।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Fixed partition में process किस partition में जा सकता है?",
+      "question_text_hi": "Fixed partition में process किस partition में जा सकता है?",
+      "options": {
+        "A": {
+          "text": "अपने से छोटे partition में",
+          "text_hi": "अपने से छोटे partition में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "किसी भी partition में",
+          "text_hi": "किसी भी partition में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कहीं नहीं",
+          "text_hi": "कहीं नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "अपने से बड़े या बराबर partition में",
+          "text_hi": "अपने से बड़े या बराबर partition में",
+          "is_correct": true
+        }
+      },
+      "explanation": "Process का आकार partition के आकार से अधिक नहीं हो सकता।",
+      "explanation_hi": "Process का आकार partition के आकार से अधिक नहीं हो सकता।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Fixed partition में degree of multiprogramming किसके बराबर होती है?",
+      "question_text_hi": "Fixed partition में degree of multiprogramming किसके बराबर होती है?",
+      "options": {
+        "A": {
+          "text": "disk के आकार के",
+          "text_hi": "disk के आकार के",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Partitions की संख्या के",
+          "text_hi": "Partitions की संख्या के",
+          "is_correct": true
+        },
+        "C": {
+          "text": "process के आकार के",
+          "text_hi": "process के आकार के",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU की संख्या के",
+          "text_hi": "CPU की संख्या के",
+          "is_correct": false
+        }
+      },
+      "explanation": "एक partition में एक ही process रह सकता है, इसलिए अधिकतम processes partitions की संख्या के बराबर।",
+      "explanation_hi": "एक partition में एक ही process रह सकता है, इसलिए अधिकतम processes partitions की संख्या के बराबर।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Variable partition में जगह कैसे बनती है?",
+      "question_text_hi": "Variable partition में जगह कैसे बनती है?",
+      "options": {
+        "A": {
+          "text": "पहले से तय",
+          "text_hi": "पहले से तय",
+          "is_correct": false
+        },
+        "B": {
+          "text": "समान आकार की",
+          "text_hi": "समान आकार की",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Process के आकार के अनुसार",
+          "text_hi": "Process के आकार के अनुसार",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कभी नहीं बनती",
+          "text_hi": "कभी नहीं बनती",
+          "is_correct": false
+        }
+      },
+      "explanation": "Process आने पर उतना ही हिस्सा दिया जाता है जितना उसे चाहिए।",
+      "explanation_hi": "Process आने पर उतना ही हिस्सा दिया जाता है जितना उसे चाहिए।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Internal fragmentation क्या है?",
+      "question_text_hi": "Internal fragmentation क्या है?",
+      "options": {
+        "A": {
+          "text": "कुल जगह टुकड़ों में बिखरी होना",
+          "text_hi": "कुल जगह टुकड़ों में बिखरी होना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "disk का भर जाना",
+          "text_hi": "disk का भर जाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU का खाली होना",
+          "text_hi": "CPU का खाली होना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Partition के अंदर बची बेकार जगह",
+          "text_hi": "Partition के अंदर बची बेकार जगह",
+          "is_correct": true
+        }
+      },
+      "explanation": "आवंटित partition में process से बचा अप्रयुक्त हिस्सा internal fragmentation है।",
+      "explanation_hi": "आवंटित partition में process से बचा अप्रयुक्त हिस्सा internal fragmentation है।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Internal fragmentation किस partition पद्धति में होता है?",
+      "question_text_hi": "Internal fragmentation किस partition पद्धति में होता है?",
+      "options": {
+        "A": {
+          "text": "Variable partition में",
+          "text_hi": "Variable partition में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "किसी में नहीं",
+          "text_hi": "किसी में नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Fixed partition में",
+          "text_hi": "Fixed partition में",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Paging में केवल",
+          "text_hi": "Paging में केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह मुख्यतः fixed partition में होता है।",
+      "explanation_hi": "यह मुख्यतः fixed partition में होता है।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "External fragmentation क्या है?",
+      "question_text_hi": "External fragmentation क्या है?",
+      "options": {
+        "A": {
+          "text": "partition के अंदर बची जगह",
+          "text_hi": "partition के अंदर बची जगह",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कुल जगह काफी है पर टुकड़ों में बिखरी है",
+          "text_hi": "कुल जगह काफी है पर टुकड़ों में बिखरी है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "CPU रुकना",
+          "text_hi": "CPU रुकना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "disk भरना",
+          "text_hi": "disk भरना",
+          "is_correct": false
+        }
+      },
+      "explanation": "खाली जगह बिखरे holes में बँटी होने से बड़ा process नहीं आ पाता।",
+      "explanation_hi": "खाली जगह बिखरे holes में बँटी होने से बड़ा process नहीं आ पाता।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "External fragmentation किस पद्धति में होता है?",
+      "question_text_hi": "External fragmentation किस पद्धति में होता है?",
+      "options": {
+        "A": {
+          "text": "Variable partition में",
+          "text_hi": "Variable partition में",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल cache में",
+          "text_hi": "केवल cache में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोनों में नहीं",
+          "text_hi": "दोनों में नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Fixed partition में",
+          "text_hi": "Fixed partition में",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह variable partition में होता है।",
+      "explanation_hi": "यह variable partition में होता है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "याद रखने का सूत्र क्या है?",
+      "question_text_hi": "याद रखने का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "text": "दोनों में internal",
+          "text_hi": "दोनों में internal",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दोनों में external",
+          "text_hi": "दोनों में external",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Fixed में internal, variable में external",
+          "text_hi": "Fixed में internal, variable में external",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Fixed में external, variable में internal",
+          "text_hi": "Fixed में external, variable में internal",
+          "is_correct": false
+        }
+      },
+      "explanation": "शिक्षक के अनुसार fixed में internal और variable में external fragmentation होता है।",
+      "explanation_hi": "शिक्षक के अनुसार fixed में internal और variable में external fragmentation होता है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Compaction क्या है?",
+      "question_text_hi": "Compaction क्या है?",
+      "options": {
+        "A": {
+          "text": "partition बढ़ाना",
+          "text_hi": "partition बढ़ाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "disk साफ़ करना",
+          "text_hi": "disk साफ़ करना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "process मिटाना",
+          "text_hi": "process मिटाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बिखरे holes को जोड़कर एक बड़ा hole बनाना",
+          "text_hi": "बिखरे holes को जोड़कर एक बड़ा hole बनाना",
+          "is_correct": true
+        }
+      },
+      "explanation": "Compaction में processes खिसकाकर सारा खाली भाग एक साथ लाया जाता है।",
+      "explanation_hi": "Compaction में processes खिसकाकर सारा खाली भाग एक साथ लाया जाता है।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Compaction से किस fragmentation में कमी आती है?",
+      "question_text_hi": "Compaction से किस fragmentation में कमी आती है?",
+      "options": {
+        "A": {
+          "text": "दोनों में नहीं",
+          "text_hi": "दोनों में नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "External fragmentation में",
+          "text_hi": "External fragmentation में",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Internal fragmentation में",
+          "text_hi": "Internal fragmentation में",
+          "is_correct": false
+        }
+      },
+      "explanation": "Compaction बिखरे holes जोड़ने से external fragmentation घटाता है।",
+      "explanation_hi": "Compaction बिखरे holes जोड़ने से external fragmentation घटाता है।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Compaction का नुकसान क्या है?",
+      "question_text_hi": "Compaction का नुकसान क्या है?",
+      "options": {
+        "A": {
+          "text": "समय लगता है",
+          "text_hi": "समय लगता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "process मिटते हैं",
+          "text_hi": "process मिटते हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "memory घटती है",
+          "text_hi": "memory घटती है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई नुकसान नहीं",
+          "text_hi": "कोई नुकसान नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Processes को हिलाने में CPU समय लगता है।",
+      "explanation_hi": "Processes को हिलाने में CPU समय लगता है।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Hole का अर्थ क्या है?",
+      "question_text_hi": "Hole का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "Memory का खाली ब्लॉक",
+          "text_hi": "Memory का खाली ब्लॉक",
+          "is_correct": true
+        },
+        "B": {
+          "text": "CPU का भाग",
+          "text_hi": "CPU का भाग",
+          "is_correct": false
+        },
+        "C": {
+          "text": "disk का खंड",
+          "text_hi": "disk का खंड",
+          "is_correct": false
+        },
+        "D": {
+          "text": "भरा हुआ process",
+          "text_hi": "भरा हुआ process",
+          "is_correct": false
+        }
+      },
+      "explanation": "Hole memory का खाली उपलब्ध खंड होता है।",
+      "explanation_hi": "Hole memory का खाली उपलब्ध खंड होता है।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "First fit क्या करता है?",
+      "question_text_hi": "First fit क्या करता है?",
+      "options": {
+        "A": {
+          "text": "कोई hole नहीं चुनता",
+          "text_hi": "कोई hole नहीं चुनता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सबसे छोटा पर्याप्त hole चुनता है",
+          "text_hi": "सबसे छोटा पर्याप्त hole चुनता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सबसे बड़ा hole चुनता है",
+          "text_hi": "सबसे बड़ा hole चुनता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "पहला पर्याप्त बड़ा hole चुनता है",
+          "text_hi": "पहला पर्याप्त बड़ा hole चुनता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "First fit सूची में पहला ऐसा hole देता है जिसमें process आ जाए।",
+      "explanation_hi": "First fit सूची में पहला ऐसा hole देता है जिसमें process आ जाए।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Best fit क्या करता है?",
+      "question_text_hi": "Best fit क्या करता है?",
+      "options": {
+        "A": {
+          "text": "पहला hole चुनता है",
+          "text_hi": "पहला hole चुनता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सबसे बड़ा hole चुनता है",
+          "text_hi": "सबसे बड़ा hole चुनता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सबसे छोटा पर्याप्त hole चुनता है",
+          "text_hi": "सबसे छोटा पर्याप्त hole चुनता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Best fit सबसे कम बचत वाला पर्याप्त hole चुनता है।",
+      "explanation_hi": "Best fit सबसे कम बचत वाला पर्याप्त hole चुनता है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Worst fit क्या करता है?",
+      "question_text_hi": "Worst fit क्या करता है?",
+      "options": {
+        "A": {
+          "text": "सबसे छोटा hole चुनता है",
+          "text_hi": "सबसे छोटा hole चुनता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सबसे बड़ा hole चुनता है",
+          "text_hi": "सबसे बड़ा hole चुनता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "पहला hole चुनता है",
+          "text_hi": "पहला hole चुनता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Worst fit सबसे बड़ा उपलब्ध hole चुनता है।",
+      "explanation_hi": "Worst fit सबसे बड़ा उपलब्ध hole चुनता है।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Next fit क्या करता है?",
+      "question_text_hi": "Next fit क्या करता है?",
+      "options": {
+        "A": {
+          "text": "सबसे बड़ा hole चुनता है",
+          "text_hi": "सबसे बड़ा hole चुनता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सबसे छोटा hole चुनता है",
+          "text_hi": "सबसे छोटा hole चुनता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "पिछली जगह से आगे खोजना शुरू करता है",
+          "text_hi": "पिछली जगह से आगे खोजना शुरू करता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "हमेशा शुरू से खोजता है",
+          "text_hi": "हमेशा शुरू से खोजता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Next fit में खोज पिछले आवंटन की जगह से आगे बढ़ती है।",
+      "explanation_hi": "Next fit में खोज पिछले आवंटन की जगह से आगे बढ़ती है।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "कौन सी allocation strategy तेज़ मानी जाती है?",
+      "question_text_hi": "कौन सी allocation strategy तेज़ मानी जाती है?",
+      "options": {
+        "A": {
+          "text": "First fit",
+          "text_hi": "First fit",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Worst fit",
+          "text_hi": "Worst fit",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Best fit",
+          "text_hi": "Best fit",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "First fit पहला पर्याप्त hole मिलते ही रुक जाता है, इसलिए तेज़ है।",
+      "explanation_hi": "First fit पहला पर्याप्त hole मिलते ही रुक जाता है, इसलिए तेज़ है।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Best fit में बची हुई जगह कैसी होती है?",
+      "question_text_hi": "Best fit में बची हुई जगह कैसी होती है?",
+      "options": {
+        "A": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "शून्य हमेशा",
+          "text_hi": "शून्य हमेशा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सबसे अधिक",
+          "text_hi": "सबसे अधिक",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सबसे कम",
+          "text_hi": "सबसे कम",
+          "is_correct": true
+        }
+      },
+      "explanation": "यह सबसे छोटा पर्याप्त hole चुनता है, इसलिए अवशेष कम रहता है।",
+      "explanation_hi": "यह सबसे छोटा पर्याप्त hole चुनता है, इसलिए अवशेष कम रहता है।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Worst fit में बची हुई जगह कैसी होती है?",
+      "question_text_hi": "Worst fit में बची हुई जगह कैसी होती है?",
+      "options": {
+        "A": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सबसे अधिक",
+          "text_hi": "सबसे अधिक",
+          "is_correct": true
+        },
+        "C": {
+          "text": "सबसे कम",
+          "text_hi": "सबसे कम",
+          "is_correct": false
+        },
+        "D": {
+          "text": "शून्य",
+          "text_hi": "शून्य",
+          "is_correct": false
+        }
+      },
+      "explanation": "सबसे बड़ा hole चुनने से बाद में बचा हिस्सा बड़ा रहता है।",
+      "explanation_hi": "सबसे बड़ा hole चुनने से बाद में बचा हिस्सा बड़ा रहता है।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Partitions 100K, 500K, 200K, 300K, 600K और processes 212K, 417K, 112K, 426K हैं। First fit में 212K किस partition में जाएगा?",
+      "question_text_hi": "Partitions 100K, 500K, 200K, 300K, 600K और processes 212K, 417K, 112K, 426K हैं। First fit में 212K किस partition में जाएगा?",
+      "options": {
+        "A": {
+          "text": "200K",
+          "text_hi": "200K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "600K",
+          "text_hi": "600K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "300K",
+          "text_hi": "300K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "500K",
+          "text_hi": "500K",
+          "is_correct": true
+        }
+      },
+      "explanation": "First fit में पहला पर्याप्त partition 500K है।",
+      "explanation_hi": "First fit में पहला पर्याप्त partition 500K है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Partitions 100K, 500K, 200K, 300K, 600K में First fit से पहले 212K allocate हुआ। अब 417K कहाँ जाएगा?",
+      "question_text_hi": "Partitions 100K, 500K, 200K, 300K, 600K में First fit से पहले 212K allocate हुआ। अब 417K कहाँ जाएगा?",
+      "options": {
+        "A": {
+          "text": "300K",
+          "text_hi": "300K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "500K",
+          "text_hi": "500K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "600K",
+          "text_hi": "600K",
+          "is_correct": true
+        },
+        "D": {
+          "text": "200K",
+          "text_hi": "200K",
+          "is_correct": false
+        }
+      },
+      "explanation": "500K का बचा 288K 417K के लिए कम है, इसलिए पहला पर्याप्त 600K है।",
+      "explanation_hi": "500K का बचा 288K 417K के लिए कम है, इसलिए पहला पर्याप्त 600K है।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Partitions 100K, 500K, 200K, 300K, 600K और processes 212K, 417K, 112K, 426K में First fit से कितने processes को जगह नहीं मिलती?",
+      "question_text_hi": "Partitions 100K, 500K, 200K, 300K, 600K और processes 212K, 417K, 112K, 426K में First fit से कितने processes को जगह नहीं मिलती?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": true
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "First fit में 426K को जगह नहीं मिलती।",
+      "explanation_hi": "First fit में 426K को जगह नहीं मिलती।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Partitions 100K, 500K, 200K, 300K, 600K में Best fit से 212K किस partition में जाता है?",
+      "question_text_hi": "Partitions 100K, 500K, 200K, 300K, 600K में Best fit से 212K किस partition में जाता है?",
+      "options": {
+        "A": {
+          "text": "500K",
+          "text_hi": "500K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "300K",
+          "text_hi": "300K",
+          "is_correct": true
+        },
+        "C": {
+          "text": "200K",
+          "text_hi": "200K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "600K",
+          "text_hi": "600K",
+          "is_correct": false
+        }
+      },
+      "explanation": "212K के लिए सबसे छोटा पर्याप्त partition 300K है।",
+      "explanation_hi": "212K के लिए सबसे छोटा पर्याप्त partition 300K है।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Partitions 100K, 500K, 200K, 300K, 600K और processes 212K, 417K, 112K, 426K में Best fit से कितने processes को जगह मिलती है?",
+      "question_text_hi": "Partitions 100K, 500K, 200K, 300K, 600K और processes 212K, 417K, 112K, 426K में Best fit से कितने processes को जगह मिलती है?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सभी 4",
+          "text_hi": "सभी 4",
+          "is_correct": true
+        },
+        "C": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "Best fit ने चारों processes को जगह दे दी।",
+      "explanation_hi": "Best fit ने चारों processes को जगह दे दी।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Partitions 100K, 500K, 200K, 300K, 600K में Worst fit से 212K किस partition में जाता है?",
+      "question_text_hi": "Partitions 100K, 500K, 200K, 300K, 600K में Worst fit से 212K किस partition में जाता है?",
+      "options": {
+        "A": {
+          "text": "500K",
+          "text_hi": "500K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "300K",
+          "text_hi": "300K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "600K",
+          "text_hi": "600K",
+          "is_correct": true
+        },
+        "D": {
+          "text": "200K",
+          "text_hi": "200K",
+          "is_correct": false
+        }
+      },
+      "explanation": "Worst fit सबसे बड़ा hole चुनता है, यानी 600K।",
+      "explanation_hi": "Worst fit सबसे बड़ा hole चुनता है, यानी 600K।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Partitions 100K, 500K, 200K, 300K, 600K और processes 212K, 417K, 112K, 426K में Worst fit से कितने processes को जगह नहीं मिलती?",
+      "question_text_hi": "Partitions 100K, 500K, 200K, 300K, 600K और processes 212K, 417K, 112K, 426K में Worst fit से कितने processes को जगह नहीं मिलती?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": true
+        },
+        "B": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "Worst fit में 426K को जगह नहीं मिलती।",
+      "explanation_hi": "Worst fit में 426K को जगह नहीं मिलती।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "इस उदाहरण में कौन सी strategy ने सभी processes को जगह दी?",
+      "question_text_hi": "इस उदाहरण में कौन सी strategy ने सभी processes को जगह दी?",
+      "options": {
+        "A": {
+          "text": "First fit",
+          "text_hi": "First fit",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Worst fit",
+          "text_hi": "Worst fit",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Best fit",
+          "text_hi": "Best fit",
+          "is_correct": true
+        }
+      },
+      "explanation": "शिक्षक के अनुसार केवल Best fit ने चारों processes को जगह दी।",
+      "explanation_hi": "शिक्षक के अनुसार केवल Best fit ने चारों processes को जगह दी।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Fixed partition में process के आकार से partition बड़ा होने पर बचा हिस्सा क्या कहलाता है?",
+      "question_text_hi": "Fixed partition में process के आकार से partition बड़ा होने पर बचा हिस्सा क्या कहलाता है?",
+      "options": {
+        "A": {
+          "text": "Internal fragmentation",
+          "text_hi": "Internal fragmentation",
+          "is_correct": true
+        },
+        "B": {
+          "text": "External fragmentation",
+          "text_hi": "External fragmentation",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Compaction",
+          "text_hi": "Compaction",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Swapping",
+          "text_hi": "Swapping",
+          "is_correct": false
+        }
+      },
+      "explanation": "Partition के भीतर का बचा हिस्सा internal fragmentation है।",
+      "explanation_hi": "Partition के भीतर का बचा हिस्सा internal fragmentation है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Variable partition में process हटने से क्या बनता है?",
+      "question_text_hi": "Variable partition में process हटने से क्या बनता है?",
+      "options": {
+        "A": {
+          "text": "नई फाइल",
+          "text_hi": "नई फाइल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नया hole",
+          "text_hi": "नया hole",
+          "is_correct": true
+        },
+        "C": {
+          "text": "नया CPU",
+          "text_hi": "नया CPU",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नया process",
+          "text_hi": "नया process",
+          "is_correct": false
+        }
+      },
+      "explanation": "Process के निकलने पर उसकी जगह खाली hole बन जाती है।",
+      "explanation_hi": "Process के निकलने पर उसकी जगह खाली hole बन जाती है।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Contiguous allocation की सबसे बड़ी समस्या क्या है?",
+      "question_text_hi": "Contiguous allocation की सबसे बड़ी समस्या क्या है?",
+      "options": {
+        "A": {
+          "text": "सुरक्षा",
+          "text_hi": "सुरक्षा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Fragmentation",
+          "text_hi": "Fragmentation",
+          "is_correct": true
+        },
+        "D": {
+          "text": "तेज़ गति",
+          "text_hi": "तेज़ गति",
+          "is_correct": false
+        }
+      },
+      "explanation": "खाली जगह टुकड़ों में बँटने से memory का पूरा उपयोग नहीं हो पाता।",
+      "explanation_hi": "खाली जगह टुकड़ों में बँटने से memory का पूरा उपयोग नहीं हो पाता।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Contiguous allocation में compaction करने के लिए किस प्रकार की address binding चाहिए?",
+      "question_text_hi": "Contiguous allocation में compaction करने के लिए किस प्रकार की address binding चाहिए?",
+      "options": {
+        "A": {
+          "text": "Load time binding",
+          "text_hi": "Load time binding",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Compile time binding",
+          "text_hi": "Compile time binding",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Execution time binding",
+          "text_hi": "Execution time binding",
+          "is_correct": true
+        }
+      },
+      "explanation": "Processes को हिलाने के लिए runtime relocation चाहिए।",
+      "explanation_hi": "Processes को हिलाने के लिए runtime relocation चाहिए।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Fixed partition में बड़ा process छोटे partition में आ सकता है या नहीं?",
+      "question_text_hi": "Fixed partition में बड़ा process छोटे partition में आ सकता है या नहीं?",
+      "options": {
+        "A": {
+          "text": "हाँ",
+          "text_hi": "हाँ",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नहीं",
+          "text_hi": "नहीं",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कभी-कभी",
+          "text_hi": "कभी-कभी",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल swapping से",
+          "text_hi": "केवल swapping से",
+          "is_correct": false
+        }
+      },
+      "explanation": "Process का आकार partition से बड़ा नहीं हो सकता।",
+      "explanation_hi": "Process का आकार partition से बड़ा नहीं हो सकता।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Fixed partition का एक लाभ क्या है?",
+      "question_text_hi": "Fixed partition का एक लाभ क्या है?",
+      "options": {
+        "A": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "असीमित processes",
+          "text_hi": "असीमित processes",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सरल और तेज़ प्रबंधन",
+          "text_hi": "सरल और तेज़ प्रबंधन",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई fragmentation नहीं",
+          "text_hi": "कोई fragmentation नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "पहले से तय partitions के कारण प्रबंधन सरल है।",
+      "explanation_hi": "पहले से तय partitions के कारण प्रबंधन सरल है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Variable partition का एक लाभ क्या है?",
+      "question_text_hi": "Variable partition का एक लाभ क्या है?",
+      "options": {
+        "A": {
+          "text": "कोई लाभ नहीं",
+          "text_hi": "कोई लाभ नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हमेशा तेज़",
+          "text_hi": "हमेशा तेज़",
+          "is_correct": false
+        },
+        "C": {
+          "text": "External fragmentation नहीं होता",
+          "text_hi": "External fragmentation नहीं होता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Internal fragmentation नहीं होता",
+          "text_hi": "Internal fragmentation नहीं होता",
+          "is_correct": true
+        }
+      },
+      "explanation": "Process के आकार के अनुसार जगह मिलने से internal fragmentation नहीं होता।",
+      "explanation_hi": "Process के आकार के अनुसार जगह मिलने से internal fragmentation नहीं होता।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Next fit किस strategy का परिवर्तित रूप है?",
+      "question_text_hi": "Next fit किस strategy का परिवर्तित रूप है?",
+      "options": {
+        "A": {
+          "text": "First fit",
+          "text_hi": "First fit",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Compaction",
+          "text_hi": "Compaction",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Worst fit",
+          "text_hi": "Worst fit",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Best fit",
+          "text_hi": "Best fit",
+          "is_correct": false
+        }
+      },
+      "explanation": "Next fit पिछली जगह से शुरू होने वाला first fit जैसा तरीका है।",
+      "explanation_hi": "Next fit पिछली जगह से शुरू होने वाला first fit जैसा तरीका है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "परीक्षा में कौन से numerical अक्सर आते हैं?",
+      "question_text_hi": "परीक्षा में कौन से numerical अक्सर आते हैं?",
+      "options": {
+        "A": {
+          "text": "disk केवल",
+          "text_hi": "disk केवल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "deadlock केवल",
+          "text_hi": "deadlock केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "First/Best/Worst fit के",
+          "text_hi": "First/Best/Worst fit के",
+          "is_correct": true
+        },
+        "D": {
+          "text": "CPU scheduling केवल",
+          "text_hi": "CPU scheduling केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "शिक्षक के अनुसार internal/external fragmentation और fit strategies के numerical आते हैं।",
+      "explanation_hi": "शिक्षक के अनुसार internal/external fragmentation और fit strategies के numerical आते हैं।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Fragmentation के बारे में कौन सा कथन सही है?",
+      "question_text_hi": "Fragmentation के बारे में कौन सा कथन सही है?",
+      "options": {
+        "A": {
+          "text": "External fragmentation में कुल खाली जगह पर्याप्त होते हुए भी process नहीं आ पाता",
+          "text_hi": "External fragmentation में कुल खाली जगह पर्याप्त होते हुए भी process नहीं आ पाता",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Fixed partition में external होता है",
+          "text_hi": "Fixed partition में external होता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Compaction internal fragmentation हटाता है",
+          "text_hi": "Compaction internal fragmentation हटाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Internal fragmentation में कुल जगह बिखरती है",
+          "text_hi": "Internal fragmentation में कुल जगह बिखरती है",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह external fragmentation की सही परिभाषा है।",
+      "explanation_hi": "यह external fragmentation की सही परिभाषा है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Partition का आकार 400K और process का आकार 350K हो तो internal fragmentation कितना होगा?",
+      "question_text_hi": "Partition का आकार 400K और process का आकार 350K हो तो internal fragmentation कितना होगा?",
+      "options": {
+        "A": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "B": {
+          "text": "50K",
+          "text_hi": "50K",
+          "is_correct": true
+        },
+        "C": {
+          "text": "750K",
+          "text_hi": "750K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "400K",
+          "text_hi": "400K",
+          "is_correct": false
+        }
+      },
+      "explanation": "Internal fragmentation = partition − process = 400K − 350K = 50K।",
+      "explanation_hi": "Internal fragmentation = partition − process = 400K − 350K = 50K।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Partition का आकार 600K और process का आकार 417K हो तो internal fragmentation कितना होगा?",
+      "question_text_hi": "Partition का आकार 600K और process का आकार 417K हो तो internal fragmentation कितना होगा?",
+      "options": {
+        "A": {
+          "text": "1017K",
+          "text_hi": "1017K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "417K",
+          "text_hi": "417K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "600K",
+          "text_hi": "600K",
+          "is_correct": false
+        },
+        "D": {
+          "text": "183K",
+          "text_hi": "183K",
+          "is_correct": true
+        }
+      },
+      "explanation": "Internal fragmentation = partition − process = 600K − 417K = 183K।",
+      "explanation_hi": "Internal fragmentation = partition − process = 600K − 417K = 183K।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Holes 100K और 50K हैं। 120K का process contiguous allocation में आ सकता है या नहीं (कुल 150K है)?",
+      "question_text_hi": "Holes 100K और 50K हैं। 120K का process contiguous allocation में आ सकता है या नहीं (कुल 150K है)?",
+      "options": {
+        "A": {
+          "text": "कभी-कभी",
+          "text_hi": "कभी-कभी",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हाँ",
+          "text_hi": "हाँ",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नहीं, क्योंकि कोई एक hole 120K का नहीं है",
+          "text_hi": "नहीं, क्योंकि कोई एक hole 120K का नहीं है",
+          "is_correct": true
+        }
+      },
+      "explanation": "Contiguous में process को एक ही अखंड hole चाहिए, कुल जोड़ काफी नहीं।",
+      "explanation_hi": "Contiguous में process को एक ही अखंड hole चाहिए, कुल जोड़ काफी नहीं।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Holes 100K और 50K हैं और 120K का process नहीं आ पा रहा, जबकि कुल 150K खाली है। इसका कारण क्या है?",
+      "question_text_hi": "Holes 100K और 50K हैं और 120K का process नहीं आ पा रहा, जबकि कुल 150K खाली है। इसका कारण क्या है?",
+      "options": {
+        "A": {
+          "text": "External fragmentation",
+          "text_hi": "External fragmentation",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Compaction",
+          "text_hi": "Compaction",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Swapping",
+          "text_hi": "Swapping",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Internal fragmentation",
+          "text_hi": "Internal fragmentation",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल जगह काफी है पर बिखरी हुई है, यही external fragmentation है।",
+      "explanation_hi": "कुल जगह काफी है पर बिखरी हुई है, यही external fragmentation है।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Compaction करने पर 100K और 50K के holes से क्या बनेगा?",
+      "question_text_hi": "Compaction करने पर 100K और 50K के holes से क्या बनेगा?",
+      "options": {
+        "A": {
+          "text": "कोई hole नहीं",
+          "text_hi": "कोई hole नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दो छोटे holes",
+          "text_hi": "दो छोटे holes",
+          "is_correct": false
+        },
+        "C": {
+          "text": "एक 150K का hole",
+          "text_hi": "एक 150K का hole",
+          "is_correct": true
+        },
+        "D": {
+          "text": "200K का hole",
+          "text_hi": "200K का hole",
+          "is_correct": false
+        }
+      },
+      "explanation": "Compaction से बिखरे holes एक बड़े hole में जुड़ जाते हैं।",
+      "explanation_hi": "Compaction से बिखरे holes एक बड़े hole में जुड़ जाते हैं।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Worst fit का तर्क क्या है?",
+      "question_text_hi": "Worst fit का तर्क क्या है?",
+      "options": {
+        "A": {
+          "text": "सबसे कम बचत हो",
+          "text_hi": "सबसे कम बचत हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "बड़े hole से कटने पर बचा हिस्सा भी उपयोगी रहे",
+          "text_hi": "बड़े hole से कटने पर बचा हिस्सा भी उपयोगी रहे",
+          "is_correct": true
+        },
+        "C": {
+          "text": "सबसे तेज़ खोज हो",
+          "text_hi": "सबसे तेज़ खोज हो",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई तर्क नहीं",
+          "text_hi": "कोई तर्क नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "सबसे बड़ा hole चुनने से अवशेष बड़ा रहता है, जो आगे काम आ सके।",
+      "explanation_hi": "सबसे बड़ा hole चुनने से अवशेष बड़ा रहता है, जो आगे काम आ सके।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Fixed partition में एक partition में कितने processes रह सकते हैं?",
+      "question_text_hi": "Fixed partition में एक partition में कितने processes रह सकते हैं?",
+      "options": {
+        "A": {
+          "text": "केवल एक",
+          "text_hi": "केवल एक",
+          "is_correct": true
+        },
+        "B": {
+          "text": "दो",
+          "text_hi": "दो",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "असीमित",
+          "text_hi": "असीमित",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर partition एक ही process के लिए होता है।",
+      "explanation_hi": "हर partition एक ही process के लिए होता है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1119,
+      "difficulty": "easy",
+      "question_text": "Memory के खाली और बिखरे टुकड़ों को क्या कहते हैं?",
+      "question_text_hi": "Memory के खाली और बिखरे टुकड़ों को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "text": "Frames",
+          "text_hi": "Frames",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Pages",
+          "text_hi": "Pages",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Segments",
+          "text_hi": "Segments",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Holes",
+          "text_hi": "Holes",
+          "is_correct": true
+        }
+      },
+      "explanation": "Variable partition में बिखरे खाली टुकड़े holes कहलाते हैं।",
+      "explanation_hi": "Variable partition में बिखरे खाली टुकड़े holes कहलाते हैं।"
+    }
+  ]
+}

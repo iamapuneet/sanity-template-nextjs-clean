@@ -1,0 +1,154 @@
+# Lecture 16: Loading, Linking, Address Binding, Swapping, Contiguous allocation (परिचय)
+# ---------------- EASY (50) ----------------
+E|Source code से चलने तक का सही क्रम कौन सा है?|Source code → Compiler → Object code → Linker → Executable → Loader → Memory|Source code → Loader → Compiler → Linker|Object code → Source code → Loader|Executable → Compiler → Linker|यह मानक क्रम है जिसमें compiler, linker और loader क्रमशः आते हैं।
+E|Compiler क्या बनाता है?|Source code से object code|Executable सीधे memory में|नया OS|नई फाइल सिस्टम|Compiler source code को object code में बदलता है।
+E|Linker का काम क्या है?|Object code और libraries को जोड़कर executable बनाना|प्रोग्राम को memory में लाना|source code लिखना|CPU चलाना|Linker कई object files और libraries को जोड़कर एक executable बनाता है।
+E|Loader का काम क्या है?|Executable को main memory में लाना|source code compile करना|libraries जोड़ना|फाइल मिटाना|Loader executable को चलाने के लिए main memory में रखता है।
+E|Static linking में libraries कब जुड़ती हैं?|Compile के समय, executable में|चलते समय|कभी नहीं|shutdown पर|Static linking में सारी libraries executable में पहले ही जोड़ दी जाती हैं।
+E|Static linking में executable file का आकार कैसा होता है?|बड़ा|छोटा|शून्य|बहुत छोटा|सारी libraries की कॉपी file में होने से file बड़ी होती है।
+E|Static linking में प्रोग्राम का चलना कैसा होता है?|तेज़|धीमा|असंभव|कभी-कभी|Libraries पहले से जुड़ी होने से चलते समय linking का खर्च नहीं होता।
+E|Dynamic linking में library कब जुड़ती है?|चलते समय (runtime)|compile के समय|कभी नहीं|boot के समय केवल|Dynamic linking में library execution के दौरान जुड़ती है।
+E|Dynamic linking का एक उदाहरण कौन सा है?|DLL|EXE|OBJ|TXT|Windows में DLL (Dynamic Link Library) dynamic linking का उदाहरण है।
+E|Dynamic linking में file का आकार कैसा होता है?|छोटा|बड़ा|शून्य|अनंत|Libraries file में नहीं, अलग रहती हैं, इसलिए file छोटी होती है।
+E|Dynamic linking का मुख्य लाभ क्या है?|Memory की बचत|कोई लाभ नहीं|file बड़ी होती है|धीमा नहीं होता|Libraries कई प्रोग्राम साझा करते हैं, इसलिए memory बचती है।
+E|Static loading में क्या होता है?|पूरा प्रोग्राम चलने से पहले ही memory में आ जाता है|routine आवश्यकता पर आती है|कुछ नहीं आता|केवल disk पर रहता है|Static loading में पूरा प्रोग्राम पहले ही load हो जाता है।
+E|Dynamic loading में क्या होता है?|Routine तभी load होती है जब उसे बुलाया जाए|पूरा प्रोग्राम पहले load होता है|कुछ load नहीं होता|केवल OS load होता है|Dynamic loading में routines आवश्यकता पड़ने पर load होती हैं।
+E|Dynamic loading का लाभ क्या है?|Memory की बचत (अप्रयुक्त routines load नहीं होतीं)|file बड़ी होती है|CPU रुकता है|कोई लाभ नहीं|जो routine कभी नहीं चली, वह memory नहीं घेरती।
+E|Address binding में program के पतों के साथ क्या किया जाता है?|Program के पतों को memory के वास्तविक पतों से जोड़ना|फाइलें जोड़ना|नेटवर्क जोड़ना|CPU जोड़ना|Binding में logical/symbolic पते physical पतों से बाँधे जाते हैं।
+E|Address binding कितने समयों पर हो सकती है?|तीन (compile, load, execution)|एक|दो|पाँच|Compile time, load time और execution time: तीन समय।
+E|Compile time binding में क्या बनता है?|Absolute code|Relocatable code|dynamic code|कोई नहीं|Memory की जगह पहले से पता हो तो absolute code बनता है।
+E|Compile time binding में जगह बदलने पर क्या करना पड़ता है?|दोबारा compile करना|कुछ नहीं|process रोकना|memory बढ़ाना|Absolute पते कंपाइल के समय तय होने से स्थान बदलने पर दोबारा compile चाहिए।
+E|Load time binding में कौन सा code बनता है?|Relocatable code|Absolute code|dynamic code|कोई नहीं|Relocatable code में पता load के समय बँधता है।
+E|Execution (run) time binding में पता कब बँधता है?|चलते समय|compile के समय|load के समय केवल|कभी नहीं|Execution time binding में पता प्रोग्राम चलते समय बँधता है।
+E|Run time binding में process क्या कर सकता है?|बीच में अपनी जगह बदल सकता है|कभी नहीं हिल सकता|समाप्त होता है|केवल disk पर रहता है|Run time binding में process memory में एक जगह से दूसरी जगह जा सकता है।
+E|Run time binding में कौन सा हार्डवेयर चाहिए?|MMU|GPU|DMA केवल|NIC|Runtime पर address बदलने के लिए MMU जरूरी है।
+E|Swapping क्या है?|Process को अस्थायी रूप से main memory से disk (backing store) में भेजना और वापस लाना|process मिटाना|process बनाना|CPU बदलना|Swapping में process memory और backing store के बीच भेजे जाते हैं।
+E|Swapping में 'swap out' शब्द का अर्थ क्या होता है?|Process को main memory से backing store में भेजना|process को memory में लाना|process मिटाना|process बनाना|Swap out में memory खाली करने के लिए process disk पर भेजा जाता है।
+E|Swapping में 'swap in' शब्द का अर्थ क्या होता है?|Process को backing store से main memory में वापस लाना|process को disk पर भेजना|process मिटाना|process रोकना|Swap in से process दोबारा memory में आता है।
+E|Backing store क्या है?|Disk (swap के लिए तेज़ secondary storage)|RAM|Cache|Register|Swapped-out processes backing store (disk) में रखे जाते हैं।
+E|Swapping का मुख्य लाभ क्या है?|कुल processes की संख्या RAM से अधिक चल सकती है|CPU तेज़ होता है|disk भरती है|कोई लाभ नहीं|Swapping से RAM की सीमा से अधिक processes को बारी-बारी चलाया जा सकता है।
+E|Contiguous allocation में हर process को क्या मिलता है?|Memory का एक ही लगातार हिस्सा|कई बिखरे हिस्से|कोई हिस्सा नहीं|disk का हिस्सा|Contiguous में process को एक अखंड (लगातार) खंड मिलता है।
+E|Contiguous allocation के कितने तरीके बताए गए हैं?|दो (Fixed और Variable partition)|एक|तीन|चार|Fixed partition और Variable partition।
+E|Fixed partition में क्या होता है?|Memory पहले से निश्चित आकार के partitions में बँटी होती है|partition हर बार बदलते हैं|कोई partition नहीं|केवल एक process|Fixed में partition का आकार पहले से तय होता है।
+E|Variable partition में क्या होता है?|Process के आकार के अनुसार partition बनता है|partition निश्चित रहता है|कोई partition नहीं|हमेशा समान आकार|Variable में आवश्यकता अनुसार partition बनाए जाते हैं।
+E|परीक्षा में सीधे क्या पूछा जाता है?|Static बनाम dynamic loading/linking का फर्क और binding के तीन समय|CPU का रंग|BIOS|कीबोर्ड|शिक्षक के अनुसार यही सीधे पूछे जाते हैं।
+E|'Run time binding में कौन सा हार्डवेयर चाहिए?' का उत्तर क्या है?|MMU|CPU|DMA|GPU|Run time binding के लिए MMU आवश्यक है।
+E|Linker द्वारा बनी फाइल को क्या कहते हैं?|Executable|Source|Object|Library|Linker का आउटपुट executable file होता है।
+E|Compiler द्वारा बनी फाइल को क्या कहते हैं?|Object code/file|Executable|Source|Library|Compiler के बाद object code मिलता है।
+E|Static linking किसके लिए सरल है?|Libraries को बिना बाहरी निर्भरता के साथ ले जाना|file को छोटा रखना|memory बचाना|library अपडेट करना|Static linking में सारी जरूरी libraries file में होती हैं।
+E|Dynamic linking में library अपडेट होने पर क्या लाभ है?|सभी प्रोग्राम नई library का उपयोग कर सकते हैं (दोबारा बनाए बिना)|कोई लाभ नहीं|सभी प्रोग्राम बंद हो जाते हैं|file बड़ी होती है|साझा library बदलने से सभी उपयोगकर्ता प्रोग्राम को लाभ मिलता है।
+E|Dynamic loading में 'routine' का क्या अर्थ है?|प्रोग्राम का एक कार्य/फंक्शन|एक फाइल|एक नेटवर्क|एक disk|Routine प्रोग्राम का एक कार्यात्मक हिस्सा है।
+E|कौन सी binding सबसे लचीली है?|Execution time|Compile time|Load time|कोई नहीं|Execution time binding में process बीच में अपनी जगह बदल सकता है।
+E|कौन सी binding सबसे कम लचीली है?|Compile time|Load time|Execution time|सभी समान|Compile time पर absolute address तय होने से स्थान बदलना कठिन है।
+E|Swapping के दौरान समय का मुख्य हिस्सा किसमें जाता है?|Disk transfer में|CPU गणना में|BIOS में|कीबोर्ड में|Swap समय में अधिकतर disk transfer time लगता है।
+E|Swap time किसके अनुपात में होता है?|Process के आकार के|process के नाम के|CPU की गति के केवल|process की उम्र के|बड़ा process अधिक डेटा ले जाता है, इसलिए swap समय अधिक होता है।
+E|Process को memory में कहाँ रखा जाए, यह कौन तय करता है?|OS (memory manager)|यूजर|BIOS|compiler|OS का memory management इसे तय करता है।
+E|Loader किसके पहले चलता है?|Process के execution से पहले|compile से पहले|linking से पहले|boot से पहले केवल|Loader execution से पहले executable को memory में लाता है।
+E|Linker के बिना क्या संभव नहीं?|कई object files/libraries को जोड़कर executable बनाना|compile करना|memory बाँटना|फाइल मिटाना|Linker ही एक से अधिक object modules को जोड़ता है।
+E|Object code क्या है?|Compiler का आउटपुट (मशीन code का रूप)|Source code|Executable|Library|Compile के बाद की मध्यवर्ती फाइल।
+E|Executable file क्या है?|वह फाइल जिसे चलाया जा सकता है|source code|object code केवल|library|Linker के बाद बनी चलने योग्य फाइल।
+E|DLL का पूरा नाम क्या है?|Dynamic Link Library|Direct Load Library|Data Link Library|Dual Link Loader|DLL = Dynamic Link Library।
+E|Relocatable code का अर्थ क्या है?|ऐसा code जिसकी जगह load के समय तय हो|ऐसा code जो हमेशा एक ही जगह रहे|ऐसा code जो चलता नहीं|ऐसा code जिसमें address नहीं|Relocatable code को memory में अलग-अलग स्थान पर रखा जा सकता है।
+E|Absolute code का अर्थ क्या है?|ऐसा code जिसमें पते निश्चित हैं|ऐसा code जिसकी जगह बदलती है|ऐसा code जो linking करता है|ऐसा code जो swapping करता है|Absolute code में पते compile के समय निश्चित हो जाते हैं।
+# ---------------- MEDIUM (50) ----------------
+M|40 MB के process को swap out करना है। disk की transfer rate 20 MB/s है और latency 8 ms है। swap out में कुल कितना समय लगेगा (ms में)?|2008|2000|2016|4016|Transfer time = 40/20 s = 2000 ms; कुल = transfer + latency = 2000 + 8 = 2008 ms।
+M|40 MB के एक process को swap out और फिर swap in किया जाता है। disk की transfer rate 50 MB/s है और latency 5 ms (प्रत्येक बार) है। कुल swap समय (ms में) क्या होगा?|1610|805|1600|1605|एक दिशा का समय = 800 + 5 = 805 ms; swap out + swap in = 2 × 805 = 1610 ms।
+M|100 MB के process को swap करने में transfer time (latency छोड़कर) कितना होगा यदि disk की rate 10 MB/s है (ms में)?|10000|20000|5000|1000|Transfer time = आकार / rate = 100/10 s = 10000 ms।
+M|200 MB के process को swap out करना है। disk की transfer rate 20 MB/s है और latency 10 ms है। swap out में कुल कितना समय लगेगा (ms में)?|10010|10000|10020|20020|Transfer time = 200/20 s = 10000 ms; कुल = transfer + latency = 10000 + 10 = 10010 ms।
+M|200 MB के एक process को swap out और फिर swap in किया जाता है। disk की transfer rate 40 MB/s है और latency 15 ms (प्रत्येक बार) है। कुल swap समय (ms में) क्या होगा?|10030|5015|10000|10015|एक दिशा का समय = 5000 + 15 = 5015 ms; swap out + swap in = 2 × 5015 = 10030 ms।
+M|40 MB के process को swap करने में transfer time (latency छोड़कर) कितना होगा यदि disk की rate 50 MB/s है (ms में)?|800|1600|400|2000|Transfer time = आकार / rate = 40/50 s = 800 ms।
+M|एक प्रोग्राम में कई library functions हैं पर उनमें से बहुत कम बार चलते हैं। मेमोरी बचाने के लिए कौन सी तकनीक उपयुक्त है?|Dynamic loading|Static loading|Static linking केवल|कोई नहीं|Dynamic loading में routine तभी लोड होती है जब उसे बुलाया जाए।
+M|कई प्रोग्राम एक ही library का उपयोग करते हैं। memory की बचत के लिए कौन सी linking उपयुक्त है?|Dynamic linking|Static linking|कोई नहीं|Compile-time linking|साझा library एक बार memory में रहकर कई प्रोग्राम को मिलती है।
+M|यदि प्रोग्राम को बिना किसी बाहरी library के कहीं भी ले जाकर चलाना हो, तो कौन सी linking बेहतर है?|Static linking|Dynamic linking|दोनों|कोई नहीं|Static linking में सारी जरूरी libraries executable में शामिल होती हैं।
+M|Compile time binding किस स्थिति में उपयुक्त है?|जब process की memory में जगह पहले से पता हो|जब process की जगह बदलती रहे|जब MMU हो|कभी नहीं|यह तभी उपयुक्त है जब process हमेशा एक ही स्थान पर चलेगा।
+M|Load time binding में process बीच में दूसरे स्थान पर जा सकता है या नहीं?|नहीं, एक बार बँधने के बाद नहीं|हाँ, कभी भी|केवल swapping में|हमेशा|Load time के बाद पता बँध जाता है, इसलिए बीच में स्थान नहीं बदलता।
+M|Execution time binding क्यों MMU पर निर्भर है?|हर memory reference पर address बदला जाना होता है|MMU केवल disk के लिए है|MMU compile करता है|कोई संबंध नहीं|Runtime पर हर पहुँच में रूपांतरण के लिए हार्डवेयर समर्थन चाहिए।
+M|कौन सी binding में relocation register का उपयोग होता है?|Execution time|Compile time|Load time केवल|कोई नहीं|Relocation register के जरिए runtime पर address बदले जाते हैं।
+M|Swapping में 'backing store' की क्या आवश्यकता है?|यह इतनी बड़ी और तेज़ होनी चाहिए कि सभी swapped processes की image रख सके|यह छोटी होनी चाहिए|यह CPU है|यह RAM है|Backing store में swapped-out processes की memory images सुरक्षित रखी जाती हैं।
+M|Process swap out हो चुका हो तो वह किस state में माना जाता है?|Suspended (memory से बाहर)|Running|Ready in RAM|Terminated|Swapped-out process memory से बाहर होता है, इसलिए suspended है।
+M|Swapping से किस scheduler का कार्य जुड़ा है?|Medium-term scheduler|Short-term scheduler|Long-term scheduler|Dispatcher|Medium-term scheduler swapping का कार्य करता है।
+M|Swapping का एक दुष्प्रभाव क्या हो सकता है?|Disk transfer के कारण समय का नुकसान|CPU तेज़ होना|memory बढ़ना|कोई नहीं|Swap in/out में disk का समय लगता है।
+M|Swapping अधिक होने पर सिस्टम पर क्या असर पड़ता है?|Performance घट सकती है|Performance बढ़ती है|कोई असर नहीं|CPU बंद|बार-बार swapping से disk I/O बढ़ता है।
+M|Swap समय का मुख्य घटक क्या है?|Transfer time (आकार/rate)|CPU time|BIOS time|boot time|Swap समय में मुख्यतः disk transfer समय गिना जाता है।
+M|Swap time को कम करने का एक तरीका क्या है?|केवल उपयोग की गई memory को swap करना|पूरा memory image हमेशा swap करना|disk धीमी करना|process बड़े करना|जितना कम डेटा ले जाना हो, swap समय उतना कम।
+M|Contiguous allocation का सबसे बड़ा दोष क्या है?|Fragmentation|तेज़ चलना|सरल होना|कोई नहीं|Contiguous allocation में fragmentation की समस्या आती है।
+M|Fixed partition में एक process के लिए partition उसके आकार से बड़ा होने पर बची जगह क्या कहलाती है?|Internal fragmentation|External fragmentation|Thrashing|Swapping|Partition के अंदर बचा अप्रयुक्त हिस्सा internal fragmentation है।
+M|Variable partition में process हटने के बाद छोटे-छोटे अलग-अलग खाली टुकड़े बनें तो वह क्या कहलाता है?|External fragmentation|Internal fragmentation|Thrashing|Paging|Partitions के बाहर बिखरे खाली टुकड़े external fragmentation हैं।
+M|Fixed partition की मुख्य सीमा क्या है?|Degree of multiprogramming partition की संख्या से सीमित रहती है|कोई सीमा नहीं|बहुत तेज़ है|memory बचाती है|कुल partitions जितने ही processes memory में रह सकते हैं।
+M|Variable partition का मुख्य लाभ क्या है?|Internal fragmentation नहीं (या बहुत कम)|External fragmentation नहीं|कोई लाभ नहीं|हमेशा तेज़|Process के आकार के अनुसार partition बनने से internal fragmentation नहीं होती।
+M|कौन सा कथन सही है? (Static linking)|सारी libraries compile के समय जुड़ जाती हैं|libraries runtime पर जुड़ती हैं|file छोटी होती है|memory की बचत होती है|यह static linking की परिभाषा है।
+M|कौन सा कथन सही है? (Dynamic linking)|Library चलते समय जुड़ती है और file छोटी रहती है|सारी libraries compile के समय जुड़ती हैं|file बड़ी होती है|कोई library नहीं होती|Dynamic linking में file छोटी और memory की बचत होती है।
+M|Static और dynamic loading में अंतर क्या है?|Static में पूरा प्रोग्राम पहले load होता है; dynamic में routine आवश्यकता पर|दोनों समान|dynamic में पूरा प्रोग्राम पहले|static में कुछ load नहीं|यही दोनों का मूल अंतर है।
+M|Loader और linker में सही मिलान कौन सा है?|Linker जोड़ता है; Loader memory में लाता है|Loader जोड़ता है; Linker memory में लाता है|दोनों compile करते हैं|दोनों memory मिटाते हैं|Linker जोड़ने का काम करता है और Loader memory में रखने का।
+M|Compile time पर absolute code बनने का क्या परिणाम है?|Process केवल निश्चित स्थान पर चल सकता है|Process कहीं भी चल सकता है|Process नहीं चलता|MMU जरूरी हो जाता है|Absolute address निश्चित जगह को दर्शाते हैं।
+M|Relocatable code का लाभ क्या है?|Process को load करते समय अलग-अलग जगह रखा जा सकता है|जगह हमेशा निश्चित रहती है|file बड़ी होती है|कोई लाभ नहीं|Load time पर सही आधार पता जोड़कर code को कहीं भी रखा जा सकता है।
+M|Execution time binding का एक लाभ क्या है?|Swapping के बाद process को दूसरे स्थान पर वापस लाया जा सकता है|Process हमेशा एक ही स्थान पर रहे|कोई हार्डवेयर नहीं चाहिए|file छोटी हो जाती है|Runtime binding में swap-in के बाद नया स्थान दिया जा सकता है।
+M|Swap in के बाद process को हर बार उसी जगह पर लाना कब आवश्यक होता है?|जब binding compile या load time पर हुई हो|जब binding run time पर हुई हो|कभी नहीं|हमेशा|Compile/load time binding में पते निश्चित होते हैं, इसलिए वही जगह चाहिए।
+M|Contiguous allocation में process का स्थान कैसे दर्शाया जाता है?|Base और limit से|नाम से|PID से|रंग से|Base (शुरुआत) और limit (आकार) से स्थान और सीमा बताई जाती है।
+M|कौन सी प्रक्रिया पहले होती है: linking या loading?|Linking|Loading|दोनों साथ|कोई क्रम नहीं|Executable बनने के लिए linking पहले होती है और loading बाद में।
+M|कौन सी तकनीक में प्रोग्राम का केवल जरूरी हिस्सा memory में रहता है?|Dynamic loading|Static loading|Static linking|कोई नहीं|Dynamic loading में केवल आवश्यक routines load होती हैं।
+M|Dynamic linking में प्रोग्राम में stub क्या करता है?|Library routine की खोज/बाइंडिंग का संकेत देता है|source code लिखता है|disk मिटाता है|CPU रोकता है|Stub छोटा code है जो सही library routine को खोजकर जोड़ने में सहायता करता है।
+M|Swap file या swap partition क्या है?|Disk का वह भाग जो swapping के लिए रखा गया है|RAM का भाग|cache|CPU का भाग|Swap space में swapped-out processes रखे जाते हैं।
+M|'Swap out' किस स्थिति में आम तौर पर होता है?|जब memory की कमी हो और low priority process हटाना हो|जब memory खाली हो|जब CPU बंद हो|कभी नहीं|Memory पर दबाव होने पर कुछ processes को backing store में भेजा जाता है।
+M|Roll out, roll in किसका दूसरा नाम है?|Priority आधारित swapping का|Paging का|Segmentation का|Linking का|कम priority process को swap out और उच्च priority को swap in करना roll out/roll in कहलाता है।
+M|कौन सा तर्क Swapping को सही ठहराता है?|RAM सीमित है पर processes अधिक हैं|RAM असीमित है|disk नहीं है|CPU नहीं है|सीमित RAM में अधिक processes चलाने के लिए swapping उपयोगी है।
+M|Process की I/O चल रही हो तो उसे swap out करना क्यों जोखिम भरा है?|I/O buffer उसकी memory में हो सकता है|कोई जोखिम नहीं|CPU बंद हो जाएगा|disk भर जाएगी|चल रही I/O के दौरान memory की स्थिति बदलने से डेटा गलत जगह जा सकता है।
+M|Executable बनाने के लिए सही आवश्यक क्रम कौन सा है?|Compile → Link|Link → Compile|Load → Compile|Execute → Link|पहले compile से object code बनता है, फिर linker उसे जोड़ता है।
+M|Memory management में relocation का क्या अर्थ है?|Process को memory में एक जगह से दूसरी जगह ले जाना|process मिटाना|process बनाना|CPU बदलना|Relocation में process के पते बदलकर उसे अलग स्थान पर रखा जाता है।
+M|Dynamic linking का एक नुकसान क्या है?|Library उपलब्ध न होने पर प्रोग्राम न चले|file बड़ी होती है|memory की बर्बादी|कोई नुकसान नहीं|Runtime पर library न मिले तो प्रोग्राम चलने में विफल हो सकता है।
+M|Static linking का एक नुकसान क्या है?|Executable बड़ी होती है और memory अधिक लगती है|file छोटी होती है|library की निर्भरता है|कोई नुकसान नहीं|हर प्रोग्राम में libraries की प्रति होने से आकार और memory बढ़ती है।
+M|Static loading का एक नुकसान क्या है?|अप्रयुक्त code भी memory में रहता है|memory बचती है|तेज़ चलता है|कोई नुकसान नहीं|पूरा प्रोग्राम load होने से अनावश्यक हिस्से भी memory घेरते हैं।
+M|Dynamic loading में routine पहले से memory में न हो तो पहली बार बुलाने पर क्या होता है?|Loader उसे memory में लाता है|प्रोग्राम बंद हो जाता है|कुछ नहीं होता|OS मिट जाता है|पहली बुलाहट पर loader routine को लाकर tables अद्यतन करता है।
+# ---------------- HARD (50) ----------------
+H|20 MB के process को swap out करना है। disk की transfer rate 25 MB/s है और latency 10 ms है। swap out में कुल कितना समय लगेगा (ms में)?|810|800|820|1620|Transfer time = 20/25 s = 800 ms; कुल = transfer + latency = 800 + 10 = 810 ms।
+H|10 MB के एक process को swap out और फिर swap in किया जाता है। disk की transfer rate 20 MB/s है और latency 5 ms (प्रत्येक बार) है। कुल swap समय (ms में) क्या होगा?|1010|505|1000|1005|एक दिशा का समय = 500 + 5 = 505 ms; swap out + swap in = 2 × 505 = 1010 ms।
+H|100 MB के process को swap करने में transfer time (latency छोड़कर) कितना होगा यदि disk की rate 20 MB/s है (ms में)?|5000|10000|2500|2000|Transfer time = आकार / rate = 100/20 s = 5000 ms।
+H|200 MB के process को swap out करना है। disk की transfer rate 10 MB/s है और latency 10 ms है। swap out में कुल कितना समय लगेगा (ms में)?|20010|20000|20020|40020|Transfer time = 200/10 s = 20000 ms; कुल = transfer + latency = 20000 + 10 = 20010 ms।
+H|50 MB के एक process को swap out और फिर swap in किया जाता है। disk की transfer rate 40 MB/s है और latency 10 ms (प्रत्येक बार) है। कुल swap समय (ms में) क्या होगा?|2520|1260|2500|2510|एक दिशा का समय = 1250 + 10 = 1260 ms; swap out + swap in = 2 × 1260 = 2520 ms।
+H|50 MB के process को swap करने में transfer time (latency छोड़कर) कितना होगा यदि disk की rate 50 MB/s है (ms में)?|1000|2000|500|2500|Transfer time = आकार / rate = 50/50 s = 1000 ms।
+H|कौन सी binding में कोई प्रोग्राम swap out के बाद दूसरे स्थान पर swap in हो सकता है?|Execution time binding|Compile time binding|Load time binding|इनमें से कोई नहीं|Execution time binding में address runtime पर बदले जाते हैं, इसलिए नया स्थान संभव है।
+H|कौन सी binding में सबसे कम हार्डवेयर समर्थन चाहिए?|Compile time|Load time|Execution time|तीनों समान|Compile time पर पते पहले से निश्चित होते हैं, इसलिए रनटाइम हार्डवेयर नहीं चाहिए।
+H|कौन सी binding में प्रोग्राम का code सबसे अधिक portable होता है?|Execution time (या relocatable)|Compile time|कोई नहीं|सभी समान|Relocatable/run time binding वाला code अलग-अलग स्थानों पर चलाया जा सकता है।
+H|10 MB के process को swap out करना है, disk की transfer rate 50 MB/s है। transfer time (ms में) क्या होगा?|200|500|50|20|10/50 s = 0.2 s = 200 ms।
+H|swap out + swap in दोनों के लिए, 10 MB के process और 50 MB/s rate पर कुल transfer time (ms में, latency छोड़कर) क्या होगा?|400|200|800|100|हर दिशा में 200 ms; कुल 2 × 200 = 400 ms।
+H|कौन सी स्थिति में swap का समय सबसे अधिक होगा?|बड़ा process और धीमी disk|छोटा process और तेज़ disk|छोटा process और धीमी disk|बड़ा process और तेज़ disk|Swap time = आकार/rate, इसलिए बड़ा आकार और कम rate में समय अधिक।
+H|Static linking और dynamic loading का संयोजन कैसे संभव है?|Libraries compile में जुड़ें पर routines बुलाने पर load हों|यह संभव नहीं|केवल हार्डवेयर पर|केवल OS में|दोनों अलग विषय हैं; linking जुड़ाव का समय बताती है और loading memory में लाने का समय।
+H|कौन सा कथन गलत है? (Linking और loading के बारे में)|Dynamic linking में executable बड़ी होती है|Dynamic linking में memory की बचत होती है|Static linking में file बड़ी होती है|Dynamic loading में routine बुलाने पर load होती है|Dynamic linking में executable छोटी होती है; पहला कथन गलत है।
+H|कौन सा विकल्प 'Process चलते समय अपनी जगह बदल सकता है' के लिए सही binding बताता है?|Execution time binding|Compile time|Load time|कोई नहीं|यही गुण run time binding का है।
+H|Executable बन जाने के बाद उसे कौन memory में रखता है?|Loader|Compiler|Linker|Assembler|Loader executable को main memory में लाता है।
+H|'Source code → Compiler → Object code → Linker → Executable → Loader → Memory' में कौन सा चरण पहले जरूरी है, ताकि linker काम कर सके?|Compiler का object code बनाना|Loader का चलना|प्रोग्राम का चलना|memory का भरना|Linker का इनपुट object code है, जो compiler बनाता है।
+H|Swapping के बिना 4 processes (प्रत्येक 3 MB) 10 MB RAM में चलाने की कोशिश पर क्या होगा?|एक process memory में नहीं आ पाएगा|सब आ जाएँगे|RAM बढ़ जाएगी|CPU तेज़ होगा|कुल आवश्यकता 12 MB है, जबकि RAM 10 MB है; एक process बाहर रहेगा।
+H|चार processes (प्रत्येक 3 MB) हैं और RAM केवल 10 MB है। Swapping से क्या संभव है?|सभी processes बारी-बारी से चल सकते हैं|कोई process नहीं चलेगा|RAM बढ़ेगी|CPU घटेगा|Swapping से कुछ processes disk में रखकर बारी-बारी चलाया जा सकता है।
+H|Contiguous allocation में 'लगातार' का अर्थ क्या है?|Process के सभी bytes memory में एक अखंड क्षेत्र में|Process के bytes बिखरे हुए|Process disk पर|Process का नाम|Contiguous का अर्थ है कि process का पूरा कोड एक सतत क्षेत्र में रहता है।
+H|Fixed partition में process का आकार partition से बड़ा हो तो क्या होगा?|वह उस partition में नहीं आ सकता|वह स्वतः फैल जाएगा|partition बढ़ जाएगा|CPU बंद होगा|निश्चित partition में बड़े process का समावेश संभव नहीं।
+H|Variable partition में external fragmentation हटाने का एक तरीका क्या है?|Compaction|Swapping केवल|Paging केवल|कोई नहीं|Compaction से खाली टुकड़े जोड़कर एक बड़ा खाली क्षेत्र बनाया जाता है।
+H|Compaction किस binding में संभव है?|Execution time binding|Compile time binding|Load time binding|किसी में नहीं|Compaction में processes हिलाए जाते हैं, इसलिए runtime relocation चाहिए।
+H|कौन सा विकल्प compile-time और run-time binding की सही तुलना करता है?|Compile में absolute address, run में MMU से runtime translation|दोनों समान|compile में MMU चाहिए|run में MMU नहीं|Compile time पर पते निश्चित हैं, जबकि run time पर MMU से बदले जाते हैं।
+H|Linker के बारे में कौन सा तथ्य सही है?|Linker object modules को जोड़कर executable बनाता है|Linker प्रोग्राम को memory में रखता है|Linker source code compile करता है|Linker address बदलता है केवल|यह linker की परिभाषा है: कई object modules और libraries को जोड़कर एक executable बनाना।
+H|Loader के बारे में कौन सा तथ्य सही है?|Loader executable को memory में लाता है|Loader libraries जोड़ता है|Loader compile करता है|Loader process मिटाता है|यह loader की परिभाषा है: executable को main memory में लाकर चलने योग्य बनाना।
+H|Dynamic linking में एक ही library को साझा करने वाले दो processes की memory उपयोग में क्या बचत होती है?|Library की एक ही प्रति memory में रहती है|दोनों की अपनी प्रति रहती है|कोई बचत नहीं|memory बढ़ती है|साझा library एक बार load होकर दोनों उपयोग करते हैं।
+H|कौन सी स्थिति Static linking को Dynamic linking से बेहतर बनाती है?|जब प्रोग्राम को बिना बाहरी निर्भरता के अलग से चलाना हो|जब memory बचानी हो|जब file छोटी रखनी हो|कभी नहीं|Static linking में अलग से library की जरूरत नहीं होती।
+H|कौन सी स्थिति Dynamic loading को Static loading से बेहतर बनाती है?|जब बहुत से routines कम ही उपयोग होते हों|जब सभी routines हमेशा उपयोग हों|जब memory असीमित हो|कभी नहीं|अप्रयुक्त routines को memory में लाने से बचा जाता है।
+H|Swapping के समय process की state किसमें सुरक्षित रखी जाती है?|PCB और memory image (backing store में)|केवल disk|केवल RAM|केवल registers|Swap out के समय memory image backing store में जाती है और PCB में स्थिति रहती है।
+H|यदि backing store की गति बढ़ाई जाए तो swap समय पर क्या असर होगा?|घटेगा|बढ़ेगा|कोई असर नहीं|शून्य होगा|Transfer rate बढ़ने पर swap समय घटता है।
+H|यदि process का आकार दोगुना हो जाए तो swap समय कितना हो जाएगा (rate स्थिर)?|दोगुना|आधा|समान|चौगुना|Transfer time आकार के समानुपाती है।
+H|यदि disk की transfer rate दोगुनी हो जाए और process का आकार स्थिर रहे, तो swap समय कितना हो जाएगा?|आधा|दोगुना|समान|चौगुना|Transfer time rate के व्युत्क्रमानुपाती है।
+H|Process के आकार को 4 गुना और rate को 2 गुना करने पर swap समय कितना हो जाएगा?|दोगुना|आधा|चौगुना|समान|समय = आकार/rate, इसलिए 4/2 = 2 गुना।
+H|Static linking, dynamic linking, static loading, dynamic loading में से किनमें 'चलते समय' कुछ जुड़ता/आता है?|Dynamic linking और dynamic loading|Static linking और static loading|केवल static linking|केवल static loading|Dynamic दोनों रूपों में कार्य runtime पर होता है।
+H|Loader के बिना क्या संभव नहीं है?|Executable का main memory में आकर चलना|source लिखना|compile करना|फाइल बनाना|Execution के लिए loader की आवश्यकता है।
+H|Address binding का सबसे लचीला रूप होने पर भी क्या अतिरिक्त लागत है?|MMU जैसा हार्डवेयर समर्थन|कोई लागत नहीं|compile की लागत|memory बढ़ना|Execution time binding हार्डवेयर समर्थन पर निर्भर है।
+H|कौन सा विकल्प सही है? Contiguous allocation में process को memory में एक ही 'अखंड' खंड क्यों दिया जाता है?|Base+limit जैसे सरल हार्डवेयर से सुरक्षा और रूपांतरण संभव हो|क्योंकि disk सरल है|क्योंकि CPU तेज़ है|कोई कारण नहीं|एक अखंड खंड में base और limit से सरल रूपांतरण और protection हो जाते हैं।
+H|कौन सा कथन परीक्षा के लिए महत्वपूर्ण है?|Run time binding के लिए MMU आवश्यक है|Compile time binding के लिए MMU आवश्यक है|Load time binding के लिए MMU आवश्यक है|कोई binding MMU नहीं चाहती|यह तथ्य शिक्षक ने परीक्षा के लिए दोहराया है।
+M|Swapping में process को memory से हटाते समय उसकी कौन सी जानकारी backing store में जाती है?|Process की memory image|केवल उसका नाम|केवल PID|कुछ नहीं|Swap out में process की पूरी memory image backing store में लिखी जाती है।
+M|कौन सी binding में program को load करते समय आधार (base) पता जोड़ा जाता है?|Load time binding|Compile time binding|Execution time binding|कोई नहीं|Load time binding में relocatable code का पता load के समय बाँधा जाता है।
+H|कौन सी binding में MMU के बिना भी process सही चल सकता है?|Compile time और load time|केवल execution time|कोई नहीं|सभी में MMU चाहिए|पते पहले ही बँध जाने पर runtime translation की जरूरत नहीं पड़ती।
+H|Static linking के बाद library में बग सुधार आने पर प्रोग्राम को क्या करना पड़ता है?|दोबारा link करके नया executable बनाना|कुछ नहीं|OS बदलना|CPU बदलना|Library की प्रति executable में समाई होती है, इसलिए सुधार के लिए दोबारा link करना पड़ता है।
+H|Dynamic linking में library का नया संस्करण आने पर सामान्यतः क्या होता है?|प्रोग्राम को दोबारा बनाए बिना नई library उपयोग हो सकती है|प्रोग्राम को दोबारा compile करना पड़ता है|प्रोग्राम मिट जाता है|कोई बदलाव नहीं|Library अलग फाइल होने से बदलना सरल है।
+H|Dynamic loading के लिए OS के विशेष समर्थन की आवश्यकता क्यों नहीं मानी जाती?|यह प्रोग्रामर की जिम्मेदारी है कि वह प्रोग्राम को इस प्रकार बनाए|क्योंकि यह असंभव है|क्योंकि CPU करता है|क्योंकि disk करती है|Dynamic loading को प्रोग्राम डिज़ाइन से लागू किया जाता है, OS केवल सहायक libraries देता है।
+H|Swapping में 'ready' और 'running' processes में से किसे आमतौर पर पहले swap out किया जाता है?|कम priority वाला या blocked process|चल रहा process|सबसे अधिक priority वाला|कोई नहीं|चल रहे या उच्च priority processes को सामान्यतः memory में रखा जाता है।
+H|Swapping समय में latency और transfer समय में से कौन आकार पर निर्भर है?|Transfer time|Latency|दोनों|कोई नहीं|Latency निश्चित होती है; transfer time डेटा की मात्रा पर निर्भर है।
+H|20 MB के process का एक बार swap out, 100 MB/s rate पर, बिना latency के कितने ms लेगा?|200|20|100|2000|20/100 s = 0.2 s = 200 ms।
+H|50 MB का process और 25 MB/s rate पर swap out + swap in (latency छोड़कर) में कुल कितने ms लगेंगे?|4000|2000|1000|8000|एक दिशा 50/25 = 2 s = 2000 ms; दोनों दिशाएँ 4000 ms।
+H|Compile-time binding में प्रोग्राम को दूसरी जगह चलाने के लिए क्या आवश्यक है?|दोबारा compile|कुछ नहीं|MMU|swap|Absolute पते कंपाइल के समय तय होते हैं, इसलिए जगह बदलने पर दोबारा compile चाहिए।
+H|Dynamic loading, dynamic linking और swapping में से कौन memory उपयोग को सीधे कम करने के साधन हैं?|तीनों किसी न किसी रूप में|केवल swapping|केवल linking|कोई नहीं|Dynamic loading, dynamic linking और swapping तीनों memory की बचत या अधिक processes चलाने में सहायक हैं।
+H|Linker और loader के कार्य किस क्रम में होते हैं?|पहले linker, फिर loader|पहले loader, फिर linker|एक साथ|कोई क्रम नहीं|Executable बनाने के बाद ही उसे memory में लोड किया जा सकता है।

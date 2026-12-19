@@ -1,0 +1,154 @@
+# Lecture 5: शेड्यूलर्स और शेड्यूलिंग के शब्द
+# ---------------- EASY (50) ----------------
+E|Long-term scheduler का दूसरा नाम क्या है?|Job scheduler|CPU scheduler|Swapper|Dispatcher|Long-term scheduler को job scheduler कहा जाता है।
+E|Medium-term scheduler का दूसरा नाम क्या है?|Swapper|Job scheduler|CPU scheduler|Loader|Medium-term scheduler processes को swap in/out करने के कारण swapper कहलाता है।
+E|Short-term scheduler का दूसरा नाम क्या है?|CPU scheduler|Job scheduler|Swapper|Linker|Short-term scheduler ready queue से CPU के लिए process चुनता है, इसलिए CPU scheduler कहलाता है।
+E|कौन सा scheduler disk (New) से jobs को Ready queue में लाता है?|Long-term scheduler|Short-term scheduler|Medium-term scheduler|Dispatcher|Job pool से processes को memory की ready queue में लाना long-term scheduler का काम है।
+E|Degree of multiprogramming को कौन सा scheduler नियंत्रित करता है?|Long-term scheduler|Short-term scheduler|Dispatcher|Compiler|Long-term scheduler तय करता है कि memory में कितने processes एक साथ रहें।
+E|Degree of multiprogramming का अर्थ क्या है?|एक समय पर main memory में मौजूद processes की संख्या|CPU की संख्या|फाइलों की संख्या|यूजरों की संख्या|यह main memory में एक साथ मौजूद processes की संख्या है।
+E|Ready queue से एक process चुनकर Running में कौन भेजता है?|Short-term scheduler|Long-term scheduler|Medium-term scheduler|BIOS|Ready queue से चयन short-term scheduler करता है।
+E|Process को swap out और swap in कौन सा scheduler करता है?|Medium-term scheduler|Short-term scheduler|Long-term scheduler|Loader|Suspend/resume या swapping का काम medium-term scheduler का है।
+E|तीनों schedulers में सबसे अधिक बार कौन सा चलता है?|Short-term scheduler|Long-term scheduler|Medium-term scheduler|सभी बराबर|Short-term scheduler हर कुछ मिलीसेकंड में चलता है।
+E|तीनों schedulers में सबसे कम बार कौन सा चलता है?|Long-term scheduler|Short-term scheduler|Medium-term scheduler|सभी बराबर|Long-term scheduler कम बार (सेकंड-मिनट के अंतराल में) चलता है।
+E|Short-term scheduler को तेज़ क्यों होना चाहिए?|क्योंकि वह बहुत बार चलता है|क्योंकि वह कम बार चलता है|क्योंकि उसे डिस्क चाहिए|क्योंकि वह BIOS है|बार-बार चलने के कारण उसका ओवरहेड कम होना चाहिए।
+E|Thrashing क्या है?|Degree of multiprogramming बहुत बढ़ने पर CPU utilization का अचानक गिर जाना|CPU का तेज़ चलना|RAM का बढ़ना|डिस्क का भरना|अत्यधिक processes से सिस्टम का अधिकतर समय पेजिंग/स्वैपिंग में चला जाता है।
+E|Thrashing में सिस्टम का अधिकतर समय किसमें जाता है?|Paging/swapping में|गणना में|इंटरनेट में|प्रिंटिंग में|Page faults बढ़ने से सिस्टम पेजिंग में ही व्यस्त रहता है।
+E|Thrashing के लिए सामान्यतः किसे जिम्मेदार माना जाता है?|Long-term scheduler (बहुत अधिक multiprogramming)|Short-term scheduler|Compiler|Linker|बहुत अधिक processes admit करने वाला long-term scheduler ज़िम्मेदार माना जाता है।
+E|Thrashing का एक प्रमुख कारण क्या है?|बहुत अधिक degree of multiprogramming और कम main memory|अधिक CPU speed|बहुत बड़ी हार्ड डिस्क|कम processes|कम मेमोरी में अधिक processes होने से हर process को कम frames मिलते हैं।
+E|Thrashing का समाधान क्या है?|Degree of multiprogramming घटाना|Processes बढ़ाना|CPU घटाना|RAM घटाना|Processes घटाने या RAM बढ़ाने से thrashing कम होती है।
+E|Thrashing रोकने के लिए medium-term scheduler क्या कर सकता है?|कुछ processes को suspend करना|नए processes जोड़ना|CPU बंद करना|RAM मिटाना|कुछ processes swap out करने से बचे processes को पर्याप्त मेमोरी मिलती है।
+E|Degree of multiprogramming बढ़ाने पर CPU utilization शुरू में कैसा होता है?|बढ़ता है|घटता है|शून्य रहता है|अपरिवर्तित|एक सीमा तक अधिक processes होने से CPU idle कम रहता है और utilization बढ़ता है।
+E|Thrashing शुरू होने पर CPU utilization कैसा हो जाता है?|तेजी से गिर जाता है|तेजी से बढ़ जाता है|स्थिर रहता है|100% हो जाता है|Peak के बाद utilization अचानक बहुत गिर जाता है।
+E|Process ID (PID) क्या होता है?|Process की अद्वितीय पहचान संख्या|CPU का नाम|फाइल का नाम|RAM का पता|हर process की अलग पहचान संख्या PID कहलाती है।
+E|Process के attributes में कौन सा शामिल है?|Program counter|BIOS version|मॉनिटर का आकार|कीबोर्ड की भाषा|PID, state, program counter, priority, registers आदि process attributes हैं।
+E|Process का program counter क्या बताता है?|अगला execute होने वाला instruction|process का नाम|फाइल का आकार|मेमोरी की कुल क्षमता|PC अगले निर्देश का पता रखता है।
+E|Arrival Time (AT) किसे कहते हैं?|Process के Ready queue में आने का समय|process के खत्म होने का समय|CPU पर चाहिए कुल समय|पहली बार CPU मिलने का समय|AT = process के Ready queue में पहुँचने का समय।
+E|Burst Time (BT) किसे कहते हैं?|Process को CPU पर चाहिए कुल समय|process के आने का समय|process के खत्म होने का समय|I/O का समय|BT = CPU execution के लिए आवश्यक कुल समय।
+E|Completion Time (CT) किसे कहते हैं?|Process के समाप्त होने का समय|process के आने का समय|CPU बर्स्ट|प्रतीक्षा समय|CT वह समय है जब process पूरा होकर समाप्त होता है।
+E|Turnaround Time (TAT) का सूत्र क्या है?|CT − AT|CT + AT|BT − AT|CT − BT|TAT = Completion Time − Arrival Time।
+E|Waiting Time (WT) का सूत्र क्या है?|TAT − BT|TAT + BT|CT − AT|BT − AT|WT = Turnaround Time − Burst Time।
+E|Response Time का सूत्र क्या है?|पहली बार CPU मिलने का समय − AT|CT − AT|TAT − BT|CT − BT|Response time = जब पहली बार CPU मिला − Arrival Time।
+E|Waiting Time का अर्थ क्या है?|Process ready queue में CPU के इंतजार में जितना समय बिताता है|process के कुल चलने का समय|I/O का समय|process के बनने का समय|Waiting time ready queue में बिताया कुल इंतजार समय है।
+E|Throughput का अर्थ क्या है?|प्रति इकाई समय में पूरे हुए processes की संख्या|CPU की गति|मेमोरी का आकार|प्रतीक्षा समय|Throughput = प्रति यूनिट समय में पूरे होने वाले processes की संख्या।
+E|CPU scheduling का मुख्य उद्देश्य क्या है?|Ready queue से तय करना कि कौन सा process CPU पर जाए|फाइल बनाना|मेमोरी भरना|BIOS चलाना|CPU scheduling तय करता है कि ready processes में किसे CPU मिलेगा।
+E|CPU scheduling algorithm किसके द्वारा चलाया जाता है?|Short-term scheduler|Long-term scheduler|Medium-term scheduler|Loader|CPU scheduling short-term scheduler का काम है।
+E|कौन सा algorithm CPU scheduling का उदाहरण है?|FCFS|FIFO page replacement केवल|Banker's|Paging|FCFS (First Come First Serve) CPU scheduling का सबसे सरल algorithm है।
+E|FCFS का पूरा नाम क्या है?|First Come First Serve|Fast Computer Fast Service|First CPU First Slot|Fixed Cycle First Scheduling|FCFS = First Come First Serve।
+E|SJF का पूरा नाम क्या है?|Shortest Job First|Shortest Job Final|Simple Job First|Short Job Fast|SJF = Shortest Job First।
+E|SRTF का पूरा नाम क्या है?|Shortest Remaining Time First|Short Real Time First|Shortest Run Time Final|Simple Remaining Task First|SRTF = Shortest Remaining Time First (SJF का preemptive रूप)।
+E|Round Robin में हर process को क्या मिलता है?|निश्चित time quantum|असीमित समय|कोई समय नहीं|केवल I/O|Round Robin में प्रत्येक process को बारी-बारी से निश्चित time quantum मिलता है।
+E|Scheduler कब चलता है? (सही विकल्प चुनें)|Process के Running से Wait में जाने पर|BIOS अपडेट होने पर|कीबोर्ड बदलने पर|प्रिंटर चलने पर|Running से Wait, Running से Ready, Wait से Ready या process के terminate होने पर scheduling का निर्णय होता है।
+E|CPU scheduling में 'ready queue' किसे कहते हैं?|CPU की प्रतीक्षा करने वाले processes की कतार|I/O की प्रतीक्षा वाली कतार|समाप्त processes की कतार|डिस्क पर जॉब की कतार|CPU के लिए तैयार processes ready queue में होते हैं।
+E|Dispatcher क्या करता है?|Scheduler द्वारा चुने गए process को CPU का नियंत्रण सौंपता है|processes चुनता है|फाइल बनाता है|BIOS चलाता है|Dispatcher चुने हुए process को CPU देता है (context switch सहित)।
+E|Scheduler और dispatcher में से process का चयन कौन करता है?|Scheduler|Dispatcher|Loader|Linker|चयन scheduler करता है, dispatcher केवल CPU सौंपता है।
+E|Scheduling की शब्दावली में 'dispatch latency' किसे कहते हैं?|एक process को रोककर दूसरे को शुरू करने में लगा समय|I/O समय|बूट समय|प्रिंट समय|Dispatcher को process बदलने में जो समय लगता है उसे dispatch latency कहते हैं।
+E|CPU scheduling criteria में अधिकतम (maximize) क्या किया जाता है?|CPU utilization और throughput|Waiting time|Turnaround time|Response time|CPU utilization और throughput बढ़ाने की कोशिश होती है।
+E|CPU scheduling criteria में न्यूनतम (minimize) क्या किया जाता है?|Waiting time, turnaround time और response time|Throughput|CPU utilization|Degree of multiprogramming|इन तीनों समयों को कम रखना वांछित होता है।
+E|I/O-bound process अधिकतर समय किसमें बिताता है?|I/O में|CPU गणना में|बूटिंग में|स्वैपिंग में|I/O-bound process का अधिकांश समय I/O कार्यों में जाता है।
+E|CPU-bound process अधिकतर समय किसमें बिताता है?|CPU गणना में|I/O में|प्रतीक्षा में|बूट में|CPU-bound process अधिकतर समय गणना में लगाता है।
+E|Process attributes में 'priority' क्या है?|Process का महत्व/प्राथमिकता स्तर|process का आकार|process का नाम|process का रंग|Priority scheduling में किसे पहले CPU मिले, यह तय करती है।
+E|Process के attributes में किस प्रकार की जानकारी शामिल है?|खोली हुई फाइलें और उपयोग हुए devices|केवल कीबोर्ड|केवल प्रिंट|केवल BIOS|Process से जुड़ी फाइलों, devices और memory की जानकारी भी attributes में आती है।
+E|कौन सा scheduler 'multiprogramming की मात्रा' पर सबसे अधिक असर डालता है?|Long-term scheduler|Short-term scheduler|Dispatcher|Compiler|Memory में कितने processes आएँ, यह long-term scheduler तय करता है।
+E|Preemptive scheduling में OS क्या कर सकता है?|चलते process से CPU वापस ले सकता है|process को कभी नहीं रोकता|CPU बंद करता है|BIOS बदलता है|Preemptive में चल रहे process को रोककर CPU किसी और को दिया जा सकता है।
+# ---------------- MEDIUM (50) ----------------
+M|किसी process का AT = 2, BT = 5 और CT = 12 है। उसका Turnaround Time कितना है?|10|7|5|14|TAT = CT − AT = 12 − 2 = 10।
+M|किसी process का AT = 2, BT = 5 और CT = 12 है। उसका Waiting Time कितना है?|5|10|7|3|TAT = 12 − 2 = 10, इसलिए WT = TAT − BT = 10 − 5 = 5।
+M|किसी process का AT = 0, BT = 4 और CT = 9 है। उसका Waiting Time कितना है?|5|9|4|13|TAT = 9 − 0 = 9, WT = 9 − 4 = 5।
+M|किसी process का AT = 3, BT = 6 और CT = 20 है। उसका Turnaround Time कितना होगा?|17|23|14|11|TAT = CT − AT = 20 − 3 = 17।
+M|किसी process का AT = 3, BT = 6 और CT = 20 है। उसका Waiting Time कितना होगा?|11|17|14|9|TAT = 17 और WT = 17 − 6 = 11।
+M|किसी process का AT = 5 है और उसे पहली बार CPU समय 9 पर मिला। उसका Response Time कितना है?|4|9|14|5|Response time = पहली बार CPU मिलने का समय − AT = 9 − 5 = 4।
+M|किसी process का TAT = 15 और BT = 6 है। उसका Waiting Time कितना है?|9|21|15|6|WT = TAT − BT = 15 − 6 = 9।
+M|किसी process का WT = 7 और BT = 3 है। उसका TAT कितना होगा?|10|4|21|7|TAT = WT + BT = 7 + 3 = 10।
+M|किसी process का CT = 25 और TAT = 18 है। उसका Arrival Time कितना है?|7|43|18|25|AT = CT − TAT = 25 − 18 = 7।
+M|तीन processes के TAT क्रमशः 10, 6 और 14 हैं। औसत TAT कितना है?|10|9|11|12|(10 + 6 + 14)/3 = 30/3 = 10।
+M|तीन processes के WT क्रमशः 0, 4 और 8 हैं। औसत WT कितना है?|4|3|6|12|(0 + 4 + 8)/3 = 12/3 = 4।
+M|FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8) हैं। P3 का Completion Time कितना होगा?|16|8|13|5|P1: 0–5, P2: 5–8, P3: 8–16, इसलिए P3 का CT = 16।
+M|FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8) हैं। P2 का Waiting Time कितना है?|4|3|5|7|P2 का CT = 8, TAT = 8 − 1 = 7 और WT = 7 − 3 = 4।
+M|FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8) हैं। औसत Turnaround Time लगभग कितना है?|8.67|7.33|9.5|5.33|TAT = 5, 7, 14; औसत = 26/3 ≈ 8.67।
+M|FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8) हैं। औसत Waiting Time लगभग कितना है?|3.33|4.67|5.33|2.5|WT = 0, 4, 6; औसत = 10/3 ≈ 3.33।
+M|FCFS में P1 (AT 0, BT 4), P2 (AT 1, BT 3), P3 (AT 2, BT 1), P4 (AT 3, BT 2)। P4 का Completion Time कितना है?|10|8|7|4|क्रम P1 0–4, P2 4–7, P3 7–8, P4 8–10; इसलिए P4 का CT = 10।
+M|FCFS में P1 (AT 0, BT 4), P2 (AT 1, BT 3), P3 (AT 2, BT 1), P4 (AT 3, BT 2)। औसत Waiting Time कितना है?|3.25|2.5|4.5|5|WT = 0, 3, 5, 5; औसत = 13/4 = 3.25।
+M|FCFS में P1 (AT 0, BT 4), P2 (AT 1, BT 3), P3 (AT 2, BT 1), P4 (AT 3, BT 2)। औसत Turnaround Time कितना है?|5.75|4.5|6.25|3.25|TAT = 4, 6, 6, 7; औसत = 23/4 = 5.75।
+M|P1 (AT 0, BT 2) और P2 (AT 5, BT 3) FCFS में चलते हैं। CPU कितनी देर idle रहेगा?|3 इकाई|0 इकाई|5 इकाई|2 इकाई|P1 समय 2 पर पूरा होता है और P2 समय 5 पर आता है, इसलिए 5 − 2 = 3 इकाई CPU idle रहता है।
+M|FCFS में P1 (AT 0, BT 2) और P2 (AT 5, BT 3) हैं। P2 का Completion Time कितना होगा?|8|5|10|3|P2 समय 5 पर आकर 3 इकाई चलता है, इसलिए CT = 8।
+M|FCFS में P1 (AT 2, BT 4), P2 (AT 0, BT 3), P3 (AT 1, BT 2) हैं। निष्पादन का क्रम क्या होगा?|P2, P3, P1|P1, P2, P3|P3, P2, P1|P1, P3, P2|FCFS में आने के क्रम से सेवा मिलती है: AT 0 (P2), AT 1 (P3), AT 2 (P1)।
+M|FCFS में P1 (AT 2, BT 4), P2 (AT 0, BT 3), P3 (AT 1, BT 2) के लिए P1 का Waiting Time कितना है?|3|0|2|7|P2: 0–3, P3: 3–5, P1: 5–9; P1 का TAT = 9 − 2 = 7, WT = 7 − 4 = 3।
+M|कौन सा scheduler 'balanced mix of I/O-bound और CPU-bound processes' चुनने में अहम भूमिका निभाता है?|Long-term scheduler|Short-term scheduler|Dispatcher|Loader|Long-term scheduler जॉब पूल से अच्छा मिश्रण चुनकर memory में लाता है।
+M|यदि degree of multiprogramming बहुत कम है, तो सबसे अधिक संभावित समस्या क्या होगी?|CPU idle समय बढ़ना|Thrashing|Deadlock|Context switch बढ़ना|कम processes के कारण सब I/O में हों तो CPU के पास चलाने को कुछ नहीं रहता।
+M|CPU utilization बनाम degree of multiprogramming का ग्राफ कैसा दिखता है?|पहले बढ़ता है, एक शिखर के बाद तेजी से गिरता है|हमेशा बढ़ता है|हमेशा घटता है|सीधी रेखा|Peak तक utilization बढ़ता है और उसके बाद thrashing के कारण तेजी से गिर जाता है।
+M|Thrashing में हर process को कम memory मिलने से क्या बढ़ जाता है?|Page faults|Cache hit|CPU speed|Throughput|कम frames मिलने से बार-बार page fault होते हैं।
+M|Long-term scheduler कौन सी queue/pool से काम करता है?|Job pool (डिस्क पर)|Ready queue|Device queue|Cache|Long-term scheduler डिस्क पर रखे job pool से processes को memory में लाता है।
+M|कौन सा scheduler time-sharing सिस्टम में अक्सर नहीं होता या न्यूनतम होता है?|Long-term scheduler|Short-term scheduler|Dispatcher|Interrupt handler|Time-sharing में नई processes सीधे memory में आ जाती हैं, इसलिए long-term scheduler कम या न्यूनतम होता है।
+M|Medium-term scheduler के उपयोग से degree of multiprogramming पर क्या असर होता है?|घट सकता है (processes swap out करके)|हमेशा बढ़ता है|अपरिवर्तित रहता है|शून्य हो जाता है|Swapping से कुछ processes memory से हटते हैं और degree of multiprogramming घटती है।
+M|Dispatcher का काम कौन सा नहीं है?|Ready queue से process चुनना|Context switch करना|User mode में जाना|User program में सही स्थान पर कूदना|Process चुनना scheduler का काम है, dispatcher का नहीं।
+M|Scheduler और dispatcher में सही संबंध क्या है?|Scheduler चुनता है, dispatcher CPU सौंपता है|Dispatcher चुनता है, scheduler सौंपता है|दोनों एक ही हैं|दोनों केवल I/O करते हैं|चयन scheduler और नियंत्रण सौंपना dispatcher का काम है।
+M|Preemptive scheduling में scheduler किन परिस्थितियों में भी चल सकता है?|Running → Ready और Wait → Ready पर भी|केवल process terminate होने पर|केवल boot पर|कभी नहीं|Preemptive में Running → Ready और Wait → Ready जैसे संक्रमणों पर भी CPU का पुनर्वितरण हो सकता है।
+M|Non-preemptive scheduling में scheduling निर्णय कब लिया जाता है?|जब process Wait में जाए या समाप्त हो|हर quantum पर|नया उच्च-प्राथमिकता process आने पर|कभी नहीं|Non-preemptive में process स्वयं CPU छोड़े (I/O के लिए या समाप्ति पर) तभी निर्णय होता है।
+M|CPU utilization का अर्थ क्या है?|CPU कितने प्रतिशत समय व्यस्त रहता है|CPU कितना गर्म है|CPU की कीमत|CPU की संख्या|CPU utilization उस अनुपात को दर्शाता है जितने समय CPU उपयोगी कार्य में लगा रहा।
+M|कौन सा मापदंड 'interactive systems' के लिए सबसे महत्वपूर्ण है?|Response time|Throughput|CPU utilization केवल|Turnaround time|Interactive सिस्टम में यूजर को तुरंत प्रतिक्रिया मिलना सबसे जरूरी है।
+M|Batch सिस्टम में मुख्यतः किसे बढ़ाने पर ध्यान दिया जाता है?|Throughput|Response time|Dispatch latency|Thrashing|Batch में अधिक jobs पूरे करना (throughput) प्राथमिकता है।
+M|कौन सा संयोजन सही है?|TAT = CT − AT; WT = TAT − BT|TAT = CT + AT; WT = TAT + BT|TAT = AT − CT; WT = BT − TAT|TAT = BT − AT; WT = CT − BT|मानक सूत्र: TAT = CT − AT और WT = TAT − BT।
+M|यदि किसी process को Ready queue में आते ही CPU मिल जाए, तो उसका Response Time क्या होगा?|0|1|BT के बराबर|AT के बराबर|पहली बार CPU मिलने का समय = AT होने पर Response time = AT − AT = 0।
+M|एक process का Waiting Time शून्य हो तो उसका TAT कितना होगा?|BT के बराबर|AT के बराबर|शून्य|CT के बराबर|WT = 0 होने पर TAT = WT + BT = BT।
+M|Context (process attributes) में 'CPU registers' की जानकारी क्यों रखी जाती है?|ताकि process रुकने के बाद वहीं से फिर चल सके|ताकि हार्डवेयर बदल सके|ताकि RAM बढ़े|ताकि BIOS चले|Registers की स्थिति सहेजने से process रुकने के बाद वहीं से दोबारा शुरू हो सकता है।
+M|कौन सी जानकारी process के attributes में नहीं आती?|मॉनिटर का रिज़ॉल्यूशन|Process ID|Program counter|Memory की जानकारी|मॉनिटर का रिज़ॉल्यूशन process के attributes का हिस्सा नहीं है।
+M|Swapping का मुख्य उद्देश्य क्या है?|Memory खाली करना या degree of multiprogramming नियंत्रित करना|CPU तेज़ करना|नेटवर्क बढ़ाना|फाइलें मिटाना|Swapping से memory का बेहतर उपयोग और processes की संख्या का नियंत्रण होता है।
+M|Thrashing होने पर सबसे प्रभावी तत्काल उपाय कौन सा है?|कुछ processes को suspend/swap out करना|और processes जोड़ना|CPU की गति बढ़ाना|क्वांटम बढ़ाना|Processes घटाने से शेष processes को पर्याप्त memory मिल जाती है।
+M|CPU-bound processes अधिक हों और I/O-bound कम हों, तो ready queue की स्थिति कैसी होगी?|लंबी हो सकती है और I/O devices कम व्यस्त रहेंगे|हमेशा खाली|कोई CPU नहीं|कोई device नहीं|CPU-bound processes CPU की प्रतीक्षा में ready queue में अधिक रहते हैं, जबकि I/O कम उपयोग होता है।
+M|एक सिस्टम में degree of multiprogramming 8 है। इसका अर्थ क्या है?|Memory में एक साथ 8 processes हैं|8 CPU हैं|8 यूजर हैं|8 फाइलें हैं|यह main memory में मौजूद processes की संख्या है।
+M|Turnaround Time में किन-किन का समय जुड़ता है?|इंतजार, CPU execution और I/O आदि सब|केवल CPU execution|केवल I/O|केवल प्रतीक्षा|TAT, process के आने से समाप्त होने तक का कुल समय है।
+M|Throughput को कैसे मापा जाता है?|कुल पूरे हुए processes ÷ कुल समय|कुल समय ÷ कुल processes|कुल BT − कुल AT|कुल WT × कुल TAT|Throughput = पूरे हुए processes की संख्या / कुल समय।
+M|10 processes 50 इकाई समय में पूरे हुए। Throughput कितना है?|0.2 process प्रति इकाई समय|5 प्रति इकाई समय|0.5 प्रति इकाई समय|50|10/50 = 0.2 processes प्रति इकाई समय।
+M|कौन सा scheduler 'suspend और resume' से जुड़ा है?|Medium-term scheduler|Short-term scheduler|Dispatcher|Loader|Suspend/resume (swapping) medium-term scheduler का कार्य है।
+M|Scheduling algorithm की गुणवत्ता किससे जाँची जाती है?|Waiting time, turnaround time, response time, throughput जैसे मापदंडों से|मॉनिटर के रंग से|कीबोर्ड के आकार से|BIOS के नाम से|ये मापदंड बताते हैं कि algorithm कितना कुशल और निष्पक्ष है।
+# ---------------- HARD (50) ----------------
+H|FCFS में P1 (AT 0, BT 7), P2 (AT 2, BT 4), P3 (AT 4, BT 1), P4 (AT 5, BT 4) हैं। औसत Turnaround Time कितना है?|8.75|7.5|9.25|6.5|CT = 7, 11, 12, 16; TAT = 7, 9, 8, 11; औसत = 35/4 = 8.75।
+H|उसी तरह के FCFS में P1 (AT 0, BT 7), P2 (AT 2, BT 4), P3 (AT 4, BT 1), P4 (AT 5, BT 4) का औसत Waiting Time कितना है?|4.75|3.5|5.25|6|WT = 0, 5, 7, 7; औसत = 19/4 = 4.75।
+H|FCFS में P1 (AT 0, BT 3), P2 (AT 2, BT 6), P3 (AT 4, BT 4), P4 (AT 6, BT 5), P5 (AT 8, BT 2) हैं। P5 का Waiting Time कितना है?|10|12|7|20|P5 का CT = 20, TAT = 20 − 8 = 12 और WT = 12 − 2 = 10।
+H|FCFS में P1 (AT 0, BT 3), P2 (AT 2, BT 6), P3 (AT 4, BT 4), P4 (AT 6, BT 5), P5 (AT 8, BT 2) हैं। औसत Turnaround Time कितना है?|8.6|9.4|7.2|10|TAT = 3, 7, 9, 12, 12; औसत = 43/5 = 8.6।
+H|FCFS में P1 (AT 0, BT 3), P2 (AT 2, BT 6), P3 (AT 4, BT 4), P4 (AT 6, BT 5), P5 (AT 8, BT 2) हैं। औसत Waiting Time कितना है?|4.6|3.8|5.4|6.2|WT = 0, 1, 5, 7, 10; औसत = 23/5 = 4.6।
+H|तीन processes P1 (BT 6), P2 (BT 2), P3 (BT 4) सभी AT = 0 पर आए। FCFS में क्रम P1, P2, P3 है। औसत Waiting Time कितना है?|4.67|2.67|6|3.33|WT = 0, 6, 8; औसत = 14/3 ≈ 4.67।
+H|उन्हीं तीन processes (BT 6, 2, 4; सभी AT = 0) को यदि सबसे छोटे BT से चलाया जाए (क्रम P2, P3, P1), तो औसत Waiting Time कितना होगा?|2.67|4.67|6|3.33|WT = 0, 2, 6; औसत = 8/3 ≈ 2.67। यह FCFS (4.67) से कम है।
+H|तीन processes (सभी AT = 0) के BT 6, 2, 4 हैं। FCFS (क्रम 6, 2, 4) में औसत WT 4.67 और सबसे छोटा पहले (क्रम 2, 4, 6) में 2.67 आता है। इससे Convoy Effect के बारे में क्या निष्कर्ष निकलता है?|लंबा job आगे होने पर छोटे jobs का औसत इंतजार बढ़ गया|छोटा job आगे होने पर इंतजार बढ़ा|दोनों में इंतजार समान|CPU idle बढ़ा|लंबा process पहले चलने से छोटे processes को देर तक रुकना पड़ता है, जो convoy effect है।
+H|एक process का AT = 0, CPU burst = 4, I/O = 3 और कुल CT = 15 है। उसने Ready queue में कितना समय प्रतीक्षा की (WT = TAT − CPU − I/O)?|8|11|15|4|TAT = 15, और WT = 15 − 4 − 3 = 8 (ready queue में इंतजार का समय)।
+H|5 processes सभी AT = 0 पर हैं, प्रत्येक BT = 3। FCFS में औसत Waiting Time कितना होगा?|6|9|3|7.5|CT = 3, 6, 9, 12, 15; WT = 0, 3, 6, 9, 12; औसत = 30/5 = 6।
+H|उन्हीं 5 processes (सभी AT = 0, BT = 3) का FCFS में औसत Turnaround Time कितना है?|9|6|3|12|TAT = 3, 6, 9, 12, 15; औसत = 45/5 = 9।
+H|n समान processes हैं, सभी AT = 0 और BT = b। FCFS में औसत Waiting Time का सूत्र क्या है?|b(n − 1)/2|b(n + 1)/2|bn|b/n|WT = 0, b, 2b, …, (n−1)b; औसत = b(n−1)/2।
+H|6 समान processes हैं, सभी AT = 0 और BT = 4। FCFS में औसत Waiting Time कितना है?|10|14|12|8|b(n − 1)/2 = 4 × 5/2 = 10।
+H|6 समान processes हैं, सभी AT = 0 और BT = 4। FCFS में औसत Turnaround Time कितना है?|14|10|12|24|औसत TAT = औसत WT + BT = 10 + 4 = 14 (सूत्र b(n + 1)/2 = 4 × 7/2 = 14)।
+H|Short-term scheduler हर 100 ms में चलता है और निर्णय लेने में 10 ms लगते हैं। scheduling का ओवरहेड लगभग कितना है?|9.09%|10%|11%|1%|ओवरहेड = 10/(100 + 10) = 10/110 ≈ 9.09%।
+H|CPU utilization 20% है और paging disk 97.7% व्यस्त है। OS को क्या करना चाहिए?|Degree of multiprogramming घटाना|Degree of multiprogramming बढ़ाना|CPU बदलना|कुछ नहीं|कम CPU utilization के साथ अत्यधिक paging थ्रैशिंग का संकेत है; processes घटाने चाहिए।
+H|CPU utilization 15% है पर paging disk लगभग निष्क्रिय है। long-term scheduler के लिए उपयुक्त कदम क्या है?|और processes जोड़ना (degree of multiprogramming बढ़ाना)|processes घटाना|swap बढ़ाना|CPU घटाना|Paging कम है और CPU कम व्यस्त, इसलिए CPU को व्यस्त रखने हेतु processes बढ़ाए जा सकते हैं।
+H|CPU utilization 95% है और paging disk 90% व्यस्त है। यह स्थिति किस ओर संकेत करती है?|सिस्टम कुशलता से CPU उपयोग कर रहा है पर paging भी भारी है; thrashing का खतरा हो सकता है|CPU idle है|मेमोरी खाली है|नेटवर्क खराब है|बहुत अधिक paging के साथ भी utilization अधिक है; अधिक processes जोड़ने पर thrashing हो सकता है।
+H|Thrashing का मूल कारण निम्न में से किस वाक्य में सबसे सही है?|Processes को उनके working set जितनी frames न मिलना|CPU का बहुत तेज़ होना|हार्ड डिस्क का बड़ा होना|BIOS का पुराना होना|जब processes को कार्यशील सेट (working set) जितनी frames नहीं मिलतीं, लगातार page fault होते हैं।
+H|कौन सा उपाय Thrashing रोकने में सबसे कम उपयुक्त है?|CPU utilization कम दिखने पर और processes जोड़ना|RAM बढ़ाना|कुछ processes को suspend करना|Working set के अनुसार frames देना|Thrashing में CPU utilization कम होने पर भी processes जोड़ने से स्थिति और बिगड़ती है।
+H|Scheduler कब निर्णय लेता है यदि केवल (1) Running → Wait और (2) process termination पर ही निर्णय हो? यह किस प्रकार की scheduling है?|Non-preemptive|Preemptive|Round Robin|Priority preemptive|यदि केवल प्रक्रिया स्वयं CPU छोड़े तभी निर्णय हो तो यह non-preemptive है।
+H|CPU scheduling के संक्रमण: (1) Running → Wait (2) Running → Ready (3) Wait → Ready (4) Terminate। इनमें से कितनी स्थितियाँ non-preemptive scheduling में scheduling निर्णय ट्रिगर करती हैं?|2 (1 और 4)|1|3|4|Non-preemptive में केवल Running → Wait और Terminate पर निर्णय होता है।
+H|CPU scheduling की चार स्थितियाँ हैं: (1) Running → Wait (2) Running → Ready (3) Wait → Ready (4) process का terminate होना। Preemptive scheduling में इनमें से कौन सी स्थितियाँ निर्णय ट्रिगर कर सकती हैं?|चारों|केवल 1|केवल 1 और 4|केवल 2|Preemptive में Running → Ready और Wait → Ready सहित सभी चार स्थितियों में निर्णय हो सकता है।
+H|10 context switches प्रति सेकंड होते हैं और प्रत्येक switch में 2 ms लगते हैं। प्रति सेकंड ओवरहेड कितना है?|20 ms (2%)|2 ms (0.2%)|200 ms (20%)|100 ms (10%)|10 × 2 ms = 20 ms प्रति 1000 ms, यानी 2%।
+H|कथन: (A) WT हमेशा TAT से कम या बराबर होता है (B) Response Time हमेशा WT से अधिक होता है। कौन सा सही है?|केवल A|केवल B|दोनों|कोई नहीं|WT = TAT − BT ≤ TAT, इसलिए A सही है; Response time ≤ WT (पहली बार CPU मिलने तक का समय) होता है, इसलिए B गलत है।
+H|Non-preemptive FCFS में किसी process का Response Time और Waiting Time के बीच संबंध क्या है?|दोनों बराबर होते हैं|Response time अधिक होता है|Waiting time शून्य होता है|दोनों हमेशा शून्य होते हैं|Non-preemptive और बिना I/O के FCFS में process पहली बार मिलने पर पूरा चलता है, इसलिए RT = WT।
+H|यदि किसी process में AT = 4, पहली बार CPU समय 10 पर मिला, CT = 18 और BT = 8 है, तो उसका WT और Response Time क्रमशः क्या हैं?|WT = 6, RT = 6|WT = 14, RT = 6|WT = 10, RT = 4|WT = 6, RT = 14|TAT = 18 − 4 = 14, WT = 14 − 8 = 6 और RT = 10 − 4 = 6।
+H|तीन processes का औसत Waiting Time 5 है और उनके Burst Times का योग 24 है। औसत Turnaround Time कितना होगा?|13|8|29|19|औसत TAT = औसत WT + औसत BT = 5 + 24/3 = 5 + 8 = 13।
+H|चार processes का औसत Turnaround Time 12 और BT का योग 20 है। औसत Waiting Time कितना है?|7|8|12|17|औसत BT = 20/4 = 5, इसलिए औसत WT = 12 − 5 = 7।
+H|P1 (AT 0, BT 4), P2 (AT 6, BT 2) FCFS में हैं। P2 का Waiting Time कितना है और CPU कितनी देर idle रहेगा?|WT = 0, idle = 2|WT = 2, idle = 0|WT = 0, idle = 0|WT = 4, idle = 2|P1 समय 4 पर पूरा होता है और P2 समय 6 पर आता है; 2 इकाई CPU idle रहता है और P2 को तुरंत CPU मिलता है, इसलिए WT = 0।
+H|तीन schedulers में से किसकी विफलता से memory में बहुत अधिक CPU-bound processes भर जाने पर I/O devices कम उपयोग हो सकते हैं?|Long-term scheduler (मिश्रण का चयन)|Short-term scheduler|Dispatcher|Medium-term scheduler|Job mix चुनना long-term scheduler की जिम्मेदारी है; असंतुलित मिश्रण से संसाधन अपर्याप्त उपयोग होते हैं।
+H|किस स्थिति में long-term scheduler नए process को admit करना रोक सकता है?|Degree of multiprogramming की सीमा पहुँच जाने पर|CPU idle होने पर|BIOS चलने पर|यूजर लॉगआउट पर|सीमा पर पहुँच जाने पर नया process सीमा से अधिक memory मांगेगा।
+H|OS में 'swap space' का संबंध किस scheduler से है?|Medium-term scheduler|Short-term scheduler|Dispatcher|Long-term scheduler|Swapped-out processes का स्थान swap space होता है और swapping medium-term scheduler का काम है।
+H|तीन schedulers में से किसका ओवरहेड सबसे अधिक संवेदनशील (कम होना चाहिए) है?|Short-term scheduler|Long-term scheduler|Medium-term scheduler|तीनों बराबर|Short-term scheduler बार-बार चलता है, इसलिए उसका ओवरहेड कम रखना जरूरी है।
+H|P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8) FCFS में हैं। P3 का Response Time कितना है?|6|14|8|0|P3 को CPU समय 8 पर मिलता है, इसलिए RT = 8 − 2 = 6।
+H|P1 (AT 0, BT 4), P2 (AT 1, BT 3), P3 (AT 2, BT 1), P4 (AT 3, BT 2) FCFS में हैं। सबसे अधिक Waiting Time किसका है?|P3 और P4 दोनों (5)|P2 (3)|P1 (0)|केवल P4 (7)|WT = 0, 3, 5, 5; इसलिए P3 और P4 दोनों का सबसे अधिक WT 5 है।
+H|एक process का CT = 30, BT = 10 और WT = 12 है। उसका AT क्या है?|8|18|20|2|TAT = WT + BT = 22; AT = CT − TAT = 30 − 22 = 8।
+H|एक process का AT = 5, WT = 7 और BT = 9 है। उसका CT क्या होगा (बिना I/O)?|21|16|14|9|TAT = WT + BT = 16; CT = AT + TAT = 5 + 16 = 21।
+H|Thrashing के संदर्भ में 'working set' का अर्थ क्या है?|Process द्वारा हाल में उपयोग किए गए pages का समूह|CPU की कार्य-सूची|फाइलों का समूह|डिवाइस की सूची|Working set वे pages हैं जिन्हें process निकट अतीत में सक्रिय रूप से उपयोग कर रहा है।
+H|Medium-term scheduler का सबसे उपयुक्त उपयोग कब होता है?|मेमोरी पर दबाव अधिक हो और कुछ processes को अस्थायी रूप से हटाना हो|CPU बंद हो|BIOS चले|नेटवर्क टूटे|मेमोरी की कमी में कुछ processes को swap out करके सिस्टम को स्थिर किया जाता है।
+H|कौन सा कथन Scheduler और Loader/Linker के बारे में सही है?|Scheduler CPU आवंटन तय करता है, loader/linker प्रोग्राम को चलने योग्य बनाते हैं|तीनों समान हैं|Linker CPU चुनता है|Loader process चुनता है|Scheduling CPU/process के चयन से और loader/linker प्रोग्राम को मेमोरी में लाने/जोड़ने से संबंधित हैं।
+H|कौन सी स्थिति 'convoy effect' को जन्म दे सकती है?|एक लंबा CPU-bound process पहले चले और कई छोटे processes उसके पीछे इंतजार करें|सभी processes समान BT के हों और AT = 0|सभी processes एक साथ I/O में हों|कोई process न हो|लंबे job के पीछे छोटे jobs का रुकना convoy effect है।
+H|तीन processes P1 (AT 0, BT 24), P2 (AT 0, BT 3), P3 (AT 0, BT 3) हैं। FCFS में (क्रम P1, P2, P3) औसत Waiting Time कितना है?|17|3|13|5|WT = 0, 24, 27; औसत = 51/3 = 17।
+H|उन्हीं processes (BT 24, 3, 3; AT 0) का क्रम P2, P3, P1 हो तो औसत Waiting Time कितना होगा?|3|17|9|13|WT = 0, 3, 6; औसत = 9/3 = 3। यह लंबे job के पीछे रुकने की तुलना में बहुत कम है।
+H|P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8) FCFS में Throughput (कुल 16 इकाई समय में) कितना होगा?|3/16 process प्रति इकाई|1/16|3|16/3|तीनों processes 16 इकाई समय में पूरे हुए, इसलिए throughput = 3/16।
+H|सिस्टम में CPU 100 इकाई में 40 इकाई idle रहा। CPU utilization कितना है?|60%|40%|100%|0%|Utilization = (100 − 40)/100 = 60%।
+H|10 processes 200 इकाई में पूरे हुए और CPU 50 इकाई idle रहा। Throughput और CPU utilization क्रमशः क्या हैं?|0.05 प्रति इकाई; 75%|0.5 प्रति इकाई; 25%|0.05 प्रति इकाई; 25%|0.5 प्रति इकाई; 75%|Throughput = 10/200 = 0.05; Utilization = 150/200 = 75%।
+H|FCFS में किसी process का Waiting Time अधिकतम कब होगा (समान BT मानें)?|जब वह कतार में सबसे अंत में हो|जब वह सबसे आगे हो|जब वह बीच में हो|जब AT शून्य हो|क्रम में अंतिम process को सबसे अधिक पीछे प्रतीक्षा करनी पड़ती है।
+H|कौन सा परिणाम 'long-term scheduler की ज्यादा सक्रियता' से जुड़ा है?|Degree of multiprogramming में वृद्धि और संभावित thrashing|CPU speed में वृद्धि|कैश hit में वृद्धि|RAM का घटना|अधिक processes admit होने से memory दबाव बढ़ता है और thrashing संभव होता है।
+H|किस स्थिति में Scheduler को 'Wait → Ready' पर चलना चाहिए?|जब preemptive scheduling में नया ready process वर्तमान से अधिक प्राथमिक हो|जब कोई process न हो|जब कंप्यूटर बंद हो|जब BIOS चले|Preemptive में Wait → Ready पर आया process वर्तमान को हटाने लायक हो सकता है।

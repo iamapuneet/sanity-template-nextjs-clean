@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 10: Process Synchronization – Medium Practice (50 प्रश्न)",
+  "slug": "os-lec-10-process-synchronization-medium",
+  "description": "Process Synchronization पर Medium स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "medium",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1112,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "साझा variable count = 5 है। P1 count++ और P2 count-- एक-एक बार चलाते हैं। सही क्रमिक निष्पादन (बिना interleaving) में अंतिम count क्या होगा?",
+      "question_text_hi": "साझा variable count = 5 है। P1 count++ और P2 count-- एक-एक बार चलाते हैं। सही क्रमिक निष्पादन (बिना interleaving) में अंतिम count क्या होगा?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": true
+        }
+      },
+      "explanation": "+1 और −1 मिलकर शून्य हो जाते हैं, इसलिए 5 रहता है।",
+      "explanation_hi": "+1 और −1 मिलकर शून्य हो जाते हैं, इसलिए 5 रहता है।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "साझा variable count = 5 है और P1 count++ तथा P2 count-- को बिना synchronization चलाते हैं। race condition में अंतिम मान क्या हो सकते हैं?",
+      "question_text_hi": "साझा variable count = 5 है और P1 count++ तथा P2 count-- को बिना synchronization चलाते हैं। race condition में अंतिम मान क्या हो सकते हैं?",
+      "options": {
+        "A": {
+          "text": "केवल 4",
+          "text_hi": "केवल 4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4, 5 या 6",
+          "text_hi": "4, 5 या 6",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल 5",
+          "text_hi": "केवल 5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल 6",
+          "text_hi": "केवल 6",
+          "is_correct": false
+        }
+      },
+      "explanation": "Interleaving के कारण lost update से 4, 5 या 6 में से कोई मान आ सकता है।",
+      "explanation_hi": "Interleaving के कारण lost update से 4, 5 या 6 में से कोई मान आ सकता है।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "दो processes एक साझा variable x = 0 को एक-एक बार x = x + 1 से बढ़ाते हैं। synchronization के बिना अंतिम x के संभावित मान क्या हैं?",
+      "question_text_hi": "दो processes एक साझा variable x = 0 को एक-एक बार x = x + 1 से बढ़ाते हैं। synchronization के बिना अंतिम x के संभावित मान क्या हैं?",
+      "options": {
+        "A": {
+          "text": "1 या 2",
+          "text_hi": "1 या 2",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल 1",
+          "text_hi": "केवल 1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0 या 3",
+          "text_hi": "0 या 3",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल 2",
+          "text_hi": "केवल 2",
+          "is_correct": false
+        }
+      },
+      "explanation": "यदि दोनों एक साथ पुराना मान पढ़ें तो एक अद्यतन खो जाता है, इसलिए 1 या 2।",
+      "explanation_hi": "यदि दोनों एक साथ पुराना मान पढ़ें तो एक अद्यतन खो जाता है, इसलिए 1 या 2।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "दो processes एक साझा variable x = 0 को सही mutual exclusion के साथ एक-एक बार x = x + 1 से बढ़ाते हैं। अंतिम x क्या होगा?",
+      "question_text_hi": "दो processes एक साझा variable x = 0 को सही mutual exclusion के साथ एक-एक बार x = x + 1 से बढ़ाते हैं। अंतिम x क्या होगा?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        },
+        "D": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        }
+      },
+      "explanation": "Mutual exclusion से दोनों अद्यतन क्रम से होते हैं, इसलिए x = 2।",
+      "explanation_hi": "Mutual exclusion से दोनों अद्यतन क्रम से होते हैं, इसलिए x = 2।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Bank खाते में ₹1000 हैं और दो ATM एक साथ ₹200-₹200 निकालते हैं (बिना synchronization)। race condition से बैलेंस क्या हो सकता है?",
+      "question_text_hi": "Bank खाते में ₹1000 हैं और दो ATM एक साथ ₹200-₹200 निकालते हैं (बिना synchronization)। race condition से बैलेंस क्या हो सकता है?",
+      "options": {
+        "A": {
+          "text": "हमेशा ₹600",
+          "text_hi": "हमेशा ₹600",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हमेशा ₹0",
+          "text_hi": "हमेशा ₹0",
+          "is_correct": false
+        },
+        "C": {
+          "text": "₹800 (एक अद्यतन खो गया) या ₹600",
+          "text_hi": "₹800 (एक अद्यतन खो गया) या ₹600",
+          "is_correct": true
+        },
+        "D": {
+          "text": "हमेशा ₹1000",
+          "text_hi": "हमेशा ₹1000",
+          "is_correct": false
+        }
+      },
+      "explanation": "यदि दोनों ने पुराना बैलेंस ₹1000 पढ़ा तो अंतिम मान ₹800 हो सकता है; सही क्रम में ₹600।",
+      "explanation_hi": "यदि दोनों ने पुराना बैलेंस ₹1000 पढ़ा तो अंतिम मान ₹800 हो सकता है; सही क्रम में ₹600।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Critical section की समस्या में कौन सी शर्त सुनिश्चित करती है कि एक समय पर केवल एक process अंदर हो?",
+      "question_text_hi": "Critical section की समस्या में कौन सी शर्त सुनिश्चित करती है कि एक समय पर केवल एक process अंदर हो?",
+      "options": {
+        "A": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Aging",
+          "text_hi": "Aging",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Progress",
+          "text_hi": "Progress",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Bounded waiting",
+          "text_hi": "Bounded waiting",
+          "is_correct": false
+        }
+      },
+      "explanation": "एक समय में एक ही process अंदर रहने की गारंटी mutual exclusion है।",
+      "explanation_hi": "एक समय में एक ही process अंदर रहने की गारंटी mutual exclusion है।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "किसी solution में processes हमेशा के लिए अंदर जाने से रोके जा सकते हैं, भले ही section खाली हो। कौन सी शर्त टूटी?",
+      "question_text_hi": "किसी solution में processes हमेशा के लिए अंदर जाने से रोके जा सकते हैं, भले ही section खाली हो। कौन सी शर्त टूटी?",
+      "options": {
+        "A": {
+          "text": "Race condition",
+          "text_hi": "Race condition",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Aging",
+          "text_hi": "Aging",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Progress",
+          "text_hi": "Progress",
+          "is_correct": true
+        }
+      },
+      "explanation": "Section खाली होने पर भी प्रवेश न मिलना progress की शर्त का उल्लंघन है।",
+      "explanation_hi": "Section खाली होने पर भी प्रवेश न मिलना progress की शर्त का उल्लंघन है।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "किसी solution में एक process बार-बार प्रवेश करता है और दूसरा सदा प्रतीक्षा करता है। कौन सी शर्त टूटी?",
+      "question_text_hi": "किसी solution में एक process बार-बार प्रवेश करता है और दूसरा सदा प्रतीक्षा करता है। कौन सी शर्त टूटी?",
+      "options": {
+        "A": {
+          "text": "Progress",
+          "text_hi": "Progress",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Bounded waiting",
+          "text_hi": "Bounded waiting",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Remainder",
+          "text_hi": "Remainder",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": false
+        }
+      },
+      "explanation": "इंतजार की सीमा न होना bounded waiting का उल्लंघन है।",
+      "explanation_hi": "इंतजार की सीमा न होना bounded waiting का उल्लंघन है।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "किसी solution में दो processes एक साथ critical section में पहुँच जाते हैं। कौन सी शर्त टूटी?",
+      "question_text_hi": "किसी solution में दो processes एक साथ critical section में पहुँच जाते हैं। कौन सी शर्त टूटी?",
+      "options": {
+        "A": {
+          "text": "Progress",
+          "text_hi": "Progress",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Aging",
+          "text_hi": "Aging",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Bounded waiting",
+          "text_hi": "Bounded waiting",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": true
+        }
+      },
+      "explanation": "दो processes का एक साथ अंदर होना mutual exclusion का उल्लंघन है।",
+      "explanation_hi": "दो processes का एक साथ अंदर होना mutual exclusion का उल्लंघन है।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "कौन सी शर्त 'फैसला हमेशा के लिए टाला नहीं जा सकता' से जुड़ी है?",
+      "question_text_hi": "कौन सी शर्त 'फैसला हमेशा के लिए टाला नहीं जा सकता' से जुड़ी है?",
+      "options": {
+        "A": {
+          "text": "Bounded waiting",
+          "text_hi": "Bounded waiting",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Progress",
+          "text_hi": "Progress",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Aging",
+          "text_hi": "Aging",
+          "is_correct": false
+        }
+      },
+      "explanation": "Progress में अंदर जाने का निर्णय अनिश्चित काल तक टाला नहीं जा सकता।",
+      "explanation_hi": "Progress में अंदर जाने का निर्णय अनिश्चित काल तक टाला नहीं जा सकता।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Mutex lock का मान 1 और 0 क्रमशः किसे दर्शाते हैं (सामान्य संकेतन)?",
+      "question_text_hi": "Mutex lock का मान 1 और 0 क्रमशः किसे दर्शाते हैं (सामान्य संकेतन)?",
+      "options": {
+        "A": {
+          "text": "CPU और RAM",
+          "text_hi": "CPU और RAM",
+          "is_correct": false
+        },
+        "B": {
+          "text": "AT और BT",
+          "text_hi": "AT और BT",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Locked और unlocked (या विपरीत, संदर्भ अनुसार)",
+          "text_hi": "Locked और unlocked (या विपरीत, संदर्भ अनुसार)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "जीत और हार",
+          "text_hi": "जीत और हार",
+          "is_correct": false
+        }
+      },
+      "explanation": "संकेतन अलग हो सकता है, पर दो मान locked और unlocked को दर्शाते हैं।",
+      "explanation_hi": "संकेतन अलग हो सकता है, पर दो मान locked और unlocked को दर्शाते हैं।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Cooperative process के sections का सही क्रम कौन सा है?",
+      "question_text_hi": "Cooperative process के sections का सही क्रम कौन सा है?",
+      "options": {
+        "A": {
+          "text": "Entry → Critical → Exit → Remainder",
+          "text_hi": "Entry → Critical → Exit → Remainder",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Exit → Entry → Critical → Remainder",
+          "text_hi": "Exit → Entry → Critical → Remainder",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Critical → Entry → Exit → Remainder",
+          "text_hi": "Critical → Entry → Exit → Remainder",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Remainder → Exit → Critical → Entry",
+          "text_hi": "Remainder → Exit → Critical → Entry",
+          "is_correct": false
+        }
+      },
+      "explanation": "Process पहले entry, फिर critical, फिर exit और अंत में remainder section चलाता है।",
+      "explanation_hi": "Process पहले entry, फिर critical, फिर exit और अंत में remainder section चलाता है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "पहले process ने mutex lock ले लिया है। दूसरे process का lock माँगने पर क्या होगा?",
+      "question_text_hi": "पहले process ने mutex lock ले लिया है। दूसरे process का lock माँगने पर क्या होगा?",
+      "options": {
+        "A": {
+          "text": "वह तब तक रुकेगा जब तक पहला unlock न करे",
+          "text_hi": "वह तब तक रुकेगा जब तक पहला unlock न करे",
+          "is_correct": true
+        },
+        "B": {
+          "text": "दोनों मिट जाएँगे",
+          "text_hi": "दोनों मिट जाएँगे",
+          "is_correct": false
+        },
+        "C": {
+          "text": "वह तुरंत अंदर जाएगा",
+          "text_hi": "वह तुरंत अंदर जाएगा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "lock दोगुना हो जाएगा",
+          "text_hi": "lock दोगुना हो जाएगा",
+          "is_correct": false
+        }
+      },
+      "explanation": "Locked स्थिति में अन्य process प्रतीक्षा करता है।",
+      "explanation_hi": "Locked स्थिति में अन्य process प्रतीक्षा करता है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "if (fork() == 0) printf(\"C\"); else { wait(NULL); printf(\"P\"); } का आउटपुट क्या होगा?",
+      "question_text_hi": "if (fork() == 0) printf(\"C\"); else { wait(NULL); printf(\"P\"); } का आउटपुट क्या होगा?",
+      "options": {
+        "A": {
+          "text": "C केवल",
+          "text_hi": "C केवल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "P केवल",
+          "text_hi": "P केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CP",
+          "text_hi": "CP",
+          "is_correct": true
+        },
+        "D": {
+          "text": "PC",
+          "text_hi": "PC",
+          "is_correct": false
+        }
+      },
+      "explanation": "Parent child के समाप्त होने तक रुकता है, इसलिए पहले C और बाद में P छपता है।",
+      "explanation_hi": "Parent child के समाप्त होने तक रुकता है, इसलिए पहले C और बाद में P छपता है।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "fork(); wait(NULL); printf(\"Hi\"); में 'Hi' कुल कितनी बार छपेगा?",
+      "question_text_hi": "fork(); wait(NULL); printf(\"Hi\"); में 'Hi' कुल कितनी बार छपेगा?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल 2 processes बनते हैं और प्रत्येक एक बार Hi छापता है (child के wait(NULL) का कोई child नहीं होता, वह तुरंत −1 पाता है)।",
+      "explanation_hi": "कुल 2 processes बनते हैं और प्रत्येक एक बार Hi छापता है (child के wait(NULL) का कोई child नहीं होता, वह तुरंत −1 पाता है)।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "fork(); fork(); wait(NULL); printf(\"A\"); में 'A' कुल कितनी बार छपेगा?",
+      "question_text_hi": "fork(); fork(); wait(NULL); printf(\"A\"); में 'A' कुल कितनी बार छपेगा?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        }
+      },
+      "explanation": "कुल 4 processes बनते हैं और हर process wait के बाद एक बार A छापता है।",
+      "explanation_hi": "कुल 4 processes बनते हैं और हर process wait के बाद एक बार A छापता है।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "wait() कब −1 लौटाता है?",
+      "question_text_hi": "wait() कब −1 लौटाता है?",
+      "options": {
+        "A": {
+          "text": "जब child समाप्त हो जाए",
+          "text_hi": "जब child समाप्त हो जाए",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जब process का कोई child न हो",
+          "text_hi": "जब process का कोई child न हो",
+          "is_correct": true
+        },
+        "C": {
+          "text": "जब parent समाप्त हो",
+          "text_hi": "जब parent समाप्त हो",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "यदि कॉलिंग process का कोई child नहीं है तो wait() त्रुटि के रूप में −1 लौटाता है।",
+      "explanation_hi": "यदि कॉलिंग process का कोई child नहीं है तो wait() त्रुटि के रूप में −1 लौटाता है।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "wait() सफल होने पर सामान्यतः क्या लौटाता है?",
+      "question_text_hi": "wait() सफल होने पर सामान्यतः क्या लौटाता है?",
+      "options": {
+        "A": {
+          "text": "parent का PID",
+          "text_hi": "parent का PID",
+          "is_correct": false
+        },
+        "B": {
+          "text": "−1",
+          "text_hi": "−1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "D": {
+          "text": "समाप्त हुए child का PID",
+          "text_hi": "समाप्त हुए child का PID",
+          "is_correct": true
+        }
+      },
+      "explanation": "wait() सफलता पर समाप्त हुए child का PID लौटाता है।",
+      "explanation_hi": "wait() सफलता पर समाप्त हुए child का PID लौटाता है।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "fork() के बाद child यदि parent से पहले समाप्त हो जाए और parent wait() न करे, तो child कैसा होता है?",
+      "question_text_hi": "fork() के बाद child यदि parent से पहले समाप्त हो जाए और parent wait() न करे, तो child कैसा होता है?",
+      "options": {
+        "A": {
+          "text": "Orphan",
+          "text_hi": "Orphan",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Daemon",
+          "text_hi": "Daemon",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Zombie",
+          "text_hi": "Zombie",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Thread",
+          "text_hi": "Thread",
+          "is_correct": false
+        }
+      },
+      "explanation": "Child का PCB entry बाकी रह जाती है जब तक parent उसकी status न ले; ऐसा process zombie कहलाता है।",
+      "explanation_hi": "Child का PCB entry बाकी रह जाती है जब तक parent उसकी status न ले; ऐसा process zombie कहलाता है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Parent के wait() न करने से क्या नुकसान हो सकता है?",
+      "question_text_hi": "Parent के wait() न करने से क्या नुकसान हो सकता है?",
+      "options": {
+        "A": {
+          "text": "Zombie processes जमा होना",
+          "text_hi": "Zombie processes जमा होना",
+          "is_correct": true
+        },
+        "B": {
+          "text": "CPU तेज़ होना",
+          "text_hi": "CPU तेज़ होना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "memory घटना नहीं",
+          "text_hi": "memory घटना नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Child की exit status न ली जाने से उसकी entry process table में बनी रहती है।",
+      "explanation_hi": "Child की exit status न ली जाने से उसकी entry process table में बनी रहती है।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "fork() के बाद printf(\"X\"); से पहले यदि parent में wait() लगा हो तो X का क्रम क्या होगा?",
+      "question_text_hi": "fork() के बाद printf(\"X\"); से पहले यदि parent में wait() लगा हो तो X का क्रम क्या होगा?",
+      "options": {
+        "A": {
+          "text": "Child का X पहले, parent का बाद में",
+          "text_hi": "Child का X पहले, parent का बाद में",
+          "is_correct": true
+        },
+        "B": {
+          "text": "दोनों एक साथ",
+          "text_hi": "दोनों एक साथ",
+          "is_correct": false
+        },
+        "C": {
+          "text": "X नहीं छपेगा",
+          "text_hi": "X नहीं छपेगा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Parent का X पहले",
+          "text_hi": "Parent का X पहले",
+          "is_correct": false
+        }
+      },
+      "explanation": "Parent wait() पर रुककर child के खत्म होने के बाद आगे बढ़ता है।",
+      "explanation_hi": "Parent wait() पर रुककर child के खत्म होने के बाद आगे बढ़ता है।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Critical section का उल्लंघन होने पर सबसे संभावित परिणाम क्या है?",
+      "question_text_hi": "Critical section का उल्लंघन होने पर सबसे संभावित परिणाम क्या है?",
+      "options": {
+        "A": {
+          "text": "CPU की गति बढ़ना",
+          "text_hi": "CPU की गति बढ़ना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "RAM का बढ़ना",
+          "text_hi": "RAM का बढ़ना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Shared डेटा का असंगत होना",
+          "text_hi": "Shared डेटा का असंगत होना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "disk का भरना",
+          "text_hi": "disk का भरना",
+          "is_correct": false
+        }
+      },
+      "explanation": "एक साथ अद्यतन से डेटा गलत हो सकता है।",
+      "explanation_hi": "एक साथ अद्यतन से डेटा गलत हो सकता है।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "कौन सा उदाहरण race condition का सबसे उपयुक्त है?",
+      "question_text_hi": "कौन सा उदाहरण race condition का सबसे उपयुक्त है?",
+      "options": {
+        "A": {
+          "text": "दो processes अलग-अलग फाइलें लिखें",
+          "text_hi": "दो processes अलग-अलग फाइलें लिखें",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU idle रहे",
+          "text_hi": "CPU idle रहे",
+          "is_correct": false
+        },
+        "C": {
+          "text": "एक thread अपना local variable बढ़ाए",
+          "text_hi": "एक thread अपना local variable बढ़ाए",
+          "is_correct": false
+        },
+        "D": {
+          "text": "दो threads एक ही counter को बिना lock बढ़ाएँ",
+          "text_hi": "दो threads एक ही counter को बिना lock बढ़ाएँ",
+          "is_correct": true
+        }
+      },
+      "explanation": "साझा counter पर अनियंत्रित अद्यतन race condition पैदा करता है।",
+      "explanation_hi": "साझा counter पर अनियंत्रित अद्यतन race condition पैदा करता है।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "कौन सी स्थिति में synchronization की आवश्यकता नहीं होती?",
+      "question_text_hi": "कौन सी स्थिति में synchronization की आवश्यकता नहीं होती?",
+      "options": {
+        "A": {
+          "text": "जब counter साझा हो",
+          "text_hi": "जब counter साझा हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जब processes कोई shared resource न इस्तेमाल करें",
+          "text_hi": "जब processes कोई shared resource न इस्तेमाल करें",
+          "is_correct": true
+        },
+        "C": {
+          "text": "जब processes shared variable बदलें",
+          "text_hi": "जब processes shared variable बदलें",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जब कई threads एक file लिखें",
+          "text_hi": "जब कई threads एक file लिखें",
+          "is_correct": false
+        }
+      },
+      "explanation": "Shared resource न होने पर टकराव की आशंका नहीं होती।",
+      "explanation_hi": "Shared resource न होने पर टकराव की आशंका नहीं होती।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Race condition का परिणाम किस पर निर्भर करता है?",
+      "question_text_hi": "Race condition का परिणाम किस पर निर्भर करता है?",
+      "options": {
+        "A": {
+          "text": "BIOS पर",
+          "text_hi": "BIOS पर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "disk के आकार पर",
+          "text_hi": "disk के आकार पर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU की कीमत पर",
+          "text_hi": "CPU की कीमत पर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Execution के क्रम पर",
+          "text_hi": "Execution के क्रम पर",
+          "is_correct": true
+        }
+      },
+      "explanation": "नाम से ही स्पष्ट है कि परिणाम processes के निष्पादन-क्रम पर निर्भर होता है।",
+      "explanation_hi": "नाम से ही स्पष्ट है कि परिणाम processes के निष्पादन-क्रम पर निर्भर होता है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Critical section और mutex के बारे में कौन सा कथन गलत है?",
+      "question_text_hi": "Critical section और mutex के बारे में कौन सा कथन गलत है?",
+      "options": {
+        "A": {
+          "text": "Mutex में दो states हैं",
+          "text_hi": "Mutex में दो states हैं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Critical section में हर process एक साथ घुस सकता है",
+          "text_hi": "Critical section में हर process एक साथ घुस सकता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Race condition से डेटा खराब हो सकता है",
+          "text_hi": "Race condition से डेटा खराब हो सकता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Critical section में एक समय में एक ही process रहता है",
+          "text_hi": "Critical section में एक समय में एक ही process रहता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Critical section में एक साथ कई processes का घुसना mutual exclusion के विरुद्ध है।",
+      "explanation_hi": "Critical section में एक साथ कई processes का घुसना mutual exclusion के विरुद्ध है।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Entry section की अनुपस्थिति में क्या होगा?",
+      "question_text_hi": "Entry section की अनुपस्थिति में क्या होगा?",
+      "options": {
+        "A": {
+          "text": "कोई नियंत्रण नहीं रहेगा और race condition संभव होगी",
+          "text_hi": "कोई नियंत्रण नहीं रहेगा और race condition संभव होगी",
+          "is_correct": true
+        },
+        "B": {
+          "text": "memory बढ़ेगी",
+          "text_hi": "memory बढ़ेगी",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कुछ नहीं होगा",
+          "text_hi": "कुछ नहीं होगा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU तेज़ होगा",
+          "text_hi": "CPU तेज़ होगा",
+          "is_correct": false
+        }
+      },
+      "explanation": "प्रवेश-नियंत्रण न होने पर कई processes एक साथ critical section में जा सकते हैं।",
+      "explanation_hi": "प्रवेश-नियंत्रण न होने पर कई processes एक साथ critical section में जा सकते हैं।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Exit section में unlock न किया जाए तो क्या होगा?",
+      "question_text_hi": "Exit section में unlock न किया जाए तो क्या होगा?",
+      "options": {
+        "A": {
+          "text": "सभी तुरंत अंदर जाएँगे",
+          "text_hi": "सभी तुरंत अंदर जाएँगे",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कुछ नहीं होगा",
+          "text_hi": "कुछ नहीं होगा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "अन्य processes हमेशा इंतजार करते रहेंगे",
+          "text_hi": "अन्य processes हमेशा इंतजार करते रहेंगे",
+          "is_correct": true
+        },
+        "D": {
+          "text": "CPU बंद हो जाएगा",
+          "text_hi": "CPU बंद हो जाएगा",
+          "is_correct": false
+        }
+      },
+      "explanation": "Unlock न होने से lock locked रहता है और अन्य processes प्रवेश नहीं कर पाते।",
+      "explanation_hi": "Unlock न होने से lock locked रहता है और अन्य processes प्रवेश नहीं कर पाते।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Bounded waiting की शर्त किस प्रकार के solution की कमी को दूर करती है?",
+      "question_text_hi": "Bounded waiting की शर्त किस प्रकार के solution की कमी को दूर करती है?",
+      "options": {
+        "A": {
+          "text": "जिसमें CPU न हो",
+          "text_hi": "जिसमें CPU न हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जिसमें सभी बराबर चलें",
+          "text_hi": "जिसमें सभी बराबर चलें",
+          "is_correct": false
+        },
+        "C": {
+          "text": "जिसमें लॉक न हो",
+          "text_hi": "जिसमें लॉक न हो",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जिसमें कोई process बार-बार प्रवेश पाता रहे और अन्य वंचित रहें",
+          "text_hi": "जिसमें कोई process बार-बार प्रवेश पाता रहे और अन्य वंचित रहें",
+          "is_correct": true
+        }
+      },
+      "explanation": "Bounded waiting से हर process को सीमित प्रतीक्षा के बाद प्रवेश मिलना सुनिश्चित होता है।",
+      "explanation_hi": "Bounded waiting से हर process को सीमित प्रतीक्षा के बाद प्रवेश मिलना सुनिश्चित होता है।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "fork() के बाद child और parent के बीच साझा डेटा के बिना भी परीक्षा में कौन सा सवाल आता है?",
+      "question_text_hi": "fork() के बाद child और parent के बीच साझा डेटा के बिना भी परीक्षा में कौन सा सवाल आता है?",
+      "options": {
+        "A": {
+          "text": "Print statement कितनी बार चलेगा",
+          "text_hi": "Print statement कितनी बार चलेगा",
+          "is_correct": true
+        },
+        "B": {
+          "text": "CPU का मॉडल",
+          "text_hi": "CPU का मॉडल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "monitor का आकार",
+          "text_hi": "monitor का आकार",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कीबोर्ड",
+          "text_hi": "कीबोर्ड",
+          "is_correct": false
+        }
+      },
+      "explanation": "fork आधारित प्रश्न print की गिनती पूछते हैं।",
+      "explanation_hi": "fork आधारित प्रश्न print की गिनती पूछते हैं।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "fork(); printf(\"A\"); wait(NULL); के बाद printf(\"B\"); में B कितनी बार छपेगा?",
+      "question_text_hi": "fork(); printf(\"A\"); wait(NULL); के बाद printf(\"B\"); में B कितनी बार छपेगा?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल 2 processes बनते हैं, इसलिए B 2 बार छपता है।",
+      "explanation_hi": "कुल 2 processes बनते हैं, इसलिए B 2 बार छपता है।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "3 fork() और उसके बाद एक printf में प्रिंट कितनी बार होगा?",
+      "question_text_hi": "3 fork() और उसके बाद एक printf में प्रिंट कितनी बार होगा?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": true
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        }
+      },
+      "explanation": "तीन fork() से 2^3 = 8 processes होते हैं और हर एक printf चलाता है।",
+      "explanation_hi": "तीन fork() से 2^3 = 8 processes होते हैं और हर एक printf चलाता है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Mutex lock लेने की कोशिश करने वाला process यदि lock unlocked पाए, तो क्या करेगा?",
+      "question_text_hi": "Mutex lock लेने की कोशिश करने वाला process यदि lock unlocked पाए, तो क्या करेगा?",
+      "options": {
+        "A": {
+          "text": "lock तोड़ेगा",
+          "text_hi": "lock तोड़ेगा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "समाप्त होगा",
+          "text_hi": "समाप्त होगा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "इंतजार करेगा",
+          "text_hi": "इंतजार करेगा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Lock लेकर critical section में जाएगा",
+          "text_hi": "Lock लेकर critical section में जाएगा",
+          "is_correct": true
+        }
+      },
+      "explanation": "Unlocked lock लेकर process critical section में प्रवेश करता है।",
+      "explanation_hi": "Unlocked lock लेकर process critical section में प्रवेश करता है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Independent और cooperative processes में मुख्य अंतर क्या है?",
+      "question_text_hi": "Independent और cooperative processes में मुख्य अंतर क्या है?",
+      "options": {
+        "A": {
+          "text": "कोई अंतर नहीं",
+          "text_hi": "कोई अंतर नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Cooperative शेयर करते हैं, independent नहीं",
+          "text_hi": "Cooperative शेयर करते हैं, independent नहीं",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Independent शेयर करते हैं",
+          "text_hi": "Independent शेयर करते हैं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Cooperative केवल kernel में चलते हैं",
+          "text_hi": "Cooperative केवल kernel में चलते हैं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Cooperative processes एक-दूसरे के साथ डेटा/resource साझा करते हैं।",
+      "explanation_hi": "Cooperative processes एक-दूसरे के साथ डेटा/resource साझा करते हैं।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "कौन से processes को synchronization की अधिक आवश्यकता होती है?",
+      "question_text_hi": "कौन से processes को synchronization की अधिक आवश्यकता होती है?",
+      "options": {
+        "A": {
+          "text": "Dead processes",
+          "text_hi": "Dead processes",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Idle processes",
+          "text_hi": "Idle processes",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Cooperative processes",
+          "text_hi": "Cooperative processes",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Independent processes",
+          "text_hi": "Independent processes",
+          "is_correct": false
+        }
+      },
+      "explanation": "साझा resource उपयोग करने वाले cooperative processes को synchronization चाहिए।",
+      "explanation_hi": "साझा resource उपयोग करने वाले cooperative processes को synchronization चाहिए।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Critical section समस्या के हल की 'तीन शर्तों' में से कौन सी नहीं है?",
+      "question_text_hi": "Critical section समस्या के हल की 'तीन शर्तों' में से कौन सी नहीं है?",
+      "options": {
+        "A": {
+          "text": "Aging",
+          "text_hi": "Aging",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Progress",
+          "text_hi": "Progress",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Bounded waiting",
+          "text_hi": "Bounded waiting",
+          "is_correct": false
+        }
+      },
+      "explanation": "तीन शर्तें mutual exclusion, progress और bounded waiting हैं; aging नहीं।",
+      "explanation_hi": "तीन शर्तें mutual exclusion, progress और bounded waiting हैं; aging नहीं।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Mutex lock को 'binary' क्यों कहा जा सकता है?",
+      "question_text_hi": "Mutex lock को 'binary' क्यों कहा जा सकता है?",
+      "options": {
+        "A": {
+          "text": "क्योंकि वह disk पर रहता है",
+          "text_hi": "क्योंकि वह disk पर रहता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "क्योंकि वह 2 बार चलता है",
+          "text_hi": "क्योंकि वह 2 बार चलता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "क्योंकि उसमें दो processes होते हैं",
+          "text_hi": "क्योंकि उसमें दो processes होते हैं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "क्योंकि उसके केवल दो मान होते हैं",
+          "text_hi": "क्योंकि उसके केवल दो मान होते हैं",
+          "is_correct": true
+        }
+      },
+      "explanation": "Lock के दो ही मान (0/1) होते हैं।",
+      "explanation_hi": "Lock के दो ही मान (0/1) होते हैं।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "एक shared file में दो processes एक साथ लिखें तो समस्या क्या है?",
+      "question_text_hi": "एक shared file में दो processes एक साथ लिखें तो समस्या क्या है?",
+      "options": {
+        "A": {
+          "text": "file बड़ी होती है केवल",
+          "text_hi": "file बड़ी होती है केवल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Data corruption (डेटा का मिश्रित/गलत होना)",
+          "text_hi": "Data corruption (डेटा का मिश्रित/गलत होना)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "CPU तेज़ होता है",
+          "text_hi": "CPU तेज़ होता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "साझा file पर अनियंत्रित लिखाई से डेटा खराब हो सकता है।",
+      "explanation_hi": "साझा file पर अनियंत्रित लिखाई से डेटा खराब हो सकता है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Critical section की परिभाषा के बारे में कौन सा कथन सही है?",
+      "question_text_hi": "Critical section की परिभाषा के बारे में कौन सा कथन सही है?",
+      "options": {
+        "A": {
+          "text": "Critical section का मतलब CPU है",
+          "text_hi": "Critical section का मतलब CPU है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Critical section का मतलब BIOS है",
+          "text_hi": "Critical section का मतलब BIOS है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Critical section का मतलब shared resource वाला कोड है",
+          "text_hi": "Critical section का मतलब shared resource वाला कोड है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Critical section का मतलब disk है",
+          "text_hi": "Critical section का मतलब disk है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Critical section वह कोड-भाग है जिसमें साझा resource छुआ जाता है।",
+      "explanation_hi": "Critical section वह कोड-भाग है जिसमें साझा resource छुआ जाता है।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "यदि दो processes critical section के लिए एक साथ कोशिश करें और mutex उपलब्ध हो, तो क्या होगा?",
+      "question_text_hi": "यदि दो processes critical section के लिए एक साथ कोशिश करें और mutex उपलब्ध हो, तो क्या होगा?",
+      "options": {
+        "A": {
+          "text": "एक lock पाएगा, दूसरा इंतजार करेगा",
+          "text_hi": "एक lock पाएगा, दूसरा इंतजार करेगा",
+          "is_correct": true
+        },
+        "B": {
+          "text": "दोनों अंदर जाएँगे",
+          "text_hi": "दोनों अंदर जाएँगे",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोनों मिटेंगे",
+          "text_hi": "दोनों मिटेंगे",
+          "is_correct": false
+        },
+        "D": {
+          "text": "दोनों रुकेंगे हमेशा",
+          "text_hi": "दोनों रुकेंगे हमेशा",
+          "is_correct": false
+        }
+      },
+      "explanation": "Mutex सुनिश्चित करता है कि एक ही lock पाए।",
+      "explanation_hi": "Mutex सुनिश्चित करता है कि एक ही lock पाए।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Process synchronization की समस्या किस प्रकार की प्रणालियों में अधिक महत्वपूर्ण है?",
+      "question_text_hi": "Process synchronization की समस्या किस प्रकार की प्रणालियों में अधिक महत्वपूर्ण है?",
+      "options": {
+        "A": {
+          "text": "एक-process प्रणाली में",
+          "text_hi": "एक-process प्रणाली में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Multiprogramming/multiprocessing प्रणालियों में",
+          "text_hi": "Multiprogramming/multiprocessing प्रणालियों में",
+          "is_correct": true
+        },
+        "C": {
+          "text": "बिना CPU में",
+          "text_hi": "बिना CPU में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बिना OS में",
+          "text_hi": "बिना OS में",
+          "is_correct": false
+        }
+      },
+      "explanation": "जब कई processes concurrent चलते हैं तब synchronization जरूरी होता है।",
+      "explanation_hi": "जब कई processes concurrent चलते हैं तब synchronization जरूरी होता है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "एक कोड में printf सभी processes के लिए एक बार चलता है। 2 fork() के बाद कितनी बार?",
+      "question_text_hi": "एक कोड में printf सभी processes के लिए एक बार चलता है। 2 fork() के बाद कितनी बार?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        }
+      },
+      "explanation": "दो fork() से 2^2 = 4 processes।",
+      "explanation_hi": "दो fork() से 2^2 = 4 processes।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "fork() और wait() का सामान्य उपयोग किस उद्देश्य से होता है?",
+      "question_text_hi": "fork() और wait() का सामान्य उपयोग किस उद्देश्य से होता है?",
+      "options": {
+        "A": {
+          "text": "memory घटाना",
+          "text_hi": "memory घटाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "file बनाना",
+          "text_hi": "file बनाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Child बनाकर उसके पूरा होने तक parent को रोकना",
+          "text_hi": "Child बनाकर उसके पूरा होने तक parent को रोकना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "CPU बंद करना",
+          "text_hi": "CPU बंद करना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Parent child को काम सौंपकर उसके खत्म होने की प्रतीक्षा करता है।",
+      "explanation_hi": "Parent child को काम सौंपकर उसके खत्म होने की प्रतीक्षा करता है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "'wait()' के बिना parent और child का आउटपुट क्रम कैसा होता है?",
+      "question_text_hi": "'wait()' के बिना parent और child का आउटपुट क्रम कैसा होता है?",
+      "options": {
+        "A": {
+          "text": "अनिश्चित (scheduler पर निर्भर)",
+          "text_hi": "अनिश्चित (scheduler पर निर्भर)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "हमेशा parent पहले",
+          "text_hi": "हमेशा parent पहले",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई आउटपुट नहीं",
+          "text_hi": "कोई आउटपुट नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "हमेशा child पहले",
+          "text_hi": "हमेशा child पहले",
+          "is_correct": false
+        }
+      },
+      "explanation": "बिना wait() के क्रम CPU scheduling पर निर्भर होता है।",
+      "explanation_hi": "बिना wait() के क्रम CPU scheduling पर निर्भर होता है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Synchronization का एक सामान्य उपकरण कौन सा है?",
+      "question_text_hi": "Synchronization का एक सामान्य उपकरण कौन सा है?",
+      "options": {
+        "A": {
+          "text": "Monitor screen",
+          "text_hi": "Monitor screen",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Mutex lock",
+          "text_hi": "Mutex lock",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Compiler",
+          "text_hi": "Compiler",
+          "is_correct": false
+        },
+        "D": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        }
+      },
+      "explanation": "Mutex, semaphore और monitor synchronization के उपकरण हैं।",
+      "explanation_hi": "Mutex, semaphore और monitor synchronization के उपकरण हैं।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Entry section में process क्या जाँचता है?",
+      "question_text_hi": "Entry section में process क्या जाँचता है?",
+      "options": {
+        "A": {
+          "text": "file का नाम",
+          "text_hi": "file का नाम",
+          "is_correct": false
+        },
+        "B": {
+          "text": "memory का आकार",
+          "text_hi": "memory का आकार",
+          "is_correct": false
+        },
+        "C": {
+          "text": "क्या वह critical section में जा सकता है",
+          "text_hi": "क्या वह critical section में जा सकता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "CPU की गति",
+          "text_hi": "CPU की गति",
+          "is_correct": false
+        }
+      },
+      "explanation": "Entry section में अनुमति या lock की स्थिति जाँची जाती है।",
+      "explanation_hi": "Entry section में अनुमति या lock की स्थिति जाँची जाती है।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Critical section का कितना भाग shared resource छूता है?",
+      "question_text_hi": "Critical section का कितना भाग shared resource छूता है?",
+      "options": {
+        "A": {
+          "text": "पूरा program हमेशा",
+          "text_hi": "पूरा program हमेशा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल remainder",
+          "text_hi": "केवल remainder",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई भाग नहीं",
+          "text_hi": "कोई भाग नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "वह भाग जहाँ shared resource का उपयोग होता है",
+          "text_hi": "वह भाग जहाँ shared resource का उपयोग होता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "Critical section केवल उस कोड-खंड को कहते हैं जिसमें साझा resource छुआ जाता है।",
+      "explanation_hi": "Critical section केवल उस कोड-खंड को कहते हैं जिसमें साझा resource छुआ जाता है।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Race condition रोकने के लिए सबसे सीधा तरीका क्या है?",
+      "question_text_hi": "Race condition रोकने के लिए सबसे सीधा तरीका क्या है?",
+      "options": {
+        "A": {
+          "text": "Critical section में mutual exclusion लागू करना",
+          "text_hi": "Critical section में mutual exclusion लागू करना",
+          "is_correct": true
+        },
+        "B": {
+          "text": "disk भरना",
+          "text_hi": "disk भरना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "memory बढ़ाना",
+          "text_hi": "memory बढ़ाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU बदलना",
+          "text_hi": "CPU बदलना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Mutex जैसे उपकरण से एक समय में एक ही process को अंदर आने देना।",
+      "explanation_hi": "Mutex जैसे उपकरण से एक समय में एक ही process को अंदर आने देना।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "Process synchronization में 'lost update' का अर्थ क्या है?",
+      "question_text_hi": "Process synchronization में 'lost update' का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "CPU का खोना",
+          "text_hi": "CPU का खोना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "memory का बढ़ना",
+          "text_hi": "memory का बढ़ना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "फाइल का मिटना",
+          "text_hi": "फाइल का मिटना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "एक process का अद्यतन दूसरे के अद्यतन से मिट जाना",
+          "text_hi": "एक process का अद्यतन दूसरे के अद्यतन से मिट जाना",
+          "is_correct": true
+        }
+      },
+      "explanation": "जब दो processes एक ही पुराने मान पर काम करके लिखते हैं तो एक का अद्यतन खो जाता है।",
+      "explanation_hi": "जब दो processes एक ही पुराने मान पर काम करके लिखते हैं तो एक का अद्यतन खो जाता है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1112,
+      "difficulty": "medium",
+      "question_text": "कौन सा उपकरण critical section में प्रवेश को नियंत्रित करता है?",
+      "question_text_hi": "कौन सा उपकरण critical section में प्रवेश को नियंत्रित करता है?",
+      "options": {
+        "A": {
+          "text": "Mutex lock",
+          "text_hi": "Mutex lock",
+          "is_correct": true
+        },
+        "B": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Scheduler quantum",
+          "text_hi": "Scheduler quantum",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Compiler",
+          "text_hi": "Compiler",
+          "is_correct": false
+        }
+      },
+      "explanation": "Mutex lock से entry और exit का नियंत्रण होता है।",
+      "explanation_hi": "Mutex lock से entry और exit का नियंत्रण होता है।"
+    }
+  ]
+}

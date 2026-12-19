@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 18: Paging – Hard Practice (50 प्रश्न)",
+  "slug": "os-lec-18-paging-hard",
+  "description": "Paging पर Hard स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "hard",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1120,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "किसी सिस्टम में 36-bit logical address और page size 16 KB है। page offset के लिए कितने bits चाहिए?",
+      "question_text_hi": "किसी सिस्टम में 36-bit logical address और page size 16 KB है। page offset के लिए कितने bits चाहिए?",
+      "options": {
+        "A": {
+          "text": "15",
+          "text_hi": "15",
+          "is_correct": false
+        },
+        "B": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": true
+        },
+        "C": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": false
+        },
+        "D": {
+          "text": "22",
+          "text_hi": "22",
+          "is_correct": false
+        }
+      },
+      "explanation": "Page size 2^14 होने से offset = 14 bits।",
+      "explanation_hi": "Page size 2^14 होने से offset = 14 bits।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "किसी सिस्टम में 32-bit logical address और page size 1 KB है। page number के लिए कितने bits चाहिए?",
+      "question_text_hi": "किसी सिस्टम में 32-bit logical address और page size 1 KB है। page number के लिए कितने bits चाहिए?",
+      "options": {
+        "A": {
+          "text": "22",
+          "text_hi": "22",
+          "is_correct": true
+        },
+        "B": {
+          "text": "21",
+          "text_hi": "21",
+          "is_correct": false
+        },
+        "C": {
+          "text": "23",
+          "text_hi": "23",
+          "is_correct": false
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        }
+      },
+      "explanation": "Page number bits = m − n = 32 − 10 = 22।",
+      "explanation_hi": "Page number bits = m − n = 32 − 10 = 22।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "25 KB के process के लिए page size 8 KB हो तो कितने pages चाहिए?",
+      "question_text_hi": "25 KB के process के लिए page size 8 KB हो तो कितने pages चाहिए?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "D": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '4' है। Pages = ceil(25/8) = 4।",
+      "explanation_hi": "सही उत्तर '4' है। Pages = ceil(25/8) = 4।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "10 KB के process को 8 KB के pages में बाँटने पर आख़िरी page में internal fragmentation कितना (KB में) होगा?",
+      "question_text_hi": "10 KB के process को 8 KB के pages में बाँटने पर आख़िरी page में internal fragmentation कितना (KB में) होगा?",
+      "options": {
+        "A": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        }
+      },
+      "explanation": "आख़िरी page में बर्बादी = pages × page size − process size = 16 − 10 = 6 KB।",
+      "explanation_hi": "आख़िरी page में बर्बादी = pages × page size − process size = 16 − 10 = 6 KB।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "TLB hit ratio 0.98, TLB access time 20 ns और memory access time 100 ns है। (single-level paging) Effective Access Time (EAT) कितना होगा (ns में)?",
+      "question_text_hi": "TLB hit ratio 0.98, TLB access time 20 ns और memory access time 100 ns है। (single-level paging) Effective Access Time (EAT) कितना होगा (ns में)?",
+      "options": {
+        "A": {
+          "text": "102",
+          "text_hi": "102",
+          "is_correct": false
+        },
+        "B": {
+          "text": "120",
+          "text_hi": "120",
+          "is_correct": false
+        },
+        "C": {
+          "text": "122",
+          "text_hi": "122",
+          "is_correct": true
+        },
+        "D": {
+          "text": "121.6",
+          "text_hi": "121.6",
+          "is_correct": false
+        }
+      },
+      "explanation": "EAT = h(ttlb + tmem) + (1 − h)(ttlb + 2·tmem) = 0.98×120 + 0.02×220 = 122 ns।",
+      "explanation_hi": "EAT = h(ttlb + tmem) + (1 − h)(ttlb + 2·tmem) = 0.98×120 + 0.02×220 = 122 ns।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Page size 4096 बाइट है। Page table में page 8 → frame 39 है। logical address 35962 का physical address क्या होगा?",
+      "question_text_hi": "Page size 4096 बाइट है। Page table में page 8 → frame 39 है। logical address 35962 का physical address क्या होगा?",
+      "options": {
+        "A": {
+          "text": "195706",
+          "text_hi": "195706",
+          "is_correct": false
+        },
+        "B": {
+          "text": "35962",
+          "text_hi": "35962",
+          "is_correct": false
+        },
+        "C": {
+          "text": "159744",
+          "text_hi": "159744",
+          "is_correct": false
+        },
+        "D": {
+          "text": "162938",
+          "text_hi": "162938",
+          "is_correct": true
+        }
+      },
+      "explanation": "Logical = 35962 = 8×4096 + 3194 → page 8, offset 3194; physical = 39×4096 + 3194 = 162938।",
+      "explanation_hi": "Logical = 35962 = 8×4096 + 3194 → page 8, offset 3194; physical = 39×4096 + 3194 = 162938।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "28-bit logical address, page size 4 KB और प्रति page table entry 4 बाइट हैं। single-level page table का आकार क्या होगा?",
+      "question_text_hi": "28-bit logical address, page size 4 KB और प्रति page table entry 4 बाइट हैं। single-level page table का आकार क्या होगा?",
+      "options": {
+        "A": {
+          "text": "256 KB",
+          "text_hi": "256 KB",
+          "is_correct": true
+        },
+        "B": {
+          "text": "64 KB",
+          "text_hi": "64 KB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "512 KB",
+          "text_hi": "512 KB",
+          "is_correct": false
+        },
+        "D": {
+          "text": "128 KB",
+          "text_hi": "128 KB",
+          "is_correct": false
+        }
+      },
+      "explanation": "Page table आकार = entries × entry size = 2^16 × 4 बाइट = 256 KB।",
+      "explanation_hi": "Page table आकार = entries × entry size = 2^16 × 4 बाइट = 256 KB।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "किसी सिस्टम में 24-bit logical address और page size 16 KB है। page number के लिए कितने bits चाहिए?",
+      "question_text_hi": "किसी सिस्टम में 24-bit logical address और page size 16 KB है। page number के लिए कितने bits चाहिए?",
+      "options": {
+        "A": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": false
+        },
+        "B": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": true
+        },
+        "C": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "D": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        }
+      },
+      "explanation": "Page number bits = m − n = 24 − 14 = 10।",
+      "explanation_hi": "Page number bits = m − n = 24 − 14 = 10।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "36-bit logical address और page size 2 KB वाले सिस्टम में page table में कितने entries होंगे?",
+      "question_text_hi": "36-bit logical address और page size 2 KB वाले सिस्टम में page table में कितने entries होंगे?",
+      "options": {
+        "A": {
+          "text": "2K",
+          "text_hi": "2K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "16M",
+          "text_hi": "16M",
+          "is_correct": false
+        },
+        "C": {
+          "text": "32M",
+          "text_hi": "32M",
+          "is_correct": true
+        },
+        "D": {
+          "text": "64M",
+          "text_hi": "64M",
+          "is_correct": false
+        }
+      },
+      "explanation": "Entries = 2^(m−n) = 2^25 = 32M।",
+      "explanation_hi": "Entries = 2^(m−n) = 2^25 = 32M।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "13 KB के process के लिए page size 8 KB हो तो कितने pages चाहिए?",
+      "question_text_hi": "13 KB के process के लिए page size 8 KB हो तो कितने pages चाहिए?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        }
+      },
+      "explanation": "सही उत्तर '2' है। Pages = ceil(13/8) = 2।",
+      "explanation_hi": "सही उत्तर '2' है। Pages = ceil(13/8) = 2।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "TLB hit ratio 0.5, TLB access time 30 ns और memory access time 50 ns है। (single-level paging) Effective Access Time (EAT) कितना होगा (ns में)?",
+      "question_text_hi": "TLB hit ratio 0.5, TLB access time 30 ns और memory access time 50 ns है। (single-level paging) Effective Access Time (EAT) कितना होगा (ns में)?",
+      "options": {
+        "A": {
+          "text": "80",
+          "text_hi": "80",
+          "is_correct": false
+        },
+        "B": {
+          "text": "105",
+          "text_hi": "105",
+          "is_correct": true
+        },
+        "C": {
+          "text": "75",
+          "text_hi": "75",
+          "is_correct": false
+        },
+        "D": {
+          "text": "90",
+          "text_hi": "90",
+          "is_correct": false
+        }
+      },
+      "explanation": "EAT = h(ttlb + tmem) + (1 − h)(ttlb + 2·tmem) = 0.5×80 + 0.5×130 = 105 ns।",
+      "explanation_hi": "EAT = h(ttlb + tmem) + (1 − h)(ttlb + 2·tmem) = 0.5×80 + 0.5×130 = 105 ns।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Page size 512 बाइट है। Page table में page 7 → frame 12 है। logical address 3608 का physical address क्या होगा?",
+      "question_text_hi": "Page size 512 बाइट है। Page table में page 7 → frame 12 है। logical address 3608 का physical address क्या होगा?",
+      "options": {
+        "A": {
+          "text": "6168",
+          "text_hi": "6168",
+          "is_correct": true
+        },
+        "B": {
+          "text": "6144",
+          "text_hi": "6144",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3608",
+          "text_hi": "3608",
+          "is_correct": false
+        },
+        "D": {
+          "text": "9752",
+          "text_hi": "9752",
+          "is_correct": false
+        }
+      },
+      "explanation": "Logical = 3608 = 7×512 + 24 → page 7, offset 24; physical = 12×512 + 24 = 6168।",
+      "explanation_hi": "Logical = 3608 = 7×512 + 24 → page 7, offset 24; physical = 12×512 + 24 = 6168।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "किसी सिस्टम में physical memory 256 MB है और page size 2 KB है। कुल कितने frames होंगे?",
+      "question_text_hi": "किसी सिस्टम में physical memory 256 MB है और page size 2 KB है। कुल कितने frames होंगे?",
+      "options": {
+        "A": {
+          "text": "64K",
+          "text_hi": "64K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2K",
+          "text_hi": "2K",
+          "is_correct": false
+        },
+        "C": {
+          "text": "128K",
+          "text_hi": "128K",
+          "is_correct": true
+        },
+        "D": {
+          "text": "256K",
+          "text_hi": "256K",
+          "is_correct": false
+        }
+      },
+      "explanation": "Frames = physical memory / page size = 2^28/2^11 = 2^17 = 128K।",
+      "explanation_hi": "Frames = physical memory / page size = 2^28/2^11 = 2^17 = 128K।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "36-bit logical address, page size 8 KB और प्रति page table entry 8 बाइट हैं। single-level page table का आकार क्या होगा?",
+      "question_text_hi": "36-bit logical address, page size 8 KB और प्रति page table entry 8 बाइट हैं। single-level page table का आकार क्या होगा?",
+      "options": {
+        "A": {
+          "text": "32 MB",
+          "text_hi": "32 MB",
+          "is_correct": false
+        },
+        "B": {
+          "text": "64 MB",
+          "text_hi": "64 MB",
+          "is_correct": true
+        },
+        "C": {
+          "text": "128 MB",
+          "text_hi": "128 MB",
+          "is_correct": false
+        },
+        "D": {
+          "text": "8 MB",
+          "text_hi": "8 MB",
+          "is_correct": false
+        }
+      },
+      "explanation": "Page table आकार = entries × entry size = 2^23 × 8 बाइट = 64 MB।",
+      "explanation_hi": "Page table आकार = entries × entry size = 2^23 × 8 बाइट = 64 MB।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "किसी सिस्टम में 28-bit logical address और page size 8 KB है। page offset के लिए कितने bits चाहिए?",
+      "question_text_hi": "किसी सिस्टम में 28-bit logical address और page size 8 KB है। page offset के लिए कितने bits चाहिए?",
+      "options": {
+        "A": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": true
+        },
+        "B": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": false
+        },
+        "C": {
+          "text": "15",
+          "text_hi": "15",
+          "is_correct": false
+        },
+        "D": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        }
+      },
+      "explanation": "Page size 2^13 होने से offset = 13 bits।",
+      "explanation_hi": "Page size 2^13 होने से offset = 13 bits।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "किसी सिस्टम में 36-bit logical address और page size 512 बाइट है। page number के लिए कितने bits चाहिए?",
+      "question_text_hi": "किसी सिस्टम में 36-bit logical address और page size 512 बाइट है। page number के लिए कितने bits चाहिए?",
+      "options": {
+        "A": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "B": {
+          "text": "26",
+          "text_hi": "26",
+          "is_correct": false
+        },
+        "C": {
+          "text": "28",
+          "text_hi": "28",
+          "is_correct": false
+        },
+        "D": {
+          "text": "27",
+          "text_hi": "27",
+          "is_correct": true
+        }
+      },
+      "explanation": "Page number bits = m − n = 36 − 9 = 27।",
+      "explanation_hi": "Page number bits = m − n = 36 − 9 = 27।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "36-bit logical address और page size 16 KB वाले सिस्टम में page table में कितने entries होंगे?",
+      "question_text_hi": "36-bit logical address और page size 16 KB वाले सिस्टम में page table में कितने entries होंगे?",
+      "options": {
+        "A": {
+          "text": "16K",
+          "text_hi": "16K",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4M",
+          "text_hi": "4M",
+          "is_correct": true
+        },
+        "C": {
+          "text": "8M",
+          "text_hi": "8M",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2M",
+          "text_hi": "2M",
+          "is_correct": false
+        }
+      },
+      "explanation": "Entries = 2^(m−n) = 2^22 = 4M।",
+      "explanation_hi": "Entries = 2^(m−n) = 2^22 = 4M।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "10 KB के process के लिए page size 8 KB हो तो कितने pages चाहिए?",
+      "question_text_hi": "10 KB के process के लिए page size 8 KB हो तो कितने pages चाहिए?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '2' है। Pages = ceil(10/8) = 2।",
+      "explanation_hi": "सही उत्तर '2' है। Pages = ceil(10/8) = 2।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "50 KB के process को 8 KB के pages में बाँटने पर आख़िरी page में internal fragmentation कितना (KB में) होगा?",
+      "question_text_hi": "50 KB के process को 8 KB के pages में बाँटने पर आख़िरी page में internal fragmentation कितना (KB में) होगा?",
+      "options": {
+        "A": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        }
+      },
+      "explanation": "आख़िरी page में बर्बादी = pages × page size − process size = 56 − 50 = 6 KB।",
+      "explanation_hi": "आख़िरी page में बर्बादी = pages × page size − process size = 56 − 50 = 6 KB।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "TLB hit ratio 0.75, TLB access time 20 ns और memory access time 100 ns है। (single-level paging) Effective Access Time (EAT) कितना होगा (ns में)?",
+      "question_text_hi": "TLB hit ratio 0.75, TLB access time 20 ns और memory access time 100 ns है। (single-level paging) Effective Access Time (EAT) कितना होगा (ns में)?",
+      "options": {
+        "A": {
+          "text": "145",
+          "text_hi": "145",
+          "is_correct": true
+        },
+        "B": {
+          "text": "140",
+          "text_hi": "140",
+          "is_correct": false
+        },
+        "C": {
+          "text": "120",
+          "text_hi": "120",
+          "is_correct": false
+        },
+        "D": {
+          "text": "125",
+          "text_hi": "125",
+          "is_correct": false
+        }
+      },
+      "explanation": "EAT = h(ttlb + tmem) + (1 − h)(ttlb + 2·tmem) = 0.75×120 + 0.25×220 = 145 ns।",
+      "explanation_hi": "EAT = h(ttlb + tmem) + (1 − h)(ttlb + 2·tmem) = 0.75×120 + 0.25×220 = 145 ns।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Page size 1024 बाइट है। Page table में page 9 → frame 19 है। logical address 10043 का physical address क्या होगा?",
+      "question_text_hi": "Page size 1024 बाइट है। Page table में page 9 → frame 19 है। logical address 10043 का physical address क्या होगा?",
+      "options": {
+        "A": {
+          "text": "10043",
+          "text_hi": "10043",
+          "is_correct": false
+        },
+        "B": {
+          "text": "20283",
+          "text_hi": "20283",
+          "is_correct": true
+        },
+        "C": {
+          "text": "29499",
+          "text_hi": "29499",
+          "is_correct": false
+        },
+        "D": {
+          "text": "19456",
+          "text_hi": "19456",
+          "is_correct": false
+        }
+      },
+      "explanation": "Logical = 10043 = 9×1024 + 827 → page 9, offset 827; physical = 19×1024 + 827 = 20283।",
+      "explanation_hi": "Logical = 10043 = 9×1024 + 827 → page 9, offset 827; physical = 19×1024 + 827 = 20283।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "24-bit logical address, page size 1 KB और प्रति page table entry 2 बाइट हैं। single-level page table का आकार क्या होगा?",
+      "question_text_hi": "24-bit logical address, page size 1 KB और प्रति page table entry 2 बाइट हैं। single-level page table का आकार क्या होगा?",
+      "options": {
+        "A": {
+          "text": "64 KB",
+          "text_hi": "64 KB",
+          "is_correct": false
+        },
+        "B": {
+          "text": "16 KB",
+          "text_hi": "16 KB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "16 MB",
+          "text_hi": "16 MB",
+          "is_correct": false
+        },
+        "D": {
+          "text": "32 KB",
+          "text_hi": "32 KB",
+          "is_correct": true
+        }
+      },
+      "explanation": "Page table आकार = entries × entry size = 2^14 × 2 बाइट = 32 KB।",
+      "explanation_hi": "Page table आकार = entries × entry size = 2^14 × 2 बाइट = 32 KB।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "32-bit logical address, 4 KB page और 4 बाइट प्रति page table entry है। single-level page table का आकार क्या होगा?",
+      "question_text_hi": "32-bit logical address, 4 KB page और 4 बाइट प्रति page table entry है। single-level page table का आकार क्या होगा?",
+      "options": {
+        "A": {
+          "text": "1 MB",
+          "text_hi": "1 MB",
+          "is_correct": false
+        },
+        "B": {
+          "text": "16 MB",
+          "text_hi": "16 MB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4 MB",
+          "text_hi": "4 MB",
+          "is_correct": true
+        },
+        "D": {
+          "text": "2 MB",
+          "text_hi": "2 MB",
+          "is_correct": false
+        }
+      },
+      "explanation": "2^20 entries × 4 बाइट = 4 MB।",
+      "explanation_hi": "2^20 entries × 4 बाइट = 4 MB।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "32-bit logical address, 4 KB page और 4 बाइट प्रति entry है। page table को memory में रखने के लिए कितने pages (frames) चाहिए?",
+      "question_text_hi": "32-bit logical address, 4 KB page और 4 बाइट प्रति entry है। page table को memory में रखने के लिए कितने pages (frames) चाहिए?",
+      "options": {
+        "A": {
+          "text": "1024",
+          "text_hi": "1024",
+          "is_correct": true
+        },
+        "B": {
+          "text": "512",
+          "text_hi": "512",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4096",
+          "text_hi": "4096",
+          "is_correct": false
+        },
+        "D": {
+          "text": "256",
+          "text_hi": "256",
+          "is_correct": false
+        }
+      },
+      "explanation": "4 MB / 4 KB = 1024 pages।",
+      "explanation_hi": "4 MB / 4 KB = 1024 pages।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Hit ratio 0.9, TLB 20 ns, memory 100 ns है। EAT कितना होगा?",
+      "question_text_hi": "Hit ratio 0.9, TLB 20 ns, memory 100 ns है। EAT कितना होगा?",
+      "options": {
+        "A": {
+          "text": "140 ns",
+          "text_hi": "140 ns",
+          "is_correct": false
+        },
+        "B": {
+          "text": "120 ns",
+          "text_hi": "120 ns",
+          "is_correct": false
+        },
+        "C": {
+          "text": "100 ns",
+          "text_hi": "100 ns",
+          "is_correct": false
+        },
+        "D": {
+          "text": "130 ns",
+          "text_hi": "130 ns",
+          "is_correct": true
+        }
+      },
+      "explanation": "0.9×120 + 0.1×220 = 108 + 22 = 130 ns।",
+      "explanation_hi": "0.9×120 + 0.1×220 = 108 + 22 = 130 ns।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "किसी सिस्टम में EAT 130 ns है, memory access time 100 ns और TLB time 0 है। hit ratio क्या है?",
+      "question_text_hi": "किसी सिस्टम में EAT 130 ns है, memory access time 100 ns और TLB time 0 है। hit ratio क्या है?",
+      "options": {
+        "A": {
+          "text": "0.7",
+          "text_hi": "0.7",
+          "is_correct": true
+        },
+        "B": {
+          "text": "0.5",
+          "text_hi": "0.5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0.9",
+          "text_hi": "0.9",
+          "is_correct": false
+        },
+        "D": {
+          "text": "0.3",
+          "text_hi": "0.3",
+          "is_correct": false
+        }
+      },
+      "explanation": "EAT = 100 h + 200(1−h) = 200 − 100h = 130 ⇒ h = 0.7।",
+      "explanation_hi": "EAT = 100 h + 200(1−h) = 200 − 100h = 130 ⇒ h = 0.7।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "TLB time 20 ns और memory 100 ns है। यदि EAT 140 ns चाहिए, तो hit ratio कितना चाहिए?",
+      "question_text_hi": "TLB time 20 ns और memory 100 ns है। यदि EAT 140 ns चाहिए, तो hit ratio कितना चाहिए?",
+      "options": {
+        "A": {
+          "text": "0.9",
+          "text_hi": "0.9",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0.7",
+          "text_hi": "0.7",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0.8",
+          "text_hi": "0.8",
+          "is_correct": true
+        },
+        "D": {
+          "text": "0.5",
+          "text_hi": "0.5",
+          "is_correct": false
+        }
+      },
+      "explanation": "EAT = 20 + 100 + 100(1−h) = 220 − 100h = 140 ⇒ h = 0.8।",
+      "explanation_hi": "EAT = 20 + 100 + 100(1−h) = 220 − 100h = 140 ⇒ h = 0.8।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Page size 4 KB है। process का आकार 17 KB है। आख़िरी page में कितना internal fragmentation होगा?",
+      "question_text_hi": "Page size 4 KB है। process का आकार 17 KB है। आख़िरी page में कितना internal fragmentation होगा?",
+      "options": {
+        "A": {
+          "text": "1 KB",
+          "text_hi": "1 KB",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3 KB",
+          "text_hi": "3 KB",
+          "is_correct": true
+        },
+        "C": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4 KB",
+          "text_hi": "4 KB",
+          "is_correct": false
+        }
+      },
+      "explanation": "ceil(17/4) = 5 pages = 20 KB; बर्बादी 20 − 17 = 3 KB।",
+      "explanation_hi": "ceil(17/4) = 5 pages = 20 KB; बर्बादी 20 − 17 = 3 KB।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Logical address 24 bits, page size 2 KB और प्रति entry 4 बाइट हैं। page table का आकार क्या होगा?",
+      "question_text_hi": "Logical address 24 bits, page size 2 KB और प्रति entry 4 बाइट हैं। page table का आकार क्या होगा?",
+      "options": {
+        "A": {
+          "text": "4 MB",
+          "text_hi": "4 MB",
+          "is_correct": false
+        },
+        "B": {
+          "text": "16 KB",
+          "text_hi": "16 KB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8 MB",
+          "text_hi": "8 MB",
+          "is_correct": false
+        },
+        "D": {
+          "text": "32 KB",
+          "text_hi": "32 KB",
+          "is_correct": true
+        }
+      },
+      "explanation": "Page size 2 KB = 2^11, इसलिए entries = 2^(24−11) = 2^13 = 8K; आकार = 8K × 4 बाइट = 32 KB।",
+      "explanation_hi": "Page size 2 KB = 2^11, इसलिए entries = 2^(24−11) = 2^13 = 8K; आकार = 8K × 4 बाइट = 32 KB।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Page size 8 KB है। एक process 100 KB का है और प्रति entry 4 बाइट हैं। इसका (सिर्फ़ उपयोग किए pages का) page table कितना होगा?",
+      "question_text_hi": "Page size 8 KB है। एक process 100 KB का है और प्रति entry 4 बाइट हैं। इसका (सिर्फ़ उपयोग किए pages का) page table कितना होगा?",
+      "options": {
+        "A": {
+          "text": "13 बाइट",
+          "text_hi": "13 बाइट",
+          "is_correct": false
+        },
+        "B": {
+          "text": "200 बाइट",
+          "text_hi": "200 बाइट",
+          "is_correct": false
+        },
+        "C": {
+          "text": "52 बाइट",
+          "text_hi": "52 बाइट",
+          "is_correct": true
+        },
+        "D": {
+          "text": "100 बाइट",
+          "text_hi": "100 बाइट",
+          "is_correct": false
+        }
+      },
+      "explanation": "ceil(100/8) = 13 pages; 13 × 4 = 52 बाइट।",
+      "explanation_hi": "ceil(100/8) = 13 pages; 13 × 4 = 52 बाइट।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Segmentation और paging की fragmentation के बारे में कौन सा कथन सही है?",
+      "question_text_hi": "Segmentation और paging की fragmentation के बारे में कौन सा कथन सही है?",
+      "options": {
+        "A": {
+          "text": "Segmentation में internal fragmentation अधिक होती है",
+          "text_hi": "Segmentation में internal fragmentation अधिक होती है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Paging में बर्बादी का कारण अंतिम page है, segmentation में बिखरे holes",
+          "text_hi": "Paging में बर्बादी का कारण अंतिम page है, segmentation में बिखरे holes",
+          "is_correct": true
+        },
+        "C": {
+          "text": "दोनों में केवल internal",
+          "text_hi": "दोनों में केवल internal",
+          "is_correct": false
+        },
+        "D": {
+          "text": "दोनों में केवल external",
+          "text_hi": "दोनों में केवल external",
+          "is_correct": false
+        }
+      },
+      "explanation": "Paging internal (अंतिम page), segmentation external fragmentation के लिए प्रसिद्ध है।",
+      "explanation_hi": "Paging internal (अंतिम page), segmentation external fragmentation के लिए प्रसिद्ध है।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Paging के संदर्भ में कौन सा कथन गलत है?",
+      "question_text_hi": "Paging के संदर्भ में कौन सा कथन गलत है?",
+      "options": {
+        "A": {
+          "text": "Paging में external fragmentation होती है",
+          "text_hi": "Paging में external fragmentation होती है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Paging non-contiguous है",
+          "text_hi": "Paging non-contiguous है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Page size = frame size",
+          "text_hi": "Page size = frame size",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Page table page→frame mapping देता है",
+          "text_hi": "Page table page→frame mapping देता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Paging में external fragmentation नहीं होती; पहला कथन गलत है।",
+      "explanation_hi": "Paging में external fragmentation नहीं होती; पहला कथन गलत है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Paging में translation के दौरान offset में क्या होता है?",
+      "question_text_hi": "Paging में translation के दौरान offset में क्या होता है?",
+      "options": {
+        "A": {
+          "text": "कोई बदलाव नहीं",
+          "text_hi": "कोई बदलाव नहीं",
+          "is_correct": true
+        },
+        "B": {
+          "text": "उसे गुणा किया जाता है",
+          "text_hi": "उसे गुणा किया जाता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "उसे घटाया जाता है",
+          "text_hi": "उसे घटाया जाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "उसे जोड़ा जाता है",
+          "text_hi": "उसे जोड़ा जाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Offset page और frame दोनों में समान रहता है।",
+      "explanation_hi": "Offset page और frame दोनों में समान रहता है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Logical address 20 bits है और physical address 24 bits। page size 1 KB है। page table की entry में कम से कम कितने bits frame number के लिए चाहिए?",
+      "question_text_hi": "Logical address 20 bits है और physical address 24 bits। page size 1 KB है। page table की entry में कम से कम कितने bits frame number के लिए चाहिए?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "B": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": true
+        },
+        "C": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": false
+        },
+        "D": {
+          "text": "24",
+          "text_hi": "24",
+          "is_correct": false
+        }
+      },
+      "explanation": "Frames = 2^24/2^10 = 2^14, इसलिए 14 bits।",
+      "explanation_hi": "Frames = 2^24/2^10 = 2^14, इसलिए 14 bits।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Logical address 20 bits, page size 1 KB। page table में कितने entries होंगे?",
+      "question_text_hi": "Logical address 20 bits, page size 1 KB। page table में कितने entries होंगे?",
+      "options": {
+        "A": {
+          "text": "256",
+          "text_hi": "256",
+          "is_correct": false
+        },
+        "B": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2048",
+          "text_hi": "2048",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1024",
+          "text_hi": "1024",
+          "is_correct": true
+        }
+      },
+      "explanation": "सही उत्तर '1024' है। 2^(20−10) = 2^10 = 1024।",
+      "explanation_hi": "सही उत्तर '1024' है। 2^(20−10) = 2^10 = 1024।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "दो-स्तरीय paging का मुख्य उद्देश्य क्या है?",
+      "question_text_hi": "दो-स्तरीय paging का मुख्य उद्देश्य क्या है?",
+      "options": {
+        "A": {
+          "text": "TLB हटाना",
+          "text_hi": "TLB हटाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "page size बढ़ाना",
+          "text_hi": "page size बढ़ाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "बड़े page table को छोटे हिस्सों में बाँटना",
+          "text_hi": "बड़े page table को छोटे हिस्सों में बाँटना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "memory घटाना",
+          "text_hi": "memory घटाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह page table की बड़ी size की समस्या कम करता है।",
+      "explanation_hi": "यह page table की बड़ी size की समस्या कम करता है।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Paging में पहले से बने page table की किसी entry को TLB में रखने का मुख्य उद्देश्य क्या है?",
+      "question_text_hi": "Paging में पहले से बने page table की किसी entry को TLB में रखने का मुख्य उद्देश्य क्या है?",
+      "options": {
+        "A": {
+          "text": "process को disk पर भेजना",
+          "text_hi": "process को disk पर भेजना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "page size बदलना",
+          "text_hi": "page size बदलना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "बार-बार memory से page table पढ़ने से बचना",
+          "text_hi": "बार-बार memory से page table पढ़ने से बचना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "frame घटाना",
+          "text_hi": "frame घटाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "TLB में रखी entry से page table का extra memory access बच जाता है।",
+      "explanation_hi": "TLB में रखी entry से page table का extra memory access बच जाता है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Hit ratio 0.8, TLB 10 ns और memory 100 ns हो तो EAT क्या होगा?",
+      "question_text_hi": "Hit ratio 0.8, TLB 10 ns और memory 100 ns हो तो EAT क्या होगा?",
+      "options": {
+        "A": {
+          "text": "130 ns",
+          "text_hi": "130 ns",
+          "is_correct": true
+        },
+        "B": {
+          "text": "110 ns",
+          "text_hi": "110 ns",
+          "is_correct": false
+        },
+        "C": {
+          "text": "140 ns",
+          "text_hi": "140 ns",
+          "is_correct": false
+        },
+        "D": {
+          "text": "120 ns",
+          "text_hi": "120 ns",
+          "is_correct": false
+        }
+      },
+      "explanation": "0.8×110 + 0.2×210 = 88 + 42 = 130 ns।",
+      "explanation_hi": "0.8×110 + 0.2×210 = 88 + 42 = 130 ns।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "TLB hit ratio 0.5, TLB 0 ns, memory 100 ns। EAT कितना होगा?",
+      "question_text_hi": "TLB hit ratio 0.5, TLB 0 ns, memory 100 ns। EAT कितना होगा?",
+      "options": {
+        "A": {
+          "text": "200 ns",
+          "text_hi": "200 ns",
+          "is_correct": false
+        },
+        "B": {
+          "text": "100 ns",
+          "text_hi": "100 ns",
+          "is_correct": false
+        },
+        "C": {
+          "text": "50 ns",
+          "text_hi": "50 ns",
+          "is_correct": false
+        },
+        "D": {
+          "text": "150 ns",
+          "text_hi": "150 ns",
+          "is_correct": true
+        }
+      },
+      "explanation": "0.5×100 + 0.5×200 = 150 ns।",
+      "explanation_hi": "0.5×100 + 0.5×200 = 150 ns।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "एक process के 5 pages frames 8, 3, 11, 2, 9 में क्रम से रखे हैं (page 0→8, 1→3, 2→11, 3→2, 4→9)। page size 100 बाइट। logical address 342 का physical address क्या होगा?",
+      "question_text_hi": "एक process के 5 pages frames 8, 3, 11, 2, 9 में क्रम से रखे हैं (page 0→8, 1→3, 2→11, 3→2, 4→9)। page size 100 बाइट। logical address 342 का physical address क्या होगा?",
+      "options": {
+        "A": {
+          "text": "1142",
+          "text_hi": "1142",
+          "is_correct": false
+        },
+        "B": {
+          "text": "242",
+          "text_hi": "242",
+          "is_correct": true
+        },
+        "C": {
+          "text": "342",
+          "text_hi": "342",
+          "is_correct": false
+        },
+        "D": {
+          "text": "842",
+          "text_hi": "842",
+          "is_correct": false
+        }
+      },
+      "explanation": "342 = 3×100 + 42; page 3 → frame 2; physical = 2×100 + 42 = 242।",
+      "explanation_hi": "342 = 3×100 + 42; page 3 → frame 2; physical = 2×100 + 42 = 242।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Page table में page 0→8, 1→3, 2→11, 3→2, 4→9 है और page size 100 बाइट है। logical address 105 का physical address क्या होगा?",
+      "question_text_hi": "Page table में page 0→8, 1→3, 2→11, 3→2, 4→9 है और page size 100 बाइट है। logical address 105 का physical address क्या होगा?",
+      "options": {
+        "A": {
+          "text": "1105",
+          "text_hi": "1105",
+          "is_correct": false
+        },
+        "B": {
+          "text": "105",
+          "text_hi": "105",
+          "is_correct": false
+        },
+        "C": {
+          "text": "805",
+          "text_hi": "805",
+          "is_correct": false
+        },
+        "D": {
+          "text": "305",
+          "text_hi": "305",
+          "is_correct": true
+        }
+      },
+      "explanation": "105 = 1×100 + 5; page 1 → frame 3; physical = 3×100 + 5 = 305।",
+      "explanation_hi": "105 = 1×100 + 5; page 1 → frame 3; physical = 3×100 + 5 = 305।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Page size 1 KB हो तो logical address 3000 का page number और offset क्या होगा?",
+      "question_text_hi": "Page size 1 KB हो तो logical address 3000 का page number और offset क्या होगा?",
+      "options": {
+        "A": {
+          "text": "3 और 952",
+          "text_hi": "3 और 952",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2 और 1024",
+          "text_hi": "2 और 1024",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2 और 952",
+          "text_hi": "2 और 952",
+          "is_correct": true
+        },
+        "D": {
+          "text": "3 और 0",
+          "text_hi": "3 और 0",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '2 और 952' है। 3000 = 2×1024 + 952।",
+      "explanation_hi": "सही उत्तर '2 और 952' है। 3000 = 2×1024 + 952।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Page size 4 KB हो तो logical address 10000 का page number और offset क्या होगा?",
+      "question_text_hi": "Page size 4 KB हो तो logical address 10000 का page number और offset क्या होगा?",
+      "options": {
+        "A": {
+          "text": "3 और 0",
+          "text_hi": "3 और 0",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2 और 1808",
+          "text_hi": "2 और 1808",
+          "is_correct": true
+        },
+        "C": {
+          "text": "2 और 1000",
+          "text_hi": "2 और 1000",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1 और 4096",
+          "text_hi": "1 और 4096",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '2 और 1808' है। 10000 = 2×4096 + 1808।",
+      "explanation_hi": "सही उत्तर '2 और 1808' है। 10000 = 2×4096 + 1808।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Page size 2^n और offset bits का सही संबंध क्या है?",
+      "question_text_hi": "Page size 2^n और offset bits का सही संबंध क्या है?",
+      "options": {
+        "A": {
+          "text": "offset bits = log2(page size)",
+          "text_hi": "offset bits = log2(page size)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "offset bits = page size / 2",
+          "text_hi": "offset bits = page size / 2",
+          "is_correct": false
+        },
+        "C": {
+          "text": "offset bits = page size",
+          "text_hi": "offset bits = page size",
+          "is_correct": false
+        },
+        "D": {
+          "text": "offset bits = 2 × page size",
+          "text_hi": "offset bits = 2 × page size",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर 'offset bits = log2(page size)' है। n = log2(2^n)।",
+      "explanation_hi": "सही उत्तर 'offset bits = log2(page size)' है। n = log2(2^n)।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Logical address 36 bits, page size 16 KB है। page number कितने bits का होगा?",
+      "question_text_hi": "Logical address 36 bits, page size 16 KB है। page number कितने bits का होगा?",
+      "options": {
+        "A": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": false
+        },
+        "B": {
+          "text": "18",
+          "text_hi": "18",
+          "is_correct": false
+        },
+        "C": {
+          "text": "36",
+          "text_hi": "36",
+          "is_correct": false
+        },
+        "D": {
+          "text": "22",
+          "text_hi": "22",
+          "is_correct": true
+        }
+      },
+      "explanation": "16 KB = 2^14, इसलिए 36 − 14 = 22 bits।",
+      "explanation_hi": "16 KB = 2^14, इसलिए 36 − 14 = 22 bits।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Physical memory 4 GB और page size 4 KB है। कुल कितने frames होंगे?",
+      "question_text_hi": "Physical memory 4 GB और page size 4 KB है। कुल कितने frames होंगे?",
+      "options": {
+        "A": {
+          "text": "2^32",
+          "text_hi": "2^32",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2^12",
+          "text_hi": "2^12",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2^20",
+          "text_hi": "2^20",
+          "is_correct": true
+        },
+        "D": {
+          "text": "2^10",
+          "text_hi": "2^10",
+          "is_correct": false
+        }
+      },
+      "explanation": "2^32 / 2^12 = 2^20 frames।",
+      "explanation_hi": "2^32 / 2^12 = 2^20 frames।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Frame number का आकार 20 bits और page size 4 KB हो तो physical address कितने bits का होगा?",
+      "question_text_hi": "Frame number का आकार 20 bits और page size 4 KB हो तो physical address कितने bits का होगा?",
+      "options": {
+        "A": {
+          "text": "24",
+          "text_hi": "24",
+          "is_correct": false
+        },
+        "B": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": true
+        },
+        "C": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": false
+        },
+        "D": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '32' है। 20 + 12 = 32 bits।",
+      "explanation_hi": "सही उत्तर '32' है। 20 + 12 = 32 bits।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "यदि page table entry में 20 bits frame number और 12 bits अन्य flags हैं, तो entry का आकार कितना होगा?",
+      "question_text_hi": "यदि page table entry में 20 bits frame number और 12 bits अन्य flags हैं, तो entry का आकार कितना होगा?",
+      "options": {
+        "A": {
+          "text": "4 बाइट",
+          "text_hi": "4 बाइट",
+          "is_correct": true
+        },
+        "B": {
+          "text": "8 बाइट",
+          "text_hi": "8 बाइट",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2 बाइट",
+          "text_hi": "2 बाइट",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1 बाइट",
+          "text_hi": "1 बाइट",
+          "is_correct": false
+        }
+      },
+      "explanation": "20 + 12 = 32 bits = 4 बाइट।",
+      "explanation_hi": "20 + 12 = 32 bits = 4 बाइट।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Paging में memory protection के लिए page table entry में आम तौर पर क्या bits होते हैं?",
+      "question_text_hi": "Paging में memory protection के लिए page table entry में आम तौर पर क्या bits होते हैं?",
+      "options": {
+        "A": {
+          "text": "केवल frame नाम",
+          "text_hi": "केवल frame नाम",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल process नाम",
+          "text_hi": "केवल process नाम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Valid/invalid और read/write bits",
+          "text_hi": "Valid/invalid और read/write bits",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई bits नहीं",
+          "text_hi": "कोई bits नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Valid bit और protection bits unauthorized access रोकते हैं।",
+      "explanation_hi": "Valid bit और protection bits unauthorized access रोकते हैं।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1120,
+      "difficulty": "hard",
+      "question_text": "Valid-invalid bit 'invalid' होने पर क्या होता है?",
+      "question_text_hi": "Valid-invalid bit 'invalid' होने पर क्या होता है?",
+      "options": {
+        "A": {
+          "text": "Page process के logical address space में नहीं है; trap होता है",
+          "text_hi": "Page process के logical address space में नहीं है; trap होता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "page तेज़ी से मिलता है",
+          "text_hi": "page तेज़ी से मिलता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "process बड़ा होता है",
+          "text_hi": "process बड़ा होता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Invalid entry पर OS को trap जाता है।",
+      "explanation_hi": "Invalid entry पर OS को trap जाता है।"
+    }
+  ]
+}

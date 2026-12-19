@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 20: Page Replacement Numericals – Medium Practice (50 प्रश्न)",
+  "slug": "os-lec-20-page-replacement-numericals-medium",
+  "description": "Page Replacement Numericals पर Medium स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "medium",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1122,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 3, 2, 1, 2, 2, 4, 3, 4, 3, 1, 4, 0, 1, 4 और 3 frames (शुरू में खाली) हैं। LRU page replacement में कुल कितने page faults होंगे?",
+      "question_text_hi": "Reference string 3, 2, 1, 2, 2, 4, 3, 4, 3, 1, 4, 0, 1, 4 और 3 frames (शुरू में खाली) हैं। LRU page replacement में कुल कितने page faults होंगे?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "D": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": true
+        }
+      },
+      "explanation": "LRU पर सिमुलेशन से F/H क्रम: F F F H H F F H H F H F H H; कुल faults = 7।",
+      "explanation_hi": "LRU पर सिमुलेशन से F/H क्रम: F F F H H F F H H F H F H H; कुल faults = 7।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 2, 2, 4, 1, 2, 3, 1, 0, 2, 3, 1, 0, 1, 2, 0, 1 और 3 frames (शुरू में खाली) हैं। LRU में कुल कितने page hits होंगे?",
+      "question_text_hi": "Reference string 2, 2, 4, 1, 2, 3, 1, 0, 2, 3, 1, 0, 1, 2, 0, 1 और 3 frames (शुरू में खाली) हैं। LRU में कुल कितने page hits होंगे?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        },
+        "B": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल references 16 हैं और faults 10 हैं, इसलिए hits = 16 − 10 = 6।",
+      "explanation_hi": "कुल references 16 हैं और faults 10 हैं, इसलिए hits = 16 − 10 = 6।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 1, 1, 3, 1, 2, 0, 4, 4, 3, 2, 0, 0 और 4 frames (शुरू में खाली) हैं। LRU में page hit ratio क्या होगा?",
+      "question_text_hi": "Reference string 1, 1, 3, 1, 2, 0, 4, 4, 3, 2, 0, 0 और 4 frames (शुरू में खाली) हैं। LRU में page hit ratio क्या होगा?",
+      "options": {
+        "A": {
+          "text": "0.083",
+          "text_hi": "0.083",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0.417",
+          "text_hi": "0.417",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0.5",
+          "text_hi": "0.5",
+          "is_correct": true
+        },
+        "D": {
+          "text": "0.583",
+          "text_hi": "0.583",
+          "is_correct": false
+        }
+      },
+      "explanation": "Hit ratio = hits / कुल references = 6/12 = 0.5।",
+      "explanation_hi": "Hit ratio = hits / कुल references = 6/12 = 0.5।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 1, 4, 1, 4, 2, 1, 5, 1, 0, 2, 1 और 3 frames (शुरू में खाली) पर FIFO, LRU, Optimal और MRU की तुलना की गई। किस algorithm में सबसे कम page faults होंगे?",
+      "question_text_hi": "Reference string 1, 4, 1, 4, 2, 1, 5, 1, 0, 2, 1 और 3 frames (शुरू में खाली) पर FIFO, LRU, Optimal और MRU की तुलना की गई। किस algorithm में सबसे कम page faults होंगे?",
+      "options": {
+        "A": {
+          "text": "LRU",
+          "text_hi": "LRU",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Optimal",
+          "text_hi": "Optimal",
+          "is_correct": true
+        },
+        "C": {
+          "text": "FIFO",
+          "text_hi": "FIFO",
+          "is_correct": false
+        },
+        "D": {
+          "text": "MRU",
+          "text_hi": "MRU",
+          "is_correct": false
+        }
+      },
+      "explanation": "Faults: FIFO 7, LRU 6, Optimal 5, MRU 7; सबसे कम Optimal में।",
+      "explanation_hi": "Faults: FIFO 7, LRU 6, Optimal 5, MRU 7; सबसे कम Optimal में।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 2, 3, 0, 3, 1, 4, 1, 4, 2, 3, 2 और 4 frames (शुरू में खाली) हैं। FIFO में जब पहली बार replacement होता है (reference संख्या 6 = page 4), तब कौन सा page हटाया जाता है?",
+      "question_text_hi": "Reference string 2, 3, 0, 3, 1, 4, 1, 4, 2, 3, 2 और 4 frames (शुरू में खाली) हैं। FIFO में जब पहली बार replacement होता है (reference संख्या 6 = page 4), तब कौन सा page हटाया जाता है?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        }
+      },
+      "explanation": "FIFO के नियम से पहली replacement पर page 2 हटता है।",
+      "explanation_hi": "FIFO के नियम से पहली replacement पर page 2 हटता है।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 6, 1, 6, 4, 4, 5, 6, 5, 5, 5, 2, 5, 4, 1, 5 पर FIFO में frames 3 और 4 के लिए faults की तुलना की गई। 4 frames पर कुल कितने faults होंगे?",
+      "question_text_hi": "Reference string 6, 1, 6, 4, 4, 5, 6, 5, 5, 5, 2, 5, 4, 1, 5 पर FIFO में frames 3 और 4 के लिए faults की तुलना की गई। 4 frames पर कुल कितने faults होंगे?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": true
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        }
+      },
+      "explanation": "FIFO में 4 frames पर सिमुलेशन से faults = 5।",
+      "explanation_hi": "FIFO में 4 frames पर सिमुलेशन से faults = 5।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 1, 2, 0, 3, 0, 0, 3, 0, 3, 2, 1, 3 पर FIFO से 3 frames और 4 frames के page faults की तुलना करें। 4 frames में 3 frames के मुकाबले faults का अंतर (4 frames − 3 frames) कितना होगा?",
+      "question_text_hi": "Reference string 1, 2, 0, 3, 0, 0, 3, 0, 3, 2, 1, 3 पर FIFO से 3 frames और 4 frames के page faults की तुलना करें। 4 frames में 3 frames के मुकाबले faults का अंतर (4 frames − 3 frames) कितना होगा?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "C": {
+          "text": "-2",
+          "text_hi": "-2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "-1",
+          "text_hi": "-1",
+          "is_correct": true
+        }
+      },
+      "explanation": "FIFO: 3 frames पर 5 faults और 4 frames पर 4 faults; अंतर = 4 − 5 = -1।",
+      "explanation_hi": "FIFO: 3 frames पर 5 faults और 4 frames पर 4 faults; अंतर = 4 − 5 = -1।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 3, 4, 2, 2, 3, 3, 1, 4, 4, 2, 4, 4, 2, 1 और 4 frames (शुरू में खाली) हैं। MRU page replacement में कुल कितने page faults होंगे?",
+      "question_text_hi": "Reference string 3, 4, 2, 2, 3, 3, 1, 4, 4, 2, 4, 4, 2, 1 और 4 frames (शुरू में खाली) हैं। MRU page replacement में कुल कितने page faults होंगे?",
+      "options": {
+        "A": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "MRU पर सिमुलेशन से F/H क्रम: F F F H H H F H H H H H H H; कुल faults = 4।",
+      "explanation_hi": "MRU पर सिमुलेशन से F/H क्रम: F F F H H H F H H H H H H H; कुल faults = 4।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 4, 2, 6, 5, 6, 3, 3, 6, 1, 2, 6, 5, 1, 2 और 4 frames (शुरू में खाली) हैं। Optimal में कुल कितने page hits होंगे?",
+      "question_text_hi": "Reference string 4, 2, 6, 5, 6, 3, 3, 6, 1, 2, 6, 5, 1, 2 और 4 frames (शुरू में खाली) हैं। Optimal में कुल कितने page hits होंगे?",
+      "options": {
+        "A": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": true
+        },
+        "C": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल references 14 हैं और faults 6 हैं, इसलिए hits = 14 − 6 = 8।",
+      "explanation_hi": "कुल references 14 हैं और faults 6 हैं, इसलिए hits = 14 − 6 = 8।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 2, 1, 2, 3, 1, 1, 1, 3, 3, 1, 3, 4, 2, 2 और 4 frames (शुरू में खाली) हैं। Optimal में page hit ratio क्या होगा?",
+      "question_text_hi": "Reference string 2, 1, 2, 3, 1, 1, 1, 3, 3, 1, 3, 4, 2, 2 और 4 frames (शुरू में खाली) हैं। Optimal में page hit ratio क्या होगा?",
+      "options": {
+        "A": {
+          "text": "0.714",
+          "text_hi": "0.714",
+          "is_correct": true
+        },
+        "B": {
+          "text": "0.286",
+          "text_hi": "0.286",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0.786",
+          "text_hi": "0.786",
+          "is_correct": false
+        },
+        "D": {
+          "text": "0.643",
+          "text_hi": "0.643",
+          "is_correct": false
+        }
+      },
+      "explanation": "Hit ratio = hits / कुल references = 10/14 = 0.714।",
+      "explanation_hi": "Hit ratio = hits / कुल references = 10/14 = 0.714।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 7, 3, 6, 3, 6, 4, 5, 4, 0, 4, 7, 6 और 4 frames (शुरू में खाली) पर FIFO, LRU, Optimal और MRU की तुलना की गई। किस algorithm में सबसे कम page faults होंगे?",
+      "question_text_hi": "Reference string 7, 3, 6, 3, 6, 4, 5, 4, 0, 4, 7, 6 और 4 frames (शुरू में खाली) पर FIFO, LRU, Optimal और MRU की तुलना की गई। किस algorithm में सबसे कम page faults होंगे?",
+      "options": {
+        "A": {
+          "text": "MRU",
+          "text_hi": "MRU",
+          "is_correct": false
+        },
+        "B": {
+          "text": "LRU",
+          "text_hi": "LRU",
+          "is_correct": false
+        },
+        "C": {
+          "text": "FIFO",
+          "text_hi": "FIFO",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Optimal",
+          "text_hi": "Optimal",
+          "is_correct": true
+        }
+      },
+      "explanation": "Faults: FIFO 8, LRU 8, Optimal 6, MRU 8; सबसे कम Optimal में।",
+      "explanation_hi": "Faults: FIFO 8, LRU 8, Optimal 6, MRU 8; सबसे कम Optimal में।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 1, 1, 2, 0, 2, 1, 1, 1, 5, 3, 2, 1 और 3 frames (शुरू में खाली) हैं। LRU में जब पहली बार replacement होता है (reference संख्या 9 = page 5), तब कौन सा page हटाया जाता है?",
+      "question_text_hi": "Reference string 1, 1, 2, 0, 2, 1, 1, 1, 5, 3, 2, 1 और 3 frames (शुरू में खाली) हैं। LRU में जब पहली बार replacement होता है (reference संख्या 9 = page 5), तब कौन सा page हटाया जाता है?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": true
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "LRU के नियम से पहली replacement पर page 0 हटता है।",
+      "explanation_hi": "LRU के नियम से पहली replacement पर page 0 हटता है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 1, 4, 4, 2, 1, 3, 2, 0, 1, 1, 1, 2, 0, 1, 1 पर LRU में frames 3 और 4 के लिए faults की तुलना की गई। 4 frames पर कुल कितने faults होंगे?",
+      "question_text_hi": "Reference string 1, 4, 4, 2, 1, 3, 2, 0, 1, 1, 1, 2, 0, 1, 1 पर LRU में frames 3 और 4 के लिए faults की तुलना की गई। 4 frames पर कुल कितने faults होंगे?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": true
+        },
+        "D": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        }
+      },
+      "explanation": "LRU में 4 frames पर सिमुलेशन से faults = 5।",
+      "explanation_hi": "LRU में 4 frames पर सिमुलेशन से faults = 5।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 3, 0, 0, 1, 3, 2, 2, 3, 4, 2, 3, 1, 1, 3, 2, 1 पर FIFO से 3 frames और 4 frames के page faults की तुलना करें। 4 frames में 3 frames के मुकाबले faults का अंतर (4 frames − 3 frames) कितना होगा?",
+      "question_text_hi": "Reference string 3, 0, 0, 1, 3, 2, 2, 3, 4, 2, 3, 1, 1, 3, 2, 1 पर FIFO से 3 frames और 4 frames के page faults की तुलना करें। 4 frames में 3 frames के मुकाबले faults का अंतर (4 frames − 3 frames) कितना होगा?",
+      "options": {
+        "A": {
+          "text": "-3",
+          "text_hi": "-3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "-1",
+          "text_hi": "-1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "D": {
+          "text": "-2",
+          "text_hi": "-2",
+          "is_correct": true
+        }
+      },
+      "explanation": "FIFO: 3 frames पर 8 faults और 4 frames पर 6 faults; अंतर = 6 − 8 = -2।",
+      "explanation_hi": "FIFO: 3 frames पर 8 faults और 4 frames पर 6 faults; अंतर = 6 − 8 = -2।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 0, 0, 2, 1, 4, 0, 4, 0, 2, 4, 2, 2, 2 और 4 frames (शुरू में खाली) हैं। MRU page replacement में कुल कितने page faults होंगे?",
+      "question_text_hi": "Reference string 0, 0, 2, 1, 4, 0, 4, 0, 2, 4, 2, 2, 2 और 4 frames (शुरू में खाली) हैं। MRU page replacement में कुल कितने page faults होंगे?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "B": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "MRU पर सिमुलेशन से F/H क्रम: F H F F F H H H H H H H H; कुल faults = 4।",
+      "explanation_hi": "MRU पर सिमुलेशन से F/H क्रम: F H F F F H H H H H H H H; कुल faults = 4।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 2, 2, 1, 4, 2, 3, 1, 3, 4, 4 और 4 frames (शुरू में खाली) हैं। FIFO में कुल कितने page hits होंगे?",
+      "question_text_hi": "Reference string 2, 2, 1, 4, 2, 3, 1, 3, 4, 4 और 4 frames (शुरू में खाली) हैं। FIFO में कुल कितने page hits होंगे?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        },
+        "C": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल references 10 हैं और faults 4 हैं, इसलिए hits = 10 − 4 = 6।",
+      "explanation_hi": "कुल references 10 हैं और faults 4 हैं, इसलिए hits = 10 − 4 = 6।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 2, 3, 3, 2, 3, 4, 1, 3, 3, 4 और 4 frames (शुरू में खाली) हैं। LRU में page hit ratio क्या होगा?",
+      "question_text_hi": "Reference string 2, 3, 3, 2, 3, 4, 1, 3, 3, 4 और 4 frames (शुरू में खाली) हैं। LRU में page hit ratio क्या होगा?",
+      "options": {
+        "A": {
+          "text": "0.5",
+          "text_hi": "0.5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0.4",
+          "text_hi": "0.4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0.6",
+          "text_hi": "0.6",
+          "is_correct": true
+        },
+        "D": {
+          "text": "0.7",
+          "text_hi": "0.7",
+          "is_correct": false
+        }
+      },
+      "explanation": "Hit ratio = hits / कुल references = 6/10 = 0.6।",
+      "explanation_hi": "Hit ratio = hits / कुल references = 6/10 = 0.6।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 0, 0, 1, 2, 2, 4, 0, 3, 3, 4, 2 और 3 frames (शुरू में खाली) पर FIFO, LRU, Optimal और MRU की तुलना की गई। किस algorithm में सबसे कम page faults होंगे?",
+      "question_text_hi": "Reference string 0, 0, 1, 2, 2, 4, 0, 3, 3, 4, 2 और 3 frames (शुरू में खाली) पर FIFO, LRU, Optimal और MRU की तुलना की गई। किस algorithm में सबसे कम page faults होंगे?",
+      "options": {
+        "A": {
+          "text": "Optimal",
+          "text_hi": "Optimal",
+          "is_correct": true
+        },
+        "B": {
+          "text": "MRU",
+          "text_hi": "MRU",
+          "is_correct": false
+        },
+        "C": {
+          "text": "FIFO",
+          "text_hi": "FIFO",
+          "is_correct": false
+        },
+        "D": {
+          "text": "LRU",
+          "text_hi": "LRU",
+          "is_correct": false
+        }
+      },
+      "explanation": "Faults: FIFO 7, LRU 7, Optimal 5, MRU 6; सबसे कम Optimal में।",
+      "explanation_hi": "Faults: FIFO 7, LRU 7, Optimal 5, MRU 6; सबसे कम Optimal में।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 4, 2, 3, 6, 2, 5, 7, 6, 4, 3, 7, 3 और 4 frames (शुरू में खाली) हैं। LRU में जब पहली बार replacement होता है (reference संख्या 6 = page 5), तब कौन सा page हटाया जाता है?",
+      "question_text_hi": "Reference string 4, 2, 3, 6, 2, 5, 7, 6, 4, 3, 7, 3 और 4 frames (शुरू में खाली) हैं। LRU में जब पहली बार replacement होता है (reference संख्या 6 = page 5), तब कौन सा page हटाया जाता है?",
+      "options": {
+        "A": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        }
+      },
+      "explanation": "LRU के नियम से पहली replacement पर page 4 हटता है।",
+      "explanation_hi": "LRU के नियम से पहली replacement पर page 4 हटता है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 4, 3, 3, 4, 3, 2, 3, 5, 4, 2, 5 पर FIFO में frames 3 और 4 के लिए faults की तुलना की गई। 4 frames पर कुल कितने faults होंगे?",
+      "question_text_hi": "Reference string 4, 3, 3, 4, 3, 2, 3, 5, 4, 2, 5 पर FIFO में frames 3 और 4 के लिए faults की तुलना की गई। 4 frames पर कुल कितने faults होंगे?",
+      "options": {
+        "A": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "C": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        }
+      },
+      "explanation": "FIFO में 4 frames पर सिमुलेशन से faults = 4।",
+      "explanation_hi": "FIFO में 4 frames पर सिमुलेशन से faults = 4।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 3, 3, 3, 4, 2, 2, 1, 0, 1, 1, 3, 3, 4, 4, 3 पर FIFO से 3 frames और 4 frames के page faults की तुलना करें। 4 frames में 3 frames के मुकाबले faults का अंतर (4 frames − 3 frames) कितना होगा?",
+      "question_text_hi": "Reference string 3, 3, 3, 4, 2, 2, 1, 0, 1, 1, 3, 3, 4, 4, 3 पर FIFO से 3 frames और 4 frames के page faults की तुलना करें। 4 frames में 3 frames के मुकाबले faults का अंतर (4 frames − 3 frames) कितना होगा?",
+      "options": {
+        "A": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": true
+        },
+        "B": {
+          "text": "-1",
+          "text_hi": "-1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        }
+      },
+      "explanation": "FIFO: 3 frames पर 7 faults और 4 frames पर 7 faults; अंतर = 7 − 7 = 0।",
+      "explanation_hi": "FIFO: 3 frames पर 7 faults और 4 frames पर 7 faults; अंतर = 7 − 7 = 0।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 1, 2, 1, 1, 0, 2, 0, 3, 2, 1, 0, 1, 3, 0 और 3 frames (शुरू में खाली) हैं। Optimal page replacement में कुल कितने page faults होंगे?",
+      "question_text_hi": "Reference string 1, 2, 1, 1, 0, 2, 0, 3, 2, 1, 0, 1, 3, 0 और 3 frames (शुरू में खाली) हैं। Optimal page replacement में कुल कितने page faults होंगे?",
+      "options": {
+        "A": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "B": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": true
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        }
+      },
+      "explanation": "Optimal पर सिमुलेशन से F/H क्रम: F F H H F H H F H H F H H H; कुल faults = 5।",
+      "explanation_hi": "Optimal पर सिमुलेशन से F/H क्रम: F F H H F H H F H H F H H H; कुल faults = 5।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 5, 2, 2, 3, 0, 4, 3, 0, 2, 2 और 4 frames (शुरू में खाली) हैं। Optimal में कुल कितने page hits होंगे?",
+      "question_text_hi": "Reference string 5, 2, 2, 3, 0, 4, 3, 0, 2, 2 और 4 frames (शुरू में खाली) हैं। Optimal में कुल कितने page hits होंगे?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": true
+        }
+      },
+      "explanation": "कुल references 10 हैं और faults 5 हैं, इसलिए hits = 10 − 5 = 5।",
+      "explanation_hi": "कुल references 10 हैं और faults 5 हैं, इसलिए hits = 10 − 5 = 5।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 4, 3, 4, 4, 2, 0, 3, 0, 2, 1, 2, 3, 2 और 3 frames (शुरू में खाली) हैं। FIFO में page hit ratio क्या होगा?",
+      "question_text_hi": "Reference string 4, 3, 4, 4, 2, 0, 3, 0, 2, 1, 2, 3, 2 और 3 frames (शुरू में खाली) हैं। FIFO में page hit ratio क्या होगा?",
+      "options": {
+        "A": {
+          "text": "0.077",
+          "text_hi": "0.077",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0.538",
+          "text_hi": "0.538",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0.462",
+          "text_hi": "0.462",
+          "is_correct": true
+        },
+        "D": {
+          "text": "0.385",
+          "text_hi": "0.385",
+          "is_correct": false
+        }
+      },
+      "explanation": "Hit ratio = hits / कुल references = 6/13 = 0.462।",
+      "explanation_hi": "Hit ratio = hits / कुल references = 6/13 = 0.462।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 2, 4, 4, 5, 3, 3, 5, 4, 1, 4, 2, 4, 3, 4, 1, 1 और 4 frames (शुरू में खाली) पर FIFO, LRU, Optimal और MRU की तुलना की गई। किस algorithm में सबसे कम page faults होंगे?",
+      "question_text_hi": "Reference string 2, 4, 4, 5, 3, 3, 5, 4, 1, 4, 2, 4, 3, 4, 1, 1 और 4 frames (शुरू में खाली) पर FIFO, LRU, Optimal और MRU की तुलना की गई। किस algorithm में सबसे कम page faults होंगे?",
+      "options": {
+        "A": {
+          "text": "FIFO",
+          "text_hi": "FIFO",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Optimal",
+          "text_hi": "Optimal",
+          "is_correct": true
+        },
+        "C": {
+          "text": "LRU",
+          "text_hi": "LRU",
+          "is_correct": false
+        },
+        "D": {
+          "text": "MRU",
+          "text_hi": "MRU",
+          "is_correct": false
+        }
+      },
+      "explanation": "Faults: FIFO 7, LRU 7, Optimal 5, MRU 7; सबसे कम Optimal में।",
+      "explanation_hi": "Faults: FIFO 7, LRU 7, Optimal 5, MRU 7; सबसे कम Optimal में।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 2, 3, 0, 3, 5, 2, 3, 3, 3, 1, 1, 4, 2, 2, 5, 4 और 3 frames (शुरू में खाली) हैं। FIFO में जब पहली बार replacement होता है (reference संख्या 5 = page 5), तब कौन सा page हटाया जाता है?",
+      "question_text_hi": "Reference string 2, 3, 0, 3, 5, 2, 3, 3, 3, 1, 1, 4, 2, 2, 5, 4 और 3 frames (शुरू में खाली) हैं। FIFO में जब पहली बार replacement होता है (reference संख्या 5 = page 5), तब कौन सा page हटाया जाता है?",
+      "options": {
+        "A": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        }
+      },
+      "explanation": "FIFO के नियम से पहली replacement पर page 2 हटता है।",
+      "explanation_hi": "FIFO के नियम से पहली replacement पर page 2 हटता है।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 1, 3, 3, 3, 1, 2, 1, 2, 2, 1, 3, 1 पर FIFO में frames 3 और 4 के लिए faults की तुलना की गई। 4 frames पर कुल कितने faults होंगे?",
+      "question_text_hi": "Reference string 1, 3, 3, 3, 1, 2, 1, 2, 2, 1, 3, 1 पर FIFO में frames 3 और 4 के लिए faults की तुलना की गई। 4 frames पर कुल कितने faults होंगे?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "D": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        }
+      },
+      "explanation": "FIFO में 4 frames पर सिमुलेशन से faults = 3।",
+      "explanation_hi": "FIFO में 4 frames पर सिमुलेशन से faults = 3।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 0, 2, 4, 4, 3, 2, 4, 3, 2, 0 पर FIFO से 3 frames और 4 frames के page faults की तुलना करें। 4 frames में 3 frames के मुकाबले faults का अंतर (4 frames − 3 frames) कितना होगा?",
+      "question_text_hi": "Reference string 0, 2, 4, 4, 3, 2, 4, 3, 2, 0 पर FIFO से 3 frames और 4 frames के page faults की तुलना करें। 4 frames में 3 frames के मुकाबले faults का अंतर (4 frames − 3 frames) कितना होगा?",
+      "options": {
+        "A": {
+          "text": "-1",
+          "text_hi": "-1",
+          "is_correct": true
+        },
+        "B": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "D": {
+          "text": "-2",
+          "text_hi": "-2",
+          "is_correct": false
+        }
+      },
+      "explanation": "FIFO: 3 frames पर 5 faults और 4 frames पर 4 faults; अंतर = 4 − 5 = -1।",
+      "explanation_hi": "FIFO: 3 frames पर 5 faults और 4 frames पर 4 faults; अंतर = 4 − 5 = -1।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 0, 0, 4, 1, 1, 1, 0, 4, 0, 1, 1, 3 और 4 frames (शुरू में खाली) हैं। LRU page replacement में कुल कितने page faults होंगे?",
+      "question_text_hi": "Reference string 0, 0, 4, 1, 1, 1, 0, 4, 0, 1, 1, 3 और 4 frames (शुरू में खाली) हैं। LRU page replacement में कुल कितने page faults होंगे?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "C": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        }
+      },
+      "explanation": "LRU पर सिमुलेशन से F/H क्रम: F H F F H H H H H H H F; कुल faults = 4।",
+      "explanation_hi": "LRU पर सिमुलेशन से F/H क्रम: F H F F H H H H H H H F; कुल faults = 4।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 2, 3, 2, 3, 1, 4, 4, 3, 2, 1, 3, 1, 3, 4 और 3 frames (शुरू में खाली) हैं। FIFO में कुल कितने page hits होंगे?",
+      "question_text_hi": "Reference string 2, 3, 2, 3, 1, 4, 4, 3, 2, 1, 3, 1, 3, 4 और 3 frames (शुरू में खाली) हैं। FIFO में कुल कितने page hits होंगे?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        },
+        "B": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "D": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल references 14 हैं और faults 8 हैं, इसलिए hits = 14 − 8 = 6।",
+      "explanation_hi": "कुल references 14 हैं और faults 8 हैं, इसलिए hits = 14 − 8 = 6।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 2, 1, 2, 2, 1, 2, 4, 2, 1, 4, 0, 3, 3, 1, 4 और 3 frames (शुरू में खाली) हैं। LRU में page hit ratio क्या होगा?",
+      "question_text_hi": "Reference string 2, 1, 2, 2, 1, 2, 4, 2, 1, 4, 0, 3, 3, 1, 4 और 3 frames (शुरू में खाली) हैं। LRU में page hit ratio क्या होगा?",
+      "options": {
+        "A": {
+          "text": "0.067",
+          "text_hi": "0.067",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0.467",
+          "text_hi": "0.467",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0.6",
+          "text_hi": "0.6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "0.533",
+          "text_hi": "0.533",
+          "is_correct": true
+        }
+      },
+      "explanation": "Hit ratio = hits / कुल references = 8/15 = 0.533।",
+      "explanation_hi": "Hit ratio = hits / कुल references = 8/15 = 0.533।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 2, 4, 4, 1, 5, 4, 1, 1, 0, 4, 5, 0 और 3 frames (शुरू में खाली) पर FIFO, LRU, Optimal और MRU की तुलना की गई। किस algorithm में सबसे कम page faults होंगे?",
+      "question_text_hi": "Reference string 2, 4, 4, 1, 5, 4, 1, 1, 0, 4, 5, 0 और 3 frames (शुरू में खाली) पर FIFO, LRU, Optimal और MRU की तुलना की गई। किस algorithm में सबसे कम page faults होंगे?",
+      "options": {
+        "A": {
+          "text": "LRU",
+          "text_hi": "LRU",
+          "is_correct": false
+        },
+        "B": {
+          "text": "MRU",
+          "text_hi": "MRU",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Optimal",
+          "text_hi": "Optimal",
+          "is_correct": true
+        },
+        "D": {
+          "text": "FIFO",
+          "text_hi": "FIFO",
+          "is_correct": false
+        }
+      },
+      "explanation": "Faults: FIFO 6, LRU 6, Optimal 5, MRU 8; सबसे कम Optimal में।",
+      "explanation_hi": "Faults: FIFO 6, LRU 6, Optimal 5, MRU 8; सबसे कम Optimal में।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1 पर LRU से 3 frames और 4 frames के faults में अंतर (3 frames − 4 frames) कितना है?",
+      "question_text_hi": "Reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1 पर LRU से 3 frames और 4 frames के faults में अंतर (3 frames − 4 frames) कितना है?",
+      "options": {
+        "A": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "3 frames पर 12 और 4 frames पर 8 faults; अंतर 12 − 8 = 4।",
+      "explanation_hi": "3 frames पर 12 और 4 frames पर 8 faults; अंतर 12 − 8 = 4।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1 पर FIFO से 3 frames और 4 frames के faults में अंतर (3 frames − 4 frames) कितना है?",
+      "question_text_hi": "Reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1 पर FIFO से 3 frames और 4 frames के faults में अंतर (3 frames − 4 frames) कितना है?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": true
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        }
+      },
+      "explanation": "FIFO के 3 frames पर 15 और 4 frames पर 10 faults; अंतर 5।",
+      "explanation_hi": "FIFO के 3 frames पर 15 और 4 frames पर 10 faults; अंतर 5।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1 पर Optimal से 3 frames और 4 frames के faults में अंतर (3 frames − 4 frames) कितना है?",
+      "question_text_hi": "Reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1 पर Optimal से 3 frames और 4 frames के faults में अंतर (3 frames − 4 frames) कितना है?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": true
+        },
+        "B": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "Optimal के 3 frames पर 9 और 4 frames पर 8 faults; अंतर 1।",
+      "explanation_hi": "Optimal के 3 frames पर 9 और 4 frames पर 8 faults; अंतर 1।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1 पर MRU से 3 frames और 4 frames के faults में अंतर (3 frames − 4 frames) कितना है?",
+      "question_text_hi": "Reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1 पर MRU से 3 frames और 4 frames के faults में अंतर (3 frames − 4 frames) कितना है?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        }
+      },
+      "explanation": "MRU के 3 frames पर 16 और 4 frames पर 12 faults; अंतर 4।",
+      "explanation_hi": "MRU के 3 frames पर 16 और 4 frames पर 12 faults; अंतर 4।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1 पर 4 frames में FIFO का hit ratio क्या है?",
+      "question_text_hi": "Reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1 पर 4 frames में FIFO का hit ratio क्या है?",
+      "options": {
+        "A": {
+          "text": "0.6",
+          "text_hi": "0.6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0.25",
+          "text_hi": "0.25",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0.5",
+          "text_hi": "0.5",
+          "is_correct": true
+        },
+        "D": {
+          "text": "0.4",
+          "text_hi": "0.4",
+          "is_correct": false
+        }
+      },
+      "explanation": "FIFO 4 frames पर 10 faults, इसलिए 10 hits और hit ratio 10/20 = 0.5।",
+      "explanation_hi": "FIFO 4 frames पर 10 faults, इसलिए 10 hits और hit ratio 10/20 = 0.5।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1 पर 4 frames में LRU का hit ratio क्या है?",
+      "question_text_hi": "Reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1 पर 4 frames में LRU का hit ratio क्या है?",
+      "options": {
+        "A": {
+          "text": "0.6",
+          "text_hi": "0.6",
+          "is_correct": true
+        },
+        "B": {
+          "text": "0.4",
+          "text_hi": "0.4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0.5",
+          "text_hi": "0.5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "0.8",
+          "text_hi": "0.8",
+          "is_correct": false
+        }
+      },
+      "explanation": "LRU 4 frames पर 8 faults, इसलिए 12 hits और hit ratio 12/20 = 0.6।",
+      "explanation_hi": "LRU 4 frames पर 8 faults, इसलिए 12 hits और hit ratio 12/20 = 0.6।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1 पर 3 frames में Optimal का fault ratio क्या है?",
+      "question_text_hi": "Reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1 पर 3 frames में Optimal का fault ratio क्या है?",
+      "options": {
+        "A": {
+          "text": "0.9",
+          "text_hi": "0.9",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0.45",
+          "text_hi": "0.45",
+          "is_correct": true
+        },
+        "C": {
+          "text": "0.09",
+          "text_hi": "0.09",
+          "is_correct": false
+        },
+        "D": {
+          "text": "0.55",
+          "text_hi": "0.55",
+          "is_correct": false
+        }
+      },
+      "explanation": "Optimal 3 frames पर 9 faults; fault ratio 9/20 = 0.45।",
+      "explanation_hi": "Optimal 3 frames पर 9 faults; fault ratio 9/20 = 0.45।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1 पर 3 frames में LRU का fault ratio क्या है?",
+      "question_text_hi": "Reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1 पर 3 frames में LRU का fault ratio क्या है?",
+      "options": {
+        "A": {
+          "text": "0.4",
+          "text_hi": "0.4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0.8",
+          "text_hi": "0.8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0.12",
+          "text_hi": "0.12",
+          "is_correct": false
+        },
+        "D": {
+          "text": "0.6",
+          "text_hi": "0.6",
+          "is_correct": true
+        }
+      },
+      "explanation": "LRU 3 frames पर 12 faults; fault ratio 12/20 = 0.6।",
+      "explanation_hi": "LRU 3 frames पर 12 faults; fault ratio 12/20 = 0.6।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Belady string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 पर FIFO में frames 3 से 4 करने पर faults का क्या होता है?",
+      "question_text_hi": "Belady string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 पर FIFO में frames 3 से 4 करने पर faults का क्या होता है?",
+      "options": {
+        "A": {
+          "text": "कोई बदलाव नहीं",
+          "text_hi": "कोई बदलाव नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "9 से 8",
+          "text_hi": "9 से 8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "10 से 9",
+          "text_hi": "10 से 9",
+          "is_correct": false
+        },
+        "D": {
+          "text": "9 से 10 (बढ़ गए)",
+          "text_hi": "9 से 10 (बढ़ गए)",
+          "is_correct": true
+        }
+      },
+      "explanation": "सही उत्तर '9 से 10 (बढ़ गए)' है। यह Belady's anomaly है।",
+      "explanation_hi": "सही उत्तर '9 से 10 (बढ़ गए)' है। यह Belady's anomaly है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Belady string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 पर LRU में frames 3 से 4 करने पर faults का क्या होता है?",
+      "question_text_hi": "Belady string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 पर LRU में frames 3 से 4 करने पर faults का क्या होता है?",
+      "options": {
+        "A": {
+          "text": "10 से 8 (घट गए)",
+          "text_hi": "10 से 8 (घट गए)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "10 से 11",
+          "text_hi": "10 से 11",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई बदलाव नहीं",
+          "text_hi": "कोई बदलाव नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "9 से 10",
+          "text_hi": "9 से 10",
+          "is_correct": false
+        }
+      },
+      "explanation": "LRU में anomaly नहीं होती।",
+      "explanation_hi": "LRU में anomaly नहीं होती।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Belady string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 पर Optimal में frames 3 से 4 करने पर faults का क्या होता है?",
+      "question_text_hi": "Belady string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 पर Optimal में frames 3 से 4 करने पर faults का क्या होता है?",
+      "options": {
+        "A": {
+          "text": "कोई बदलाव नहीं",
+          "text_hi": "कोई बदलाव नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "7 से 6 (घट गए)",
+          "text_hi": "7 से 6 (घट गए)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "7 से 8",
+          "text_hi": "7 से 8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6 से 7",
+          "text_hi": "6 से 7",
+          "is_correct": false
+        }
+      },
+      "explanation": "Optimal में भी anomaly नहीं होती।",
+      "explanation_hi": "Optimal में भी anomaly नहीं होती।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Belady string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 पर 3 frames में FIFO, LRU, Optimal में से सबसे कम faults किसके हैं?",
+      "question_text_hi": "Belady string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 पर 3 frames में FIFO, LRU, Optimal में से सबसे कम faults किसके हैं?",
+      "options": {
+        "A": {
+          "text": "सब बराबर",
+          "text_hi": "सब बराबर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "FIFO (9)",
+          "text_hi": "FIFO (9)",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Optimal (7)",
+          "text_hi": "Optimal (7)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "LRU (10)",
+          "text_hi": "LRU (10)",
+          "is_correct": false
+        }
+      },
+      "explanation": "3 frames पर FIFO 9, LRU 10, Optimal 7।",
+      "explanation_hi": "3 frames पर FIFO 9, LRU 10, Optimal 7।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Belady string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 पर 4 frames में FIFO, LRU, Optimal में से सबसे कम faults किसके हैं?",
+      "question_text_hi": "Belady string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 पर 4 frames में FIFO, LRU, Optimal में से सबसे कम faults किसके हैं?",
+      "options": {
+        "A": {
+          "text": "FIFO (10)",
+          "text_hi": "FIFO (10)",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Optimal (6)",
+          "text_hi": "Optimal (6)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "LRU (8)",
+          "text_hi": "LRU (8)",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सब बराबर",
+          "text_hi": "सब बराबर",
+          "is_correct": false
+        }
+      },
+      "explanation": "4 frames पर FIFO 10, LRU 8, Optimal 6।",
+      "explanation_hi": "4 frames पर FIFO 10, LRU 8, Optimal 6।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Belady string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 पर 3 frames में LRU और FIFO में से किसके faults अधिक हैं?",
+      "question_text_hi": "Belady string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 पर 3 frames में LRU और FIFO में से किसके faults अधिक हैं?",
+      "options": {
+        "A": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दोनों बराबर",
+          "text_hi": "दोनों बराबर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "LRU (10 बनाम 9)",
+          "text_hi": "LRU (10 बनाम 9)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "FIFO (9 बनाम 10)",
+          "text_hi": "FIFO (9 बनाम 10)",
+          "is_correct": false
+        }
+      },
+      "explanation": "इस string पर LRU के 10 faults FIFO के 9 से अधिक हैं।",
+      "explanation_hi": "इस string पर LRU के 10 faults FIFO के 9 से अधिक हैं।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "कितने references के साथ किसी string पर faults + hits = 20 है, यदि faults 7 हों तो hits कितने?",
+      "question_text_hi": "कितने references के साथ किसी string पर faults + hits = 20 है, यदि faults 7 हों तो hits कितने?",
+      "options": {
+        "A": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": true
+        },
+        "B": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "C": {
+          "text": "27",
+          "text_hi": "27",
+          "is_correct": false
+        },
+        "D": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '13' है। 20 − 7 = 13।",
+      "explanation_hi": "सही उत्तर '13' है। 20 − 7 = 13।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "किसी string में 25 references हैं और hit ratio 0.4 है। faults कितने हैं?",
+      "question_text_hi": "किसी string में 25 references हैं और hit ratio 0.4 है। faults कितने हैं?",
+      "options": {
+        "A": {
+          "text": "25",
+          "text_hi": "25",
+          "is_correct": false
+        },
+        "B": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "C": {
+          "text": "40",
+          "text_hi": "40",
+          "is_correct": false
+        },
+        "D": {
+          "text": "15",
+          "text_hi": "15",
+          "is_correct": true
+        }
+      },
+      "explanation": "Hits = 25 × 0.4 = 10; faults = 25 − 10 = 15।",
+      "explanation_hi": "Hits = 25 × 0.4 = 10; faults = 25 − 10 = 15।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "किसी string में 30 references हैं और fault ratio 0.3 है। hits कितने हैं?",
+      "question_text_hi": "किसी string में 30 references हैं और fault ratio 0.3 है। hits कितने हैं?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "21",
+          "text_hi": "21",
+          "is_correct": true
+        },
+        "C": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "D": {
+          "text": "30",
+          "text_hi": "30",
+          "is_correct": false
+        }
+      },
+      "explanation": "Faults = 9; hits = 30 − 9 = 21।",
+      "explanation_hi": "Faults = 9; hits = 30 − 9 = 21।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1122,
+      "difficulty": "medium",
+      "question_text": "Page replacement numerical हल करने का सही तरीका क्या है?",
+      "question_text_hi": "Page replacement numerical हल करने का सही तरीका क्या है?",
+      "options": {
+        "A": {
+          "text": "केवल अंदाज़ा",
+          "text_hi": "केवल अंदाज़ा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई तरीका नहीं",
+          "text_hi": "कोई तरीका नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "हर कदम की table बनाकर F/H गिनना और faults + hits = कुल references से जाँचना",
+          "text_hi": "हर कदम की table बनाकर F/H गिनना और faults + hits = कुल references से जाँचना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल हिसाब बिना table के",
+          "text_hi": "केवल हिसाब बिना table के",
+          "is_correct": false
+        }
+      },
+      "explanation": "शिक्षक के अनुसार हर कदम की table बनाकर जवाब जाँचें।",
+      "explanation_hi": "शिक्षक के अनुसार हर कदम की table बनाकर जवाब जाँचें।"
+    }
+  ]
+}

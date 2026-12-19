@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 3: ऑपरेटिंग सिस्टम के प्रकार – Easy Practice (50 प्रश्न)",
+  "slug": "os-lec-03-types-of-os-easy",
+  "description": "ऑपरेटिंग सिस्टम के प्रकार पर Easy स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "easy",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1105,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "कंप्यूटर को दिए गए काम को क्या कहते हैं?",
+      "question_text_hi": "कंप्यूटर को दिए गए काम को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "text": "Directory",
+          "text_hi": "Directory",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Job",
+          "text_hi": "Job",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Hardware",
+          "text_hi": "Hardware",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Driver",
+          "text_hi": "Driver",
+          "is_correct": false
+        }
+      },
+      "explanation": "कंप्यूटर को सौंपे गए काम को job कहा जाता है।",
+      "explanation_hi": "कंप्यूटर को सौंपे गए काम को job कहा जाता है।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "प्रति इकाई समय में पूरे हुए jobs की संख्या क्या कहलाती है?",
+      "question_text_hi": "प्रति इकाई समय में पूरे हुए jobs की संख्या क्या कहलाती है?",
+      "options": {
+        "A": {
+          "text": "Throughput",
+          "text_hi": "Throughput",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Bandwidth",
+          "text_hi": "Bandwidth",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Latency",
+          "text_hi": "Latency",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Turnaround",
+          "text_hi": "Turnaround",
+          "is_correct": false
+        }
+      },
+      "explanation": "Throughput = प्रति यूनिट समय में पूरे हुए jobs की संख्या।",
+      "explanation_hi": "Throughput = प्रति यूनिट समय में पूरे हुए jobs की संख्या।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "CPU idle time का अर्थ क्या है?",
+      "question_text_hi": "CPU idle time का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "CPU का अत्यधिक गर्म होना",
+          "text_hi": "CPU का अत्यधिक गर्म होना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU का बंद होना",
+          "text_hi": "CPU का बंद होना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU के पास कोई काम न होना",
+          "text_hi": "CPU के पास कोई काम न होना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "CPU का तेज़ चलना",
+          "text_hi": "CPU का तेज़ चलना",
+          "is_correct": false
+        }
+      },
+      "explanation": "जब CPU के पास चलाने को कोई काम नहीं होता, वह समय CPU idle time कहलाता है।",
+      "explanation_hi": "जब CPU के पास चलाने को कोई काम नहीं होता, वह समय CPU idle time कहलाता है।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Batch OS में मिलते-जुलते jobs को किस रूप में चलाया जाता है?",
+      "question_text_hi": "Batch OS में मिलते-जुलते jobs को किस रूप में चलाया जाता है?",
+      "options": {
+        "A": {
+          "text": "हर job को अलग कंप्यूटर पर",
+          "text_hi": "हर job को अलग कंप्यूटर पर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "यूजर के साथ बातचीत करते हुए",
+          "text_hi": "यूजर के साथ बातचीत करते हुए",
+          "is_correct": false
+        },
+        "C": {
+          "text": "एक साथ सभी समानांतर",
+          "text_hi": "एक साथ सभी समानांतर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बैच बनाकर एक के बाद एक",
+          "text_hi": "बैच बनाकर एक के बाद एक",
+          "is_correct": true
+        }
+      },
+      "explanation": "Batch OS समान jobs का समूह (batch) बनाकर क्रम से चलाता है।",
+      "explanation_hi": "Batch OS समान jobs का समूह (batch) बनाकर क्रम से चलाता है।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Batch OS में job चलते समय यूजर से इंटरैक्शन होता है या नहीं?",
+      "question_text_hi": "Batch OS में job चलते समय यूजर से इंटरैक्शन होता है या नहीं?",
+      "options": {
+        "A": {
+          "text": "केवल बूट पर",
+          "text_hi": "केवल बूट पर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल अंत में",
+          "text_hi": "केवल अंत में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नहीं होता",
+          "text_hi": "नहीं होता",
+          "is_correct": true
+        },
+        "D": {
+          "text": "हमेशा होता है",
+          "text_hi": "हमेशा होता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Batch प्रोसेसिंग में चलने के दौरान यूजर से इंटरैक्शन नहीं होता।",
+      "explanation_hi": "Batch प्रोसेसिंग में चलने के दौरान यूजर से इंटरैक्शन नहीं होता।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Batch OS में I/O के समय CPU की स्थिति कैसी होती है?",
+      "question_text_hi": "Batch OS में I/O के समय CPU की स्थिति कैसी होती है?",
+      "options": {
+        "A": {
+          "text": "CPU दूसरी job चलाता है",
+          "text_hi": "CPU दूसरी job चलाता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU खाली (idle) रहता है",
+          "text_hi": "CPU खाली (idle) रहता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "CPU बंद होता है",
+          "text_hi": "CPU बंद होता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU और तेज़ चलता है",
+          "text_hi": "CPU और तेज़ चलता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Batch OS में I/O के समय CPU प्रतीक्षा में रहता है, इसलिए idle time अधिक होता है।",
+      "explanation_hi": "Batch OS में I/O के समय CPU प्रतीक्षा में रहता है, इसलिए idle time अधिक होता है।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Batch OS में throughput सामान्यतः कैसा होता है?",
+      "question_text_hi": "Batch OS में throughput सामान्यतः कैसा होता है?",
+      "options": {
+        "A": {
+          "text": "अनंत",
+          "text_hi": "अनंत",
+          "is_correct": false
+        },
+        "B": {
+          "text": "बहुत अधिक",
+          "text_hi": "बहुत अधिक",
+          "is_correct": false
+        },
+        "C": {
+          "text": "शून्य सदा",
+          "text_hi": "शून्य सदा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कम",
+          "text_hi": "कम",
+          "is_correct": true
+        }
+      },
+      "explanation": "CPU idle अधिक होने से throughput कम रहता है।",
+      "explanation_hi": "CPU idle अधिक होने से throughput कम रहता है।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Multiprogramming OS में कई jobs कहाँ रखे जाते हैं?",
+      "question_text_hi": "Multiprogramming OS में कई jobs कहाँ रखे जाते हैं?",
+      "options": {
+        "A": {
+          "text": "Main memory में",
+          "text_hi": "Main memory में",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल डिस्क में",
+          "text_hi": "केवल डिस्क में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "प्रिंटर में",
+          "text_hi": "प्रिंटर में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल ROM में",
+          "text_hi": "केवल ROM में",
+          "is_correct": false
+        }
+      },
+      "explanation": "Multiprogramming में कई jobs एक साथ main memory में रहते हैं।",
+      "explanation_hi": "Multiprogramming में कई jobs एक साथ main memory में रहते हैं।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Multiprogramming OS का मुख्य उद्देश्य क्या है?",
+      "question_text_hi": "Multiprogramming OS का मुख्य उद्देश्य क्या है?",
+      "options": {
+        "A": {
+          "text": "प्रिंटर चलाना",
+          "text_hi": "प्रिंटर चलाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "मेमोरी घटाना",
+          "text_hi": "मेमोरी घटाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "यूजर को बैठाए रखना",
+          "text_hi": "यूजर को बैठाए रखना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU को हमेशा व्यस्त रखना",
+          "text_hi": "CPU को हमेशा व्यस्त रखना",
+          "is_correct": true
+        }
+      },
+      "explanation": "मकसद है CPU का अधिकतम उपयोग (utilization) करना।",
+      "explanation_hi": "मकसद है CPU का अधिकतम उपयोग (utilization) करना।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Multiprogramming में एक job I/O में जाए तो CPU क्या करता है?",
+      "question_text_hi": "Multiprogramming में एक job I/O में जाए तो CPU क्या करता है?",
+      "options": {
+        "A": {
+          "text": "रुक जाता है",
+          "text_hi": "रुक जाता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "बंद हो जाता है",
+          "text_hi": "बंद हो जाता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दूसरी job पर चला जाता है",
+          "text_hi": "दूसरी job पर चला जाता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "उसी job का इंतजार करता है",
+          "text_hi": "उसी job का इंतजार करता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS CPU को तैयार दूसरी job को दे देता है।",
+      "explanation_hi": "OS CPU को तैयार दूसरी job को दे देता है।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Multitasking OS को और किस नाम से जाना जाता है (समान अवधारणा में)?",
+      "question_text_hi": "Multitasking OS को और किस नाम से जाना जाता है (समान अवधारणा में)?",
+      "options": {
+        "A": {
+          "text": "Batch OS",
+          "text_hi": "Batch OS",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Time-sharing OS",
+          "text_hi": "Time-sharing OS",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Distributed OS केवल",
+          "text_hi": "Distributed OS केवल",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Embedded OS",
+          "text_hi": "Embedded OS",
+          "is_correct": false
+        }
+      },
+      "explanation": "Multitasking/time-sharing में हर job को निश्चित time slice मिलता है।",
+      "explanation_hi": "Multitasking/time-sharing में हर job को निश्चित time slice मिलता है।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Time-sharing OS में हर job को CPU का क्या मिलता है?",
+      "question_text_hi": "Time-sharing OS में हर job को CPU का क्या मिलता है?",
+      "options": {
+        "A": {
+          "text": "निश्चित time slice (quantum)",
+          "text_hi": "निश्चित time slice (quantum)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कोई समय नहीं",
+          "text_hi": "कोई समय नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल I/O समय",
+          "text_hi": "केवल I/O समय",
+          "is_correct": false
+        },
+        "D": {
+          "text": "अनंत समय",
+          "text_hi": "अनंत समय",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर job को एक निश्चित समय-टुकड़ा (time quantum) मिलता है।",
+      "explanation_hi": "हर job को एक निश्चित समय-टुकड़ा (time quantum) मिलता है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Time-sharing OS में response time सामान्यतः कैसा होता है?",
+      "question_text_hi": "Time-sharing OS में response time सामान्यतः कैसा होता है?",
+      "options": {
+        "A": {
+          "text": "शून्य",
+          "text_hi": "शून्य",
+          "is_correct": false
+        },
+        "B": {
+          "text": "अच्छा (कम)",
+          "text_hi": "अच्छा (कम)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "बहुत खराब",
+          "text_hi": "बहुत खराब",
+          "is_correct": false
+        },
+        "D": {
+          "text": "अनंत",
+          "text_hi": "अनंत",
+          "is_correct": false
+        }
+      },
+      "explanation": "तेज़ switching के कारण प्रतिक्रिया-समय अच्छा रहता है।",
+      "explanation_hi": "तेज़ switching के कारण प्रतिक्रिया-समय अच्छा रहता है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "आज सबसे अधिक उपयोग में आने वाला OS प्रकार कौन सा है?",
+      "question_text_hi": "आज सबसे अधिक उपयोग में आने वाला OS प्रकार कौन सा है?",
+      "options": {
+        "A": {
+          "text": "Hard real-time",
+          "text_hi": "Hard real-time",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Single-user single-task",
+          "text_hi": "Single-user single-task",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Batch",
+          "text_hi": "Batch",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Multitasking/time-sharing",
+          "text_hi": "Multitasking/time-sharing",
+          "is_correct": true
+        }
+      },
+      "explanation": "आधुनिक डेस्कटॉप और मोबाइल OS मुख्यतः multitasking हैं।",
+      "explanation_hi": "आधुनिक डेस्कटॉप और मोबाइल OS मुख्यतः multitasking हैं।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Windows किस प्रकार का OS है?",
+      "question_text_hi": "Windows किस प्रकार का OS है?",
+      "options": {
+        "A": {
+          "text": "Multitasking",
+          "text_hi": "Multitasking",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Batch",
+          "text_hi": "Batch",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Hard real-time",
+          "text_hi": "Hard real-time",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Distributed केवल",
+          "text_hi": "Distributed केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "Windows एक multitasking OS है, जिसमें कई प्रोग्राम साथ-साथ चलते प्रतीत होते हैं।",
+      "explanation_hi": "Windows एक multitasking OS है, जिसमें कई प्रोग्राम साथ-साथ चलते प्रतीत होते हैं।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Multiprocessor OS में सिस्टम में कितने CPU होते हैं?",
+      "question_text_hi": "Multiprocessor OS में सिस्टम में कितने CPU होते हैं?",
+      "options": {
+        "A": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल एक",
+          "text_hi": "केवल एक",
+          "is_correct": false
+        },
+        "C": {
+          "text": "एक से अधिक",
+          "text_hi": "एक से अधिक",
+          "is_correct": true
+        },
+        "D": {
+          "text": "हमेशा 100",
+          "text_hi": "हमेशा 100",
+          "is_correct": false
+        }
+      },
+      "explanation": "Multiprocessor सिस्टम में एक से अधिक CPU होते हैं।",
+      "explanation_hi": "Multiprocessor सिस्टम में एक से अधिक CPU होते हैं।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Multiprocessor सिस्टम में वास्तविक parallel execution क्यों संभव है?",
+      "question_text_hi": "Multiprocessor सिस्टम में वास्तविक parallel execution क्यों संभव है?",
+      "options": {
+        "A": {
+          "text": "क्योंकि RAM बड़ी होती है",
+          "text_hi": "क्योंकि RAM बड़ी होती है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "क्योंकि डिस्क होती है",
+          "text_hi": "क्योंकि डिस्क होती है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "क्योंकि एक से अधिक CPU होते हैं",
+          "text_hi": "क्योंकि एक से अधिक CPU होते हैं",
+          "is_correct": true
+        },
+        "D": {
+          "text": "क्योंकि कैश होता है",
+          "text_hi": "क्योंकि कैश होता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "कई CPU होने से कई प्रोसेस एक ही समय में सचमुच चल सकते हैं।",
+      "explanation_hi": "कई CPU होने से कई प्रोसेस एक ही समय में सचमुच चल सकते हैं।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Real-time OS (RTOS) की मुख्य विशेषता क्या है?",
+      "question_text_hi": "Real-time OS (RTOS) की मुख्य विशेषता क्या है?",
+      "options": {
+        "A": {
+          "text": "कम मेमोरी केवल",
+          "text_hi": "कम मेमोरी केवल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "अधिक गेम",
+          "text_hi": "अधिक गेम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "अधिक GUI",
+          "text_hi": "अधिक GUI",
+          "is_correct": false
+        },
+        "D": {
+          "text": "तय समय सीमा में काम पूरा करना",
+          "text_hi": "तय समय सीमा में काम पूरा करना",
+          "is_correct": true
+        }
+      },
+      "explanation": "RTOS time-bound होता है, काम निश्चित समय में देना आवश्यक है।",
+      "explanation_hi": "RTOS time-bound होता है, काम निश्चित समय में देना आवश्यक है।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Hard real-time सिस्टम में deadline चूकने का क्या परिणाम होता है?",
+      "question_text_hi": "Hard real-time सिस्टम में deadline चूकने का क्या परिणाम होता है?",
+      "options": {
+        "A": {
+          "text": "बेहतर प्रदर्शन",
+          "text_hi": "बेहतर प्रदर्शन",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सिस्टम विफल माना जाता है",
+          "text_hi": "सिस्टम विफल माना जाता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कोई असर नहीं",
+          "text_hi": "कोई असर नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "थोड़ी असुविधा",
+          "text_hi": "थोड़ी असुविधा",
+          "is_correct": false
+        }
+      },
+      "explanation": "Hard RTOS में deadline चूकना गंभीर विफलता है।",
+      "explanation_hi": "Hard RTOS में deadline चूकना गंभीर विफलता है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "निम्न में से कौन सा hard real-time सिस्टम का उदाहरण है?",
+      "question_text_hi": "निम्न में से कौन सा hard real-time सिस्टम का उदाहरण है?",
+      "options": {
+        "A": {
+          "text": "पेसमेकर",
+          "text_hi": "पेसमेकर",
+          "is_correct": true
+        },
+        "B": {
+          "text": "वीडियो स्ट्रीमिंग",
+          "text_hi": "वीडियो स्ट्रीमिंग",
+          "is_correct": false
+        },
+        "C": {
+          "text": "ऑनलाइन गेम",
+          "text_hi": "ऑनलाइन गेम",
+          "is_correct": false
+        },
+        "D": {
+          "text": "वेब ब्राउज़िंग",
+          "text_hi": "वेब ब्राउज़िंग",
+          "is_correct": false
+        }
+      },
+      "explanation": "पेसमेकर में समय पर कार्य करना जीवन-रक्षक है, इसलिए यह hard real-time है।",
+      "explanation_hi": "पेसमेकर में समय पर कार्य करना जीवन-रक्षक है, इसलिए यह hard real-time है।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "निम्न में से कौन सा soft real-time का उदाहरण है?",
+      "question_text_hi": "निम्न में से कौन सा soft real-time का उदाहरण है?",
+      "options": {
+        "A": {
+          "text": "मिसाइल नियंत्रण",
+          "text_hi": "मिसाइल नियंत्रण",
+          "is_correct": false
+        },
+        "B": {
+          "text": "पेसमेकर",
+          "text_hi": "पेसमेकर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "वीडियो स्ट्रीमिंग",
+          "text_hi": "वीडियो स्ट्रीमिंग",
+          "is_correct": true
+        },
+        "D": {
+          "text": "एयरबैग सिस्टम",
+          "text_hi": "एयरबैग सिस्टम",
+          "is_correct": false
+        }
+      },
+      "explanation": "वीडियो स्ट्रीमिंग में थोड़ी देरी सहन की जा सकती है।",
+      "explanation_hi": "वीडियो स्ट्रीमिंग में थोड़ी देरी सहन की जा सकती है।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Soft real-time में deadline से थोड़ी देरी का क्या असर होता है?",
+      "question_text_hi": "Soft real-time में deadline से थोड़ी देरी का क्या असर होता है?",
+      "options": {
+        "A": {
+          "text": "कंप्यूटर बंद हो जाता है",
+          "text_hi": "कंप्यूटर बंद हो जाता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सिस्टम चलता रहता है, गुणवत्ता घट सकती है",
+          "text_hi": "सिस्टम चलता रहता है, गुणवत्ता घट सकती है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "सिस्टम नष्ट हो जाता है",
+          "text_hi": "सिस्टम नष्ट हो जाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "डेटा मिट जाता है",
+          "text_hi": "डेटा मिट जाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Soft RTOS में थोड़ी देरी सहन होती है।",
+      "explanation_hi": "Soft RTOS में थोड़ी देरी सहन होती है।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Network OS कहाँ चलता है?",
+      "question_text_hi": "Network OS कहाँ चलता है?",
+      "options": {
+        "A": {
+          "text": "सर्वर पर",
+          "text_hi": "सर्वर पर",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल मोबाइल में",
+          "text_hi": "केवल मोबाइल में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल ATM में",
+          "text_hi": "केवल ATM में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल घड़ी में",
+          "text_hi": "केवल घड़ी में",
+          "is_correct": false
+        }
+      },
+      "explanation": "Network OS सामान्यतः सर्वर पर चलकर नेटवर्क के संसाधन प्रबंधित करता है।",
+      "explanation_hi": "Network OS सामान्यतः सर्वर पर चलकर नेटवर्क के संसाधन प्रबंधित करता है।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Network OS क्या मैनेज करता है?",
+      "question_text_hi": "Network OS क्या मैनेज करता है?",
+      "options": {
+        "A": {
+          "text": "केवल कीबोर्ड",
+          "text_hi": "केवल कीबोर्ड",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल CPU घड़ी",
+          "text_hi": "केवल CPU घड़ी",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल RAM",
+          "text_hi": "केवल RAM",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नेटवर्क के यूजर, फाइलें और प्रिंटर",
+          "text_hi": "नेटवर्क के यूजर, फाइलें और प्रिंटर",
+          "is_correct": true
+        }
+      },
+      "explanation": "यह साझा संसाधनों और उपयोगकर्ताओं को नियंत्रित करता है।",
+      "explanation_hi": "यह साझा संसाधनों और उपयोगकर्ताओं को नियंत्रित करता है।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Distributed OS में क्या होता है?",
+      "question_text_hi": "Distributed OS में क्या होता है?",
+      "options": {
+        "A": {
+          "text": "केवल एक डिस्क",
+          "text_hi": "केवल एक डिस्क",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल एक CPU",
+          "text_hi": "केवल एक CPU",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल एक कंप्यूटर",
+          "text_hi": "केवल एक कंप्यूटर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कई कंप्यूटर मिलकर एक सिस्टम की तरह काम करते हैं",
+          "text_hi": "कई कंप्यूटर मिलकर एक सिस्टम की तरह काम करते हैं",
+          "is_correct": true
+        }
+      },
+      "explanation": "कई जुड़े कंप्यूटर एक एकीकृत सिस्टम का आभास देते हैं।",
+      "explanation_hi": "कई जुड़े कंप्यूटर एक एकीकृत सिस्टम का आभास देते हैं।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Embedded OS कहाँ पाया जाता है?",
+      "question_text_hi": "Embedded OS कहाँ पाया जाता है?",
+      "options": {
+        "A": {
+          "text": "केवल सुपरकंप्यूटर में",
+          "text_hi": "केवल सुपरकंप्यूटर में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल लैपटॉप में",
+          "text_hi": "केवल लैपटॉप में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "किसी खास मशीन/डिवाइस के अंदर",
+          "text_hi": "किसी खास मशीन/डिवाइस के अंदर",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल सर्वर में",
+          "text_hi": "केवल सर्वर में",
+          "is_correct": false
+        }
+      },
+      "explanation": "Embedded OS किसी विशिष्ट हार्डवेयर के भीतर बना होता है।",
+      "explanation_hi": "Embedded OS किसी विशिष्ट हार्डवेयर के भीतर बना होता है।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "निम्न में से कौन सा embedded सिस्टम का उदाहरण है?",
+      "question_text_hi": "निम्न में से कौन सा embedded सिस्टम का उदाहरण है?",
+      "options": {
+        "A": {
+          "text": "सुपरकंप्यूटर",
+          "text_hi": "सुपरकंप्यूटर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "वॉशिंग मशीन",
+          "text_hi": "वॉशिंग मशीन",
+          "is_correct": true
+        },
+        "C": {
+          "text": "सर्वर",
+          "text_hi": "सर्वर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "डेस्कटॉप PC",
+          "text_hi": "डेस्कटॉप PC",
+          "is_correct": false
+        }
+      },
+      "explanation": "वॉशिंग मशीन में विशेष कार्य के लिए embedded OS होता है।",
+      "explanation_hi": "वॉशिंग मशीन में विशेष कार्य के लिए embedded OS होता है।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "ATM मशीन में किस प्रकार का OS सामान्यतः होता है?",
+      "question_text_hi": "ATM मशीन में किस प्रकार का OS सामान्यतः होता है?",
+      "options": {
+        "A": {
+          "text": "Embedded",
+          "text_hi": "Embedded",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Distributed केवल",
+          "text_hi": "Distributed केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Batch",
+          "text_hi": "Batch",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Network केवल",
+          "text_hi": "Network केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "ATM विशिष्ट कार्य वाली मशीन है, इसलिए embedded सिस्टम है।",
+      "explanation_hi": "ATM विशिष्ट कार्य वाली मशीन है, इसलिए embedded सिस्टम है।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "स्मार्ट टीवी में आमतौर पर कौन सा OS प्रकार होता है?",
+      "question_text_hi": "स्मार्ट टीवी में आमतौर पर कौन सा OS प्रकार होता है?",
+      "options": {
+        "A": {
+          "text": "Distributed",
+          "text_hi": "Distributed",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Batch",
+          "text_hi": "Batch",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Embedded",
+          "text_hi": "Embedded",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Hard RTOS केवल",
+          "text_hi": "Hard RTOS केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "स्मार्ट TV में विशेष हार्डवेयर के अनुकूल embedded OS होता है।",
+      "explanation_hi": "स्मार्ट TV में विशेष हार्डवेयर के अनुकूल embedded OS होता है।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "MS-DOS किस प्रकार का OS था?",
+      "question_text_hi": "MS-DOS किस प्रकार का OS था?",
+      "options": {
+        "A": {
+          "text": "Multi-user",
+          "text_hi": "Multi-user",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Single-user, single-tasking",
+          "text_hi": "Single-user, single-tasking",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Distributed",
+          "text_hi": "Distributed",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Real-time",
+          "text_hi": "Real-time",
+          "is_correct": false
+        }
+      },
+      "explanation": "MS-DOS एक समय में एक यूजर और एक कार्य चलाता था।",
+      "explanation_hi": "MS-DOS एक समय में एक यूजर और एक कार्य चलाता था।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Single-tasking OS में एक समय में कितने प्रोग्राम चलते हैं?",
+      "question_text_hi": "Single-tasking OS में एक समय में कितने प्रोग्राम चलते हैं?",
+      "options": {
+        "A": {
+          "text": "एक",
+          "text_hi": "एक",
+          "is_correct": true
+        },
+        "B": {
+          "text": "असीमित",
+          "text_hi": "असीमित",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दो",
+          "text_hi": "दो",
+          "is_correct": false
+        },
+        "D": {
+          "text": "दस",
+          "text_hi": "दस",
+          "is_correct": false
+        }
+      },
+      "explanation": "Single-tasking OS एक समय पर एक ही प्रोग्राम चलाता है।",
+      "explanation_hi": "Single-tasking OS एक समय पर एक ही प्रोग्राम चलाता है।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Multi-user OS में क्या सुविधा होती है?",
+      "question_text_hi": "Multi-user OS में क्या सुविधा होती है?",
+      "options": {
+        "A": {
+          "text": "कोई यूजर नहीं",
+          "text_hi": "कोई यूजर नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल एक यूजर",
+          "text_hi": "केवल एक यूजर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "यूजर केवल प्रिंटर चलाते हैं",
+          "text_hi": "यूजर केवल प्रिंटर चलाते हैं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "एक से अधिक यूजर एक साथ सिस्टम उपयोग कर सकते हैं",
+          "text_hi": "एक से अधिक यूजर एक साथ सिस्टम उपयोग कर सकते हैं",
+          "is_correct": true
+        }
+      },
+      "explanation": "Multi-user OS कई यूजरों को एक साथ सेवा देता है।",
+      "explanation_hi": "Multi-user OS कई यूजरों को एक साथ सेवा देता है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "UNIX किस प्रकार का OS है?",
+      "question_text_hi": "UNIX किस प्रकार का OS है?",
+      "options": {
+        "A": {
+          "text": "Single-user single-task",
+          "text_hi": "Single-user single-task",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Multi-user और multitasking",
+          "text_hi": "Multi-user और multitasking",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल batch",
+          "text_hi": "केवल batch",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल embedded",
+          "text_hi": "केवल embedded",
+          "is_correct": false
+        }
+      },
+      "explanation": "UNIX multi-user और multitasking OS है।",
+      "explanation_hi": "UNIX multi-user और multitasking OS है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Time-sharing में switching इतनी तेज़ क्यों होती है?",
+      "question_text_hi": "Time-sharing में switching इतनी तेज़ क्यों होती है?",
+      "options": {
+        "A": {
+          "text": "ताकि RAM बढ़े",
+          "text_hi": "ताकि RAM बढ़े",
+          "is_correct": false
+        },
+        "B": {
+          "text": "ताकि CPU बंद हो जाए",
+          "text_hi": "ताकि CPU बंद हो जाए",
+          "is_correct": false
+        },
+        "C": {
+          "text": "ताकि यूजर को लगे सब प्रोग्राम साथ-साथ चल रहे हैं",
+          "text_hi": "ताकि यूजर को लगे सब प्रोग्राम साथ-साथ चल रहे हैं",
+          "is_correct": true
+        },
+        "D": {
+          "text": "ताकि हार्डवेयर बदले",
+          "text_hi": "ताकि हार्डवेयर बदले",
+          "is_correct": false
+        }
+      },
+      "explanation": "तेज़ switching से समानांतर चलने का भ्रम (illusion) बनता है।",
+      "explanation_hi": "तेज़ switching से समानांतर चलने का भ्रम (illusion) बनता है।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Time quantum का दूसरा नाम क्या है?",
+      "question_text_hi": "Time quantum का दूसरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Time slice",
+          "text_hi": "Time slice",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Time stamp",
+          "text_hi": "Time stamp",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Time bomb",
+          "text_hi": "Time bomb",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Time zone",
+          "text_hi": "Time zone",
+          "is_correct": false
+        }
+      },
+      "explanation": "Time quantum को time slice भी कहते हैं।",
+      "explanation_hi": "Time quantum को time slice भी कहते हैं।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Batch OS का एक प्रमुख दोष क्या है?",
+      "question_text_hi": "Batch OS का एक प्रमुख दोष क्या है?",
+      "options": {
+        "A": {
+          "text": "बहुत अधिक GUI",
+          "text_hi": "बहुत अधिक GUI",
+          "is_correct": false
+        },
+        "B": {
+          "text": "बहुत तेज़ response",
+          "text_hi": "बहुत तेज़ response",
+          "is_correct": false
+        },
+        "C": {
+          "text": "बहुत अधिक मेमोरी",
+          "text_hi": "बहुत अधिक मेमोरी",
+          "is_correct": false
+        },
+        "D": {
+          "text": "यूजर इंटरैक्शन नहीं और CPU idle",
+          "text_hi": "यूजर इंटरैक्शन नहीं और CPU idle",
+          "is_correct": true
+        }
+      },
+      "explanation": "Batch OS में interaction नहीं होता और I/O पर CPU idle रहता है।",
+      "explanation_hi": "Batch OS में interaction नहीं होता और I/O पर CPU idle रहता है।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Multiprogramming में main memory में एक साथ रहने वाले jobs की संख्या को क्या कहते हैं?",
+      "question_text_hi": "Multiprogramming में main memory में एक साथ रहने वाले jobs की संख्या को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "text": "Degree of multiprogramming",
+          "text_hi": "Degree of multiprogramming",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Throughput",
+          "text_hi": "Throughput",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Deadline",
+          "text_hi": "Deadline",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Time slice",
+          "text_hi": "Time slice",
+          "is_correct": false
+        }
+      },
+      "explanation": "इसे degree of multiprogramming कहा जाता है।",
+      "explanation_hi": "इसे degree of multiprogramming कहा जाता है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Multiprocessor सिस्टम की एक प्रमुख विशेषता क्या है?",
+      "question_text_hi": "Multiprocessor सिस्टम की एक प्रमुख विशेषता क्या है?",
+      "options": {
+        "A": {
+          "text": "कम throughput",
+          "text_hi": "कम throughput",
+          "is_correct": false
+        },
+        "B": {
+          "text": "अधिक throughput और reliability",
+          "text_hi": "अधिक throughput और reliability",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल एक CPU",
+          "text_hi": "केवल एक CPU",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई parallelism नहीं",
+          "text_hi": "कोई parallelism नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "कई CPU से throughput और भरोसेमंदी बढ़ती है।",
+      "explanation_hi": "कई CPU से throughput और भरोसेमंदी बढ़ती है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "एक CPU खराब हो जाने पर multiprocessor सिस्टम क्या कर सकता है?",
+      "question_text_hi": "एक CPU खराब हो जाने पर multiprocessor सिस्टम क्या कर सकता है?",
+      "options": {
+        "A": {
+          "text": "डेटा मिटा देता है",
+          "text_hi": "डेटा मिटा देता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "खराब CPU को तेज़ चलाता है",
+          "text_hi": "खराब CPU को तेज़ चलाता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "शेष CPU से काम जारी रख सकता है",
+          "text_hi": "शेष CPU से काम जारी रख सकता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "पूरी तरह बंद हो जाता है",
+          "text_hi": "पूरी तरह बंद हो जाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "कई CPU होने से सिस्टम धीमा होकर भी चलता रह सकता है (graceful degradation)।",
+      "explanation_hi": "कई CPU होने से सिस्टम धीमा होकर भी चलता रह सकता है (graceful degradation)।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "RTOS का पूरा रूप क्या है?",
+      "question_text_hi": "RTOS का पूरा रूप क्या है?",
+      "options": {
+        "A": {
+          "text": "Read Time Operating System",
+          "text_hi": "Read Time Operating System",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Remote Task Operating System",
+          "text_hi": "Remote Task Operating System",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Rapid Time Operating Structure",
+          "text_hi": "Rapid Time Operating Structure",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Real-Time Operating System",
+          "text_hi": "Real-Time Operating System",
+          "is_correct": true
+        }
+      },
+      "explanation": "RTOS = Real-Time Operating System।",
+      "explanation_hi": "RTOS = Real-Time Operating System।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "मिसाइल नियंत्रण प्रणाली किस प्रकार के OS का उदाहरण है?",
+      "question_text_hi": "मिसाइल नियंत्रण प्रणाली किस प्रकार के OS का उदाहरण है?",
+      "options": {
+        "A": {
+          "text": "Soft real-time",
+          "text_hi": "Soft real-time",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Single-user",
+          "text_hi": "Single-user",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Hard real-time",
+          "text_hi": "Hard real-time",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Batch",
+          "text_hi": "Batch",
+          "is_correct": false
+        }
+      },
+      "explanation": "मिसाइल में समय चूकना विनाशकारी है, इसलिए hard real-time।",
+      "explanation_hi": "मिसाइल में समय चूकना विनाशकारी है, इसलिए hard real-time।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "ऑनलाइन गेम किस प्रकार के real-time का उदाहरण माना जाता है?",
+      "question_text_hi": "ऑनलाइन गेम किस प्रकार के real-time का उदाहरण माना जाता है?",
+      "options": {
+        "A": {
+          "text": "Hard real-time",
+          "text_hi": "Hard real-time",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Batch",
+          "text_hi": "Batch",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Embedded केवल",
+          "text_hi": "Embedded केवल",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Soft real-time",
+          "text_hi": "Soft real-time",
+          "is_correct": true
+        }
+      },
+      "explanation": "गेम में थोड़ी देरी सहन होती है।",
+      "explanation_hi": "गेम में थोड़ी देरी सहन होती है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Network OS का उदाहरण कौन सा है?",
+      "question_text_hi": "Network OS का उदाहरण कौन सा है?",
+      "options": {
+        "A": {
+          "text": "FreeRTOS",
+          "text_hi": "FreeRTOS",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Windows Server",
+          "text_hi": "Windows Server",
+          "is_correct": true
+        },
+        "C": {
+          "text": "PalmOS",
+          "text_hi": "PalmOS",
+          "is_correct": false
+        },
+        "D": {
+          "text": "MS-DOS",
+          "text_hi": "MS-DOS",
+          "is_correct": false
+        }
+      },
+      "explanation": "Windows Server नेटवर्क संसाधनों के प्रबंधन के लिए बनाया गया OS है।",
+      "explanation_hi": "Windows Server नेटवर्क संसाधनों के प्रबंधन के लिए बनाया गया OS है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Android किस प्रकार का OS है?",
+      "question_text_hi": "Android किस प्रकार का OS है?",
+      "options": {
+        "A": {
+          "text": "मोबाइल (multitasking) OS",
+          "text_hi": "मोबाइल (multitasking) OS",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Hard RTOS",
+          "text_hi": "Hard RTOS",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Single-tasking OS",
+          "text_hi": "Single-tasking OS",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Batch OS",
+          "text_hi": "Batch OS",
+          "is_correct": false
+        }
+      },
+      "explanation": "Android मोबाइल का multitasking OS है।",
+      "explanation_hi": "Android मोबाइल का multitasking OS है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Batch OS का एक ऐतिहासिक उपयोग किसमें देखा जाता था?",
+      "question_text_hi": "Batch OS का एक ऐतिहासिक उपयोग किसमें देखा जाता था?",
+      "options": {
+        "A": {
+          "text": "पंच कार्ड आधारित बड़े कंप्यूटर",
+          "text_hi": "पंच कार्ड आधारित बड़े कंप्यूटर",
+          "is_correct": true
+        },
+        "B": {
+          "text": "स्मार्ट वॉच",
+          "text_hi": "स्मार्ट वॉच",
+          "is_correct": false
+        },
+        "C": {
+          "text": "ATM",
+          "text_hi": "ATM",
+          "is_correct": false
+        },
+        "D": {
+          "text": "मोबाइल फोन",
+          "text_hi": "मोबाइल फोन",
+          "is_correct": false
+        }
+      },
+      "explanation": "शुरुआती मेनफ्रेम कंप्यूटरों में पंच कार्ड से jobs के बैच चलाए जाते थे।",
+      "explanation_hi": "शुरुआती मेनफ्रेम कंप्यूटरों में पंच कार्ड से jobs के बैच चलाए जाते थे।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "OS के प्रकार किस आधार पर बाँटे जाते हैं?",
+      "question_text_hi": "OS के प्रकार किस आधार पर बाँटे जाते हैं?",
+      "options": {
+        "A": {
+          "text": "केवल नाम के आधार पर",
+          "text_hi": "केवल नाम के आधार पर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल कीमत के आधार पर",
+          "text_hi": "केवल कीमत के आधार पर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "उनके कार्य करने के तरीके और उपयोग के आधार पर",
+          "text_hi": "उनके कार्य करने के तरीके और उपयोग के आधार पर",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल रंग के आधार पर",
+          "text_hi": "केवल रंग के आधार पर",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS के प्रकार jobs चलाने की विधि और उपयोग-क्षेत्र पर आधारित हैं।",
+      "explanation_hi": "OS के प्रकार jobs चलाने की विधि और उपयोग-क्षेत्र पर आधारित हैं।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "समानांतर (parallel) रूप से कई कार्य चलाने के लिए हार्डवेयर स्तर पर क्या चाहिए?",
+      "question_text_hi": "समानांतर (parallel) रूप से कई कार्य चलाने के लिए हार्डवेयर स्तर पर क्या चाहिए?",
+      "options": {
+        "A": {
+          "text": "केवल एक हार्ड डिस्क",
+          "text_hi": "केवल एक हार्ड डिस्क",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल एक कैश",
+          "text_hi": "केवल एक कैश",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल एक स्पीकर",
+          "text_hi": "केवल एक स्पीकर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "एक से अधिक CPU/core",
+          "text_hi": "एक से अधिक CPU/core",
+          "is_correct": true
+        }
+      },
+      "explanation": "असली parallelism के लिए अनेक CPU या core चाहिए।",
+      "explanation_hi": "असली parallelism के लिए अनेक CPU या core चाहिए।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "CPU का अधिकतम उपयोग किस OS प्रकार का मुख्य उद्देश्य है?",
+      "question_text_hi": "CPU का अधिकतम उपयोग किस OS प्रकार का मुख्य उद्देश्य है?",
+      "options": {
+        "A": {
+          "text": "Batch (सरल)",
+          "text_hi": "Batch (सरल)",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Multiprogramming",
+          "text_hi": "Multiprogramming",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Single-tasking",
+          "text_hi": "Single-tasking",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Embedded केवल",
+          "text_hi": "Embedded केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "Multiprogramming में CPU को खाली नहीं रहने दिया जाता।",
+      "explanation_hi": "Multiprogramming में CPU को खाली नहीं रहने दिया जाता।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "कौन सा OS प्रकार 'deadline' से सबसे अधिक संबंधित है?",
+      "question_text_hi": "कौन सा OS प्रकार 'deadline' से सबसे अधिक संबंधित है?",
+      "options": {
+        "A": {
+          "text": "Real-time OS",
+          "text_hi": "Real-time OS",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Batch OS",
+          "text_hi": "Batch OS",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Single-user",
+          "text_hi": "Single-user",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Time-sharing",
+          "text_hi": "Time-sharing",
+          "is_correct": false
+        }
+      },
+      "explanation": "Real-time OS में कार्य की समय-सीमा (deadline) केंद्रीय है।",
+      "explanation_hi": "Real-time OS में कार्य की समय-सीमा (deadline) केंद्रीय है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1105,
+      "difficulty": "easy",
+      "question_text": "Time-sharing OS में कई यूजर एक ही कंप्यूटर को किस प्रकार उपयोग करते हैं?",
+      "question_text_hi": "Time-sharing OS में कई यूजर एक ही कंप्यूटर को किस प्रकार उपयोग करते हैं?",
+      "options": {
+        "A": {
+          "text": "एक के बाद एक पूरा दिन",
+          "text_hi": "एक के बाद एक पूरा दिन",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल रात में",
+          "text_hi": "केवल रात में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU समय बाँटकर बारी-बारी से",
+          "text_hi": "CPU समय बाँटकर बारी-बारी से",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल प्रिंटर से",
+          "text_hi": "केवल प्रिंटर से",
+          "is_correct": false
+        }
+      },
+      "explanation": "CPU का समय छोटे टुकड़ों में बाँटकर हर यूजर को बारी-बारी से मिलता है।",
+      "explanation_hi": "CPU का समय छोटे टुकड़ों में बाँटकर हर यूजर को बारी-बारी से मिलता है।"
+    }
+  ]
+}

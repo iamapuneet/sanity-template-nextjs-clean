@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 15: Primary Memory और RAM Size की गिनती – Easy Practice (50 प्रश्न)",
+  "slug": "os-lec-15-primary-memory-ram-size-easy",
+  "description": "Primary Memory और RAM Size की गिनती पर Easy स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "easy",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1117,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Primary (Main) memory किसे कहते हैं?",
+      "question_text_hi": "Primary (Main) memory किसे कहते हैं?",
+      "options": {
+        "A": {
+          "text": "pen drive",
+          "text_hi": "pen drive",
+          "is_correct": false
+        },
+        "B": {
+          "text": "वह memory जिससे CPU सीधे data/instruction लेता है",
+          "text_hi": "वह memory जिससे CPU सीधे data/instruction लेता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "DVD",
+          "text_hi": "DVD",
+          "is_correct": false
+        },
+        "D": {
+          "text": "हार्ड डिस्क",
+          "text_hi": "हार्ड डिस्क",
+          "is_correct": false
+        }
+      },
+      "explanation": "CPU सीधे जिस memory से डेटा और निर्देश लेता है, वह primary memory है।",
+      "explanation_hi": "CPU सीधे जिस memory से डेटा और निर्देश लेता है, वह primary memory है।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Primary memory में कौन से दो प्रकार आते हैं?",
+      "question_text_hi": "Primary memory में कौन से दो प्रकार आते हैं?",
+      "options": {
+        "A": {
+          "text": "Cache और disk",
+          "text_hi": "Cache और disk",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CD और DVD",
+          "text_hi": "CD और DVD",
+          "is_correct": false
+        },
+        "C": {
+          "text": "RAM और ROM",
+          "text_hi": "RAM और ROM",
+          "is_correct": true
+        },
+        "D": {
+          "text": "HDD और SSD",
+          "text_hi": "HDD और SSD",
+          "is_correct": false
+        }
+      },
+      "explanation": "Primary memory में RAM (read-write) और ROM (read-only) आते हैं।",
+      "explanation_hi": "Primary memory में RAM (read-write) और ROM (read-only) आते हैं।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "कंप्यूटर की primary memory में RAM का विस्तृत रूप क्या है?",
+      "question_text_hi": "कंप्यूटर की primary memory में RAM का विस्तृत रूप क्या है?",
+      "options": {
+        "A": {
+          "text": "Read Access Memory",
+          "text_hi": "Read Access Memory",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Rapid Active Memory",
+          "text_hi": "Rapid Active Memory",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Run Application Memory",
+          "text_hi": "Run Application Memory",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Random Access Memory",
+          "text_hi": "Random Access Memory",
+          "is_correct": true
+        }
+      },
+      "explanation": "RAM = Random Access Memory।",
+      "explanation_hi": "RAM = Random Access Memory।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "कंप्यूटर की primary memory में ROM का विस्तृत रूप क्या है?",
+      "question_text_hi": "कंप्यूटर की primary memory में ROM का विस्तृत रूप क्या है?",
+      "options": {
+        "A": {
+          "text": "Read Only Memory",
+          "text_hi": "Read Only Memory",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Run Operating Memory",
+          "text_hi": "Run Operating Memory",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Random Only Memory",
+          "text_hi": "Random Only Memory",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Read Output Memory",
+          "text_hi": "Read Output Memory",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर 'Read Only Memory' है। ROM = Read Only Memory।",
+      "explanation_hi": "सही उत्तर 'Read Only Memory' है। ROM = Read Only Memory।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "RAM किस प्रकार की memory है?",
+      "question_text_hi": "RAM किस प्रकार की memory है?",
+      "options": {
+        "A": {
+          "text": "Read-write और volatile",
+          "text_hi": "Read-write और volatile",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Read-only और non-volatile",
+          "text_hi": "Read-only और non-volatile",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल read",
+          "text_hi": "केवल read",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल write",
+          "text_hi": "केवल write",
+          "is_correct": false
+        }
+      },
+      "explanation": "RAM में पढ़ना और लिखना दोनों संभव है, पर बिजली जाने पर डेटा मिट जाता है।",
+      "explanation_hi": "RAM में पढ़ना और लिखना दोनों संभव है, पर बिजली जाने पर डेटा मिट जाता है।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "ROM किस प्रकार की memory है?",
+      "question_text_hi": "ROM किस प्रकार की memory है?",
+      "options": {
+        "A": {
+          "text": "केवल volatile",
+          "text_hi": "केवल volatile",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल write",
+          "text_hi": "केवल write",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Read-only और non-volatile",
+          "text_hi": "Read-only और non-volatile",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Read-write और volatile",
+          "text_hi": "Read-write और volatile",
+          "is_correct": false
+        }
+      },
+      "explanation": "ROM सामान्यतः केवल पढ़ने योग्य है और बिजली बंद होने पर भी डेटा रखती है।",
+      "explanation_hi": "ROM सामान्यतः केवल पढ़ने योग्य है और बिजली बंद होने पर भी डेटा रखती है।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Volatile memory का अर्थ क्या है?",
+      "question_text_hi": "Volatile memory का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "डेटा केवल लिखा जाए",
+          "text_hi": "डेटा केवल लिखा जाए",
+          "is_correct": false
+        },
+        "B": {
+          "text": "बिजली बंद होने पर डेटा मिट जाए",
+          "text_hi": "बिजली बंद होने पर डेटा मिट जाए",
+          "is_correct": true
+        },
+        "C": {
+          "text": "बिजली बंद होने पर भी डेटा रहे",
+          "text_hi": "बिजली बंद होने पर भी डेटा रहे",
+          "is_correct": false
+        },
+        "D": {
+          "text": "डेटा कभी न मिटे",
+          "text_hi": "डेटा कभी न मिटे",
+          "is_correct": false
+        }
+      },
+      "explanation": "Volatile memory बिजली जाते ही अपना डेटा खो देती है।",
+      "explanation_hi": "Volatile memory बिजली जाते ही अपना डेटा खो देती है।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Non-volatile memory का अर्थ क्या है?",
+      "question_text_hi": "Non-volatile memory का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "डेटा केवल RAM में रहे",
+          "text_hi": "डेटा केवल RAM में रहे",
+          "is_correct": false
+        },
+        "B": {
+          "text": "डेटा कभी न लिखा जाए",
+          "text_hi": "डेटा कभी न लिखा जाए",
+          "is_correct": false
+        },
+        "C": {
+          "text": "बिजली जाते ही डेटा मिट जाए",
+          "text_hi": "बिजली जाते ही डेटा मिट जाए",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बिजली बंद होने पर भी डेटा बना रहे",
+          "text_hi": "बिजली बंद होने पर भी डेटा बना रहे",
+          "is_correct": true
+        }
+      },
+      "explanation": "Non-volatile memory डेटा को बिना बिजली के भी सुरक्षित रखती है।",
+      "explanation_hi": "Non-volatile memory डेटा को बिना बिजली के भी सुरक्षित रखती है।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "SRAM का पूरा नाम क्या है?",
+      "question_text_hi": "SRAM का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Standard RAM",
+          "text_hi": "Standard RAM",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Speed RAM",
+          "text_hi": "Speed RAM",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Static RAM",
+          "text_hi": "Static RAM",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Simple RAM",
+          "text_hi": "Simple RAM",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर 'Static RAM' है। SRAM = Static RAM।",
+      "explanation_hi": "सही उत्तर 'Static RAM' है। SRAM = Static RAM।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "DRAM का पूरा नाम क्या है?",
+      "question_text_hi": "DRAM का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Dynamic RAM",
+          "text_hi": "Dynamic RAM",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Digital RAM",
+          "text_hi": "Digital RAM",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Direct RAM",
+          "text_hi": "Direct RAM",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Double RAM",
+          "text_hi": "Double RAM",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर 'Dynamic RAM' है। DRAM = Dynamic RAM।",
+      "explanation_hi": "सही उत्तर 'Dynamic RAM' है। DRAM = Dynamic RAM।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "SRAM की विशेषता क्या है?",
+      "question_text_hi": "SRAM की विशेषता क्या है?",
+      "options": {
+        "A": {
+          "text": "केवल read-only",
+          "text_hi": "केवल read-only",
+          "is_correct": false
+        },
+        "B": {
+          "text": "तेज़ और महँगी",
+          "text_hi": "तेज़ और महँगी",
+          "is_correct": true
+        },
+        "C": {
+          "text": "धीमी और सस्ती",
+          "text_hi": "धीमी और सस्ती",
+          "is_correct": false
+        },
+        "D": {
+          "text": "refresh चाहिए",
+          "text_hi": "refresh चाहिए",
+          "is_correct": false
+        }
+      },
+      "explanation": "SRAM तेज़ पर महँगी होती है।",
+      "explanation_hi": "SRAM तेज़ पर महँगी होती है।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "SRAM आमतौर पर कहाँ उपयोग होती है?",
+      "question_text_hi": "SRAM आमतौर पर कहाँ उपयोग होती है?",
+      "options": {
+        "A": {
+          "text": "ROM में",
+          "text_hi": "ROM में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हार्ड डिस्क में",
+          "text_hi": "हार्ड डिस्क में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Main RAM में",
+          "text_hi": "Main RAM में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Cache memory में",
+          "text_hi": "Cache memory में",
+          "is_correct": true
+        }
+      },
+      "explanation": "तेज़ गति के कारण cache में SRAM उपयोग होती है।",
+      "explanation_hi": "तेज़ गति के कारण cache में SRAM उपयोग होती है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "DRAM की विशेषता क्या है?",
+      "question_text_hi": "DRAM की विशेषता क्या है?",
+      "options": {
+        "A": {
+          "text": "refresh नहीं चाहिए",
+          "text_hi": "refresh नहीं चाहिए",
+          "is_correct": false
+        },
+        "B": {
+          "text": "तेज़ और महँगी",
+          "text_hi": "तेज़ और महँगी",
+          "is_correct": false
+        },
+        "C": {
+          "text": "धीमी, सस्ती और refresh चाहिए",
+          "text_hi": "धीमी, सस्ती और refresh चाहिए",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल read-only",
+          "text_hi": "केवल read-only",
+          "is_correct": false
+        }
+      },
+      "explanation": "DRAM में capacitor का चार्ज लीक होता है, इसलिए समय-समय पर refresh करना पड़ता है।",
+      "explanation_hi": "DRAM में capacitor का चार्ज लीक होता है, इसलिए समय-समय पर refresh करना पड़ता है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "DRAM आमतौर पर कहाँ उपयोग होती है?",
+      "question_text_hi": "DRAM आमतौर पर कहाँ उपयोग होती है?",
+      "options": {
+        "A": {
+          "text": "Main RAM में",
+          "text_hi": "Main RAM में",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Cache में",
+          "text_hi": "Cache में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "ROM में",
+          "text_hi": "ROM में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Register में",
+          "text_hi": "Register में",
+          "is_correct": false
+        }
+      },
+      "explanation": "कंप्यूटर की मुख्य RAM DRAM से बनती है।",
+      "explanation_hi": "कंप्यूटर की मुख्य RAM DRAM से बनती है।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "ROM के प्रकारों में कौन सा शामिल है?",
+      "question_text_hi": "ROM के प्रकारों में कौन सा शामिल है?",
+      "options": {
+        "A": {
+          "text": "DRAM",
+          "text_hi": "DRAM",
+          "is_correct": false
+        },
+        "B": {
+          "text": "SRAM",
+          "text_hi": "SRAM",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Cache",
+          "text_hi": "Cache",
+          "is_correct": false
+        },
+        "D": {
+          "text": "PROM",
+          "text_hi": "PROM",
+          "is_correct": true
+        }
+      },
+      "explanation": "PROM, EPROM, EEPROM और Flash ROM के प्रकार हैं।",
+      "explanation_hi": "PROM, EPROM, EEPROM और Flash ROM के प्रकार हैं।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "PROM का पूरा नाम क्या है?",
+      "question_text_hi": "PROM का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Portable ROM",
+          "text_hi": "Portable ROM",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Programmable ROM",
+          "text_hi": "Programmable ROM",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Power ROM",
+          "text_hi": "Power ROM",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Primary ROM",
+          "text_hi": "Primary ROM",
+          "is_correct": false
+        }
+      },
+      "explanation": "PROM = Programmable Read Only Memory।",
+      "explanation_hi": "PROM = Programmable Read Only Memory।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "EPROM का पूरा नाम क्या है?",
+      "question_text_hi": "EPROM का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Erasable Programmable ROM",
+          "text_hi": "Erasable Programmable ROM",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Electronic PROM केवल",
+          "text_hi": "Electronic PROM केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "External ROM",
+          "text_hi": "External ROM",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Extra Programmable ROM",
+          "text_hi": "Extra Programmable ROM",
+          "is_correct": false
+        }
+      },
+      "explanation": "EPROM को पराबैंगनी किरणों से मिटाकर दोबारा प्रोग्राम किया जा सकता है।",
+      "explanation_hi": "EPROM को पराबैंगनी किरणों से मिटाकर दोबारा प्रोग्राम किया जा सकता है।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "EEPROM का पूरा नाम क्या है?",
+      "question_text_hi": "EEPROM का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Easy Erasable PROM",
+          "text_hi": "Easy Erasable PROM",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Extra Erasable PROM",
+          "text_hi": "Extra Erasable PROM",
+          "is_correct": false
+        },
+        "C": {
+          "text": "External Electrical ROM",
+          "text_hi": "External Electrical ROM",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Electrically Erasable Programmable ROM",
+          "text_hi": "Electrically Erasable Programmable ROM",
+          "is_correct": true
+        }
+      },
+      "explanation": "EEPROM को बिजली से मिटाया और दोबारा प्रोग्राम किया जा सकता है।",
+      "explanation_hi": "EEPROM को बिजली से मिटाया और दोबारा प्रोग्राम किया जा सकता है।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Flash memory किस प्रकार की memory है?",
+      "question_text_hi": "Flash memory किस प्रकार की memory है?",
+      "options": {
+        "A": {
+          "text": "केवल read",
+          "text_hi": "केवल read",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Non-volatile (EEPROM का रूप)",
+          "text_hi": "Non-volatile (EEPROM का रूप)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Volatile",
+          "text_hi": "Volatile",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल cache",
+          "text_hi": "केवल cache",
+          "is_correct": false
+        }
+      },
+      "explanation": "Flash memory बिजली के बिना भी डेटा रखती है और ब्लॉक में मिटाई जा सकती है।",
+      "explanation_hi": "Flash memory बिजली के बिना भी डेटा रखती है और ब्लॉक में मिटाई जा सकती है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Memory hierarchy में सबसे तेज़ और छोटी memory कौन सी है?",
+      "question_text_hi": "Memory hierarchy में सबसे तेज़ और छोटी memory कौन सी है?",
+      "options": {
+        "A": {
+          "text": "Secondary storage",
+          "text_hi": "Secondary storage",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Cache",
+          "text_hi": "Cache",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Register",
+          "text_hi": "Register",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Main memory",
+          "text_hi": "Main memory",
+          "is_correct": false
+        }
+      },
+      "explanation": "Hierarchy में Register सबसे ऊपर है: सबसे तेज़ पर सबसे छोटी।",
+      "explanation_hi": "Hierarchy में Register सबसे ऊपर है: सबसे तेज़ पर सबसे छोटी।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Memory hierarchy का सही क्रम (तेज़ से धीमी) क्या है?",
+      "question_text_hi": "Memory hierarchy का सही क्रम (तेज़ से धीमी) क्या है?",
+      "options": {
+        "A": {
+          "text": "Main → Cache → Register → Secondary",
+          "text_hi": "Main → Cache → Register → Secondary",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Secondary → Main → Cache → Register",
+          "text_hi": "Secondary → Main → Cache → Register",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Cache → Register → Main → Secondary",
+          "text_hi": "Cache → Register → Main → Secondary",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Register → Cache → Main memory → Secondary storage",
+          "text_hi": "Register → Cache → Main memory → Secondary storage",
+          "is_correct": true
+        }
+      },
+      "explanation": "तेज़ और महँगी memory ऊपर, धीमी और सस्ती नीचे होती है।",
+      "explanation_hi": "तेज़ और महँगी memory ऊपर, धीमी और सस्ती नीचे होती है।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Memory hierarchy में ऊपर की memory कैसी होती है?",
+      "question_text_hi": "Memory hierarchy में ऊपर की memory कैसी होती है?",
+      "options": {
+        "A": {
+          "text": "धीमी और सस्ती",
+          "text_hi": "धीमी और सस्ती",
+          "is_correct": false
+        },
+        "B": {
+          "text": "धीमी और महँगी",
+          "text_hi": "धीमी और महँगी",
+          "is_correct": false
+        },
+        "C": {
+          "text": "तेज़ और महँगी",
+          "text_hi": "तेज़ और महँगी",
+          "is_correct": true
+        },
+        "D": {
+          "text": "बड़ी और सस्ती",
+          "text_hi": "बड़ी और सस्ती",
+          "is_correct": false
+        }
+      },
+      "explanation": "ऊपर की memory तेज़ और प्रति बाइट महँगी होती है।",
+      "explanation_hi": "ऊपर की memory तेज़ और प्रति बाइट महँगी होती है।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Memory hierarchy में नीचे की memory कैसी होती है?",
+      "question_text_hi": "Memory hierarchy में नीचे की memory कैसी होती है?",
+      "options": {
+        "A": {
+          "text": "बड़ी और सस्ती",
+          "text_hi": "बड़ी और सस्ती",
+          "is_correct": true
+        },
+        "B": {
+          "text": "छोटी और तेज़",
+          "text_hi": "छोटी और तेज़",
+          "is_correct": false
+        },
+        "C": {
+          "text": "तेज़ और महँगी",
+          "text_hi": "तेज़ और महँगी",
+          "is_correct": false
+        },
+        "D": {
+          "text": "छोटी और महँगी",
+          "text_hi": "छोटी और महँगी",
+          "is_correct": false
+        }
+      },
+      "explanation": "नीचे की memory आकार में बड़ी पर धीमी और सस्ती होती है।",
+      "explanation_hi": "नीचे की memory आकार में बड़ी पर धीमी और सस्ती होती है।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Secondary storage का उदाहरण कौन सा है?",
+      "question_text_hi": "Secondary storage का उदाहरण कौन सा है?",
+      "options": {
+        "A": {
+          "text": "RAM",
+          "text_hi": "RAM",
+          "is_correct": false
+        },
+        "B": {
+          "text": "SSD/HDD",
+          "text_hi": "SSD/HDD",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Register",
+          "text_hi": "Register",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Cache",
+          "text_hi": "Cache",
+          "is_correct": false
+        }
+      },
+      "explanation": "SSD और HDD secondary storage हैं।",
+      "explanation_hi": "SSD और HDD secondary storage हैं।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "1 Byte में कितने bits होते हैं?",
+      "question_text_hi": "1 Byte में कितने bits होते हैं?",
+      "options": {
+        "A": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": true
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '8' है। 1 बाइट = 8 bits।",
+      "explanation_hi": "सही उत्तर '8' है। 1 बाइट = 8 bits।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "1 KB कितने बाइट के बराबर है?",
+      "question_text_hi": "1 KB कितने बाइट के बराबर है?",
+      "options": {
+        "A": {
+          "text": "512",
+          "text_hi": "512",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2048",
+          "text_hi": "2048",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1024",
+          "text_hi": "1024",
+          "is_correct": true
+        },
+        "D": {
+          "text": "1000",
+          "text_hi": "1000",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '1024' है। 1 KB = 2^10 = 1024 बाइट।",
+      "explanation_hi": "सही उत्तर '1024' है। 1 KB = 2^10 = 1024 बाइट।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "1 MB कितने बाइट के बराबर है?",
+      "question_text_hi": "1 MB कितने बाइट के बराबर है?",
+      "options": {
+        "A": {
+          "text": "2^10",
+          "text_hi": "2^10",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2^40",
+          "text_hi": "2^40",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2^30",
+          "text_hi": "2^30",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2^20",
+          "text_hi": "2^20",
+          "is_correct": true
+        }
+      },
+      "explanation": "सही उत्तर '2^20' है। 1 MB = 2^20 बाइट।",
+      "explanation_hi": "सही उत्तर '2^20' है। 1 MB = 2^20 बाइट।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "1 GB कितने बाइट के बराबर है?",
+      "question_text_hi": "1 GB कितने बाइट के बराबर है?",
+      "options": {
+        "A": {
+          "text": "2^30",
+          "text_hi": "2^30",
+          "is_correct": true
+        },
+        "B": {
+          "text": "2^40",
+          "text_hi": "2^40",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2^20",
+          "text_hi": "2^20",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2^10",
+          "text_hi": "2^10",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '2^30' है। 1 GB = 2^30 बाइट।",
+      "explanation_hi": "सही उत्तर '2^30' है। 1 GB = 2^30 बाइट।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "1 TB कितने बाइट के बराबर है?",
+      "question_text_hi": "1 TB कितने बाइट के बराबर है?",
+      "options": {
+        "A": {
+          "text": "2^20",
+          "text_hi": "2^20",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2^50",
+          "text_hi": "2^50",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2^40",
+          "text_hi": "2^40",
+          "is_correct": true
+        },
+        "D": {
+          "text": "2^30",
+          "text_hi": "2^30",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '2^40' है। 1 TB = 2^40 बाइट।",
+      "explanation_hi": "सही उत्तर '2^40' है। 1 TB = 2^40 बाइट।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Memory capacity का सूत्र क्या है?",
+      "question_text_hi": "Memory capacity का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "text": "2^(address lines) × word size",
+          "text_hi": "2^(address lines) × word size",
+          "is_correct": true
+        },
+        "B": {
+          "text": "2 × address lines",
+          "text_hi": "2 × address lines",
+          "is_correct": false
+        },
+        "C": {
+          "text": "word size / address lines",
+          "text_hi": "word size / address lines",
+          "is_correct": false
+        },
+        "D": {
+          "text": "address lines × word size",
+          "text_hi": "address lines × word size",
+          "is_correct": false
+        }
+      },
+      "explanation": "Capacity = 2^(address lines) × word size।",
+      "explanation_hi": "Capacity = 2^(address lines) × word size।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Address lines की संख्या कैसे निकलती है?",
+      "question_text_hi": "Address lines की संख्या कैसे निकलती है?",
+      "options": {
+        "A": {
+          "text": "locations + 1",
+          "text_hi": "locations + 1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "log2(locations की संख्या)",
+          "text_hi": "log2(locations की संख्या)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "locations × 2",
+          "text_hi": "locations × 2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "locations / 2",
+          "text_hi": "locations / 2",
+          "is_correct": false
+        }
+      },
+      "explanation": "Address lines = log2(locations)।",
+      "explanation_hi": "Address lines = log2(locations)।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Data lines की संख्या किसके बराबर होती है?",
+      "question_text_hi": "Data lines की संख्या किसके बराबर होती है?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Locations की संख्या",
+          "text_hi": "Locations की संख्या",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Address lines",
+          "text_hi": "Address lines",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Word size (bits)",
+          "text_hi": "Word size (bits)",
+          "is_correct": true
+        }
+      },
+      "explanation": "Data lines word के आकार के बराबर होती हैं।",
+      "explanation_hi": "Data lines word के आकार के बराबर होती हैं।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "16 address lines और byte-addressable memory की capacity क्या होगी?",
+      "question_text_hi": "16 address lines और byte-addressable memory की capacity क्या होगी?",
+      "options": {
+        "A": {
+          "text": "256 KB",
+          "text_hi": "256 KB",
+          "is_correct": false
+        },
+        "B": {
+          "text": "64 KB",
+          "text_hi": "64 KB",
+          "is_correct": true
+        },
+        "C": {
+          "text": "1 MB",
+          "text_hi": "1 MB",
+          "is_correct": false
+        },
+        "D": {
+          "text": "16 KB",
+          "text_hi": "16 KB",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '64 KB' है। 2^16 × 1 बाइट = 64 KB।",
+      "explanation_hi": "सही उत्तर '64 KB' है। 2^16 × 1 बाइट = 64 KB।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "4 GB memory (byte-addressable) के लिए कितनी address lines चाहिए?",
+      "question_text_hi": "4 GB memory (byte-addressable) के लिए कितनी address lines चाहिए?",
+      "options": {
+        "A": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": true
+        },
+        "B": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "C": {
+          "text": "30",
+          "text_hi": "30",
+          "is_correct": false
+        },
+        "D": {
+          "text": "36",
+          "text_hi": "36",
+          "is_correct": false
+        }
+      },
+      "explanation": "4 GB = 2^32 बाइट, इसलिए log2(2^32) = 32।",
+      "explanation_hi": "4 GB = 2^32 बाइट, इसलिए log2(2^32) = 32।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "1K × 8 की chip से 4K × 16 की memory बनाने के लिए कितनी chips चाहिए?",
+      "question_text_hi": "1K × 8 की chip से 4K × 16 की memory बनाने के लिए कितनी chips चाहिए?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": true
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        }
+      },
+      "explanation": "(4K/1K) × (16/8) = 4 × 2 = 8।",
+      "explanation_hi": "(4K/1K) × (16/8) = 4 × 2 = 8।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "12 address lines और 8 data lines वाली memory की capacity क्या होगी?",
+      "question_text_hi": "12 address lines और 8 data lines वाली memory की capacity क्या होगी?",
+      "options": {
+        "A": {
+          "text": "1 KB",
+          "text_hi": "1 KB",
+          "is_correct": false
+        },
+        "B": {
+          "text": "12 KB",
+          "text_hi": "12 KB",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8 KB",
+          "text_hi": "8 KB",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4 KB",
+          "text_hi": "4 KB",
+          "is_correct": true
+        }
+      },
+      "explanation": "2^12 × 8 bits = 4K × 8 = 4 KB।",
+      "explanation_hi": "2^12 × 8 bits = 4K × 8 = 4 KB।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "परीक्षा में सबसे अधिक किस प्रकार के numerical आते हैं?",
+      "question_text_hi": "परीक्षा में सबसे अधिक किस प्रकार के numerical आते हैं?",
+      "options": {
+        "A": {
+          "text": "CPU scheduling के केवल",
+          "text_hi": "CPU scheduling के केवल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2^n से capacity और address lines निकालने के",
+          "text_hi": "2^n से capacity और address lines निकालने के",
+          "is_correct": true
+        },
+        "C": {
+          "text": "deadlock के केवल",
+          "text_hi": "deadlock के केवल",
+          "is_correct": false
+        },
+        "D": {
+          "text": "disk के केवल",
+          "text_hi": "disk के केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "शिक्षक के अनुसार 2^n से capacity और address lines निकालने के numerical सबसे अधिक आते हैं।",
+      "explanation_hi": "शिक्षक के अनुसार 2^n से capacity और address lines निकालने के numerical सबसे अधिक आते हैं।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "परीक्षा के लिए किस मान को याद रखना चाहिए?",
+      "question_text_hi": "परीक्षा के लिए किस मान को याद रखना चाहिए?",
+      "options": {
+        "A": {
+          "text": "1 KB = 1000 बाइट",
+          "text_hi": "1 KB = 1000 बाइट",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1 KB = 10 बाइट",
+          "text_hi": "1 KB = 10 बाइट",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1 KB = 100 बाइट",
+          "text_hi": "1 KB = 100 बाइट",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1 KB = 1024 बाइट",
+          "text_hi": "1 KB = 1024 बाइट",
+          "is_correct": true
+        }
+      },
+      "explanation": "कंप्यूटर में 1 KB = 1024 बाइट माना जाता है।",
+      "explanation_hi": "कंप्यूटर में 1 KB = 1024 बाइट माना जाता है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Cache memory किस श्रेणी में आती है?",
+      "question_text_hi": "Cache memory किस श्रेणी में आती है?",
+      "options": {
+        "A": {
+          "text": "Virtual memory केवल",
+          "text_hi": "Virtual memory केवल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Secondary storage",
+          "text_hi": "Secondary storage",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Register और main memory के बीच की तेज़ memory",
+          "text_hi": "Register और main memory के बीच की तेज़ memory",
+          "is_correct": true
+        },
+        "D": {
+          "text": "ROM",
+          "text_hi": "ROM",
+          "is_correct": false
+        }
+      },
+      "explanation": "Cache CPU और main memory के बीच गति का अंतर कम करती है।",
+      "explanation_hi": "Cache CPU और main memory के बीच गति का अंतर कम करती है।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Main memory (RAM) के नीचे hierarchy में कौन आता है?",
+      "question_text_hi": "Main memory (RAM) के नीचे hierarchy में कौन आता है?",
+      "options": {
+        "A": {
+          "text": "Secondary storage",
+          "text_hi": "Secondary storage",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Cache",
+          "text_hi": "Cache",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Register",
+          "text_hi": "Register",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "RAM के नीचे SSD/HDD जैसा secondary storage होता है।",
+      "explanation_hi": "RAM के नीचे SSD/HDD जैसा secondary storage होता है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "BIOS जैसी स्थायी बूट सूचना किस memory में रखी जाती है?",
+      "question_text_hi": "BIOS जैसी स्थायी बूट सूचना किस memory में रखी जाती है?",
+      "options": {
+        "A": {
+          "text": "Register",
+          "text_hi": "Register",
+          "is_correct": false
+        },
+        "B": {
+          "text": "RAM",
+          "text_hi": "RAM",
+          "is_correct": false
+        },
+        "C": {
+          "text": "ROM (या Flash)",
+          "text_hi": "ROM (या Flash)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Cache",
+          "text_hi": "Cache",
+          "is_correct": false
+        }
+      },
+      "explanation": "BIOS फर्मवेयर non-volatile ROM/Flash में रखा जाता है।",
+      "explanation_hi": "BIOS फर्मवेयर non-volatile ROM/Flash में रखा जाता है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "कौन सी memory तेज़ है: SRAM या DRAM?",
+      "question_text_hi": "कौन सी memory तेज़ है: SRAM या DRAM?",
+      "options": {
+        "A": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "SRAM",
+          "text_hi": "SRAM",
+          "is_correct": true
+        },
+        "C": {
+          "text": "DRAM",
+          "text_hi": "DRAM",
+          "is_correct": false
+        },
+        "D": {
+          "text": "दोनों समान",
+          "text_hi": "दोनों समान",
+          "is_correct": false
+        }
+      },
+      "explanation": "SRAM तेज़ होती है, इसलिए cache में उपयोग होती है।",
+      "explanation_hi": "SRAM तेज़ होती है, इसलिए cache में उपयोग होती है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "कौन सी memory सस्ती है: SRAM या DRAM?",
+      "question_text_hi": "कौन सी memory सस्ती है: SRAM या DRAM?",
+      "options": {
+        "A": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दोनों समान",
+          "text_hi": "दोनों समान",
+          "is_correct": false
+        },
+        "C": {
+          "text": "SRAM",
+          "text_hi": "SRAM",
+          "is_correct": false
+        },
+        "D": {
+          "text": "DRAM",
+          "text_hi": "DRAM",
+          "is_correct": true
+        }
+      },
+      "explanation": "DRAM सस्ती और अधिक घनत्व वाली होती है।",
+      "explanation_hi": "DRAM सस्ती और अधिक घनत्व वाली होती है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Refresh की आवश्यकता किसे पड़ती है?",
+      "question_text_hi": "Refresh की आवश्यकता किसे पड़ती है?",
+      "options": {
+        "A": {
+          "text": "DRAM को",
+          "text_hi": "DRAM को",
+          "is_correct": true
+        },
+        "B": {
+          "text": "ROM को",
+          "text_hi": "ROM को",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Register को",
+          "text_hi": "Register को",
+          "is_correct": false
+        },
+        "D": {
+          "text": "SRAM को",
+          "text_hi": "SRAM को",
+          "is_correct": false
+        }
+      },
+      "explanation": "DRAM में संग्रहित चार्ज लीक होता है, इसलिए refresh चाहिए।",
+      "explanation_hi": "DRAM में संग्रहित चार्ज लीक होता है, इसलिए refresh चाहिए।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Locations की संख्या 1024 हो तो address lines कितनी चाहिए?",
+      "question_text_hi": "Locations की संख्या 1024 हो तो address lines कितनी चाहिए?",
+      "options": {
+        "A": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "B": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "C": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": true
+        },
+        "D": {
+          "text": "1024",
+          "text_hi": "1024",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '10' है। log2(1024) = 10।",
+      "explanation_hi": "सही उत्तर '10' है। log2(1024) = 10।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Locations की संख्या 256 हो तो address lines कितनी चाहिए?",
+      "question_text_hi": "Locations की संख्या 256 हो तो address lines कितनी चाहिए?",
+      "options": {
+        "A": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": true
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "C": {
+          "text": "256",
+          "text_hi": "256",
+          "is_correct": false
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '8' है। log2(256) = 8।",
+      "explanation_hi": "सही उत्तर '8' है। log2(256) = 8।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Locations की संख्या 4096 हो तो address lines कितनी चाहिए?",
+      "question_text_hi": "Locations की संख्या 4096 हो तो address lines कितनी चाहिए?",
+      "options": {
+        "A": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": false
+        },
+        "B": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": true
+        },
+        "C": {
+          "text": "4096",
+          "text_hi": "4096",
+          "is_correct": false
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        }
+      },
+      "explanation": "सही उत्तर '12' है। log2(4096) = 12।",
+      "explanation_hi": "सही उत्तर '12' है। log2(4096) = 12।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Locations की संख्या 65536 हो तो address lines कितनी चाहिए?",
+      "question_text_hi": "Locations की संख्या 65536 हो तो address lines कितनी चाहिए?",
+      "options": {
+        "A": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": false
+        },
+        "B": {
+          "text": "65536",
+          "text_hi": "65536",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": true
+        }
+      },
+      "explanation": "सही उत्तर '16' है। log2(65536) = 16।",
+      "explanation_hi": "सही उत्तर '16' है। log2(65536) = 16।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "Registers किसका हिस्सा होते हैं?",
+      "question_text_hi": "Registers किसका हिस्सा होते हैं?",
+      "options": {
+        "A": {
+          "text": "CPU का",
+          "text_hi": "CPU का",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Hard disk का",
+          "text_hi": "Hard disk का",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Monitor का",
+          "text_hi": "Monitor का",
+          "is_correct": false
+        },
+        "D": {
+          "text": "RAM का केवल",
+          "text_hi": "RAM का केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "Registers CPU के भीतर की सबसे तेज़ स्टोरेज इकाइयाँ हैं।",
+      "explanation_hi": "Registers CPU के भीतर की सबसे तेज़ स्टोरेज इकाइयाँ हैं।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1117,
+      "difficulty": "easy",
+      "question_text": "कौन सी memory बिजली बंद होने पर भी डेटा रखती है?",
+      "question_text_hi": "कौन सी memory बिजली बंद होने पर भी डेटा रखती है?",
+      "options": {
+        "A": {
+          "text": "DRAM",
+          "text_hi": "DRAM",
+          "is_correct": false
+        },
+        "B": {
+          "text": "SRAM",
+          "text_hi": "SRAM",
+          "is_correct": false
+        },
+        "C": {
+          "text": "ROM",
+          "text_hi": "ROM",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Register",
+          "text_hi": "Register",
+          "is_correct": false
+        }
+      },
+      "explanation": "ROM non-volatile है, इसलिए डेटा बना रहता है।",
+      "explanation_hi": "ROM non-volatile है, इसलिए डेटा बना रहता है।"
+    }
+  ]
+}

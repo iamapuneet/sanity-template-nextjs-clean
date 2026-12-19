@@ -45,6 +45,7 @@ function QuestionsContent() {
   const [defaultMarks, setDefaultMarks] = useState<number>(1.0)
   const [defaultNegativeMarks, setDefaultNegativeMarks] = useState<number>(0.25)
   const [explanation, setExplanation] = useState('')
+  const [formSource, setFormSource] = useState('')
   const [options, setOptions] = useState([
     { key: 'A', text: '', isCorrect: true },
     { key: 'B', text: '', isCorrect: false },
@@ -121,6 +122,7 @@ function QuestionsContent() {
     setDefaultMarks(1.0)
     setDefaultNegativeMarks(0.25)
     setExplanation('')
+    setFormSource(selectedSource !== 'all' && selectedSource !== 'ExamForge Standard' ? selectedSource : '')
     setOptions([
       { key: 'A', text: '', isCorrect: true },
       { key: 'B', text: '', isCorrect: false },
@@ -141,6 +143,7 @@ function QuestionsContent() {
     setDefaultMarks(Number(q.default_marks || 1.0))
     setDefaultNegativeMarks(Number(q.default_negative_marks || 0.25))
     setExplanation(q.explanation || '')
+    setFormSource(q.source && q.source !== 'ExamForge Standard' ? q.source : '')
     setOptions(
       q.options && q.options.length > 0
         ? q.options.map((o: any) => ({
@@ -195,6 +198,7 @@ function QuestionsContent() {
         default_marks: defaultMarks,
         default_negative_marks: defaultNegativeMarks,
         explanation,
+        source: formSource.trim() || null,
         options,
       }
 
@@ -375,11 +379,16 @@ function QuestionsContent() {
               className="w-full px-3 py-2 rounded-xl border border-[#262626] text-xs bg-[#151515] text-[#FAFAFA] focus:outline-none focus:border-[#52525B]"
             >
               <option value="all" className="bg-[#151515] text-[#FAFAFA]">All Coaching / Sources</option>
-              <option value="Computech Coaching" className="bg-[#151515] text-[#FAFAFA]">🏫 Computech Coaching</option>
-              {availableSources
-                .filter((s) => s.source && s.source !== 'Computech Coaching')
+              {/* Coaching institutes first, then standard / importer tags — all built from the live data */}
+              {[...availableSources]
+                .filter((s) => s.source)
+                .sort((a, b) => {
+                  const rank = (n: string) => (n === 'ExamForge Standard' ? 2 : /coaching|institute|academy|classes/i.test(n) ? 0 : 1)
+                  return rank(a.source) - rank(b.source) || Number(b.cnt) - Number(a.cnt)
+                })
                 .map((s) => (
                   <option key={s.source} value={s.source} className="bg-[#151515] text-[#FAFAFA]">
+                    {/coaching|institute|academy|classes/i.test(s.source) ? '🏫 ' : ''}
                     {s.source} ({s.cnt})
                   </option>
                 ))}
@@ -449,12 +458,12 @@ function QuestionsContent() {
                     {q.source && (
                       <span
                         className={`text-[10px] font-bold px-2 py-0.5 rounded border ${
-                          q.source === 'Computech Coaching'
+                          /coaching|institute|academy|classes/i.test(q.source)
                             ? 'bg-emerald-950/50 text-emerald-300 border-emerald-700/50'
                             : 'bg-[#151515] text-[#A1A1AA] border-[#262626]'
                         }`}
                       >
-                        {q.source === 'Computech Coaching' ? '🏫 ' : ''}
+                        {/coaching|institute|academy|classes/i.test(q.source) ? '🏫 ' : ''}
                         {q.source}
                       </span>
                     )}
@@ -758,6 +767,28 @@ function QuestionsContent() {
                 className="w-full px-3 py-2 rounded-xl border border-[#262626] bg-[#151515] text-[#FAFAFA] text-xs focus:outline-none focus:border-[#52525B] font-mono"
               />
             </div>
+          </div>
+
+          {/* Coaching / Source tag */}
+          <div>
+            <label className="block text-[11px] font-mono font-medium text-[#71717A] uppercase mb-1">
+              🏫 Coaching / Source Tag (optional)
+            </label>
+            <input
+              type="text"
+              list="question-source-options"
+              value={formSource}
+              onChange={(e) => setFormSource(e.target.value)}
+              placeholder="e.g. Computech Coaching — leave empty for ExamForge Standard"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-[#262626] bg-[#151515] text-[#FAFAFA] text-xs placeholder-[#71717A] focus:outline-none focus:border-[#52525B]"
+            />
+            <datalist id="question-source-options">
+              {availableSources
+                .filter((s) => s.source && s.source !== 'ExamForge Standard')
+                .map((s) => (
+                  <option key={s.source} value={s.source} />
+                ))}
+            </datalist>
           </div>
 
           {/* Explanation */}

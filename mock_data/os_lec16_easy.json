@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 16: Loading, Linking, Address Binding – Easy Practice (50 प्रश्न)",
+  "slug": "os-lec-16-loading-linking-binding-easy",
+  "description": "Loading, Linking, Address Binding पर Easy स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "easy",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1118,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Source code से चलने तक का सही क्रम कौन सा है?",
+      "question_text_hi": "Source code से चलने तक का सही क्रम कौन सा है?",
+      "options": {
+        "A": {
+          "text": "Executable → Compiler → Linker",
+          "text_hi": "Executable → Compiler → Linker",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Source code → Compiler → Object code → Linker → Executable → Loader → Memory",
+          "text_hi": "Source code → Compiler → Object code → Linker → Executable → Loader → Memory",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Object code → Source code → Loader",
+          "text_hi": "Object code → Source code → Loader",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Source code → Loader → Compiler → Linker",
+          "text_hi": "Source code → Loader → Compiler → Linker",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह मानक क्रम है जिसमें compiler, linker और loader क्रमशः आते हैं।",
+      "explanation_hi": "यह मानक क्रम है जिसमें compiler, linker और loader क्रमशः आते हैं।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Compiler क्या बनाता है?",
+      "question_text_hi": "Compiler क्या बनाता है?",
+      "options": {
+        "A": {
+          "text": "नया OS",
+          "text_hi": "नया OS",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नई फाइल सिस्टम",
+          "text_hi": "नई फाइल सिस्टम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Source code से object code",
+          "text_hi": "Source code से object code",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Executable सीधे memory में",
+          "text_hi": "Executable सीधे memory में",
+          "is_correct": false
+        }
+      },
+      "explanation": "Compiler source code को object code में बदलता है।",
+      "explanation_hi": "Compiler source code को object code में बदलता है।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Linker का काम क्या है?",
+      "question_text_hi": "Linker का काम क्या है?",
+      "options": {
+        "A": {
+          "text": "source code लिखना",
+          "text_hi": "source code लिखना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "प्रोग्राम को memory में लाना",
+          "text_hi": "प्रोग्राम को memory में लाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU चलाना",
+          "text_hi": "CPU चलाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Object code और libraries को जोड़कर executable बनाना",
+          "text_hi": "Object code और libraries को जोड़कर executable बनाना",
+          "is_correct": true
+        }
+      },
+      "explanation": "Linker कई object files और libraries को जोड़कर एक executable बनाता है।",
+      "explanation_hi": "Linker कई object files और libraries को जोड़कर एक executable बनाता है।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Loader का काम क्या है?",
+      "question_text_hi": "Loader का काम क्या है?",
+      "options": {
+        "A": {
+          "text": "Executable को main memory में लाना",
+          "text_hi": "Executable को main memory में लाना",
+          "is_correct": true
+        },
+        "B": {
+          "text": "फाइल मिटाना",
+          "text_hi": "फाइल मिटाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "libraries जोड़ना",
+          "text_hi": "libraries जोड़ना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "source code compile करना",
+          "text_hi": "source code compile करना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Loader executable को चलाने के लिए main memory में रखता है।",
+      "explanation_hi": "Loader executable को चलाने के लिए main memory में रखता है।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Static linking में libraries कब जुड़ती हैं?",
+      "question_text_hi": "Static linking में libraries कब जुड़ती हैं?",
+      "options": {
+        "A": {
+          "text": "Compile के समय, executable में",
+          "text_hi": "Compile के समय, executable में",
+          "is_correct": true
+        },
+        "B": {
+          "text": "चलते समय",
+          "text_hi": "चलते समय",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "shutdown पर",
+          "text_hi": "shutdown पर",
+          "is_correct": false
+        }
+      },
+      "explanation": "Static linking में सारी libraries executable में पहले ही जोड़ दी जाती हैं।",
+      "explanation_hi": "Static linking में सारी libraries executable में पहले ही जोड़ दी जाती हैं।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Static linking में executable file का आकार कैसा होता है?",
+      "question_text_hi": "Static linking में executable file का आकार कैसा होता है?",
+      "options": {
+        "A": {
+          "text": "शून्य",
+          "text_hi": "शून्य",
+          "is_correct": false
+        },
+        "B": {
+          "text": "बड़ा",
+          "text_hi": "बड़ा",
+          "is_correct": true
+        },
+        "C": {
+          "text": "छोटा",
+          "text_hi": "छोटा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बहुत छोटा",
+          "text_hi": "बहुत छोटा",
+          "is_correct": false
+        }
+      },
+      "explanation": "सारी libraries की कॉपी file में होने से file बड़ी होती है।",
+      "explanation_hi": "सारी libraries की कॉपी file में होने से file बड़ी होती है।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Static linking में प्रोग्राम का चलना कैसा होता है?",
+      "question_text_hi": "Static linking में प्रोग्राम का चलना कैसा होता है?",
+      "options": {
+        "A": {
+          "text": "कभी-कभी",
+          "text_hi": "कभी-कभी",
+          "is_correct": false
+        },
+        "B": {
+          "text": "असंभव",
+          "text_hi": "असंभव",
+          "is_correct": false
+        },
+        "C": {
+          "text": "धीमा",
+          "text_hi": "धीमा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "तेज़",
+          "text_hi": "तेज़",
+          "is_correct": true
+        }
+      },
+      "explanation": "Libraries पहले से जुड़ी होने से चलते समय linking का खर्च नहीं होता।",
+      "explanation_hi": "Libraries पहले से जुड़ी होने से चलते समय linking का खर्च नहीं होता।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Dynamic linking में library कब जुड़ती है?",
+      "question_text_hi": "Dynamic linking में library कब जुड़ती है?",
+      "options": {
+        "A": {
+          "text": "compile के समय",
+          "text_hi": "compile के समय",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "चलते समय (runtime)",
+          "text_hi": "चलते समय (runtime)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "boot के समय केवल",
+          "text_hi": "boot के समय केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "Dynamic linking में library execution के दौरान जुड़ती है।",
+      "explanation_hi": "Dynamic linking में library execution के दौरान जुड़ती है।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Dynamic linking का एक उदाहरण कौन सा है?",
+      "question_text_hi": "Dynamic linking का एक उदाहरण कौन सा है?",
+      "options": {
+        "A": {
+          "text": "TXT",
+          "text_hi": "TXT",
+          "is_correct": false
+        },
+        "B": {
+          "text": "DLL",
+          "text_hi": "DLL",
+          "is_correct": true
+        },
+        "C": {
+          "text": "OBJ",
+          "text_hi": "OBJ",
+          "is_correct": false
+        },
+        "D": {
+          "text": "EXE",
+          "text_hi": "EXE",
+          "is_correct": false
+        }
+      },
+      "explanation": "Windows में DLL (Dynamic Link Library) dynamic linking का उदाहरण है।",
+      "explanation_hi": "Windows में DLL (Dynamic Link Library) dynamic linking का उदाहरण है।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Dynamic linking में file का आकार कैसा होता है?",
+      "question_text_hi": "Dynamic linking में file का आकार कैसा होता है?",
+      "options": {
+        "A": {
+          "text": "छोटा",
+          "text_hi": "छोटा",
+          "is_correct": true
+        },
+        "B": {
+          "text": "अनंत",
+          "text_hi": "अनंत",
+          "is_correct": false
+        },
+        "C": {
+          "text": "शून्य",
+          "text_hi": "शून्य",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बड़ा",
+          "text_hi": "बड़ा",
+          "is_correct": false
+        }
+      },
+      "explanation": "Libraries file में नहीं, अलग रहती हैं, इसलिए file छोटी होती है।",
+      "explanation_hi": "Libraries file में नहीं, अलग रहती हैं, इसलिए file छोटी होती है।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Dynamic linking का मुख्य लाभ क्या है?",
+      "question_text_hi": "Dynamic linking का मुख्य लाभ क्या है?",
+      "options": {
+        "A": {
+          "text": "धीमा नहीं होता",
+          "text_hi": "धीमा नहीं होता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "file बड़ी होती है",
+          "text_hi": "file बड़ी होती है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Memory की बचत",
+          "text_hi": "Memory की बचत",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई लाभ नहीं",
+          "text_hi": "कोई लाभ नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Libraries कई प्रोग्राम साझा करते हैं, इसलिए memory बचती है।",
+      "explanation_hi": "Libraries कई प्रोग्राम साझा करते हैं, इसलिए memory बचती है।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Static loading में क्या होता है?",
+      "question_text_hi": "Static loading में क्या होता है?",
+      "options": {
+        "A": {
+          "text": "केवल disk पर रहता है",
+          "text_hi": "केवल disk पर रहता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "routine आवश्यकता पर आती है",
+          "text_hi": "routine आवश्यकता पर आती है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कुछ नहीं आता",
+          "text_hi": "कुछ नहीं आता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "पूरा प्रोग्राम चलने से पहले ही memory में आ जाता है",
+          "text_hi": "पूरा प्रोग्राम चलने से पहले ही memory में आ जाता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "Static loading में पूरा प्रोग्राम पहले ही load हो जाता है।",
+      "explanation_hi": "Static loading में पूरा प्रोग्राम पहले ही load हो जाता है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Dynamic loading में क्या होता है?",
+      "question_text_hi": "Dynamic loading में क्या होता है?",
+      "options": {
+        "A": {
+          "text": "केवल OS load होता है",
+          "text_hi": "केवल OS load होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कुछ load नहीं होता",
+          "text_hi": "कुछ load नहीं होता",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Routine तभी load होती है जब उसे बुलाया जाए",
+          "text_hi": "Routine तभी load होती है जब उसे बुलाया जाए",
+          "is_correct": true
+        },
+        "D": {
+          "text": "पूरा प्रोग्राम पहले load होता है",
+          "text_hi": "पूरा प्रोग्राम पहले load होता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Dynamic loading में routines आवश्यकता पड़ने पर load होती हैं।",
+      "explanation_hi": "Dynamic loading में routines आवश्यकता पड़ने पर load होती हैं।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Dynamic loading का लाभ क्या है?",
+      "question_text_hi": "Dynamic loading का लाभ क्या है?",
+      "options": {
+        "A": {
+          "text": "Memory की बचत (अप्रयुक्त routines load नहीं होतीं)",
+          "text_hi": "Memory की बचत (अप्रयुक्त routines load नहीं होतीं)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "file बड़ी होती है",
+          "text_hi": "file बड़ी होती है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई लाभ नहीं",
+          "text_hi": "कोई लाभ नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU रुकता है",
+          "text_hi": "CPU रुकता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "जो routine कभी नहीं चली, वह memory नहीं घेरती।",
+      "explanation_hi": "जो routine कभी नहीं चली, वह memory नहीं घेरती।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Address binding में program के पतों के साथ क्या किया जाता है?",
+      "question_text_hi": "Address binding में program के पतों के साथ क्या किया जाता है?",
+      "options": {
+        "A": {
+          "text": "CPU जोड़ना",
+          "text_hi": "CPU जोड़ना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Program के पतों को memory के वास्तविक पतों से जोड़ना",
+          "text_hi": "Program के पतों को memory के वास्तविक पतों से जोड़ना",
+          "is_correct": true
+        },
+        "C": {
+          "text": "फाइलें जोड़ना",
+          "text_hi": "फाइलें जोड़ना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नेटवर्क जोड़ना",
+          "text_hi": "नेटवर्क जोड़ना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Binding में logical/symbolic पते physical पतों से बाँधे जाते हैं।",
+      "explanation_hi": "Binding में logical/symbolic पते physical पतों से बाँधे जाते हैं।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Address binding कितने समयों पर हो सकती है?",
+      "question_text_hi": "Address binding कितने समयों पर हो सकती है?",
+      "options": {
+        "A": {
+          "text": "एक",
+          "text_hi": "एक",
+          "is_correct": false
+        },
+        "B": {
+          "text": "पाँच",
+          "text_hi": "पाँच",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दो",
+          "text_hi": "दो",
+          "is_correct": false
+        },
+        "D": {
+          "text": "तीन (compile, load, execution)",
+          "text_hi": "तीन (compile, load, execution)",
+          "is_correct": true
+        }
+      },
+      "explanation": "Compile time, load time और execution time: तीन समय।",
+      "explanation_hi": "Compile time, load time और execution time: तीन समय।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Compile time binding में क्या बनता है?",
+      "question_text_hi": "Compile time binding में क्या बनता है?",
+      "options": {
+        "A": {
+          "text": "dynamic code",
+          "text_hi": "dynamic code",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Relocatable code",
+          "text_hi": "Relocatable code",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Absolute code",
+          "text_hi": "Absolute code",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Memory की जगह पहले से पता हो तो absolute code बनता है।",
+      "explanation_hi": "Memory की जगह पहले से पता हो तो absolute code बनता है।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Compile time binding में जगह बदलने पर क्या करना पड़ता है?",
+      "question_text_hi": "Compile time binding में जगह बदलने पर क्या करना पड़ता है?",
+      "options": {
+        "A": {
+          "text": "दोबारा compile करना",
+          "text_hi": "दोबारा compile करना",
+          "is_correct": true
+        },
+        "B": {
+          "text": "memory बढ़ाना",
+          "text_hi": "memory बढ़ाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "process रोकना",
+          "text_hi": "process रोकना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Absolute पते कंपाइल के समय तय होने से स्थान बदलने पर दोबारा compile चाहिए।",
+      "explanation_hi": "Absolute पते कंपाइल के समय तय होने से स्थान बदलने पर दोबारा compile चाहिए।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Load time binding में कौन सा code बनता है?",
+      "question_text_hi": "Load time binding में कौन सा code बनता है?",
+      "options": {
+        "A": {
+          "text": "dynamic code",
+          "text_hi": "dynamic code",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Absolute code",
+          "text_hi": "Absolute code",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Relocatable code",
+          "text_hi": "Relocatable code",
+          "is_correct": true
+        }
+      },
+      "explanation": "Relocatable code में पता load के समय बँधता है।",
+      "explanation_hi": "Relocatable code में पता load के समय बँधता है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Execution (run) time binding में पता कब बँधता है?",
+      "question_text_hi": "Execution (run) time binding में पता कब बँधता है?",
+      "options": {
+        "A": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "चलते समय",
+          "text_hi": "चलते समय",
+          "is_correct": true
+        },
+        "C": {
+          "text": "load के समय केवल",
+          "text_hi": "load के समय केवल",
+          "is_correct": false
+        },
+        "D": {
+          "text": "compile के समय",
+          "text_hi": "compile के समय",
+          "is_correct": false
+        }
+      },
+      "explanation": "Execution time binding में पता प्रोग्राम चलते समय बँधता है।",
+      "explanation_hi": "Execution time binding में पता प्रोग्राम चलते समय बँधता है।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Run time binding में process क्या कर सकता है?",
+      "question_text_hi": "Run time binding में process क्या कर सकता है?",
+      "options": {
+        "A": {
+          "text": "समाप्त होता है",
+          "text_hi": "समाप्त होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कभी नहीं हिल सकता",
+          "text_hi": "कभी नहीं हिल सकता",
+          "is_correct": false
+        },
+        "C": {
+          "text": "बीच में अपनी जगह बदल सकता है",
+          "text_hi": "बीच में अपनी जगह बदल सकता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल disk पर रहता है",
+          "text_hi": "केवल disk पर रहता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Run time binding में process memory में एक जगह से दूसरी जगह जा सकता है।",
+      "explanation_hi": "Run time binding में process memory में एक जगह से दूसरी जगह जा सकता है।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Run time binding में कौन सा हार्डवेयर चाहिए?",
+      "question_text_hi": "Run time binding में कौन सा हार्डवेयर चाहिए?",
+      "options": {
+        "A": {
+          "text": "MMU",
+          "text_hi": "MMU",
+          "is_correct": true
+        },
+        "B": {
+          "text": "NIC",
+          "text_hi": "NIC",
+          "is_correct": false
+        },
+        "C": {
+          "text": "DMA केवल",
+          "text_hi": "DMA केवल",
+          "is_correct": false
+        },
+        "D": {
+          "text": "GPU",
+          "text_hi": "GPU",
+          "is_correct": false
+        }
+      },
+      "explanation": "Runtime पर address बदलने के लिए MMU जरूरी है।",
+      "explanation_hi": "Runtime पर address बदलने के लिए MMU जरूरी है।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Swapping क्या है?",
+      "question_text_hi": "Swapping क्या है?",
+      "options": {
+        "A": {
+          "text": "process मिटाना",
+          "text_hi": "process मिटाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Process को अस्थायी रूप से main memory से disk (backing store) में भेजना और वापस लाना",
+          "text_hi": "Process को अस्थायी रूप से main memory से disk (backing store) में भेजना और वापस लाना",
+          "is_correct": true
+        },
+        "C": {
+          "text": "CPU बदलना",
+          "text_hi": "CPU बदलना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "process बनाना",
+          "text_hi": "process बनाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Swapping में process memory और backing store के बीच भेजे जाते हैं।",
+      "explanation_hi": "Swapping में process memory और backing store के बीच भेजे जाते हैं।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Swapping में 'swap out' शब्द का अर्थ क्या होता है?",
+      "question_text_hi": "Swapping में 'swap out' शब्द का अर्थ क्या होता है?",
+      "options": {
+        "A": {
+          "text": "process बनाना",
+          "text_hi": "process बनाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "process मिटाना",
+          "text_hi": "process मिटाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "process को memory में लाना",
+          "text_hi": "process को memory में लाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process को main memory से backing store में भेजना",
+          "text_hi": "Process को main memory से backing store में भेजना",
+          "is_correct": true
+        }
+      },
+      "explanation": "Swap out में memory खाली करने के लिए process disk पर भेजा जाता है।",
+      "explanation_hi": "Swap out में memory खाली करने के लिए process disk पर भेजा जाता है।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Swapping में 'swap in' शब्द का अर्थ क्या होता है?",
+      "question_text_hi": "Swapping में 'swap in' शब्द का अर्थ क्या होता है?",
+      "options": {
+        "A": {
+          "text": "Process को backing store से main memory में वापस लाना",
+          "text_hi": "Process को backing store से main memory में वापस लाना",
+          "is_correct": true
+        },
+        "B": {
+          "text": "process मिटाना",
+          "text_hi": "process मिटाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "process रोकना",
+          "text_hi": "process रोकना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "process को disk पर भेजना",
+          "text_hi": "process को disk पर भेजना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Swap in से process दोबारा memory में आता है।",
+      "explanation_hi": "Swap in से process दोबारा memory में आता है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Backing store क्या है?",
+      "question_text_hi": "Backing store क्या है?",
+      "options": {
+        "A": {
+          "text": "RAM",
+          "text_hi": "RAM",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Cache",
+          "text_hi": "Cache",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Disk (swap के लिए तेज़ secondary storage)",
+          "text_hi": "Disk (swap के लिए तेज़ secondary storage)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Register",
+          "text_hi": "Register",
+          "is_correct": false
+        }
+      },
+      "explanation": "Swapped-out processes backing store (disk) में रखे जाते हैं।",
+      "explanation_hi": "Swapped-out processes backing store (disk) में रखे जाते हैं।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Swapping का मुख्य लाभ क्या है?",
+      "question_text_hi": "Swapping का मुख्य लाभ क्या है?",
+      "options": {
+        "A": {
+          "text": "disk भरती है",
+          "text_hi": "disk भरती है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कुल processes की संख्या RAM से अधिक चल सकती है",
+          "text_hi": "कुल processes की संख्या RAM से अधिक चल सकती है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कोई लाभ नहीं",
+          "text_hi": "कोई लाभ नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU तेज़ होता है",
+          "text_hi": "CPU तेज़ होता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Swapping से RAM की सीमा से अधिक processes को बारी-बारी चलाया जा सकता है।",
+      "explanation_hi": "Swapping से RAM की सीमा से अधिक processes को बारी-बारी चलाया जा सकता है।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Contiguous allocation में हर process को क्या मिलता है?",
+      "question_text_hi": "Contiguous allocation में हर process को क्या मिलता है?",
+      "options": {
+        "A": {
+          "text": "disk का हिस्सा",
+          "text_hi": "disk का हिस्सा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कई बिखरे हिस्से",
+          "text_hi": "कई बिखरे हिस्से",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई हिस्सा नहीं",
+          "text_hi": "कोई हिस्सा नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Memory का एक ही लगातार हिस्सा",
+          "text_hi": "Memory का एक ही लगातार हिस्सा",
+          "is_correct": true
+        }
+      },
+      "explanation": "Contiguous में process को एक अखंड (लगातार) खंड मिलता है।",
+      "explanation_hi": "Contiguous में process को एक अखंड (लगातार) खंड मिलता है।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Contiguous allocation के कितने तरीके बताए गए हैं?",
+      "question_text_hi": "Contiguous allocation के कितने तरीके बताए गए हैं?",
+      "options": {
+        "A": {
+          "text": "दो (Fixed और Variable partition)",
+          "text_hi": "दो (Fixed और Variable partition)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "चार",
+          "text_hi": "चार",
+          "is_correct": false
+        },
+        "C": {
+          "text": "तीन",
+          "text_hi": "तीन",
+          "is_correct": false
+        },
+        "D": {
+          "text": "एक",
+          "text_hi": "एक",
+          "is_correct": false
+        }
+      },
+      "explanation": "Fixed partition और Variable partition।",
+      "explanation_hi": "Fixed partition और Variable partition।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Fixed partition में क्या होता है?",
+      "question_text_hi": "Fixed partition में क्या होता है?",
+      "options": {
+        "A": {
+          "text": "partition हर बार बदलते हैं",
+          "text_hi": "partition हर बार बदलते हैं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल एक process",
+          "text_hi": "केवल एक process",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Memory पहले से निश्चित आकार के partitions में बँटी होती है",
+          "text_hi": "Memory पहले से निश्चित आकार के partitions में बँटी होती है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई partition नहीं",
+          "text_hi": "कोई partition नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Fixed में partition का आकार पहले से तय होता है।",
+      "explanation_hi": "Fixed में partition का आकार पहले से तय होता है।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Variable partition में क्या होता है?",
+      "question_text_hi": "Variable partition में क्या होता है?",
+      "options": {
+        "A": {
+          "text": "partition निश्चित रहता है",
+          "text_hi": "partition निश्चित रहता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हमेशा समान आकार",
+          "text_hi": "हमेशा समान आकार",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई partition नहीं",
+          "text_hi": "कोई partition नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process के आकार के अनुसार partition बनता है",
+          "text_hi": "Process के आकार के अनुसार partition बनता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "Variable में आवश्यकता अनुसार partition बनाए जाते हैं।",
+      "explanation_hi": "Variable में आवश्यकता अनुसार partition बनाए जाते हैं।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "परीक्षा में सीधे क्या पूछा जाता है?",
+      "question_text_hi": "परीक्षा में सीधे क्या पूछा जाता है?",
+      "options": {
+        "A": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Static बनाम dynamic loading/linking का फर्क और binding के तीन समय",
+          "text_hi": "Static बनाम dynamic loading/linking का फर्क और binding के तीन समय",
+          "is_correct": true
+        },
+        "C": {
+          "text": "CPU का रंग",
+          "text_hi": "CPU का रंग",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कीबोर्ड",
+          "text_hi": "कीबोर्ड",
+          "is_correct": false
+        }
+      },
+      "explanation": "शिक्षक के अनुसार यही सीधे पूछे जाते हैं।",
+      "explanation_hi": "शिक्षक के अनुसार यही सीधे पूछे जाते हैं।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "'Run time binding में कौन सा हार्डवेयर चाहिए?' का उत्तर क्या है?",
+      "question_text_hi": "'Run time binding में कौन सा हार्डवेयर चाहिए?' का उत्तर क्या है?",
+      "options": {
+        "A": {
+          "text": "CPU",
+          "text_hi": "CPU",
+          "is_correct": false
+        },
+        "B": {
+          "text": "DMA",
+          "text_hi": "DMA",
+          "is_correct": false
+        },
+        "C": {
+          "text": "GPU",
+          "text_hi": "GPU",
+          "is_correct": false
+        },
+        "D": {
+          "text": "MMU",
+          "text_hi": "MMU",
+          "is_correct": true
+        }
+      },
+      "explanation": "Run time binding के लिए MMU आवश्यक है।",
+      "explanation_hi": "Run time binding के लिए MMU आवश्यक है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Linker द्वारा बनी फाइल को क्या कहते हैं?",
+      "question_text_hi": "Linker द्वारा बनी फाइल को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "text": "Object",
+          "text_hi": "Object",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Source",
+          "text_hi": "Source",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Executable",
+          "text_hi": "Executable",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Library",
+          "text_hi": "Library",
+          "is_correct": false
+        }
+      },
+      "explanation": "Linker का आउटपुट executable file होता है।",
+      "explanation_hi": "Linker का आउटपुट executable file होता है।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Compiler द्वारा बनी फाइल को क्या कहते हैं?",
+      "question_text_hi": "Compiler द्वारा बनी फाइल को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "text": "Library",
+          "text_hi": "Library",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Object code/file",
+          "text_hi": "Object code/file",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Source",
+          "text_hi": "Source",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Executable",
+          "text_hi": "Executable",
+          "is_correct": false
+        }
+      },
+      "explanation": "Compiler के बाद object code मिलता है।",
+      "explanation_hi": "Compiler के बाद object code मिलता है।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Static linking किसके लिए सरल है?",
+      "question_text_hi": "Static linking किसके लिए सरल है?",
+      "options": {
+        "A": {
+          "text": "Libraries को बिना बाहरी निर्भरता के साथ ले जाना",
+          "text_hi": "Libraries को बिना बाहरी निर्भरता के साथ ले जाना",
+          "is_correct": true
+        },
+        "B": {
+          "text": "memory बचाना",
+          "text_hi": "memory बचाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "file को छोटा रखना",
+          "text_hi": "file को छोटा रखना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "library अपडेट करना",
+          "text_hi": "library अपडेट करना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Static linking में सारी जरूरी libraries file में होती हैं।",
+      "explanation_hi": "Static linking में सारी जरूरी libraries file में होती हैं।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Dynamic linking में library अपडेट होने पर क्या लाभ है?",
+      "question_text_hi": "Dynamic linking में library अपडेट होने पर क्या लाभ है?",
+      "options": {
+        "A": {
+          "text": "file बड़ी होती है",
+          "text_hi": "file बड़ी होती है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सभी प्रोग्राम नई library का उपयोग कर सकते हैं (दोबारा बनाए बिना)",
+          "text_hi": "सभी प्रोग्राम नई library का उपयोग कर सकते हैं (दोबारा बनाए बिना)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "सभी प्रोग्राम बंद हो जाते हैं",
+          "text_hi": "सभी प्रोग्राम बंद हो जाते हैं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई लाभ नहीं",
+          "text_hi": "कोई लाभ नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "साझा library बदलने से सभी उपयोगकर्ता प्रोग्राम को लाभ मिलता है।",
+      "explanation_hi": "साझा library बदलने से सभी उपयोगकर्ता प्रोग्राम को लाभ मिलता है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Dynamic loading में 'routine' का क्या अर्थ है?",
+      "question_text_hi": "Dynamic loading में 'routine' का क्या अर्थ है?",
+      "options": {
+        "A": {
+          "text": "प्रोग्राम का एक कार्य/फंक्शन",
+          "text_hi": "प्रोग्राम का एक कार्य/फंक्शन",
+          "is_correct": true
+        },
+        "B": {
+          "text": "एक disk",
+          "text_hi": "एक disk",
+          "is_correct": false
+        },
+        "C": {
+          "text": "एक नेटवर्क",
+          "text_hi": "एक नेटवर्क",
+          "is_correct": false
+        },
+        "D": {
+          "text": "एक फाइल",
+          "text_hi": "एक फाइल",
+          "is_correct": false
+        }
+      },
+      "explanation": "Routine प्रोग्राम का एक कार्यात्मक हिस्सा है।",
+      "explanation_hi": "Routine प्रोग्राम का एक कार्यात्मक हिस्सा है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "कौन सी binding सबसे लचीली है?",
+      "question_text_hi": "कौन सी binding सबसे लचीली है?",
+      "options": {
+        "A": {
+          "text": "Load time",
+          "text_hi": "Load time",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Compile time",
+          "text_hi": "Compile time",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Execution time",
+          "text_hi": "Execution time",
+          "is_correct": true
+        }
+      },
+      "explanation": "Execution time binding में process बीच में अपनी जगह बदल सकता है।",
+      "explanation_hi": "Execution time binding में process बीच में अपनी जगह बदल सकता है।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "कौन सी binding सबसे कम लचीली है?",
+      "question_text_hi": "कौन सी binding सबसे कम लचीली है?",
+      "options": {
+        "A": {
+          "text": "Execution time",
+          "text_hi": "Execution time",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सभी समान",
+          "text_hi": "सभी समान",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Compile time",
+          "text_hi": "Compile time",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Load time",
+          "text_hi": "Load time",
+          "is_correct": false
+        }
+      },
+      "explanation": "Compile time पर absolute address तय होने से स्थान बदलना कठिन है।",
+      "explanation_hi": "Compile time पर absolute address तय होने से स्थान बदलना कठिन है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Swapping के दौरान समय का मुख्य हिस्सा किसमें जाता है?",
+      "question_text_hi": "Swapping के दौरान समय का मुख्य हिस्सा किसमें जाता है?",
+      "options": {
+        "A": {
+          "text": "Disk transfer में",
+          "text_hi": "Disk transfer में",
+          "is_correct": true
+        },
+        "B": {
+          "text": "CPU गणना में",
+          "text_hi": "CPU गणना में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "BIOS में",
+          "text_hi": "BIOS में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कीबोर्ड में",
+          "text_hi": "कीबोर्ड में",
+          "is_correct": false
+        }
+      },
+      "explanation": "Swap समय में अधिकतर disk transfer time लगता है।",
+      "explanation_hi": "Swap समय में अधिकतर disk transfer time लगता है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Swap time किसके अनुपात में होता है?",
+      "question_text_hi": "Swap time किसके अनुपात में होता है?",
+      "options": {
+        "A": {
+          "text": "CPU की गति के केवल",
+          "text_hi": "CPU की गति के केवल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "process के नाम के",
+          "text_hi": "process के नाम के",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Process के आकार के",
+          "text_hi": "Process के आकार के",
+          "is_correct": true
+        },
+        "D": {
+          "text": "process की उम्र के",
+          "text_hi": "process की उम्र के",
+          "is_correct": false
+        }
+      },
+      "explanation": "बड़ा process अधिक डेटा ले जाता है, इसलिए swap समय अधिक होता है।",
+      "explanation_hi": "बड़ा process अधिक डेटा ले जाता है, इसलिए swap समय अधिक होता है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Process को memory में कहाँ रखा जाए, यह कौन तय करता है?",
+      "question_text_hi": "Process को memory में कहाँ रखा जाए, यह कौन तय करता है?",
+      "options": {
+        "A": {
+          "text": "compiler",
+          "text_hi": "compiler",
+          "is_correct": false
+        },
+        "B": {
+          "text": "OS (memory manager)",
+          "text_hi": "OS (memory manager)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        },
+        "D": {
+          "text": "यूजर",
+          "text_hi": "यूजर",
+          "is_correct": false
+        }
+      },
+      "explanation": "OS का memory management इसे तय करता है।",
+      "explanation_hi": "OS का memory management इसे तय करता है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Loader किसके पहले चलता है?",
+      "question_text_hi": "Loader किसके पहले चलता है?",
+      "options": {
+        "A": {
+          "text": "compile से पहले",
+          "text_hi": "compile से पहले",
+          "is_correct": false
+        },
+        "B": {
+          "text": "boot से पहले केवल",
+          "text_hi": "boot से पहले केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "linking से पहले",
+          "text_hi": "linking से पहले",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process के execution से पहले",
+          "text_hi": "Process के execution से पहले",
+          "is_correct": true
+        }
+      },
+      "explanation": "Loader execution से पहले executable को memory में लाता है।",
+      "explanation_hi": "Loader execution से पहले executable को memory में लाता है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Linker के बिना क्या संभव नहीं?",
+      "question_text_hi": "Linker के बिना क्या संभव नहीं?",
+      "options": {
+        "A": {
+          "text": "compile करना",
+          "text_hi": "compile करना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कई object files/libraries को जोड़कर executable बनाना",
+          "text_hi": "कई object files/libraries को जोड़कर executable बनाना",
+          "is_correct": true
+        },
+        "C": {
+          "text": "फाइल मिटाना",
+          "text_hi": "फाइल मिटाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "memory बाँटना",
+          "text_hi": "memory बाँटना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Linker ही एक से अधिक object modules को जोड़ता है।",
+      "explanation_hi": "Linker ही एक से अधिक object modules को जोड़ता है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Object code क्या है?",
+      "question_text_hi": "Object code क्या है?",
+      "options": {
+        "A": {
+          "text": "Compiler का आउटपुट (मशीन code का रूप)",
+          "text_hi": "Compiler का आउटपुट (मशीन code का रूप)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Source code",
+          "text_hi": "Source code",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Executable",
+          "text_hi": "Executable",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Library",
+          "text_hi": "Library",
+          "is_correct": false
+        }
+      },
+      "explanation": "Compile के बाद की मध्यवर्ती फाइल।",
+      "explanation_hi": "Compile के बाद की मध्यवर्ती फाइल।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Executable file क्या है?",
+      "question_text_hi": "Executable file क्या है?",
+      "options": {
+        "A": {
+          "text": "source code",
+          "text_hi": "source code",
+          "is_correct": false
+        },
+        "B": {
+          "text": "library",
+          "text_hi": "library",
+          "is_correct": false
+        },
+        "C": {
+          "text": "वह फाइल जिसे चलाया जा सकता है",
+          "text_hi": "वह फाइल जिसे चलाया जा सकता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "object code केवल",
+          "text_hi": "object code केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "Linker के बाद बनी चलने योग्य फाइल।",
+      "explanation_hi": "Linker के बाद बनी चलने योग्य फाइल।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "DLL का पूरा नाम क्या है?",
+      "question_text_hi": "DLL का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Dual Link Loader",
+          "text_hi": "Dual Link Loader",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Data Link Library",
+          "text_hi": "Data Link Library",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Direct Load Library",
+          "text_hi": "Direct Load Library",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Dynamic Link Library",
+          "text_hi": "Dynamic Link Library",
+          "is_correct": true
+        }
+      },
+      "explanation": "DLL = Dynamic Link Library।",
+      "explanation_hi": "DLL = Dynamic Link Library।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Relocatable code का अर्थ क्या है?",
+      "question_text_hi": "Relocatable code का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "ऐसा code जिसकी जगह load के समय तय हो",
+          "text_hi": "ऐसा code जिसकी जगह load के समय तय हो",
+          "is_correct": true
+        },
+        "B": {
+          "text": "ऐसा code जिसमें address नहीं",
+          "text_hi": "ऐसा code जिसमें address नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "ऐसा code जो हमेशा एक ही जगह रहे",
+          "text_hi": "ऐसा code जो हमेशा एक ही जगह रहे",
+          "is_correct": false
+        },
+        "D": {
+          "text": "ऐसा code जो चलता नहीं",
+          "text_hi": "ऐसा code जो चलता नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Relocatable code को memory में अलग-अलग स्थान पर रखा जा सकता है।",
+      "explanation_hi": "Relocatable code को memory में अलग-अलग स्थान पर रखा जा सकता है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "easy",
+      "question_text": "Absolute code का अर्थ क्या है?",
+      "question_text_hi": "Absolute code का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "ऐसा code जो linking करता है",
+          "text_hi": "ऐसा code जो linking करता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "ऐसा code जो swapping करता है",
+          "text_hi": "ऐसा code जो swapping करता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "ऐसा code जिसमें पते निश्चित हैं",
+          "text_hi": "ऐसा code जिसमें पते निश्चित हैं",
+          "is_correct": true
+        },
+        "D": {
+          "text": "ऐसा code जिसकी जगह बदलती है",
+          "text_hi": "ऐसा code जिसकी जगह बदलती है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Absolute code में पते compile के समय निश्चित हो जाते हैं।",
+      "explanation_hi": "Absolute code में पते compile के समय निश्चित हो जाते हैं।"
+    }
+  ]
+}

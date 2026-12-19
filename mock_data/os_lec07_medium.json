@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 7: Numericals: SJF, SRTF, Round Robin – Medium Practice (50 प्रश्न)",
+  "slug": "os-lec-07-sjf-srtf-rr-numericals-medium",
+  "description": "Numericals: SJF, SRTF, Round Robin पर Medium स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "medium",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1109,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 4), P2 (AT 2, BT 2), P3 (AT 0, BT 5) हैं। SJF (non-preemptive) में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 4), P2 (AT 2, BT 2), P3 (AT 0, BT 5) हैं। SJF (non-preemptive) में औसत Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "2.67",
+          "text_hi": "2.67",
+          "is_correct": true
+        },
+        "B": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3.67",
+          "text_hi": "3.67",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–4) → P2(4–6) → P3(6–11)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 2, P3 का WT = 6; औसत = 8/3 = 2.67।",
+      "explanation_hi": "Gantt chart: P1(0–4) → P2(4–6) → P3(6–11)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 2, P3 का WT = 6; औसत = 8/3 = 2.67।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 5), P2 (AT 0, BT 1), P3 (AT 0, BT 2) हैं। SRTF में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 0, BT 1), P3 (AT 0, BT 2) हैं। SRTF में औसत Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "6.33",
+          "text_hi": "6.33",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "D": {
+          "text": "5.33",
+          "text_hi": "5.33",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P2(0–1) → P3(1–3) → P1(3–8)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 8, P2 का TAT = 1, P3 का TAT = 3; औसत = 12/3 = 4।",
+      "explanation_hi": "Gantt chart: P2(0–1) → P3(1–3) → P1(3–8)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 8, P2 का TAT = 1, P3 का TAT = 3; औसत = 12/3 = 4।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 5), P2 (AT 0, BT 4), P3 (AT 0, BT 3) हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 0, BT 4), P3 (AT 0, BT 3) हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        },
+        "B": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": true
+        },
+        "C": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–2) → P2(2–4) → P3(4–6) → P1(6–8) → P2(8–10) → P3(10–11) → P1(11–12)। इसलिए P1 का CT = 12, TAT = 12, WT = 7, RT = 0; माँगा गया Turnaround Time = 12।",
+      "explanation_hi": "Gantt chart: P1(0–2) → P2(2–4) → P3(4–6) → P1(6–8) → P2(8–10) → P3(10–11) → P1(11–12)। इसलिए P1 का CT = 12, TAT = 12, WT = 7, RT = 0; माँगा गया Turnaround Time = 12।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 6), P2 (AT 0, BT 2), P3 (AT 1, BT 1) हैं। SRTF में P2 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 6), P2 (AT 0, BT 2), P3 (AT 1, BT 1) हैं। SRTF में P2 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P2(0–2) → P3(2–3) → P1(3–9)। इसलिए P2 का CT = 2, TAT = 2, WT = 0, RT = 0; माँगा गया Turnaround Time = 2।",
+      "explanation_hi": "Gantt chart: P2(0–2) → P3(2–3) → P1(3–9)। इसलिए P2 का CT = 2, TAT = 2, WT = 0, RT = 0; माँगा गया Turnaround Time = 2।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 5), P2 (AT 4, BT 1), P3 (AT 0, BT 2) हैं। Round Robin (time quantum = 3) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 4, BT 1), P3 (AT 0, BT 2) हैं। Round Robin (time quantum = 3) में औसत Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3.67",
+          "text_hi": "3.67",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4.33",
+          "text_hi": "4.33",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5.33",
+          "text_hi": "5.33",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P1(0–3) → P3(3–5) → P1(5–7) → P2(7–8)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 7, P2 का TAT = 4, P3 का TAT = 5; औसत = 16/3 = 5.33।",
+      "explanation_hi": "Gantt chart: P1(0–3) → P3(3–5) → P1(5–7) → P2(7–8)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 7, P2 का TAT = 4, P3 का TAT = 5; औसत = 16/3 = 5.33।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 6), P2 (AT 0, BT 2), P3 (AT 1, BT 4) हैं। SJF (non-preemptive) में P3 का Completion Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 6), P2 (AT 0, BT 2), P3 (AT 1, BT 4) हैं। SJF (non-preemptive) में P3 का Completion Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "B": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P2(0–2) → P3(2–6) → P1(6–12)। इसलिए P3 का CT = 6, TAT = 5, WT = 1, RT = 1; माँगा गया Completion Time = 6।",
+      "explanation_hi": "Gantt chart: P2(0–2) → P3(2–6) → P1(6–12)। इसलिए P3 का CT = 6, TAT = 5, WT = 1, RT = 1; माँगा गया Completion Time = 6।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 2), P2 (AT 0, BT 1), P3 (AT 1, BT 3) हैं। SJF (non-preemptive) में P3 का Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 2), P2 (AT 0, BT 1), P3 (AT 1, BT 3) हैं। SJF (non-preemptive) में P3 का Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P2(0–1) → P1(1–3) → P3(3–6)। इसलिए P3 का CT = 6, TAT = 5, WT = 2, RT = 2; माँगा गया Waiting Time = 2।",
+      "explanation_hi": "Gantt chart: P2(0–1) → P1(1–3) → P3(3–6)। इसलिए P3 का CT = 6, TAT = 5, WT = 2, RT = 2; माँगा गया Waiting Time = 2।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 5), P2 (AT 0, BT 1), P3 (AT 3, BT 3) हैं। SRTF में P1 का Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 0, BT 1), P3 (AT 3, BT 3) हैं। SRTF में P1 का Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": true
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P2(0–1) → P1(1–6) → P3(6–9)। इसलिए P1 का CT = 6, TAT = 6, WT = 1, RT = 1; माँगा गया Waiting Time = 1।",
+      "explanation_hi": "Gantt chart: P2(0–1) → P1(1–6) → P3(6–9)। इसलिए P1 का CT = 6, TAT = 6, WT = 1, RT = 1; माँगा गया Waiting Time = 1।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 5), P2 (AT 0, BT 4), P3 (AT 0, BT 6) हैं। Round Robin (time quantum = 2) में P2 का Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 0, BT 4), P3 (AT 0, BT 6) हैं। Round Robin (time quantum = 2) में P2 का Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "B": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        },
+        "D": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–2) → P2(2–4) → P3(4–6) → P1(6–8) → P2(8–10) → P3(10–12) → P1(12–13) → P3(13–15)। इसलिए P2 का CT = 10, TAT = 10, WT = 6, RT = 2; माँगा गया Waiting Time = 6।",
+      "explanation_hi": "Gantt chart: P1(0–2) → P2(2–4) → P3(4–6) → P1(6–8) → P2(8–10) → P3(10–12) → P1(12–13) → P3(13–15)। इसलिए P2 का CT = 10, TAT = 10, WT = 6, RT = 2; माँगा गया Waiting Time = 6।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 6), P2 (AT 1, BT 3), P3 (AT 2, BT 1) हैं। SRTF में P1 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 6), P2 (AT 1, BT 3), P3 (AT 2, BT 1) हैं। SRTF में P1 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": true
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "C": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "D": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → P2(1–2) → P3(2–3) → P2(3–5) → P1(5–10)। इसलिए P1 का CT = 10, TAT = 10, WT = 4, RT = 0; माँगा गया Turnaround Time = 10।",
+      "explanation_hi": "Gantt chart: P1(0–1) → P2(1–2) → P3(2–3) → P2(3–5) → P1(5–10)। इसलिए P1 का CT = 10, TAT = 10, WT = 4, RT = 0; माँगा गया Turnaround Time = 10।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 4), P2 (AT 0, BT 2), P3 (AT 0, BT 4) हैं। Round Robin (time quantum = 3) में P3 का Completion Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 4), P2 (AT 0, BT 2), P3 (AT 0, BT 4) हैं। Round Robin (time quantum = 3) में P3 का Completion Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "B": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        },
+        "C": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P1(0–3) → P2(3–5) → P3(5–8) → P1(8–9) → P3(9–10)। इसलिए P3 का CT = 10, TAT = 10, WT = 6, RT = 5; माँगा गया Completion Time = 10।",
+      "explanation_hi": "Gantt chart: P1(0–3) → P2(3–5) → P3(5–8) → P1(8–9) → P3(9–10)। इसलिए P3 का CT = 10, TAT = 10, WT = 6, RT = 5; माँगा गया Completion Time = 10।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 6), P2 (AT 0, BT 3), P3 (AT 1, BT 1) हैं। SJF (non-preemptive) में P2 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 6), P2 (AT 0, BT 3), P3 (AT 1, BT 1) हैं। SJF (non-preemptive) में P2 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P2(0–3) → P3(3–4) → P1(4–10)। इसलिए P2 का CT = 3, TAT = 3, WT = 0, RT = 0; माँगा गया Turnaround Time = 3।",
+      "explanation_hi": "Gantt chart: P2(0–3) → P3(3–4) → P1(4–10)। इसलिए P2 का CT = 3, TAT = 3, WT = 0, RT = 0; माँगा गया Turnaround Time = 3।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 4), P2 (AT 4, BT 5), P3 (AT 4, BT 3) हैं। SJF (non-preemptive) में P2 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 4), P2 (AT 4, BT 5), P3 (AT 4, BT 3) हैं। SJF (non-preemptive) में P2 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": true
+        },
+        "C": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–4) → P3(4–7) → P2(7–12)। इसलिए P2 का CT = 12, TAT = 8, WT = 3, RT = 3; माँगा गया Turnaround Time = 8।",
+      "explanation_hi": "Gantt chart: P1(0–4) → P3(4–7) → P2(7–12)। इसलिए P2 का CT = 12, TAT = 8, WT = 3, RT = 3; माँगा गया Turnaround Time = 8।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 3), P2 (AT 4, BT 1), P3 (AT 0, BT 4) हैं। SRTF में P3 का Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 3), P2 (AT 4, BT 1), P3 (AT 0, BT 4) हैं। SRTF में P3 का Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P1(0–3) → P3(3–4) → P2(4–5) → P3(5–8)। इसलिए P3 का CT = 8, TAT = 8, WT = 4, RT = 3; माँगा गया Waiting Time = 4।",
+      "explanation_hi": "Gantt chart: P1(0–3) → P3(3–4) → P2(4–5) → P3(5–8)। इसलिए P3 का CT = 8, TAT = 8, WT = 4, RT = 3; माँगा गया Waiting Time = 4।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 4), P2 (AT 4, BT 6), P3 (AT 0, BT 2) हैं। Round Robin (time quantum = 2) में P3 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 4), P2 (AT 4, BT 6), P3 (AT 0, BT 2) हैं। Round Robin (time quantum = 2) में P3 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "C": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–2) → P3(2–4) → P1(4–6) → P2(6–12)। इसलिए P3 का CT = 4, TAT = 4, WT = 2, RT = 2; माँगा गया Turnaround Time = 4।",
+      "explanation_hi": "Gantt chart: P1(0–2) → P3(2–4) → P1(4–6) → P2(6–12)। इसलिए P3 का CT = 4, TAT = 4, WT = 2, RT = 2; माँगा गया Turnaround Time = 4।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 4), P2 (AT 0, BT 6), P3 (AT 1, BT 1) हैं। SRTF में P2 का Completion Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 4), P2 (AT 0, BT 6), P3 (AT 1, BT 1) हैं। SRTF में P2 का Completion Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "B": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": false
+        },
+        "C": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": true
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → P3(1–2) → P1(2–5) → P2(5–11)। इसलिए P2 का CT = 11, TAT = 11, WT = 5, RT = 5; माँगा गया Completion Time = 11।",
+      "explanation_hi": "Gantt chart: P1(0–1) → P3(1–2) → P1(2–5) → P2(5–11)। इसलिए P2 का CT = 11, TAT = 11, WT = 5, RT = 5; माँगा गया Completion Time = 11।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 2), P2 (AT 2, BT 5), P3 (AT 2, BT 2) हैं। Round Robin (time quantum = 3) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 2), P2 (AT 2, BT 5), P3 (AT 2, BT 2) हैं। Round Robin (time quantum = 3) में औसत Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "5.67",
+          "text_hi": "5.67",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4.67",
+          "text_hi": "4.67",
+          "is_correct": true
+        },
+        "C": {
+          "text": "3.67",
+          "text_hi": "3.67",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4.33",
+          "text_hi": "4.33",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–2) → P2(2–5) → P3(5–7) → P2(7–9)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 2, P2 का TAT = 7, P3 का TAT = 5; औसत = 14/3 = 4.67।",
+      "explanation_hi": "Gantt chart: P1(0–2) → P2(2–5) → P3(5–7) → P2(7–9)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 2, P2 का TAT = 7, P3 का TAT = 5; औसत = 14/3 = 4.67।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 2), P2 (AT 3, BT 6), P3 (AT 0, BT 1) हैं। SJF (non-preemptive) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 2), P2 (AT 3, BT 6), P3 (AT 0, BT 1) हैं। SJF (non-preemptive) में औसत Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "3.67",
+          "text_hi": "3.67",
+          "is_correct": false
+        },
+        "B": {
+          "text": "5.33",
+          "text_hi": "5.33",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3.33",
+          "text_hi": "3.33",
+          "is_correct": true
+        },
+        "D": {
+          "text": "4.33",
+          "text_hi": "4.33",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P3(0–1) → P1(1–3) → P2(3–9)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 3, P2 का TAT = 6, P3 का TAT = 1; औसत = 10/3 = 3.33।",
+      "explanation_hi": "Gantt chart: P3(0–1) → P1(1–3) → P2(3–9)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 3, P2 का TAT = 6, P3 का TAT = 1; औसत = 10/3 = 3.33।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 5), P2 (AT 2, BT 1), P3 (AT 0, BT 2) हैं। SJF (non-preemptive) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 2, BT 1), P3 (AT 0, BT 2) हैं। SJF (non-preemptive) में औसत Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "5.67",
+          "text_hi": "5.67",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3.67",
+          "text_hi": "3.67",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P3(0–2) → P2(2–3) → P1(3–8)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 8, P2 का TAT = 1, P3 का TAT = 2; औसत = 11/3 = 3.67।",
+      "explanation_hi": "Gantt chart: P3(0–2) → P2(2–3) → P1(3–8)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 8, P2 का TAT = 1, P3 का TAT = 2; औसत = 11/3 = 3.67।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 1), P2 (AT 3, BT 5), P3 (AT 4, BT 2) हैं। SRTF में P3 का Completion Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 3, BT 5), P3 (AT 4, BT 2) हैं। SRTF में P3 का Completion Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → idle(1–3) → P2(3–4) → P3(4–6) → P2(6–10)। इसलिए P3 का CT = 6, TAT = 2, WT = 0, RT = 0; माँगा गया Completion Time = 6।",
+      "explanation_hi": "Gantt chart: P1(0–1) → idle(1–3) → P2(3–4) → P3(4–6) → P2(6–10)। इसलिए P3 का CT = 6, TAT = 2, WT = 0, RT = 0; माँगा गया Completion Time = 6।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 2), P2 (AT 2, BT 6), P3 (AT 2, BT 3) हैं। Round Robin (time quantum = 2) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 2), P2 (AT 2, BT 6), P3 (AT 2, BT 3) हैं। Round Robin (time quantum = 2) में औसत Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        },
+        "C": {
+          "text": "5.67",
+          "text_hi": "5.67",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4.67",
+          "text_hi": "4.67",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–2) → P2(2–4) → P3(4–6) → P2(6–8) → P3(8–9) → P2(9–11)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 2, P2 का TAT = 9, P3 का TAT = 7; औसत = 18/3 = 6।",
+      "explanation_hi": "Gantt chart: P1(0–2) → P2(2–4) → P3(4–6) → P2(6–8) → P3(8–9) → P2(9–11)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 2, P2 का TAT = 9, P3 का TAT = 7; औसत = 18/3 = 6।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 4), P2 (AT 4, BT 1), P3 (AT 1, BT 6) हैं। SRTF में P1 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 4), P2 (AT 4, BT 1), P3 (AT 1, BT 6) हैं। SRTF में P1 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "B": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–4) → P2(4–5) → P3(5–11)। इसलिए P1 का CT = 4, TAT = 4, WT = 0, RT = 0; माँगा गया Turnaround Time = 4।",
+      "explanation_hi": "Gantt chart: P1(0–4) → P2(4–5) → P3(5–11)। इसलिए P1 का CT = 4, TAT = 4, WT = 0, RT = 0; माँगा गया Turnaround Time = 4।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 6), P2 (AT 0, BT 6), P3 (AT 0, BT 1) हैं। Round Robin (time quantum = 3) में P2 का Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 6), P2 (AT 0, BT 6), P3 (AT 0, BT 1) हैं। Round Robin (time quantum = 3) में P2 का Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P1(0–3) → P2(3–6) → P3(6–7) → P1(7–10) → P2(10–13)। इसलिए P2 का CT = 13, TAT = 13, WT = 7, RT = 3; माँगा गया Waiting Time = 7।",
+      "explanation_hi": "Gantt chart: P1(0–3) → P2(3–6) → P3(6–7) → P1(7–10) → P2(10–13)। इसलिए P2 का CT = 13, TAT = 13, WT = 7, RT = 3; माँगा गया Waiting Time = 7।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 1), P2 (AT 0, BT 6), P3 (AT 1, BT 5) हैं। SJF (non-preemptive) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 0, BT 6), P3 (AT 1, BT 5) हैं। SJF (non-preemptive) में औसत Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "6.33",
+          "text_hi": "6.33",
+          "is_correct": false
+        },
+        "B": {
+          "text": "7.67",
+          "text_hi": "7.67",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        },
+        "D": {
+          "text": "7.33",
+          "text_hi": "7.33",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → P3(1–6) → P2(6–12)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 1, P2 का TAT = 12, P3 का TAT = 5; औसत = 18/3 = 6।",
+      "explanation_hi": "Gantt chart: P1(0–1) → P3(1–6) → P2(6–12)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 1, P2 का TAT = 12, P3 का TAT = 5; औसत = 18/3 = 6।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 5), P2 (AT 0, BT 6), P3 (AT 4, BT 1) हैं। SJF (non-preemptive) में P3 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 0, BT 6), P3 (AT 4, BT 1) हैं। SJF (non-preemptive) में P3 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        },
+        "D": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–5) → P3(5–6) → P2(6–12)। इसलिए P3 का CT = 6, TAT = 2, WT = 1, RT = 1; माँगा गया Turnaround Time = 2।",
+      "explanation_hi": "Gantt chart: P1(0–5) → P3(5–6) → P2(6–12)। इसलिए P3 का CT = 6, TAT = 2, WT = 1, RT = 1; माँगा गया Turnaround Time = 2।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 5), P2 (AT 2, BT 6), P3 (AT 0, BT 1) हैं। SRTF में P2 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 2, BT 6), P3 (AT 0, BT 1) हैं। SRTF में P2 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": true
+        },
+        "B": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "C": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "D": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P3(0–1) → P1(1–6) → P2(6–12)। इसलिए P2 का CT = 12, TAT = 10, WT = 4, RT = 4; माँगा गया Turnaround Time = 10।",
+      "explanation_hi": "Gantt chart: P3(0–1) → P1(1–6) → P2(6–12)। इसलिए P2 का CT = 12, TAT = 10, WT = 4, RT = 4; माँगा गया Turnaround Time = 10।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "Round Robin में time quantum q = 4 है और कोई process 10 इकाई का burst लेता है। उसे पूरा होने तक कितनी बार CPU मिलेगा (अकेला होने पर भी quantum के अनुसार गिनें)?",
+      "question_text_hi": "Round Robin में time quantum q = 4 है और कोई process 10 इकाई का burst लेता है। उसे पूरा होने तक कितनी बार CPU मिलेगा (अकेला होने पर भी quantum के अनुसार गिनें)?",
+      "options": {
+        "A": {
+          "text": "4 बार",
+          "text_hi": "4 बार",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2 बार",
+          "text_hi": "2 बार",
+          "is_correct": false
+        },
+        "C": {
+          "text": "10 बार",
+          "text_hi": "10 बार",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3 बार",
+          "text_hi": "3 बार",
+          "is_correct": true
+        }
+      },
+      "explanation": "10 को 4 + 4 + 2 में बाँटने पर 3 बार CPU मिलता है।",
+      "explanation_hi": "10 को 4 + 4 + 2 में बाँटने पर 3 बार CPU मिलता है।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "Round Robin में 5 processes हैं और time quantum 2 है। एक process को अपनी अगली बारी के लिए अधिकतम कितनी देर इंतजार करना पड़ेगा (मान लें सभी सक्रिय हैं)?",
+      "question_text_hi": "Round Robin में 5 processes हैं और time quantum 2 है। एक process को अपनी अगली बारी के लिए अधिकतम कितनी देर इंतजार करना पड़ेगा (मान लें सभी सक्रिय हैं)?",
+      "options": {
+        "A": {
+          "text": "4 इकाई",
+          "text_hi": "4 इकाई",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8 इकाई",
+          "text_hi": "8 इकाई",
+          "is_correct": true
+        },
+        "C": {
+          "text": "10 इकाई",
+          "text_hi": "10 इकाई",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2 इकाई",
+          "text_hi": "2 इकाई",
+          "is_correct": false
+        }
+      },
+      "explanation": "(n − 1) × q = 4 × 2 = 8 इकाई।",
+      "explanation_hi": "(n − 1) × q = 4 × 2 = 8 इकाई।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "Round Robin में n processes और quantum q है। किसी process को अपनी अगली बारी के लिए अधिकतम प्रतीक्षा का सूत्र क्या है?",
+      "question_text_hi": "Round Robin में n processes और quantum q है। किसी process को अपनी अगली बारी के लिए अधिकतम प्रतीक्षा का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "text": "(n + 1) × q",
+          "text_hi": "(n + 1) × q",
+          "is_correct": false
+        },
+        "B": {
+          "text": "q/n",
+          "text_hi": "q/n",
+          "is_correct": false
+        },
+        "C": {
+          "text": "(n − 1) × q",
+          "text_hi": "(n − 1) × q",
+          "is_correct": true
+        },
+        "D": {
+          "text": "n × q",
+          "text_hi": "n × q",
+          "is_correct": false
+        }
+      },
+      "explanation": "अन्य (n − 1) processes हर एक q तक चल सकते हैं, इसलिए अधिकतम इंतजार (n − 1)q है।",
+      "explanation_hi": "अन्य (n − 1) processes हर एक q तक चल सकते हैं, इसलिए अधिकतम इंतजार (n − 1)q है।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "Round Robin में context switch का समय 1 इकाई है, time quantum 4 है। CPU की उपयोगी दक्षता कितनी है?",
+      "question_text_hi": "Round Robin में context switch का समय 1 इकाई है, time quantum 4 है। CPU की उपयोगी दक्षता कितनी है?",
+      "options": {
+        "A": {
+          "text": "80%",
+          "text_hi": "80%",
+          "is_correct": true
+        },
+        "B": {
+          "text": "100%",
+          "text_hi": "100%",
+          "is_correct": false
+        },
+        "C": {
+          "text": "90%",
+          "text_hi": "90%",
+          "is_correct": false
+        },
+        "D": {
+          "text": "75%",
+          "text_hi": "75%",
+          "is_correct": false
+        }
+      },
+      "explanation": "उपयोगी 4 इकाई और ओवरहेड 1 इकाई, इसलिए 4/(4 + 1) = 80%।",
+      "explanation_hi": "उपयोगी 4 इकाई और ओवरहेड 1 इकाई, इसलिए 4/(4 + 1) = 80%।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "एक process का BT 9 है और RR में quantum 3 है। इसे कितने context switches (अपने लिए बारी बदलने) की आवश्यकता पड़ेगी, यदि अन्य processes भी मौजूद हों?",
+      "question_text_hi": "एक process का BT 9 है और RR में quantum 3 है। इसे कितने context switches (अपने लिए बारी बदलने) की आवश्यकता पड़ेगी, यदि अन्य processes भी मौजूद हों?",
+      "options": {
+        "A": {
+          "text": "9 बार",
+          "text_hi": "9 बार",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2 बार preemption (तीन बारियों में चलेगा)",
+          "text_hi": "2 बार preemption (तीन बारियों में चलेगा)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "3 बार",
+          "text_hi": "3 बार",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1 बार",
+          "text_hi": "1 बार",
+          "is_correct": false
+        }
+      },
+      "explanation": "9 = 3 + 3 + 3, यानी तीन बारियाँ; अंतिम के बाद process समाप्त होता है, इसलिए 2 बार preempt होगा।",
+      "explanation_hi": "9 = 3 + 3 + 3, यानी तीन बारियाँ; अंतिम के बाद process समाप्त होता है, इसलिए 2 बार preempt होगा।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "SJF और FCFS में तुलना: सभी AT = 0 और BT 8, 2, 4 हों तो SJF का औसत Waiting Time कितना होगा?",
+      "question_text_hi": "SJF और FCFS में तुलना: सभी AT = 0 और BT 8, 2, 4 हों तो SJF का औसत Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3.33",
+          "text_hi": "3.33",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2.67",
+          "text_hi": "2.67",
+          "is_correct": true
+        }
+      },
+      "explanation": "क्रम 2, 4, 8: WT = 0, 2, 6; औसत 8/3 = 2.67।",
+      "explanation_hi": "क्रम 2, 4, 8: WT = 0, 2, 6; औसत 8/3 = 2.67।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "तीन processes (सभी AT = 0) के BT 8, 2, 4 हैं। FCFS में (क्रम 8, 2, 4) औसत Waiting Time कितना होगा?",
+      "question_text_hi": "तीन processes (सभी AT = 0) के BT 8, 2, 4 हैं। FCFS में (क्रम 8, 2, 4) औसत Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2.67",
+          "text_hi": "2.67",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4.67",
+          "text_hi": "4.67",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        }
+      },
+      "explanation": "क्रम 8, 2, 4: WT = 0, 8, 10; औसत 18/3 = 6।",
+      "explanation_hi": "क्रम 8, 2, 4: WT = 0, 8, 10; औसत 18/3 = 6।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "SJF में 4 processes (सभी AT = 0) के BT 6, 8, 7, 3 हैं। औसत Waiting Time कितना है?",
+      "question_text_hi": "SJF में 4 processes (सभी AT = 0) के BT 6, 8, 7, 3 हैं। औसत Waiting Time कितना है?",
+      "options": {
+        "A": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": true
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "C": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5.5",
+          "text_hi": "5.5",
+          "is_correct": false
+        }
+      },
+      "explanation": "क्रम 3, 6, 7, 8: WT = 0, 3, 9, 16; औसत 28/4 = 7।",
+      "explanation_hi": "क्रम 3, 6, 7, 8: WT = 0, 3, 9, 16; औसत 28/4 = 7।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "SJF में 4 processes (सभी AT = 0) के BT 6, 8, 7, 3 हैं। औसत Turnaround Time कितना है?",
+      "question_text_hi": "SJF में 4 processes (सभी AT = 0) के BT 6, 8, 7, 3 हैं। औसत Turnaround Time कितना है?",
+      "options": {
+        "A": {
+          "text": "10.5",
+          "text_hi": "10.5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": true
+        },
+        "C": {
+          "text": "15",
+          "text_hi": "15",
+          "is_correct": false
+        },
+        "D": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        }
+      },
+      "explanation": "CT = 3, 9, 16, 24; योग = 52; औसत = 52/4 = 13।",
+      "explanation_hi": "CT = 3, 9, 16, 24; योग = 52; औसत = 52/4 = 13।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "SRTF में process P1 (AT 0, BT 8) चल रहा है। समय 1 पर P2 (BT 4) आता है। क्या preemption होगा?",
+      "question_text_hi": "SRTF में process P1 (AT 0, BT 8) चल रहा है। समय 1 पर P2 (BT 4) आता है। क्या preemption होगा?",
+      "options": {
+        "A": {
+          "text": "हाँ, क्योंकि P2 बाद में आया",
+          "text_hi": "हाँ, क्योंकि P2 बाद में आया",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नहीं, क्योंकि P1 पहले आया",
+          "text_hi": "नहीं, क्योंकि P1 पहले आया",
+          "is_correct": false
+        },
+        "C": {
+          "text": "हाँ, क्योंकि P2 का 4 < P1 का शेष 7",
+          "text_hi": "हाँ, क्योंकि P2 का 4 < P1 का शेष 7",
+          "is_correct": true
+        },
+        "D": {
+          "text": "नहीं, क्योंकि SRTF non-preemptive है",
+          "text_hi": "नहीं, क्योंकि SRTF non-preemptive है",
+          "is_correct": false
+        }
+      },
+      "explanation": "P1 का शेष समय 7 है और P2 का BT 4 कम है, इसलिए SRTF में P2 को CPU मिलेगा।",
+      "explanation_hi": "P1 का शेष समय 7 है और P2 का BT 4 कम है, इसलिए SRTF में P2 को CPU मिलेगा।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "SRTF में P1 (AT 0, BT 4) चल रहा है। समय 2 पर P2 (BT 3) आता है। P1 का शेष समय 2 है। क्या preemption होगा?",
+      "question_text_hi": "SRTF में P1 (AT 0, BT 4) चल रहा है। समय 2 पर P2 (BT 3) आता है। P1 का शेष समय 2 है। क्या preemption होगा?",
+      "options": {
+        "A": {
+          "text": "नहीं, क्योंकि SRTF में कभी नहीं होता",
+          "text_hi": "नहीं, क्योंकि SRTF में कभी नहीं होता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नहीं, क्योंकि 2 < 3",
+          "text_hi": "नहीं, क्योंकि 2 < 3",
+          "is_correct": true
+        },
+        "C": {
+          "text": "हाँ, क्योंकि P2 बाद में आया",
+          "text_hi": "हाँ, क्योंकि P2 बाद में आया",
+          "is_correct": false
+        },
+        "D": {
+          "text": "हाँ, क्योंकि 3 < 4",
+          "text_hi": "हाँ, क्योंकि 3 < 4",
+          "is_correct": false
+        }
+      },
+      "explanation": "P1 का शेष 2 है जो P2 के 3 से कम है, इसलिए P1 चलता रहेगा।",
+      "explanation_hi": "P1 का शेष 2 है जो P2 के 3 से कम है, इसलिए P1 चलता रहेगा।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "SJF में कौन सा process 'starve' हो सकता है?",
+      "question_text_hi": "SJF में कौन सा process 'starve' हो सकता है?",
+      "options": {
+        "A": {
+          "text": "जिसकी priority अधिक हो",
+          "text_hi": "जिसकी priority अधिक हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जो पहले आया हो",
+          "text_hi": "जो पहले आया हो",
+          "is_correct": false
+        },
+        "C": {
+          "text": "जिसका burst time लंबा हो",
+          "text_hi": "जिसका burst time लंबा हो",
+          "is_correct": true
+        },
+        "D": {
+          "text": "जिसका burst time छोटा हो",
+          "text_hi": "जिसका burst time छोटा हो",
+          "is_correct": false
+        }
+      },
+      "explanation": "छोटे jobs की लगातार आमद लंबे job को CPU से दूर रख सकती है।",
+      "explanation_hi": "छोटे jobs की लगातार आमद लंबे job को CPU से दूर रख सकती है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "SJF/SRTF को वास्तव में लागू करने में मुख्य कठिनाई क्या है?",
+      "question_text_hi": "SJF/SRTF को वास्तव में लागू करने में मुख्य कठिनाई क्या है?",
+      "options": {
+        "A": {
+          "text": "इसमें memory की कमी है",
+          "text_hi": "इसमें memory की कमी है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "यह बहुत सरल है",
+          "text_hi": "यह बहुत सरल है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "इसमें context switch नहीं होता",
+          "text_hi": "इसमें context switch नहीं होता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "अगले CPU burst की सटीक लंबाई पहले से पता नहीं होती",
+          "text_hi": "अगले CPU burst की सटीक लंबाई पहले से पता नहीं होती",
+          "is_correct": true
+        }
+      },
+      "explanation": "OS को आगे के burst का अनुमान ही लगाना पड़ता है, जिससे सटीक क्रियान्वयन कठिन है।",
+      "explanation_hi": "OS को आगे के burst का अनुमान ही लगाना पड़ता है, जिससे सटीक क्रियान्वयन कठिन है।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "यदि सभी processes का AT = 0 हो, तो SRTF में preemption कब संभव है?",
+      "question_text_hi": "यदि सभी processes का AT = 0 हो, तो SRTF में preemption कब संभव है?",
+      "options": {
+        "A": {
+          "text": "कभी नहीं (SJF के समान चलता है)",
+          "text_hi": "कभी नहीं (SJF के समान चलता है)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "हर इकाई पर",
+          "text_hi": "हर इकाई पर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल अंत में",
+          "text_hi": "केवल अंत में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल पहले process पर",
+          "text_hi": "केवल पहले process पर",
+          "is_correct": false
+        }
+      },
+      "explanation": "नया कोई process बाद में आता नहीं, इसलिए चुनाव एक बार होता है और SRTF, SJF जैसा चलता है।",
+      "explanation_hi": "नया कोई process बाद में आता नहीं, इसलिए चुनाव एक बार होता है और SRTF, SJF जैसा चलता है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "Round Robin में नया process उसी समय आए जब किसी process का quantum समाप्त हो, तो सामान्य नियम क्या है?",
+      "question_text_hi": "Round Robin में नया process उसी समय आए जब किसी process का quantum समाप्त हो, तो सामान्य नियम क्या है?",
+      "options": {
+        "A": {
+          "text": "दोनों छोड़ दिए जाते हैं",
+          "text_hi": "दोनों छोड़ दिए जाते हैं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नया process पहले queue में जोड़ा जाता है, फिर अधूरा process",
+          "text_hi": "नया process पहले queue में जोड़ा जाता है, फिर अधूरा process",
+          "is_correct": true
+        },
+        "C": {
+          "text": "नया process मिटा दिया जाता है",
+          "text_hi": "नया process मिटा दिया जाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "अधूरा process पहले जोड़ा जाता है",
+          "text_hi": "अधूरा process पहले जोड़ा जाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "मानक परंपरा में नया आगमन पहले queue में आता है और preempted process उसके बाद।",
+      "explanation_hi": "मानक परंपरा में नया आगमन पहले queue में आता है और preempted process उसके बाद।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "Round Robin में time quantum बढ़ाने पर सामान्यतः क्या होता है?",
+      "question_text_hi": "Round Robin में time quantum बढ़ाने पर सामान्यतः क्या होता है?",
+      "options": {
+        "A": {
+          "text": "Context switch घटते हैं पर response time बिगड़ सकता है",
+          "text_hi": "Context switch घटते हैं पर response time बिगड़ सकता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Context switch बढ़ते हैं",
+          "text_hi": "Context switch बढ़ते हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई असर नहीं",
+          "text_hi": "कोई असर नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU बंद होता है",
+          "text_hi": "CPU बंद होता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "बड़ा quantum कम बार process बदलता है, पर interactive response धीमा हो सकता है।",
+      "explanation_hi": "बड़ा quantum कम बार process बदलता है, पर interactive response धीमा हो सकता है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "SJF और SRTF की तुलना के संदर्भ में कौन सा कथन सही है?",
+      "question_text_hi": "SJF और SRTF की तुलना के संदर्भ में कौन सा कथन सही है?",
+      "options": {
+        "A": {
+          "text": "SRTF non-preemptive है",
+          "text_hi": "SRTF non-preemptive है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "SRTF का औसत waiting time हमेशा SJF से अधिक होता है",
+          "text_hi": "SRTF का औसत waiting time हमेशा SJF से अधिक होता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "SRTF में औसत waiting time SJF से कम या बराबर होता है",
+          "text_hi": "SRTF में औसत waiting time SJF से कम या बराबर होता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "दोनों हमेशा अलग होते हैं",
+          "text_hi": "दोनों हमेशा अलग होते हैं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Preemption से SRTF औसत WT को और कम कर सकता है, इसलिए यह SJF से अधिक नहीं होता।",
+      "explanation_hi": "Preemption से SRTF औसत WT को और कम कर सकता है, इसलिए यह SJF से अधिक नहीं होता।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "CPU scheduling algorithms के बारे में कौन सा कथन गलत है?",
+      "question_text_hi": "CPU scheduling algorithms के बारे में कौन सा कथन गलत है?",
+      "options": {
+        "A": {
+          "text": "SRTF में starvation हो सकता है",
+          "text_hi": "SRTF में starvation हो सकता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "SJF में starvation हो सकता है",
+          "text_hi": "SJF में starvation हो सकता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "FCFS में starvation नहीं होता",
+          "text_hi": "FCFS में starvation नहीं होता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Round Robin में starvation होता है",
+          "text_hi": "Round Robin में starvation होता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "RR में हर process को बारी मिलती है, इसलिए starvation नहीं होता; यह कथन गलत है।",
+      "explanation_hi": "RR में हर process को बारी मिलती है, इसलिए starvation नहीं होता; यह कथन गलत है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "किसी numerical में BT = 0 होना कैसी स्थिति है?",
+      "question_text_hi": "किसी numerical में BT = 0 होना कैसी स्थिति है?",
+      "options": {
+        "A": {
+          "text": "सबसे खराब",
+          "text_hi": "सबसे खराब",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सामान्य",
+          "text_hi": "सामान्य",
+          "is_correct": false
+        },
+        "C": {
+          "text": "ऐसा process नहीं होता, प्रश्न अमान्य है",
+          "text_hi": "ऐसा process नहीं होता, प्रश्न अमान्य है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "सबसे अच्छा process",
+          "text_hi": "सबसे अच्छा process",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर process को CPU पर कुछ समय चाहिए, BT = 0 का अर्थ है कोई कार्य नहीं।",
+      "explanation_hi": "हर process को CPU पर कुछ समय चाहिए, BT = 0 का अर्थ है कोई कार्य नहीं।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "Gantt chart में process P1 (0–3), idle (3–5), P2 (5–8) है। कुल CPU idle समय कितना है?",
+      "question_text_hi": "Gantt chart में process P1 (0–3), idle (3–5), P2 (5–8) है। कुल CPU idle समय कितना है?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        }
+      },
+      "explanation": "3 से 5 के बीच CPU 2 इकाई idle रहा।",
+      "explanation_hi": "3 से 5 के बीच CPU 2 इकाई idle रहा।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "Gantt chart में P1 (0–3), idle (3–5) और P2 (5–8) है। CPU utilization कितना है?",
+      "question_text_hi": "Gantt chart में P1 (0–3), idle (3–5) और P2 (5–8) है। CPU utilization कितना है?",
+      "options": {
+        "A": {
+          "text": "62.5%",
+          "text_hi": "62.5%",
+          "is_correct": false
+        },
+        "B": {
+          "text": "50%",
+          "text_hi": "50%",
+          "is_correct": false
+        },
+        "C": {
+          "text": "100%",
+          "text_hi": "100%",
+          "is_correct": false
+        },
+        "D": {
+          "text": "75%",
+          "text_hi": "75%",
+          "is_correct": true
+        }
+      },
+      "explanation": "कुल समय 8, व्यस्त 6; 6/8 = 75%।",
+      "explanation_hi": "कुल समय 8, व्यस्त 6; 6/8 = 75%।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "किसी scheduling में कुल BT = 30 और कुल समय (makespan) = 36 है। CPU utilization कितना है?",
+      "question_text_hi": "किसी scheduling में कुल BT = 30 और कुल समय (makespan) = 36 है। CPU utilization कितना है?",
+      "options": {
+        "A": {
+          "text": "100%",
+          "text_hi": "100%",
+          "is_correct": false
+        },
+        "B": {
+          "text": "लगभग 83.3%",
+          "text_hi": "लगभग 83.3%",
+          "is_correct": true
+        },
+        "C": {
+          "text": "90%",
+          "text_hi": "90%",
+          "is_correct": false
+        },
+        "D": {
+          "text": "75%",
+          "text_hi": "75%",
+          "is_correct": false
+        }
+      },
+      "explanation": "CPU utilization = कुल BT / कुल समय = 30/36 ≈ 83.3%।",
+      "explanation_hi": "CPU utilization = कुल BT / कुल समय = 30/36 ≈ 83.3%।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "कुल WT = 18, कुल BT = 30 हो तो कुल TAT कितना होगा?",
+      "question_text_hi": "कुल WT = 18, कुल BT = 30 हो तो कुल TAT कितना होगा?",
+      "options": {
+        "A": {
+          "text": "30",
+          "text_hi": "30",
+          "is_correct": false
+        },
+        "B": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "C": {
+          "text": "48",
+          "text_hi": "48",
+          "is_correct": true
+        },
+        "D": {
+          "text": "18",
+          "text_hi": "18",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल TAT = कुल WT + कुल BT = 18 + 30 = 48।",
+      "explanation_hi": "कुल TAT = कुल WT + कुल BT = 18 + 30 = 48।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "medium",
+      "question_text": "तीन processes का कुल TAT 45 और कुल BT 27 है। औसत Waiting Time कितना है?",
+      "question_text_hi": "तीन processes का कुल TAT 45 और कुल BT 27 है। औसत Waiting Time कितना है?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "15",
+          "text_hi": "15",
+          "is_correct": false
+        },
+        "C": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        }
+      },
+      "explanation": "कुल WT = 45 − 27 = 18; औसत = 18/3 = 6।",
+      "explanation_hi": "कुल WT = 45 − 27 = 18; औसत = 18/3 = 6।"
+    }
+  ]
+}

@@ -2,6 +2,9 @@ import { NextRequest, NextResponse } from 'next/server'
 import db from '@/lib/db'
 import { requireAdmin } from '@/lib/auth'
 
+// Label used for questions/tests that are not tagged with any coaching institute
+const STANDARD_SOURCE = 'ExamForge Standard'
+
 export async function GET(req: NextRequest) {
   const auth = await requireAdmin(req)
   if (auth.response) return auth.response
@@ -43,8 +46,13 @@ export async function GET(req: NextRequest) {
       params.push(language)
     }
     if (source && source !== 'all') {
-      whereClauses.push('LOWER(COALESCE(q.source, \'\')) = LOWER(?)')
-      params.push(source.trim())
+      if (source.trim() === STANDARD_SOURCE) {
+        // Questions with no coaching tag belong to the standard ExamForge bank
+        whereClauses.push(`(q.source IS NULL OR TRIM(q.source) = '' OR LOWER(q.source) = LOWER('${STANDARD_SOURCE}'))`)
+      } else {
+        whereClauses.push('LOWER(COALESCE(q.source, \'\')) = LOWER(?)')
+        params.push(source.trim())
+      }
     }
     if (search && search.trim()) {
       whereClauses.push('(q.question_text LIKE ? OR COALESCE(q.question_text_hi, \'\') LIKE ? OR q.explanation LIKE ? OR COALESCE(q.source, \'\') LIKE ?)')
@@ -124,9 +132,12 @@ export async function GET(req: NextRequest) {
       }
     }
 
-    // Distinct non-empty sources for filter dropdown
+    // Distinct sources for the Coaching / Source filter (untagged questions count as the standard bank)
     const [sourceRows]: any = await db.query(
-      `SELECT DISTINCT source, COUNT(*) as cnt FROM questions WHERE source IS NOT NULL AND TRIM(source) != '' GROUP BY source ORDER BY cnt DESC`
+      `SELECT COALESCE(NULLIF(TRIM(source), ''), '${STANDARD_SOURCE}') AS source, COUNT(*) AS cnt
+       FROM questions
+       GROUP BY COALESCE(NULLIF(TRIM(source), ''), '${STANDARD_SOURCE}')
+       ORDER BY cnt DESC`
     )
 
     return NextResponse.json({
@@ -189,7 +200,7 @@ export async function POST(req: NextRequest) {
         default_marks,
         default_negative_marks,
         language_code,
-        source || null,
+        typeof source === 'string' && source.trim() && source.trim() !== STANDARD_SOURCE ? source.trim() : null,
       ]
     )
 
@@ -246,7 +257,7 @@ export async function PUT(req: NextRequest) {
            default_marks = COALESCE(?, default_marks),
            default_negative_marks = COALESCE(?, default_negative_marks),
            language_code = COALESCE(?, language_code),
-           source = COALESCE(?, source),
+           ${source !== undefined ? 'source = ?,' : ''}
            updated_at = NOW()
        WHERE id = ?`,
       [
@@ -259,7 +270,10 @@ export async function PUT(req: NextRequest) {
         default_marks,
         default_negative_marks,
         language_code,
-        source,
+        // An empty / "ExamForge Standard" tag clears the coaching label
+        ...(source !== undefined
+          ? [typeof source === 'string' && source.trim() && source.trim() !== STANDARD_SOURCE ? source.trim() : null]
+          : []),
         id,
       ]
     )

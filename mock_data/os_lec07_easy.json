@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 7: Numericals: SJF, SRTF, Round Robin – Easy Practice (50 प्रश्न)",
+  "slug": "os-lec-07-sjf-srtf-rr-numericals-easy",
+  "description": "Numericals: SJF, SRTF, Round Robin पर Easy स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "easy",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1109,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "CPU scheduling में SJF का विस्तृत रूप क्या है?",
+      "question_text_hi": "CPU scheduling में SJF का विस्तृत रूप क्या है?",
+      "options": {
+        "A": {
+          "text": "Smallest Job Fast",
+          "text_hi": "Smallest Job Fast",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Simple Job First",
+          "text_hi": "Simple Job First",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Shortest Job First",
+          "text_hi": "Shortest Job First",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Shortest Job Final",
+          "text_hi": "Shortest Job Final",
+          "is_correct": false
+        }
+      },
+      "explanation": "CPU scheduling में SJF का अर्थ Shortest Job First है, यानी सबसे छोटे CPU burst वाला पहले।",
+      "explanation_hi": "CPU scheduling में SJF का अर्थ Shortest Job First है, यानी सबसे छोटे CPU burst वाला पहले।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "CPU scheduling में SRTF का विस्तृत रूप क्या है?",
+      "question_text_hi": "CPU scheduling में SRTF का विस्तृत रूप क्या है?",
+      "options": {
+        "A": {
+          "text": "Smallest Ready Task First",
+          "text_hi": "Smallest Ready Task First",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Shortest Remaining Time First",
+          "text_hi": "Shortest Remaining Time First",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Short Response Time First",
+          "text_hi": "Short Response Time First",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Shortest Run Time First",
+          "text_hi": "Shortest Run Time First",
+          "is_correct": false
+        }
+      },
+      "explanation": "SRTF का अर्थ Shortest Remaining Time First है, यानी सबसे कम शेष समय वाला पहले।",
+      "explanation_hi": "SRTF का अर्थ Shortest Remaining Time First है, यानी सबसे कम शेष समय वाला पहले।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "CPU scheduling में RR किस algorithm का संक्षिप्त नाम है?",
+      "question_text_hi": "CPU scheduling में RR किस algorithm का संक्षिप्त नाम है?",
+      "options": {
+        "A": {
+          "text": "Round Robin",
+          "text_hi": "Round Robin",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Random Run",
+          "text_hi": "Random Run",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Round Rule",
+          "text_hi": "Round Rule",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Ready Rotation",
+          "text_hi": "Ready Rotation",
+          "is_correct": false
+        }
+      },
+      "explanation": "CPU scheduling में RR का अर्थ Round Robin है, जिसमें बारी-बारी से time quantum मिलता है।",
+      "explanation_hi": "CPU scheduling में RR का अर्थ Round Robin है, जिसमें बारी-बारी से time quantum मिलता है।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Non-preemptive scheduling में CPU मिलने के बाद process कब तक चलता है?",
+      "question_text_hi": "Non-preemptive scheduling में CPU मिलने के बाद process कब तक चलता है?",
+      "options": {
+        "A": {
+          "text": "नया process आने तक",
+          "text_hi": "नया process आने तक",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हर 1 इकाई तक",
+          "text_hi": "हर 1 इकाई तक",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कभी नहीं चलता",
+          "text_hi": "कभी नहीं चलता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "खत्म होने (या I/O) तक",
+          "text_hi": "खत्म होने (या I/O) तक",
+          "is_correct": true
+        }
+      },
+      "explanation": "Non-preemptive में process स्वयं समाप्त होने या I/O माँगने तक CPU नहीं छोड़ता।",
+      "explanation_hi": "Non-preemptive में process स्वयं समाप्त होने या I/O माँगने तक CPU नहीं छोड़ता।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Preemptive scheduling में क्या संभव है?",
+      "question_text_hi": "Preemptive scheduling में क्या संभव है?",
+      "options": {
+        "A": {
+          "text": "CPU कभी न छीना जाना",
+          "text_hi": "CPU कभी न छीना जाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल process का समाप्त होना",
+          "text_hi": "केवल process का समाप्त होना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल I/O करना",
+          "text_hi": "केवल I/O करना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बीच में ही CPU छीन लिया जाना",
+          "text_hi": "बीच में ही CPU छीन लिया जाना",
+          "is_correct": true
+        }
+      },
+      "explanation": "Preemptive में नया process आने या time slice खत्म होने पर CPU छीना जा सकता है।",
+      "explanation_hi": "Preemptive में नया process आने या time slice खत्म होने पर CPU छीना जा सकता है।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "SJF में Ready processes में से किसे चुना जाता है?",
+      "question_text_hi": "SJF में Ready processes में से किसे चुना जाता है?",
+      "options": {
+        "A": {
+          "text": "जिसका नाम पहले आए",
+          "text_hi": "जिसका नाम पहले आए",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जिसका burst time सबसे कम हो",
+          "text_hi": "जिसका burst time सबसे कम हो",
+          "is_correct": true
+        },
+        "C": {
+          "text": "जिसका AT सबसे बड़ा हो",
+          "text_hi": "जिसका AT सबसे बड़ा हो",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जिसकी priority कम हो",
+          "text_hi": "जिसकी priority कम हो",
+          "is_correct": false
+        }
+      },
+      "explanation": "SJF में सबसे कम CPU burst वाला process चुना जाता है।",
+      "explanation_hi": "SJF में सबसे कम CPU burst वाला process चुना जाता है।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "SJF किस प्रकार की scheduling है (मूल रूप में)?",
+      "question_text_hi": "SJF किस प्रकार की scheduling है (मूल रूप में)?",
+      "options": {
+        "A": {
+          "text": "Non-preemptive",
+          "text_hi": "Non-preemptive",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Time-sharing",
+          "text_hi": "Time-sharing",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Preemptive",
+          "text_hi": "Preemptive",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Real-time",
+          "text_hi": "Real-time",
+          "is_correct": false
+        }
+      },
+      "explanation": "मूल SJF non-preemptive होता है।",
+      "explanation_hi": "मूल SJF non-preemptive होता है।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "SJF का उपयोग किस लाभ के लिए जाना जाता है?",
+      "question_text_hi": "SJF का उपयोग किस लाभ के लिए जाना जाता है?",
+      "options": {
+        "A": {
+          "text": "कोई लाभ नहीं",
+          "text_hi": "कोई लाभ नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "अधिकतम औसत waiting time",
+          "text_hi": "अधिकतम औसत waiting time",
+          "is_correct": false
+        },
+        "C": {
+          "text": "न्यूनतम औसत waiting time",
+          "text_hi": "न्यूनतम औसत waiting time",
+          "is_correct": true
+        },
+        "D": {
+          "text": "अधिकतम context switch",
+          "text_hi": "अधिकतम context switch",
+          "is_correct": false
+        }
+      },
+      "explanation": "SJF सभी non-preemptive algorithms में सबसे कम औसत waiting time देता है, इसलिए इसे optimal माना जाता है।",
+      "explanation_hi": "SJF सभी non-preemptive algorithms में सबसे कम औसत waiting time देता है, इसलिए इसे optimal माना जाता है।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "SJF में दो processes का burst time बराबर हो तो किसे चुना जाता है?",
+      "question_text_hi": "SJF में दो processes का burst time बराबर हो तो किसे चुना जाता है?",
+      "options": {
+        "A": {
+          "text": "जो पहले आया (AT कम)",
+          "text_hi": "जो पहले आया (AT कम)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "जिसका PID बड़ा",
+          "text_hi": "जिसका PID बड़ा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "जो बाद में आया",
+          "text_hi": "जो बाद में आया",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जिसकी priority कम",
+          "text_hi": "जिसकी priority कम",
+          "is_correct": false
+        }
+      },
+      "explanation": "BT बराबर होने पर tie-break के रूप में arrival time देखा जाता है।",
+      "explanation_hi": "BT बराबर होने पर tie-break के रूप में arrival time देखा जाता है।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "SJF की मुख्य समस्या क्या है?",
+      "question_text_hi": "SJF की मुख्य समस्या क्या है?",
+      "options": {
+        "A": {
+          "text": "कोई process नहीं चलता",
+          "text_hi": "कोई process नहीं चलता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU रुक जाता है",
+          "text_hi": "CPU रुक जाता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "memory भर जाती है",
+          "text_hi": "memory भर जाती है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बड़े jobs में starvation",
+          "text_hi": "बड़े jobs में starvation",
+          "is_correct": true
+        }
+      },
+      "explanation": "लगातार छोटे jobs आने पर बड़े jobs को कभी CPU नहीं मिल पाता।",
+      "explanation_hi": "लगातार छोटे jobs आने पर बड़े jobs को कभी CPU नहीं मिल पाता।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "बैंक में 'जिस ग्राहक को सबसे कम समय लगेगा उसे पहले निपटाना' किस algorithm का उदाहरण है?",
+      "question_text_hi": "बैंक में 'जिस ग्राहक को सबसे कम समय लगेगा उसे पहले निपटाना' किस algorithm का उदाहरण है?",
+      "options": {
+        "A": {
+          "text": "FCFS",
+          "text_hi": "FCFS",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Priority",
+          "text_hi": "Priority",
+          "is_correct": false
+        },
+        "C": {
+          "text": "SJF",
+          "text_hi": "SJF",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Round Robin",
+          "text_hi": "Round Robin",
+          "is_correct": false
+        }
+      },
+      "explanation": "कम समय वाले काम को पहले करना SJF की भावना है।",
+      "explanation_hi": "कम समय वाले काम को पहले करना SJF की भावना है।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "SRTF को किसका रूप कहा जाता है?",
+      "question_text_hi": "SRTF को किसका रूप कहा जाता है?",
+      "options": {
+        "A": {
+          "text": "Round Robin का रूप",
+          "text_hi": "Round Robin का रूप",
+          "is_correct": false
+        },
+        "B": {
+          "text": "SJF का preemptive रूप",
+          "text_hi": "SJF का preemptive रूप",
+          "is_correct": true
+        },
+        "C": {
+          "text": "FCFS का रूप",
+          "text_hi": "FCFS का रूप",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Priority का रूप",
+          "text_hi": "Priority का रूप",
+          "is_correct": false
+        }
+      },
+      "explanation": "SRTF, SJF का preemptive version है।",
+      "explanation_hi": "SRTF, SJF का preemptive version है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "SRTF में किस आधार पर CPU दिया जाता है?",
+      "question_text_hi": "SRTF में किस आधार पर CPU दिया जाता है?",
+      "options": {
+        "A": {
+          "text": "सबसे अधिक priority",
+          "text_hi": "सबसे अधिक priority",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सबसे कम शेष (remaining) burst time",
+          "text_hi": "सबसे कम शेष (remaining) burst time",
+          "is_correct": true
+        },
+        "C": {
+          "text": "सबसे पहले आया",
+          "text_hi": "सबसे पहले आया",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सबसे अधिक शेष burst time",
+          "text_hi": "सबसे अधिक शेष burst time",
+          "is_correct": false
+        }
+      },
+      "explanation": "SRTF में सबसे कम बचे हुए समय वाले process को CPU मिलता है।",
+      "explanation_hi": "SRTF में सबसे कम बचे हुए समय वाले process को CPU मिलता है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "SRTF में नया process आने पर क्या होता है?",
+      "question_text_hi": "SRTF में नया process आने पर क्या होता है?",
+      "options": {
+        "A": {
+          "text": "सभी processes रुक जाते हैं",
+          "text_hi": "सभी processes रुक जाते हैं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नया process हमेशा अंत में जाता है",
+          "text_hi": "नया process हमेशा अंत में जाता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "उसका remaining time वर्तमान से कम हो तो CPU उसे मिल सकता है",
+          "text_hi": "उसका remaining time वर्तमान से कम हो तो CPU उसे मिल सकता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "CPU कभी नहीं बदलता",
+          "text_hi": "CPU कभी नहीं बदलता",
+          "is_correct": false
+        }
+      },
+      "explanation": "SRTF preemptive है, इसलिए छोटे remaining time वाला नया process चल रहे process को हटा सकता है।",
+      "explanation_hi": "SRTF preemptive है, इसलिए छोटे remaining time वाला नया process चल रहे process को हटा सकता है।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "SRTF का हल निकालते समय क्या करना चाहिए?",
+      "question_text_hi": "SRTF का हल निकालते समय क्या करना चाहिए?",
+      "options": {
+        "A": {
+          "text": "हर एक इकाई आगे बढ़ाकर remaining time की तुलना करना",
+          "text_hi": "हर एक इकाई आगे बढ़ाकर remaining time की तुलना करना",
+          "is_correct": true
+        },
+        "B": {
+          "text": "तुलना न करना",
+          "text_hi": "तुलना न करना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल पहला process देखना",
+          "text_hi": "केवल पहला process देखना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सभी BT जोड़ देना",
+          "text_hi": "सभी BT जोड़ देना",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर इकाई समय पर ready processes के remaining time की तुलना करने से सही उत्तर आता है।",
+      "explanation_hi": "हर इकाई समय पर ready processes के remaining time की तुलना करने से सही उत्तर आता है।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Ready queue खाली हो तो CPU की स्थिति क्या होती है?",
+      "question_text_hi": "Ready queue खाली हो तो CPU की स्थिति क्या होती है?",
+      "options": {
+        "A": {
+          "text": "बंद",
+          "text_hi": "बंद",
+          "is_correct": false
+        },
+        "B": {
+          "text": "overload",
+          "text_hi": "overload",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सबसे तेज़",
+          "text_hi": "सबसे तेज़",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Idle",
+          "text_hi": "Idle",
+          "is_correct": true
+        }
+      },
+      "explanation": "कोई ready process न होने पर CPU idle रहता है।",
+      "explanation_hi": "कोई ready process न होने पर CPU idle रहता है।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Gantt chart में idle समय कैसे दिखाते हैं?",
+      "question_text_hi": "Gantt chart में idle समय कैसे दिखाते हैं?",
+      "options": {
+        "A": {
+          "text": "process बनाकर",
+          "text_hi": "process बनाकर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कभी नहीं दिखाते",
+          "text_hi": "कभी नहीं दिखाते",
+          "is_correct": false
+        },
+        "C": {
+          "text": "खाली/Idle अंतराल के रूप में",
+          "text_hi": "खाली/Idle अंतराल के रूप में",
+          "is_correct": true
+        },
+        "D": {
+          "text": "मिटाकर",
+          "text_hi": "मिटाकर",
+          "is_correct": false
+        }
+      },
+      "explanation": "CPU जब idle हो तो उस अवधि को Gantt chart में idle के रूप में दर्शाया जाता है।",
+      "explanation_hi": "CPU जब idle हो तो उस अवधि को Gantt chart में idle के रूप में दर्शाया जाता है।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Round Robin algorithm में CPU देने का आधार क्या है?",
+      "question_text_hi": "Round Robin algorithm में CPU देने का आधार क्या है?",
+      "options": {
+        "A": {
+          "text": "कोई CPU नहीं",
+          "text_hi": "कोई CPU नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल एक बार CPU",
+          "text_hi": "केवल एक बार CPU",
+          "is_correct": false
+        },
+        "C": {
+          "text": "असीमित CPU",
+          "text_hi": "असीमित CPU",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बारी-बारी से निश्चित time quantum",
+          "text_hi": "बारी-बारी से निश्चित time quantum",
+          "is_correct": true
+        }
+      },
+      "explanation": "RR में हर process को निश्चित time quantum तक CPU मिलता है।",
+      "explanation_hi": "RR में हर process को निश्चित time quantum तक CPU मिलता है।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Round Robin में quantum के बाद अधूरा process कहाँ जाता है?",
+      "question_text_hi": "Round Robin में quantum के बाद अधूरा process कहाँ जाता है?",
+      "options": {
+        "A": {
+          "text": "डिस्क पर",
+          "text_hi": "डिस्क पर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Ready queue के पीछे",
+          "text_hi": "Ready queue के पीछे",
+          "is_correct": true
+        },
+        "C": {
+          "text": "समाप्त हो जाता है",
+          "text_hi": "समाप्त हो जाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Ready queue के आगे",
+          "text_hi": "Ready queue के आगे",
+          "is_correct": false
+        }
+      },
+      "explanation": "अधूरा process ready queue के अंत में भेज दिया जाता है।",
+      "explanation_hi": "अधूरा process ready queue के अंत में भेज दिया जाता है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "CPU scheduling algorithms में Round Robin (RR) को किस श्रेणी का algorithm माना जाता है?",
+      "question_text_hi": "CPU scheduling algorithms में Round Robin (RR) को किस श्रेणी का algorithm माना जाता है?",
+      "options": {
+        "A": {
+          "text": "Preemptive",
+          "text_hi": "Preemptive",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Batch",
+          "text_hi": "Batch",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Offline",
+          "text_hi": "Offline",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Non-preemptive",
+          "text_hi": "Non-preemptive",
+          "is_correct": false
+        }
+      },
+      "explanation": "Time quantum खत्म होने पर process हटाया जाता है, इसलिए यह preemptive है।",
+      "explanation_hi": "Time quantum खत्म होने पर process हटाया जाता है, इसलिए यह preemptive है।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Round Robin का उपयोग मुख्य रूप से किस सिस्टम में होता है?",
+      "question_text_hi": "Round Robin का उपयोग मुख्य रूप से किस सिस्टम में होता है?",
+      "options": {
+        "A": {
+          "text": "Offline सिस्टम",
+          "text_hi": "Offline सिस्टम",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Embedded केवल",
+          "text_hi": "Embedded केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Batch सिस्टम",
+          "text_hi": "Batch सिस्टम",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Time-sharing सिस्टम",
+          "text_hi": "Time-sharing सिस्टम",
+          "is_correct": true
+        }
+      },
+      "explanation": "RR time-sharing सिस्टम के लिए आदर्श है क्योंकि सभी को बारी-बारी से CPU मिलता है।",
+      "explanation_hi": "RR time-sharing सिस्टम के लिए आदर्श है क्योंकि सभी को बारी-बारी से CPU मिलता है।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Round Robin में ready queue किस प्रकार की होती है?",
+      "question_text_hi": "Round Robin में ready queue किस प्रकार की होती है?",
+      "options": {
+        "A": {
+          "text": "Circular FIFO queue",
+          "text_hi": "Circular FIFO queue",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Priority heap",
+          "text_hi": "Priority heap",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Stack",
+          "text_hi": "Stack",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Tree",
+          "text_hi": "Tree",
+          "is_correct": false
+        }
+      },
+      "explanation": "RR में ready queue circular FIFO की तरह काम करती है।",
+      "explanation_hi": "RR में ready queue circular FIFO की तरह काम करती है।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Time quantum बहुत बड़ा हो जाए तो Round Robin किसके समान व्यवहार करने लगता है?",
+      "question_text_hi": "Time quantum बहुत बड़ा हो जाए तो Round Robin किसके समान व्यवहार करने लगता है?",
+      "options": {
+        "A": {
+          "text": "SJF",
+          "text_hi": "SJF",
+          "is_correct": false
+        },
+        "B": {
+          "text": "FCFS",
+          "text_hi": "FCFS",
+          "is_correct": true
+        },
+        "C": {
+          "text": "SRTF",
+          "text_hi": "SRTF",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Priority",
+          "text_hi": "Priority",
+          "is_correct": false
+        }
+      },
+      "explanation": "बहुत बड़े quantum में process एक बार में पूरा हो जाता है, इसलिए RR FCFS जैसा हो जाता है।",
+      "explanation_hi": "बहुत बड़े quantum में process एक बार में पूरा हो जाता है, इसलिए RR FCFS जैसा हो जाता है।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Time quantum बहुत छोटा हो तो मुख्य समस्या क्या होती है?",
+      "question_text_hi": "Time quantum बहुत छोटा हो तो मुख्य समस्या क्या होती है?",
+      "options": {
+        "A": {
+          "text": "CPU बंद होना",
+          "text_hi": "CPU बंद होना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Starvation",
+          "text_hi": "Starvation",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Context switch का ओवरहेड बढ़ना",
+          "text_hi": "Context switch का ओवरहेड बढ़ना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Memory घटना",
+          "text_hi": "Memory घटना",
+          "is_correct": false
+        }
+      },
+      "explanation": "बार-बार process बदलने से context switch का ओवरहेड बढ़ जाता है।",
+      "explanation_hi": "बार-बार process बदलने से context switch का ओवरहेड बढ़ जाता है।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Round Robin में starvation की स्थिति कैसी होती है?",
+      "question_text_hi": "Round Robin में starvation की स्थिति कैसी होती है?",
+      "options": {
+        "A": {
+          "text": "हमेशा होता है",
+          "text_hi": "हमेशा होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल छोटे processes में",
+          "text_hi": "केवल छोटे processes में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नहीं होता",
+          "text_hi": "नहीं होता",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल बड़े processes में",
+          "text_hi": "केवल बड़े processes में",
+          "is_correct": false
+        }
+      },
+      "explanation": "सभी processes को बारी-बारी से CPU मिलता है, इसलिए starvation नहीं होता।",
+      "explanation_hi": "सभी processes को बारी-बारी से CPU मिलता है, इसलिए starvation नहीं होता।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "कौन सा algorithm सबसे कम औसत waiting time देने के लिए optimal माना जाता है?",
+      "question_text_hi": "कौन सा algorithm सबसे कम औसत waiting time देने के लिए optimal माना जाता है?",
+      "options": {
+        "A": {
+          "text": "FCFS",
+          "text_hi": "FCFS",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Priority",
+          "text_hi": "Priority",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Round Robin",
+          "text_hi": "Round Robin",
+          "is_correct": false
+        },
+        "D": {
+          "text": "SJF/SRTF",
+          "text_hi": "SJF/SRTF",
+          "is_correct": true
+        }
+      },
+      "explanation": "SJF (non-preemptive में) और SRTF (preemptive में) औसत waiting time को न्यूनतम करते हैं।",
+      "explanation_hi": "SJF (non-preemptive में) और SRTF (preemptive में) औसत waiting time को न्यूनतम करते हैं।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "कुल Waiting Time, कुल TAT और कुल BT में सही संबंध कौन सा है?",
+      "question_text_hi": "कुल Waiting Time, कुल TAT और कुल BT में सही संबंध कौन सा है?",
+      "options": {
+        "A": {
+          "text": "कुल WT = कुल TAT − कुल BT",
+          "text_hi": "कुल WT = कुल TAT − कुल BT",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कुल WT = कुल BT − कुल TAT",
+          "text_hi": "कुल WT = कुल BT − कुल TAT",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कुल WT = कुल TAT + कुल BT",
+          "text_hi": "कुल WT = कुल TAT + कुल BT",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कुल WT = कुल CT",
+          "text_hi": "कुल WT = कुल CT",
+          "is_correct": false
+        }
+      },
+      "explanation": "WT = TAT − BT प्रत्येक process पर लागू होता है, इसलिए योग पर भी लागू होता है।",
+      "explanation_hi": "WT = TAT − BT प्रत्येक process पर लागू होता है, इसलिए योग पर भी लागू होता है।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Scheduling numericals में पहला चरण क्या होना चाहिए?",
+      "question_text_hi": "Scheduling numericals में पहला चरण क्या होना चाहिए?",
+      "options": {
+        "A": {
+          "text": "प्रश्न छोड़ना",
+          "text_hi": "प्रश्न छोड़ना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Gantt chart बनाना",
+          "text_hi": "Gantt chart बनाना",
+          "is_correct": true
+        },
+        "C": {
+          "text": "BT जोड़ना",
+          "text_hi": "BT जोड़ना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "औसत निकालना",
+          "text_hi": "औसत निकालना",
+          "is_correct": false
+        }
+      },
+      "explanation": "पहले Gantt chart, फिर AT/BT/CT/TAT/WT की table बनाई जाती है।",
+      "explanation_hi": "पहले Gantt chart, फिर AT/BT/CT/TAT/WT की table बनाई जाती है।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Scheduling numericals में Turnaround Time निकालने का सही सूत्र कौन सा है?",
+      "question_text_hi": "Scheduling numericals में Turnaround Time निकालने का सही सूत्र कौन सा है?",
+      "options": {
+        "A": {
+          "text": "AT − BT",
+          "text_hi": "AT − BT",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CT − AT",
+          "text_hi": "CT − AT",
+          "is_correct": true
+        },
+        "C": {
+          "text": "CT + AT",
+          "text_hi": "CT + AT",
+          "is_correct": false
+        },
+        "D": {
+          "text": "BT − AT",
+          "text_hi": "BT − AT",
+          "is_correct": false
+        }
+      },
+      "explanation": "Turnaround Time = Completion Time − Arrival Time, यानी process के आने से समाप्त होने तक का समय।",
+      "explanation_hi": "Turnaround Time = Completion Time − Arrival Time, यानी process के आने से समाप्त होने तक का समय।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Scheduling numericals में Waiting Time निकालने का सही सूत्र कौन सा है?",
+      "question_text_hi": "Scheduling numericals में Waiting Time निकालने का सही सूत्र कौन सा है?",
+      "options": {
+        "A": {
+          "text": "AT − BT",
+          "text_hi": "AT − BT",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CT − BT",
+          "text_hi": "CT − BT",
+          "is_correct": false
+        },
+        "C": {
+          "text": "TAT − BT",
+          "text_hi": "TAT − BT",
+          "is_correct": true
+        },
+        "D": {
+          "text": "TAT + BT",
+          "text_hi": "TAT + BT",
+          "is_correct": false
+        }
+      },
+      "explanation": "Waiting Time = Turnaround Time − Burst Time, यानी कुल समय में से CPU पर बिताया समय घटाने पर इंतजार बचता है।",
+      "explanation_hi": "Waiting Time = Turnaround Time − Burst Time, यानी कुल समय में से CPU पर बिताया समय घटाने पर इंतजार बचता है।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "SJF और SRTF में मुख्य अंतर क्या है?",
+      "question_text_hi": "SJF और SRTF में मुख्य अंतर क्या है?",
+      "options": {
+        "A": {
+          "text": "SJF non-preemptive है और SRTF preemptive",
+          "text_hi": "SJF non-preemptive है और SRTF preemptive",
+          "is_correct": true
+        },
+        "B": {
+          "text": "SRTF non-preemptive है",
+          "text_hi": "SRTF non-preemptive है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोनों समान",
+          "text_hi": "दोनों समान",
+          "is_correct": false
+        },
+        "D": {
+          "text": "SJF में priority होती है",
+          "text_hi": "SJF में priority होती है",
+          "is_correct": false
+        }
+      },
+      "explanation": "SRTF में नया छोटा process चल रहे को हटा सकता है, SJF में नहीं।",
+      "explanation_hi": "SRTF में नया छोटा process चल रहे को हटा सकता है, SJF में नहीं।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Non-preemptive scheduling का उदाहरण कौन सा है?",
+      "question_text_hi": "Non-preemptive scheduling का उदाहरण कौन सा है?",
+      "options": {
+        "A": {
+          "text": "Preemptive Priority",
+          "text_hi": "Preemptive Priority",
+          "is_correct": false
+        },
+        "B": {
+          "text": "SRTF",
+          "text_hi": "SRTF",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Round Robin",
+          "text_hi": "Round Robin",
+          "is_correct": false
+        },
+        "D": {
+          "text": "FCFS",
+          "text_hi": "FCFS",
+          "is_correct": true
+        }
+      },
+      "explanation": "FCFS और मूल SJF non-preemptive हैं।",
+      "explanation_hi": "FCFS और मूल SJF non-preemptive हैं।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Preemptive scheduling का उदाहरण कौन सा है?",
+      "question_text_hi": "Preemptive scheduling का उदाहरण कौन सा है?",
+      "options": {
+        "A": {
+          "text": "Round Robin",
+          "text_hi": "Round Robin",
+          "is_correct": true
+        },
+        "B": {
+          "text": "FCFS",
+          "text_hi": "FCFS",
+          "is_correct": false
+        },
+        "C": {
+          "text": "मूल SJF",
+          "text_hi": "मूल SJF",
+          "is_correct": false
+        },
+        "D": {
+          "text": "मूल Priority",
+          "text_hi": "मूल Priority",
+          "is_correct": false
+        }
+      },
+      "explanation": "Round Robin और SRTF preemptive हैं।",
+      "explanation_hi": "Round Robin और SRTF preemptive हैं।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Time quantum को कौन सा आमतौर पर कहा जाता है?",
+      "question_text_hi": "Time quantum को कौन सा आमतौर पर कहा जाता है?",
+      "options": {
+        "A": {
+          "text": "Wait time",
+          "text_hi": "Wait time",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Burst time",
+          "text_hi": "Burst time",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Time slice",
+          "text_hi": "Time slice",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Arrival time",
+          "text_hi": "Arrival time",
+          "is_correct": false
+        }
+      },
+      "explanation": "Round Robin में निर्धारित CPU समय को time quantum/time slice कहते हैं।",
+      "explanation_hi": "Round Robin में निर्धारित CPU समय को time quantum/time slice कहते हैं।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Round Robin में process का burst time quantum से कम हो तो क्या होता है?",
+      "question_text_hi": "Round Robin में process का burst time quantum से कम हो तो क्या होता है?",
+      "options": {
+        "A": {
+          "text": "वह दोबारा आता है",
+          "text_hi": "वह दोबारा आता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "वह पूरा होकर CPU छोड़ देता है",
+          "text_hi": "वह पूरा होकर CPU छोड़ देता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "वह पूरा quantum लेता है",
+          "text_hi": "वह पूरा quantum लेता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "वह कभी नहीं चलता",
+          "text_hi": "वह कभी नहीं चलता",
+          "is_correct": false
+        }
+      },
+      "explanation": "Burst time quantum से कम हो तो process समय से पहले ही समाप्त होकर CPU छोड़ देता है।",
+      "explanation_hi": "Burst time quantum से कम हो तो process समय से पहले ही समाप्त होकर CPU छोड़ देता है।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "SJF में 'burst time' का अनुमान किसके आधार पर लगाया जाता है (व्यवहार में)?",
+      "question_text_hi": "SJF में 'burst time' का अनुमान किसके आधार पर लगाया जाता है (व्यवहार में)?",
+      "options": {
+        "A": {
+          "text": "RAM पर",
+          "text_hi": "RAM पर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "यूजर के नाम पर",
+          "text_hi": "यूजर के नाम पर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "BIOS पर",
+          "text_hi": "BIOS पर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "पिछले CPU bursts के इतिहास पर",
+          "text_hi": "पिछले CPU bursts के इतिहास पर",
+          "is_correct": true
+        }
+      },
+      "explanation": "वास्तविक BT पहले से ज्ञात नहीं होता, इसलिए पिछले bursts से अनुमान (exponential averaging) लगाया जाता है।",
+      "explanation_hi": "वास्तविक BT पहले से ज्ञात नहीं होता, इसलिए पिछले bursts से अनुमान (exponential averaging) लगाया जाता है।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "SJF से कौन से process को हानि हो सकती है?",
+      "question_text_hi": "SJF से कौन से process को हानि हो सकती है?",
+      "options": {
+        "A": {
+          "text": "लंबे burst time वाले को",
+          "text_hi": "लंबे burst time वाले को",
+          "is_correct": true
+        },
+        "B": {
+          "text": "सभी को समान",
+          "text_hi": "सभी को समान",
+          "is_correct": false
+        },
+        "C": {
+          "text": "किसी को नहीं",
+          "text_hi": "किसी को नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "छोटे burst time वाले को",
+          "text_hi": "छोटे burst time वाले को",
+          "is_correct": false
+        }
+      },
+      "explanation": "लंबे processes को CPU मिलने में बहुत देर हो सकती है।",
+      "explanation_hi": "लंबे processes को CPU मिलने में बहुत देर हो सकती है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "SRTF में context switch की संख्या FCFS की तुलना में सामान्यतः कैसी होती है?",
+      "question_text_hi": "SRTF में context switch की संख्या FCFS की तुलना में सामान्यतः कैसी होती है?",
+      "options": {
+        "A": {
+          "text": "समान",
+          "text_hi": "समान",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कम",
+          "text_hi": "कम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "शून्य",
+          "text_hi": "शून्य",
+          "is_correct": false
+        },
+        "D": {
+          "text": "अधिक",
+          "text_hi": "अधिक",
+          "is_correct": true
+        }
+      },
+      "explanation": "SRTF preemptive है, इसलिए बार-बार process बदलने से context switch अधिक हो सकते हैं।",
+      "explanation_hi": "SRTF preemptive है, इसलिए बार-बार process बदलने से context switch अधिक हो सकते हैं।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Gantt chart क्या दिखाता है?",
+      "question_text_hi": "Gantt chart क्या दिखाता है?",
+      "options": {
+        "A": {
+          "text": "फाइलों का आकार",
+          "text_hi": "फाइलों का आकार",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU पर processes के चलने का क्रम और समय",
+          "text_hi": "CPU पर processes के चलने का क्रम और समय",
+          "is_correct": true
+        },
+        "C": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        },
+        "D": {
+          "text": "RAM का मान",
+          "text_hi": "RAM का मान",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart processes के निष्पादन क्रम को समय-रेखा पर दिखाता है।",
+      "explanation_hi": "Gantt chart processes के निष्पादन क्रम को समय-रेखा पर दिखाता है।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Arrival Time न दिया हो तो SJF के लिए क्या माना जाता है?",
+      "question_text_hi": "Arrival Time न दिया हो तो SJF के लिए क्या माना जाता है?",
+      "options": {
+        "A": {
+          "text": "हल असंभव",
+          "text_hi": "हल असंभव",
+          "is_correct": false
+        },
+        "B": {
+          "text": "AT = BT",
+          "text_hi": "AT = BT",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सभी का AT = 0",
+          "text_hi": "सभी का AT = 0",
+          "is_correct": true
+        },
+        "D": {
+          "text": "AT = 1",
+          "text_hi": "AT = 1",
+          "is_correct": false
+        }
+      },
+      "explanation": "AT न दिए जाने पर सभी processes का AT = 0 माना जाता है।",
+      "explanation_hi": "AT न दिए जाने पर सभी processes का AT = 0 माना जाता है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "यदि सभी processes का AT = 0 हो, तो SJF और SRTF के परिणाम कैसे होते हैं?",
+      "question_text_hi": "यदि सभी processes का AT = 0 हो, तो SJF और SRTF के परिणाम कैसे होते हैं?",
+      "options": {
+        "A": {
+          "text": "SRTF बेहतर हमेशा",
+          "text_hi": "SRTF बेहतर हमेशा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हमेशा भिन्न",
+          "text_hi": "हमेशा भिन्न",
+          "is_correct": false
+        },
+        "C": {
+          "text": "समान",
+          "text_hi": "समान",
+          "is_correct": true
+        },
+        "D": {
+          "text": "SJF असंभव",
+          "text_hi": "SJF असंभव",
+          "is_correct": false
+        }
+      },
+      "explanation": "सभी के एक साथ आने पर नया कोई process आता नहीं, इसलिए preemption का अवसर नहीं बनता और दोनों समान चलते हैं।",
+      "explanation_hi": "सभी के एक साथ आने पर नया कोई process आता नहीं, इसलिए preemption का अवसर नहीं बनता और दोनों समान चलते हैं।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Round Robin में 'response time' आमतौर पर कैसा होता है?",
+      "question_text_hi": "Round Robin में 'response time' आमतौर पर कैसा होता है?",
+      "options": {
+        "A": {
+          "text": "हमेशा शून्य",
+          "text_hi": "हमेशा शून्य",
+          "is_correct": false
+        },
+        "B": {
+          "text": "बहुत अधिक",
+          "text_hi": "बहुत अधिक",
+          "is_correct": false
+        },
+        "C": {
+          "text": "हमेशा अनंत",
+          "text_hi": "हमेशा अनंत",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कम और अच्छा",
+          "text_hi": "कम और अच्छा",
+          "is_correct": true
+        }
+      },
+      "explanation": "हर process को जल्दी बारी मिलती है, इसलिए response time कम रहता है।",
+      "explanation_hi": "हर process को जल्दी बारी मिलती है, इसलिए response time कम रहता है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "Round Robin का औसत waiting time SJF की तुलना में सामान्यतः कैसा होता है?",
+      "question_text_hi": "Round Robin का औसत waiting time SJF की तुलना में सामान्यतः कैसा होता है?",
+      "options": {
+        "A": {
+          "text": "कम",
+          "text_hi": "कम",
+          "is_correct": false
+        },
+        "B": {
+          "text": "अधिक",
+          "text_hi": "अधिक",
+          "is_correct": true
+        },
+        "C": {
+          "text": "हमेशा समान",
+          "text_hi": "हमेशा समान",
+          "is_correct": false
+        },
+        "D": {
+          "text": "शून्य",
+          "text_hi": "शून्य",
+          "is_correct": false
+        }
+      },
+      "explanation": "RR में बार-बार बारी बदलने से औसत WT प्रायः SJF से अधिक होता है।",
+      "explanation_hi": "RR में बार-बार बारी बदलने से औसत WT प्रायः SJF से अधिक होता है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "SRTF में किसी process का remaining time कैसे निकलता है?",
+      "question_text_hi": "SRTF में किसी process का remaining time कैसे निकलता है?",
+      "options": {
+        "A": {
+          "text": "कुल BT − अब तक चला समय",
+          "text_hi": "कुल BT − अब तक चला समय",
+          "is_correct": true
+        },
+        "B": {
+          "text": "CT − AT",
+          "text_hi": "CT − AT",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कुल BT + अब तक चला समय",
+          "text_hi": "कुल BT + अब तक चला समय",
+          "is_correct": false
+        },
+        "D": {
+          "text": "AT − BT",
+          "text_hi": "AT − BT",
+          "is_correct": false
+        }
+      },
+      "explanation": "Remaining time = कुल burst time − अब तक चला हुआ समय।",
+      "explanation_hi": "Remaining time = कुल burst time − अब तक चला हुआ समय।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "कौन सा algorithm 'interactive' सिस्टम के लिए सर्वाधिक उपयुक्त है?",
+      "question_text_hi": "कौन सा algorithm 'interactive' सिस्टम के लिए सर्वाधिक उपयुक्त है?",
+      "options": {
+        "A": {
+          "text": "मूल SJF",
+          "text_hi": "मूल SJF",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Round Robin",
+          "text_hi": "Round Robin",
+          "is_correct": true
+        },
+        "C": {
+          "text": "FCFS",
+          "text_hi": "FCFS",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Non-preemptive Priority",
+          "text_hi": "Non-preemptive Priority",
+          "is_correct": false
+        }
+      },
+      "explanation": "RR सबको नियमित अंतराल पर CPU देता है, इसलिए interactive उपयोग के लिए उपयुक्त है।",
+      "explanation_hi": "RR सबको नियमित अंतराल पर CPU देता है, इसलिए interactive उपयोग के लिए उपयुक्त है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "पिछले साल के numericals हल करना परीक्षा के लिए क्यों उपयोगी है?",
+      "question_text_hi": "पिछले साल के numericals हल करना परीक्षा के लिए क्यों उपयोगी है?",
+      "options": {
+        "A": {
+          "text": "क्योंकि उनका उत्तर समान रहता है",
+          "text_hi": "क्योंकि उनका उत्तर समान रहता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "क्योंकि नियम नहीं हैं",
+          "text_hi": "क्योंकि नियम नहीं हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "परीक्षा में वही प्रकार दोहराया जाता है",
+          "text_hi": "परीक्षा में वही प्रकार दोहराया जाता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "क्योंकि वे आसान हैं",
+          "text_hi": "क्योंकि वे आसान हैं",
+          "is_correct": false
+        }
+      },
+      "explanation": "परीक्षा में प्रश्नों का स्टाइल अक्सर दोहराया जाता है, इसलिए अभ्यास लाभदायक है।",
+      "explanation_hi": "परीक्षा में प्रश्नों का स्टाइल अक्सर दोहराया जाता है, इसलिए अभ्यास लाभदायक है।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "SJF में 'optimal' शब्द का अर्थ क्या है?",
+      "question_text_hi": "SJF में 'optimal' शब्द का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "औसत waiting time न्यूनतम",
+          "text_hi": "औसत waiting time न्यूनतम",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कोई starvation नहीं",
+          "text_hi": "कोई starvation नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "औसत waiting time अधिकतम",
+          "text_hi": "औसत waiting time अधिकतम",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई context switch नहीं",
+          "text_hi": "कोई context switch नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Optimal से आशय है कि इससे कम औसत waiting time किसी non-preemptive algorithm से नहीं मिलता।",
+      "explanation_hi": "Optimal से आशय है कि इससे कम औसत waiting time किसी non-preemptive algorithm से नहीं मिलता।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "कौन सा algorithm 'time-slicing' का उपयोग करता है?",
+      "question_text_hi": "कौन सा algorithm 'time-slicing' का उपयोग करता है?",
+      "options": {
+        "A": {
+          "text": "FCFS",
+          "text_hi": "FCFS",
+          "is_correct": false
+        },
+        "B": {
+          "text": "SJF",
+          "text_hi": "SJF",
+          "is_correct": false
+        },
+        "C": {
+          "text": "SRTF",
+          "text_hi": "SRTF",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Round Robin",
+          "text_hi": "Round Robin",
+          "is_correct": true
+        }
+      },
+      "explanation": "Time-slicing (quantum) Round Robin की विशेषता है।",
+      "explanation_hi": "Time-slicing (quantum) Round Robin की विशेषता है।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "यदि दो processes एक ही समय पर आएँ, तो FCFS में उन्हें किस क्रम से चलाया जाता है?",
+      "question_text_hi": "यदि दो processes एक ही समय पर आएँ, तो FCFS में उन्हें किस क्रम से चलाया जाता है?",
+      "options": {
+        "A": {
+          "text": "प्रश्न में दिए क्रम (PID) से",
+          "text_hi": "प्रश्न में दिए क्रम (PID) से",
+          "is_correct": true
+        },
+        "B": {
+          "text": "BT के बड़े से",
+          "text_hi": "BT के बड़े से",
+          "is_correct": false
+        },
+        "C": {
+          "text": "यादृच्छिक",
+          "text_hi": "यादृच्छिक",
+          "is_correct": false
+        },
+        "D": {
+          "text": "अक्षर क्रम से उल्टा",
+          "text_hi": "अक्षर क्रम से उल्टा",
+          "is_correct": false
+        }
+      },
+      "explanation": "समान AT पर आमतौर पर PID क्रम का पालन किया जाता है।",
+      "explanation_hi": "समान AT पर आमतौर पर PID क्रम का पालन किया जाता है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "easy",
+      "question_text": "SJF में आने वाले छोटे job को कब CPU मिलता है, यदि कोई लंबा job पहले से चल रहा हो?",
+      "question_text_hi": "SJF में आने वाले छोटे job को कब CPU मिलता है, यदि कोई लंबा job पहले से चल रहा हो?",
+      "options": {
+        "A": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "लंबे job के पूरा होने के बाद",
+          "text_hi": "लंबे job के पूरा होने के बाद",
+          "is_correct": true
+        },
+        "C": {
+          "text": "तुरंत",
+          "text_hi": "तुरंत",
+          "is_correct": false
+        },
+        "D": {
+          "text": "आधे पर",
+          "text_hi": "आधे पर",
+          "is_correct": false
+        }
+      },
+      "explanation": "Non-preemptive SJF में चल रहे job को बीच में रोका नहीं जाता।",
+      "explanation_hi": "Non-preemptive SJF में चल रहे job को बीच में रोका नहीं जाता।"
+    }
+  ]
+}

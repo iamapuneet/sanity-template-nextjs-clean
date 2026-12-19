@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 9: LRTF, HRRN, Multilevel Queue, Starvation और fork() – Medium Practice (50 प्रश्न)",
+  "slug": "os-lec-09-lrtf-hrrn-mlq-fork-medium",
+  "description": "LRTF, HRRN, Multilevel Queue, Starvation और fork() पर Medium स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "medium",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1111,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 3), P2 (AT 4, BT 2), P3 (AT 1, BT 6) हैं। HRRN में P3 का Completion Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 3), P2 (AT 4, BT 2), P3 (AT 1, BT 6) हैं। HRRN में P3 का Completion Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "B": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": true
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–3) → P3(3–9) → P2(9–11)। इसलिए P3 का CT = 9, TAT = 8, WT = 2, RT = 2; माँगा गया Completion Time = 9।",
+      "explanation_hi": "Gantt chart: P1(0–3) → P3(3–9) → P2(9–11)। इसलिए P3 का CT = 9, TAT = 8, WT = 2, RT = 2; माँगा गया Completion Time = 9।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 4), P2 (AT 1, BT 2), P3 (AT 1, BT 5) हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 4), P2 (AT 1, BT 2), P3 (AT 1, BT 5) हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "B": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P1(0–4) → P3(4–9) → P2(9–11)। इसलिए P3 का CT = 9, TAT = 8, WT = 3, RT = 3; माँगा गया Completion Time = 9।",
+      "explanation_hi": "Gantt chart: P1(0–4) → P3(4–9) → P2(9–11)। इसलिए P3 का CT = 9, TAT = 8, WT = 3, RT = 3; माँगा गया Completion Time = 9।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 1), P2 (AT 2, BT 4), P3 (AT 4, BT 6) हैं। HRRN में P3 का Completion Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 2, BT 4), P3 (AT 4, BT 6) हैं। HRRN में P3 का Completion Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": false
+        },
+        "B": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        },
+        "C": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": true
+        },
+        "D": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → idle(1–2) → P2(2–6) → P3(6–12)। इसलिए P3 का CT = 12, TAT = 8, WT = 2, RT = 2; माँगा गया Completion Time = 12।",
+      "explanation_hi": "Gantt chart: P1(0–1) → idle(1–2) → P2(2–6) → P3(6–12)। इसलिए P3 का CT = 12, TAT = 8, WT = 2, RT = 2; माँगा गया Completion Time = 12।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 1), P2 (AT 1, BT 4), P3 (AT 1, BT 3) हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 1, BT 4), P3 (AT 1, BT 3) हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": true
+        },
+        "B": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → P2(1–5) → P3(5–8)। इसलिए P3 का CT = 8, TAT = 7, WT = 4, RT = 4; माँगा गया Completion Time = 8।",
+      "explanation_hi": "Gantt chart: P1(0–1) → P2(1–5) → P3(5–8)। इसलिए P3 का CT = 8, TAT = 7, WT = 4, RT = 4; माँगा गया Completion Time = 8।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 5), P2 (AT 4, BT 6), P3 (AT 1, BT 1) हैं। HRRN में P2 का Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 4, BT 6), P3 (AT 1, BT 1) हैं। HRRN में P2 का Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        },
+        "D": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–5) → P3(5–6) → P2(6–12)। इसलिए P2 का CT = 12, TAT = 8, WT = 2, RT = 2; माँगा गया Waiting Time = 2।",
+      "explanation_hi": "Gantt chart: P1(0–5) → P3(5–6) → P2(6–12)। इसलिए P2 का CT = 12, TAT = 8, WT = 2, RT = 2; माँगा गया Waiting Time = 2।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 4), P2 (AT 0, BT 1), P3 (AT 4, BT 6) हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 4), P2 (AT 0, BT 1), P3 (AT 4, BT 6) हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": true
+        },
+        "B": {
+          "text": "5.33",
+          "text_hi": "5.33",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4.33",
+          "text_hi": "4.33",
+          "is_correct": false
+        },
+        "D": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–4) → P3(4–10) → P2(10–11)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 4, P2 का TAT = 11, P3 का TAT = 6; औसत = 21/3 = 7।",
+      "explanation_hi": "Gantt chart: P1(0–4) → P3(4–10) → P2(10–11)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 4, P2 का TAT = 11, P3 का TAT = 6; औसत = 21/3 = 7।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 6), P2 (AT 1, BT 4), P3 (AT 1, BT 1) हैं। HRRN में P3 का Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 6), P2 (AT 1, BT 4), P3 (AT 1, BT 1) हैं। HRRN में P3 का Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P1(0–6) → P3(6–7) → P2(7–11)। इसलिए P3 का CT = 7, TAT = 6, WT = 5, RT = 5; माँगा गया Waiting Time = 5।",
+      "explanation_hi": "Gantt chart: P1(0–6) → P3(6–7) → P2(7–11)। इसलिए P3 का CT = 7, TAT = 6, WT = 5, RT = 5; माँगा गया Waiting Time = 5।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 5), P2 (AT 3, BT 3), P3 (AT 1, BT 1) हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 3, BT 3), P3 (AT 1, BT 1) हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "C": {
+          "text": "1.33",
+          "text_hi": "1.33",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2.33",
+          "text_hi": "2.33",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–5) → P2(5–8) → P3(8–9)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 2, P3 का WT = 7; औसत = 9/3 = 3।",
+      "explanation_hi": "Gantt chart: P1(0–5) → P2(5–8) → P3(8–9)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 2, P3 का WT = 7; औसत = 9/3 = 3।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 5), P2 (AT 2, BT 4), P3 (AT 2, BT 6) हैं। HRRN में P2 का Completion Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 2, BT 4), P3 (AT 2, BT 6) हैं। HRRN में P2 का Completion Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "B": {
+          "text": "15",
+          "text_hi": "15",
+          "is_correct": false
+        },
+        "C": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        },
+        "D": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P1(0–5) → P2(5–9) → P3(9–15)। इसलिए P2 का CT = 9, TAT = 7, WT = 3, RT = 3; माँगा गया Completion Time = 9।",
+      "explanation_hi": "Gantt chart: P1(0–5) → P2(5–9) → P3(9–15)। इसलिए P2 का CT = 9, TAT = 7, WT = 3, RT = 3; माँगा गया Completion Time = 9।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "P1 (AT 0, BT 5), P2 (AT 3, BT 1), P3 (AT 3, BT 2) हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 3, BT 1), P3 (AT 3, BT 2) हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "5.67",
+          "text_hi": "5.67",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4.33",
+          "text_hi": "4.33",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4.67",
+          "text_hi": "4.67",
+          "is_correct": true
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–5) → P3(5–7) → P2(7–8)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 5, P2 का TAT = 5, P3 का TAT = 4; औसत = 14/3 = 4.67।",
+      "explanation_hi": "Gantt chart: P1(0–5) → P3(5–7) → P2(7–8)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 5, P2 का TAT = 5, P3 का TAT = 4; औसत = 14/3 = 4.67।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "HRRN में समय t पर P का waiting time 6 और burst time 3 है। उसका response ratio कितना है?",
+      "question_text_hi": "HRRN में समय t पर P का waiting time 6 और burst time 3 है। उसका response ratio कितना है?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1.5",
+          "text_hi": "1.5",
+          "is_correct": false
+        }
+      },
+      "explanation": "Response Ratio = (Waiting Time + Burst Time)/Burst Time = (6 + 3)/3 = 3।",
+      "explanation_hi": "Response Ratio = (Waiting Time + Burst Time)/Burst Time = (6 + 3)/3 = 3।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "HRRN में एक process का waiting time 4 और burst time 2 है। Response ratio कितना है?",
+      "question_text_hi": "HRRN में एक process का waiting time 4 और burst time 2 है। Response ratio कितना है?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "B": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        }
+      },
+      "explanation": "Response Ratio = (Waiting Time + Burst Time)/Burst Time = (4 + 2)/2 = 3।",
+      "explanation_hi": "Response Ratio = (Waiting Time + Burst Time)/Burst Time = (4 + 2)/2 = 3।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "HRRN में P1 (WT 2, BT 4) और P2 (WT 3, BT 2) हैं। किसे चुना जाएगा?",
+      "question_text_hi": "HRRN में P1 (WT 2, BT 4) और P2 (WT 3, BT 2) हैं। किसे चुना जाएगा?",
+      "options": {
+        "A": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "P1 (ratio 1.5)",
+          "text_hi": "P1 (ratio 1.5)",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोनों समान",
+          "text_hi": "दोनों समान",
+          "is_correct": false
+        },
+        "D": {
+          "text": "P2 (ratio 2.5)",
+          "text_hi": "P2 (ratio 2.5)",
+          "is_correct": true
+        }
+      },
+      "explanation": "P1 का ratio (2 + 4)/4 = 1.5 और P2 का (3 + 2)/2 = 2.5; P2 का ratio अधिक है।",
+      "explanation_hi": "P1 का ratio (2 + 4)/4 = 1.5 और P2 का (3 + 2)/2 = 2.5; P2 का ratio अधिक है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "HRRN में P1 (WT 8, BT 8) और P2 (WT 1, BT 1) हैं। किसे चुना जाएगा?",
+      "question_text_hi": "HRRN में P1 (WT 8, BT 8) और P2 (WT 1, BT 1) हैं। किसे चुना जाएगा?",
+      "options": {
+        "A": {
+          "text": "दोनों का ratio 2 है (tie, AT से तय)",
+          "text_hi": "दोनों का ratio 2 है (tie, AT से तय)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "P1",
+          "text_hi": "P1",
+          "is_correct": false
+        },
+        "D": {
+          "text": "P2 केवल",
+          "text_hi": "P2 केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "P1 का (8 + 8)/8 = 2 और P2 का (1 + 1)/1 = 2; दोनों बराबर हैं, इसलिए tie-break लगेगा।",
+      "explanation_hi": "P1 का (8 + 8)/8 = 2 और P2 का (1 + 1)/1 = 2; दोनों बराबर हैं, इसलिए tie-break लगेगा।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "HRRN में छोटे BT वाले process का response ratio waiting time के साथ कैसे बदलता है?",
+      "question_text_hi": "HRRN में छोटे BT वाले process का response ratio waiting time के साथ कैसे बदलता है?",
+      "options": {
+        "A": {
+          "text": "धीरे-धीरे घटता है",
+          "text_hi": "धीरे-धीरे घटता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "तेज़ी से बढ़ता है",
+          "text_hi": "तेज़ी से बढ़ता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "शून्य रहता है",
+          "text_hi": "शून्य रहता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "स्थिर रहता है",
+          "text_hi": "स्थिर रहता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "छोटे BT से भाग देने पर WT का प्रभाव बड़ा होता है, इसलिए ratio तेज़ी से बढ़ता है।",
+      "explanation_hi": "छोटे BT से भाग देने पर WT का प्रभाव बड़ा होता है, इसलिए ratio तेज़ी से बढ़ता है।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "HRRN किन दो algorithms की अच्छाइयों को मिलाता है?",
+      "question_text_hi": "HRRN किन दो algorithms की अच्छाइयों को मिलाता है?",
+      "options": {
+        "A": {
+          "text": "केवल Round Robin",
+          "text_hi": "केवल Round Robin",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल Priority",
+          "text_hi": "केवल Priority",
+          "is_correct": false
+        },
+        "C": {
+          "text": "SJF जैसा छोटे job को वरीयता और aging जैसा इंतजार का ध्यान",
+          "text_hi": "SJF जैसा छोटे job को वरीयता और aging जैसा इंतजार का ध्यान",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल FCFS",
+          "text_hi": "केवल FCFS",
+          "is_correct": false
+        }
+      },
+      "explanation": "छोटे BT का और लंबे WT का दोनों का लाभ ratio में दिखता है।",
+      "explanation_hi": "छोटे BT का और लंबे WT का दोनों का लाभ ratio में दिखता है।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "लगातार 4 fork() के बाद कुल processes कितने होंगे?",
+      "question_text_hi": "लगातार 4 fork() के बाद कुल processes कितने होंगे?",
+      "options": {
+        "A": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": true
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        }
+      },
+      "explanation": "चार लगातार fork() से processes हर बार दोगुने होते हैं, इसलिए कुल 2^4 = 16।",
+      "explanation_hi": "चार लगातार fork() से processes हर बार दोगुने होते हैं, इसलिए कुल 2^4 = 16।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "लगातार 5 fork() के बाद कुल processes कितने होंगे?",
+      "question_text_hi": "लगातार 5 fork() के बाद कुल processes कितने होंगे?",
+      "options": {
+        "A": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "B": {
+          "text": "25",
+          "text_hi": "25",
+          "is_correct": false
+        },
+        "C": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "D": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": true
+        }
+      },
+      "explanation": "पाँच लगातार fork() से processes हर बार दोगुने होते हैं, इसलिए कुल 2^5 = 32।",
+      "explanation_hi": "पाँच लगातार fork() से processes हर बार दोगुने होते हैं, इसलिए कुल 2^5 = 32।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "लगातार 4 fork() के बाद child processes की संख्या कितनी है?",
+      "question_text_hi": "लगातार 4 fork() के बाद child processes की संख्या कितनी है?",
+      "options": {
+        "A": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "15",
+          "text_hi": "15",
+          "is_correct": true
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल 2^4 = 16 processes में से मूल parent को घटाने पर child = 16 − 1 = 15।",
+      "explanation_hi": "कुल 2^4 = 16 processes में से मूल parent को घटाने पर child = 16 − 1 = 15।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "for (i = 0; i < 3; i++) fork(); के बाद कुल processes कितने होंगे?",
+      "question_text_hi": "for (i = 0; i < 3; i++) fork(); के बाद कुल processes कितने होंगे?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": true
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "Loop में हर iteration पर fork() सभी मौजूदा processes को दोगुना करता है: 2^3 = 8।",
+      "explanation_hi": "Loop में हर iteration पर fork() सभी मौजूदा processes को दोगुना करता है: 2^3 = 8।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "for (i = 0; i < 4; i++) fork(); के बाद नए बने child processes कितने होंगे?",
+      "question_text_hi": "for (i = 0; i < 4; i++) fork(); के बाद नए बने child processes कितने होंगे?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "15",
+          "text_hi": "15",
+          "is_correct": true
+        },
+        "C": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "D": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        }
+      },
+      "explanation": "Loop में 4 बार fork() चलता है, इसलिए कुल 16 processes और नए child 2^4 − 1 = 15।",
+      "explanation_hi": "Loop में 4 बार fork() चलता है, इसलिए कुल 16 processes और नए child 2^4 − 1 = 15।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "fork(); fork(); printf(\"Hi\"); में \"Hi\" कितनी बार छपेगा?",
+      "question_text_hi": "fork(); fork(); printf(\"Hi\"); में \"Hi\" कितनी बार छपेगा?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        }
+      },
+      "explanation": "दो fork() से कुल 4 processes बनते हैं।",
+      "explanation_hi": "दो fork() से कुल 4 processes बनते हैं।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "fork(); printf(\"A\"); fork(); printf(\"B\"); में \"A\" और \"B\" क्रमशः कितनी बार छपेंगे?",
+      "question_text_hi": "fork(); printf(\"A\"); fork(); printf(\"B\"); में \"A\" और \"B\" क्रमशः कितनी बार छपेंगे?",
+      "options": {
+        "A": {
+          "text": "A 2 बार, B 2 बार",
+          "text_hi": "A 2 बार, B 2 बार",
+          "is_correct": false
+        },
+        "B": {
+          "text": "A 4 बार, B 4 बार",
+          "text_hi": "A 4 बार, B 4 बार",
+          "is_correct": false
+        },
+        "C": {
+          "text": "A 2 बार, B 4 बार",
+          "text_hi": "A 2 बार, B 4 बार",
+          "is_correct": true
+        },
+        "D": {
+          "text": "A 1 बार, B 4 बार",
+          "text_hi": "A 1 बार, B 4 बार",
+          "is_correct": false
+        }
+      },
+      "explanation": "पहले fork() के बाद 2 processes 'A' छापते हैं, फिर दूसरे fork() के बाद 4 processes 'B' छापते हैं।",
+      "explanation_hi": "पहले fork() के बाद 2 processes 'A' छापते हैं, फिर दूसरे fork() के बाद 4 processes 'B' छापते हैं।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "if (fork() == 0) printf(\"Child\"); else printf(\"Parent\"); में कुल कितने शब्द छपेंगे?",
+      "question_text_hi": "if (fork() == 0) printf(\"Child\"); else printf(\"Parent\"); में कुल कितने शब्द छपेंगे?",
+      "options": {
+        "A": {
+          "text": "2 (एक Child, एक Parent)",
+          "text_hi": "2 (एक Child, एक Parent)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        }
+      },
+      "explanation": "Child को 0 मिलता है और वह 'Child' छापता है; parent को non-zero मिलता है और वह 'Parent' छापता है।",
+      "explanation_hi": "Child को 0 मिलता है और वह 'Child' छापता है; parent को non-zero मिलता है और वह 'Parent' छापता है।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "fork() के बाद child process का PID, parent के PID से कैसा होता है?",
+      "question_text_hi": "fork() के बाद child process का PID, parent के PID से कैसा होता है?",
+      "options": {
+        "A": {
+          "text": "हमेशा −1",
+          "text_hi": "हमेशा −1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "अलग होता है",
+          "text_hi": "अलग होता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "हमेशा 0",
+          "text_hi": "हमेशा 0",
+          "is_correct": false
+        },
+        "D": {
+          "text": "समान होता है",
+          "text_hi": "समान होता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर process का अपना अद्वितीय PID होता है।",
+      "explanation_hi": "हर process का अपना अद्वितीय PID होता है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "fork() में child को 0 return होने का क्या उपयोग है?",
+      "question_text_hi": "fork() में child को 0 return होने का क्या उपयोग है?",
+      "options": {
+        "A": {
+          "text": "parent को रोकना",
+          "text_hi": "parent को रोकना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU बंद करना",
+          "text_hi": "CPU बंद करना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "child को मिटाना",
+          "text_hi": "child को मिटाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोड में child और parent की शाखाएँ अलग करना",
+          "text_hi": "कोड में child और parent की शाखाएँ अलग करना",
+          "is_correct": true
+        }
+      },
+      "explanation": "return value से प्रोग्राम पहचानता है कि वह child है या parent।",
+      "explanation_hi": "return value से प्रोग्राम पहचानता है कि वह child है या parent।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "fork() && fork() में कुल कितने processes बनते हैं?",
+      "question_text_hi": "fork() && fork() में कुल कितने processes बनते हैं?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "B": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "C": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        }
+      },
+      "explanation": "Parent (non-zero) दूसरा fork() चलाता है, child (0) short-circuit से बच जाता है; कुल 3 processes।",
+      "explanation_hi": "Parent (non-zero) दूसरा fork() चलाता है, child (0) short-circuit से बच जाता है; कुल 3 processes।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "fork() ‖ fork() में कुल कितने processes बनते हैं?",
+      "question_text_hi": "fork() ‖ fork() में कुल कितने processes बनते हैं?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "D": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        }
+      },
+      "explanation": "Child (0) दूसरा fork() चलाता है, parent (non-zero) बच जाता है; कुल 3 processes।",
+      "explanation_hi": "Child (0) दूसरा fork() चलाता है, parent (non-zero) बच जाता है; कुल 3 processes।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "fork() && fork() && fork() में कुल कितने processes बनते हैं?",
+      "question_text_hi": "fork() && fork() && fork() में कुल कितने processes बनते हैं?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        }
+      },
+      "explanation": "हर अगले fork() को केवल true वाला (parent-शाखा) चलाता है; कुल 4 processes बनते हैं।",
+      "explanation_hi": "हर अगले fork() को केवल true वाला (parent-शाखा) चलाता है; कुल 4 processes बनते हैं।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "fork() ‖ fork() ‖ fork() में कुल कितने processes बनते हैं?",
+      "question_text_hi": "fork() ‖ fork() ‖ fork() में कुल कितने processes बनते हैं?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "D": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर अगले fork() को केवल false (child) शाखा चलाती है; कुल 4 processes।",
+      "explanation_hi": "हर अगले fork() को केवल false (child) शाखा चलाती है; कुल 4 processes।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "if (fork()) fork(); के बाद कुल कितने processes हैं?",
+      "question_text_hi": "if (fork()) fork(); के बाद कुल कितने processes हैं?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        }
+      },
+      "explanation": "Parent दोनों fork() चलाता है (2 child) और पहला child दूसरा fork() नहीं चलाता, इसलिए कुल 3।",
+      "explanation_hi": "Parent दोनों fork() चलाता है (2 child) और पहला child दूसरा fork() नहीं चलाता, इसलिए कुल 3।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "User mode से kernel mode में जाने का सामान्य तरीका कौन सा है?",
+      "question_text_hi": "User mode से kernel mode में जाने का सामान्य तरीका कौन सा है?",
+      "options": {
+        "A": {
+          "text": "System call (trap)",
+          "text_hi": "System call (trap)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "BIOS चलाना",
+          "text_hi": "BIOS चलाना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कीबोर्ड दबाना",
+          "text_hi": "कीबोर्ड दबाना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "फाइल खोलना",
+          "text_hi": "फाइल खोलना",
+          "is_correct": false
+        }
+      },
+      "explanation": "System call या interrupt/trap से mode बदलता है।",
+      "explanation_hi": "System call या interrupt/trap से mode बदलता है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "User mode में सीधे चलाई जाने वाली निम्न में से कौन सी instruction privileged मानी जाती है?",
+      "question_text_hi": "User mode में सीधे चलाई जाने वाली निम्न में से कौन सी instruction privileged मानी जाती है?",
+      "options": {
+        "A": {
+          "text": "Compare",
+          "text_hi": "Compare",
+          "is_correct": false
+        },
+        "B": {
+          "text": "I/O instruction",
+          "text_hi": "I/O instruction",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Move register",
+          "text_hi": "Move register",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Add instruction",
+          "text_hi": "Add instruction",
+          "is_correct": false
+        }
+      },
+      "explanation": "I/O निर्देश सीधे हार्डवेयर से संबंधित हैं, इसलिए इन्हें चलाने की अनुमति केवल kernel mode में होती है।",
+      "explanation_hi": "I/O निर्देश सीधे हार्डवेयर से संबंधित हैं, इसलिए इन्हें चलाने की अनुमति केवल kernel mode में होती है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "Hardware timer का मान सेट करने की instruction किस श्रेणी की मानी जाती है?",
+      "question_text_hi": "Hardware timer का मान सेट करने की instruction किस श्रेणी की मानी जाती है?",
+      "options": {
+        "A": {
+          "text": "Comparison",
+          "text_hi": "Comparison",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Add instruction",
+          "text_hi": "Add instruction",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Jump",
+          "text_hi": "Jump",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Timer set करना",
+          "text_hi": "Timer set करना",
+          "is_correct": true
+        }
+      },
+      "explanation": "Timer नियंत्रित करना केवल kernel कर सकता है, इसलिए यह एक privileged instruction है।",
+      "explanation_hi": "Timer नियंत्रित करना केवल kernel कर सकता है, इसलिए यह एक privileged instruction है।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "System call का मुख्य उद्देश्य क्या है?",
+      "question_text_hi": "System call का मुख्य उद्देश्य क्या है?",
+      "options": {
+        "A": {
+          "text": "BIOS लिखना",
+          "text_hi": "BIOS लिखना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "फाइल का रंग बदलना",
+          "text_hi": "फाइल का रंग बदलना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "User program और OS के बीच इंटरफ़ेस",
+          "text_hi": "User program और OS के बीच इंटरफ़ेस",
+          "is_correct": true
+        },
+        "D": {
+          "text": "CPU ठंडा करना",
+          "text_hi": "CPU ठंडा करना",
+          "is_correct": false
+        }
+      },
+      "explanation": "System call से user program OS की सेवाएँ माँगता है।",
+      "explanation_hi": "System call से user program OS की सेवाएँ माँगता है।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "Multilevel queue में processes का queues के बीच स्थानांतरण सामान्यतः कैसा होता है?",
+      "question_text_hi": "Multilevel queue में processes का queues के बीच स्थानांतरण सामान्यतः कैसा होता है?",
+      "options": {
+        "A": {
+          "text": "स्थायी रूप से एक ही queue में रहते हैं",
+          "text_hi": "स्थायी रूप से एक ही queue में रहते हैं",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कभी नहीं बनाए जाते",
+          "text_hi": "कभी नहीं बनाए जाते",
+          "is_correct": false
+        },
+        "C": {
+          "text": "हमेशा अंतिम queue में जाते हैं",
+          "text_hi": "हमेशा अंतिम queue में जाते हैं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "हर क्षण बदलते हैं",
+          "text_hi": "हर क्षण बदलते हैं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Multilevel queue में process स्थायी रूप से किसी एक queue में रखा जाता है।",
+      "explanation_hi": "Multilevel queue में process स्थायी रूप से किसी एक queue में रखा जाता है।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "Multilevel feedback queue में Multilevel queue से मुख्य अंतर क्या है?",
+      "question_text_hi": "Multilevel feedback queue में Multilevel queue से मुख्य अंतर क्या है?",
+      "options": {
+        "A": {
+          "text": "केवल FCFS होता है",
+          "text_hi": "केवल FCFS होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Processes queues के बीच आ-जा सकते हैं",
+          "text_hi": "Processes queues के बीच आ-जा सकते हैं",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कोई queue नहीं होती",
+          "text_hi": "कोई queue नहीं होती",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Processes कभी नहीं बदलते",
+          "text_hi": "Processes कभी नहीं बदलते",
+          "is_correct": false
+        }
+      },
+      "explanation": "Feedback queue में processes का व्यवहार देखकर उन्हें ऊपर-नीचे queues में भेजा जाता है।",
+      "explanation_hi": "Feedback queue में processes का व्यवहार देखकर उन्हें ऊपर-नीचे queues में भेजा जाता है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "Aging का उपयोग किस scheduling में सबसे अधिक होता है?",
+      "question_text_hi": "Aging का उपयोग किस scheduling में सबसे अधिक होता है?",
+      "options": {
+        "A": {
+          "text": "HRRN",
+          "text_hi": "HRRN",
+          "is_correct": false
+        },
+        "B": {
+          "text": "FCFS",
+          "text_hi": "FCFS",
+          "is_correct": false
+        },
+        "C": {
+          "text": "RR",
+          "text_hi": "RR",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Priority scheduling",
+          "text_hi": "Priority scheduling",
+          "is_correct": true
+        }
+      },
+      "explanation": "Priority scheduling में starvation रोकने के लिए aging उपयोगी है।",
+      "explanation_hi": "Priority scheduling में starvation रोकने के लिए aging उपयोगी है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "SJF, SRTF, LJF और HRRN में से कौन सा algorithm starvation से मुक्त माना जाता है?",
+      "question_text_hi": "SJF, SRTF, LJF और HRRN में से कौन सा algorithm starvation से मुक्त माना जाता है?",
+      "options": {
+        "A": {
+          "text": "HRRN",
+          "text_hi": "HRRN",
+          "is_correct": true
+        },
+        "B": {
+          "text": "SJF",
+          "text_hi": "SJF",
+          "is_correct": false
+        },
+        "C": {
+          "text": "SRTF",
+          "text_hi": "SRTF",
+          "is_correct": false
+        },
+        "D": {
+          "text": "LJF",
+          "text_hi": "LJF",
+          "is_correct": false
+        }
+      },
+      "explanation": "HRRN, waiting time बढ़ने से ratio बढ़ने के कारण starvation से मुक्त है।",
+      "explanation_hi": "HRRN, waiting time बढ़ने से ratio बढ़ने के कारण starvation से मुक्त है।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "यदि 3 processes P1, P2, P3 बिना इंतजार के आए हों और BT 2, 4, 8 हों, तो HRRN में पहली बार किसे चुना जाएगा (सभी AT = 0, tie में P1)?",
+      "question_text_hi": "यदि 3 processes P1, P2, P3 बिना इंतजार के आए हों और BT 2, 4, 8 हों, तो HRRN में पहली बार किसे चुना जाएगा (सभी AT = 0, tie में P1)?",
+      "options": {
+        "A": {
+          "text": "P2",
+          "text_hi": "P2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "P1 (सबका ratio 1, tie में P1)",
+          "text_hi": "P1 (सबका ratio 1, tie में P1)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "P3",
+          "text_hi": "P3",
+          "is_correct": false
+        }
+      },
+      "explanation": "सभी का WT = 0 है, इसलिए ratio = 1 बराबर है; tie में arrival/क्रम से P1 चुना जाएगा।",
+      "explanation_hi": "सभी का WT = 0 है, इसलिए ratio = 1 बराबर है; tie में arrival/क्रम से P1 चुना जाएगा।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "HRRN algorithm के बारे में कौन सा कथन सही है?",
+      "question_text_hi": "HRRN algorithm के बारे में कौन सा कथन सही है?",
+      "options": {
+        "A": {
+          "text": "HRRN में starvation होता है",
+          "text_hi": "HRRN में starvation होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "HRRN में ratio घटता है",
+          "text_hi": "HRRN में ratio घटता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "HRRN में लंबे समय से इंतजार कर रहे job का ratio बढ़ता जाता है",
+          "text_hi": "HRRN में लंबे समय से इंतजार कर रहे job का ratio बढ़ता जाता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "HRRN preemptive है",
+          "text_hi": "HRRN preemptive है",
+          "is_correct": false
+        }
+      },
+      "explanation": "इंतजार के साथ ratio में वृद्धि HRRN का मूल सिद्धांत है।",
+      "explanation_hi": "इंतजार के साथ ratio में वृद्धि HRRN का मूल सिद्धांत है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "fork() सफल होने पर कितने processes दोनों शाखाओं (parent और child) में कोड आगे चलाते हैं?",
+      "question_text_hi": "fork() सफल होने पर कितने processes दोनों शाखाओं (parent और child) में कोड आगे चलाते हैं?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        },
+        "B": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "D": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        }
+      },
+      "explanation": "दोनों parent और child fork() के बाद का कोड चलाते हैं।",
+      "explanation_hi": "दोनों parent और child fork() के बाद का कोड चलाते हैं।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "एक for loop में i = 0 से 2 तक if (fork() == 0) break; है। कुल processes (मूल सहित) कितने होंगे?",
+      "question_text_hi": "एक for loop में i = 0 से 2 तक if (fork() == 0) break; है। कुल processes (मूल सहित) कितने होंगे?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर iteration में parent एक child बनाता है और वह child break होकर loop छोड़ देता है; इसलिए parent + 3 children = 4।",
+      "explanation_hi": "हर iteration में parent एक child बनाता है और वह child break होकर loop छोड़ देता है; इसलिए parent + 3 children = 4।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "fork(); fork(); fork(); के बाद कुल child processes कितने हैं?",
+      "question_text_hi": "fork(); fork(); fork(); के बाद कुल child processes कितने हैं?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": true
+        }
+      },
+      "explanation": "कुल 8 processes में से मूल parent हटाने पर 7 child।",
+      "explanation_hi": "कुल 8 processes में से मूल parent हटाने पर 7 child।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "fork(); fork(); fork(); fork(); के बाद कुल processes कितने होंगे?",
+      "question_text_hi": "fork(); fork(); fork(); fork(); के बाद कुल processes कितने होंगे?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": true
+        },
+        "C": {
+          "text": "15",
+          "text_hi": "15",
+          "is_correct": false
+        },
+        "D": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        }
+      },
+      "explanation": "चार fork() पर 2^4 = 16 processes।",
+      "explanation_hi": "चार fork() पर 2^4 = 16 processes।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "HRRN में P (WT 5, BT 5) का response ratio कितना है?",
+      "question_text_hi": "HRRN में P (WT 5, BT 5) का response ratio कितना है?",
+      "options": {
+        "A": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        },
+        "D": {
+          "text": "0.5",
+          "text_hi": "0.5",
+          "is_correct": false
+        }
+      },
+      "explanation": "Response Ratio = (Waiting Time + Burst Time)/Burst Time = (5 + 5)/5 = 2।",
+      "explanation_hi": "Response Ratio = (Waiting Time + Burst Time)/Burst Time = (5 + 5)/5 = 2।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "HRRN में P (WT 10, BT 2) का response ratio कितना है?",
+      "question_text_hi": "HRRN में P (WT 10, BT 2) का response ratio कितना है?",
+      "options": {
+        "A": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "C": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        }
+      },
+      "explanation": "Response Ratio = (Waiting Time + Burst Time)/Burst Time = (10 + 2)/2 = 6।",
+      "explanation_hi": "Response Ratio = (Waiting Time + Burst Time)/Burst Time = (10 + 2)/2 = 6।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "HRRN और SJF में से कौन लंबे समय से इंतजार कर रहे लंबे job को CPU अंततः दिला देता है?",
+      "question_text_hi": "HRRN और SJF में से कौन लंबे समय से इंतजार कर रहे लंबे job को CPU अंततः दिला देता है?",
+      "options": {
+        "A": {
+          "text": "HRRN",
+          "text_hi": "HRRN",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल SRTF",
+          "text_hi": "केवल SRTF",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोनों नहीं",
+          "text_hi": "दोनों नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "SJF",
+          "text_hi": "SJF",
+          "is_correct": false
+        }
+      },
+      "explanation": "HRRN का ratio WT के साथ बढ़ता जाता है, जबकि SJF केवल BT देखता है।",
+      "explanation_hi": "HRRN का ratio WT के साथ बढ़ता जाता है, जबकि SJF केवल BT देखता है।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "System call से kernel mode में जाने के बाद काम पूरा होने पर CPU कहाँ लौटता है?",
+      "question_text_hi": "System call से kernel mode में जाने के बाद काम पूरा होने पर CPU कहाँ लौटता है?",
+      "options": {
+        "A": {
+          "text": "BIOS में",
+          "text_hi": "BIOS में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Shutdown में",
+          "text_hi": "Shutdown में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "User mode में",
+          "text_hi": "User mode में",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Safe mode में",
+          "text_hi": "Safe mode में",
+          "is_correct": false
+        }
+      },
+      "explanation": "सेवा पूरी होने पर नियंत्रण वापस user mode में लौटता है।",
+      "explanation_hi": "सेवा पूरी होने पर नियंत्रण वापस user mode में लौटता है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "medium",
+      "question_text": "Multilevel queue में 'system processes' की queue की priority सामान्यतः कैसी होती है?",
+      "question_text_hi": "Multilevel queue में 'system processes' की queue की priority सामान्यतः कैसी होती है?",
+      "options": {
+        "A": {
+          "text": "सबसे नीची",
+          "text_hi": "सबसे नीची",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सबसे ऊँची",
+          "text_hi": "सबसे ऊँची",
+          "is_correct": true
+        },
+        "C": {
+          "text": "शून्य",
+          "text_hi": "शून्य",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "System processes सबसे महत्वपूर्ण होते हैं, इसलिए उनकी queue की priority सर्वोच्च रखी जाती है।",
+      "explanation_hi": "System processes सबसे महत्वपूर्ण होते हैं, इसलिए उनकी queue की priority सर्वोच्च रखी जाती है।"
+    }
+  ]
+}

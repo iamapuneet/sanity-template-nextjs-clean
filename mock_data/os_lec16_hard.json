@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 16: Loading, Linking, Address Binding – Hard Practice (50 प्रश्न)",
+  "slug": "os-lec-16-loading-linking-binding-hard",
+  "description": "Loading, Linking, Address Binding पर Hard स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "hard",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1118,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "20 MB के process को swap out करना है। disk की transfer rate 25 MB/s है और latency 10 ms है। swap out में कुल कितना समय लगेगा (ms में)?",
+      "question_text_hi": "20 MB के process को swap out करना है। disk की transfer rate 25 MB/s है और latency 10 ms है। swap out में कुल कितना समय लगेगा (ms में)?",
+      "options": {
+        "A": {
+          "text": "820",
+          "text_hi": "820",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1620",
+          "text_hi": "1620",
+          "is_correct": false
+        },
+        "C": {
+          "text": "810",
+          "text_hi": "810",
+          "is_correct": true
+        },
+        "D": {
+          "text": "800",
+          "text_hi": "800",
+          "is_correct": false
+        }
+      },
+      "explanation": "Transfer time = 20/25 s = 800 ms; कुल = transfer + latency = 800 + 10 = 810 ms।",
+      "explanation_hi": "Transfer time = 20/25 s = 800 ms; कुल = transfer + latency = 800 + 10 = 810 ms।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "10 MB के एक process को swap out और फिर swap in किया जाता है। disk की transfer rate 20 MB/s है और latency 5 ms (प्रत्येक बार) है। कुल swap समय (ms में) क्या होगा?",
+      "question_text_hi": "10 MB के एक process को swap out और फिर swap in किया जाता है। disk की transfer rate 20 MB/s है और latency 5 ms (प्रत्येक बार) है। कुल swap समय (ms में) क्या होगा?",
+      "options": {
+        "A": {
+          "text": "1010",
+          "text_hi": "1010",
+          "is_correct": true
+        },
+        "B": {
+          "text": "1005",
+          "text_hi": "1005",
+          "is_correct": false
+        },
+        "C": {
+          "text": "505",
+          "text_hi": "505",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1000",
+          "text_hi": "1000",
+          "is_correct": false
+        }
+      },
+      "explanation": "एक दिशा का समय = 500 + 5 = 505 ms; swap out + swap in = 2 × 505 = 1010 ms।",
+      "explanation_hi": "एक दिशा का समय = 500 + 5 = 505 ms; swap out + swap in = 2 × 505 = 1010 ms।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "100 MB के process को swap करने में transfer time (latency छोड़कर) कितना होगा यदि disk की rate 20 MB/s है (ms में)?",
+      "question_text_hi": "100 MB के process को swap करने में transfer time (latency छोड़कर) कितना होगा यदि disk की rate 20 MB/s है (ms में)?",
+      "options": {
+        "A": {
+          "text": "2500",
+          "text_hi": "2500",
+          "is_correct": false
+        },
+        "B": {
+          "text": "10000",
+          "text_hi": "10000",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2000",
+          "text_hi": "2000",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5000",
+          "text_hi": "5000",
+          "is_correct": true
+        }
+      },
+      "explanation": "Transfer time = आकार / rate = 100/20 s = 5000 ms।",
+      "explanation_hi": "Transfer time = आकार / rate = 100/20 s = 5000 ms।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "200 MB के process को swap out करना है। disk की transfer rate 10 MB/s है और latency 10 ms है। swap out में कुल कितना समय लगेगा (ms में)?",
+      "question_text_hi": "200 MB के process को swap out करना है। disk की transfer rate 10 MB/s है और latency 10 ms है। swap out में कुल कितना समय लगेगा (ms में)?",
+      "options": {
+        "A": {
+          "text": "20000",
+          "text_hi": "20000",
+          "is_correct": false
+        },
+        "B": {
+          "text": "20010",
+          "text_hi": "20010",
+          "is_correct": true
+        },
+        "C": {
+          "text": "40020",
+          "text_hi": "40020",
+          "is_correct": false
+        },
+        "D": {
+          "text": "20020",
+          "text_hi": "20020",
+          "is_correct": false
+        }
+      },
+      "explanation": "Transfer time = 200/10 s = 20000 ms; कुल = transfer + latency = 20000 + 10 = 20010 ms।",
+      "explanation_hi": "Transfer time = 200/10 s = 20000 ms; कुल = transfer + latency = 20000 + 10 = 20010 ms।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "50 MB के एक process को swap out और फिर swap in किया जाता है। disk की transfer rate 40 MB/s है और latency 10 ms (प्रत्येक बार) है। कुल swap समय (ms में) क्या होगा?",
+      "question_text_hi": "50 MB के एक process को swap out और फिर swap in किया जाता है। disk की transfer rate 40 MB/s है और latency 10 ms (प्रत्येक बार) है। कुल swap समय (ms में) क्या होगा?",
+      "options": {
+        "A": {
+          "text": "2520",
+          "text_hi": "2520",
+          "is_correct": true
+        },
+        "B": {
+          "text": "2510",
+          "text_hi": "2510",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1260",
+          "text_hi": "1260",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2500",
+          "text_hi": "2500",
+          "is_correct": false
+        }
+      },
+      "explanation": "एक दिशा का समय = 1250 + 10 = 1260 ms; swap out + swap in = 2 × 1260 = 2520 ms।",
+      "explanation_hi": "एक दिशा का समय = 1250 + 10 = 1260 ms; swap out + swap in = 2 × 1260 = 2520 ms।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "50 MB के process को swap करने में transfer time (latency छोड़कर) कितना होगा यदि disk की rate 50 MB/s है (ms में)?",
+      "question_text_hi": "50 MB के process को swap करने में transfer time (latency छोड़कर) कितना होगा यदि disk की rate 50 MB/s है (ms में)?",
+      "options": {
+        "A": {
+          "text": "2500",
+          "text_hi": "2500",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2000",
+          "text_hi": "2000",
+          "is_correct": false
+        },
+        "C": {
+          "text": "500",
+          "text_hi": "500",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1000",
+          "text_hi": "1000",
+          "is_correct": true
+        }
+      },
+      "explanation": "Transfer time = आकार / rate = 50/50 s = 1000 ms।",
+      "explanation_hi": "Transfer time = आकार / rate = 50/50 s = 1000 ms।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "कौन सी binding में कोई प्रोग्राम swap out के बाद दूसरे स्थान पर swap in हो सकता है?",
+      "question_text_hi": "कौन सी binding में कोई प्रोग्राम swap out के बाद दूसरे स्थान पर swap in हो सकता है?",
+      "options": {
+        "A": {
+          "text": "Compile time binding",
+          "text_hi": "Compile time binding",
+          "is_correct": false
+        },
+        "B": {
+          "text": "इनमें से कोई नहीं",
+          "text_hi": "इनमें से कोई नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Execution time binding",
+          "text_hi": "Execution time binding",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Load time binding",
+          "text_hi": "Load time binding",
+          "is_correct": false
+        }
+      },
+      "explanation": "Execution time binding में address runtime पर बदले जाते हैं, इसलिए नया स्थान संभव है।",
+      "explanation_hi": "Execution time binding में address runtime पर बदले जाते हैं, इसलिए नया स्थान संभव है।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "कौन सी binding में सबसे कम हार्डवेयर समर्थन चाहिए?",
+      "question_text_hi": "कौन सी binding में सबसे कम हार्डवेयर समर्थन चाहिए?",
+      "options": {
+        "A": {
+          "text": "Load time",
+          "text_hi": "Load time",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Compile time",
+          "text_hi": "Compile time",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Execution time",
+          "text_hi": "Execution time",
+          "is_correct": false
+        },
+        "D": {
+          "text": "तीनों समान",
+          "text_hi": "तीनों समान",
+          "is_correct": false
+        }
+      },
+      "explanation": "Compile time पर पते पहले से निश्चित होते हैं, इसलिए रनटाइम हार्डवेयर नहीं चाहिए।",
+      "explanation_hi": "Compile time पर पते पहले से निश्चित होते हैं, इसलिए रनटाइम हार्डवेयर नहीं चाहिए।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "कौन सी binding में प्रोग्राम का code सबसे अधिक portable होता है?",
+      "question_text_hi": "कौन सी binding में प्रोग्राम का code सबसे अधिक portable होता है?",
+      "options": {
+        "A": {
+          "text": "सभी समान",
+          "text_hi": "सभी समान",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Execution time (या relocatable)",
+          "text_hi": "Execution time (या relocatable)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Compile time",
+          "text_hi": "Compile time",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Relocatable/run time binding वाला code अलग-अलग स्थानों पर चलाया जा सकता है।",
+      "explanation_hi": "Relocatable/run time binding वाला code अलग-अलग स्थानों पर चलाया जा सकता है।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "10 MB के process को swap out करना है, disk की transfer rate 50 MB/s है। transfer time (ms में) क्या होगा?",
+      "question_text_hi": "10 MB के process को swap out करना है, disk की transfer rate 50 MB/s है। transfer time (ms में) क्या होगा?",
+      "options": {
+        "A": {
+          "text": "50",
+          "text_hi": "50",
+          "is_correct": false
+        },
+        "B": {
+          "text": "500",
+          "text_hi": "500",
+          "is_correct": false
+        },
+        "C": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": false
+        },
+        "D": {
+          "text": "200",
+          "text_hi": "200",
+          "is_correct": true
+        }
+      },
+      "explanation": "10/50 s = 0.2 s = 200 ms।",
+      "explanation_hi": "10/50 s = 0.2 s = 200 ms।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "swap out + swap in दोनों के लिए, 10 MB के process और 50 MB/s rate पर कुल transfer time (ms में, latency छोड़कर) क्या होगा?",
+      "question_text_hi": "swap out + swap in दोनों के लिए, 10 MB के process और 50 MB/s rate पर कुल transfer time (ms में, latency छोड़कर) क्या होगा?",
+      "options": {
+        "A": {
+          "text": "100",
+          "text_hi": "100",
+          "is_correct": false
+        },
+        "B": {
+          "text": "200",
+          "text_hi": "200",
+          "is_correct": false
+        },
+        "C": {
+          "text": "400",
+          "text_hi": "400",
+          "is_correct": true
+        },
+        "D": {
+          "text": "800",
+          "text_hi": "800",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर दिशा में 200 ms; कुल 2 × 200 = 400 ms।",
+      "explanation_hi": "हर दिशा में 200 ms; कुल 2 × 200 = 400 ms।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "कौन सी स्थिति में swap का समय सबसे अधिक होगा?",
+      "question_text_hi": "कौन सी स्थिति में swap का समय सबसे अधिक होगा?",
+      "options": {
+        "A": {
+          "text": "बड़ा process और धीमी disk",
+          "text_hi": "बड़ा process और धीमी disk",
+          "is_correct": true
+        },
+        "B": {
+          "text": "बड़ा process और तेज़ disk",
+          "text_hi": "बड़ा process और तेज़ disk",
+          "is_correct": false
+        },
+        "C": {
+          "text": "छोटा process और धीमी disk",
+          "text_hi": "छोटा process और धीमी disk",
+          "is_correct": false
+        },
+        "D": {
+          "text": "छोटा process और तेज़ disk",
+          "text_hi": "छोटा process और तेज़ disk",
+          "is_correct": false
+        }
+      },
+      "explanation": "Swap time = आकार/rate, इसलिए बड़ा आकार और कम rate में समय अधिक।",
+      "explanation_hi": "Swap time = आकार/rate, इसलिए बड़ा आकार और कम rate में समय अधिक।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Static linking और dynamic loading का संयोजन कैसे संभव है?",
+      "question_text_hi": "Static linking और dynamic loading का संयोजन कैसे संभव है?",
+      "options": {
+        "A": {
+          "text": "Libraries compile में जुड़ें पर routines बुलाने पर load हों",
+          "text_hi": "Libraries compile में जुड़ें पर routines बुलाने पर load हों",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल हार्डवेयर पर",
+          "text_hi": "केवल हार्डवेयर पर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल OS में",
+          "text_hi": "केवल OS में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "यह संभव नहीं",
+          "text_hi": "यह संभव नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "दोनों अलग विषय हैं; linking जुड़ाव का समय बताती है और loading memory में लाने का समय।",
+      "explanation_hi": "दोनों अलग विषय हैं; linking जुड़ाव का समय बताती है और loading memory में लाने का समय।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "कौन सा कथन गलत है? (Linking और loading के बारे में)",
+      "question_text_hi": "कौन सा कथन गलत है? (Linking और loading के बारे में)",
+      "options": {
+        "A": {
+          "text": "Static linking में file बड़ी होती है",
+          "text_hi": "Static linking में file बड़ी होती है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Dynamic linking में memory की बचत होती है",
+          "text_hi": "Dynamic linking में memory की बचत होती है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Dynamic loading में routine बुलाने पर load होती है",
+          "text_hi": "Dynamic loading में routine बुलाने पर load होती है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Dynamic linking में executable बड़ी होती है",
+          "text_hi": "Dynamic linking में executable बड़ी होती है",
+          "is_correct": true
+        }
+      },
+      "explanation": "Dynamic linking में executable छोटी होती है; पहला कथन गलत है।",
+      "explanation_hi": "Dynamic linking में executable छोटी होती है; पहला कथन गलत है।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "कौन सा विकल्प 'Process चलते समय अपनी जगह बदल सकता है' के लिए सही binding बताता है?",
+      "question_text_hi": "कौन सा विकल्प 'Process चलते समय अपनी जगह बदल सकता है' के लिए सही binding बताता है?",
+      "options": {
+        "A": {
+          "text": "Compile time",
+          "text_hi": "Compile time",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Load time",
+          "text_hi": "Load time",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Execution time binding",
+          "text_hi": "Execution time binding",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "यही गुण run time binding का है।",
+      "explanation_hi": "यही गुण run time binding का है।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Executable बन जाने के बाद उसे कौन memory में रखता है?",
+      "question_text_hi": "Executable बन जाने के बाद उसे कौन memory में रखता है?",
+      "options": {
+        "A": {
+          "text": "Linker",
+          "text_hi": "Linker",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Loader",
+          "text_hi": "Loader",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Assembler",
+          "text_hi": "Assembler",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Compiler",
+          "text_hi": "Compiler",
+          "is_correct": false
+        }
+      },
+      "explanation": "Loader executable को main memory में लाता है।",
+      "explanation_hi": "Loader executable को main memory में लाता है।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "'Source code → Compiler → Object code → Linker → Executable → Loader → Memory' में कौन सा चरण पहले जरूरी है, ताकि linker काम कर सके?",
+      "question_text_hi": "'Source code → Compiler → Object code → Linker → Executable → Loader → Memory' में कौन सा चरण पहले जरूरी है, ताकि linker काम कर सके?",
+      "options": {
+        "A": {
+          "text": "Loader का चलना",
+          "text_hi": "Loader का चलना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "memory का भरना",
+          "text_hi": "memory का भरना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "प्रोग्राम का चलना",
+          "text_hi": "प्रोग्राम का चलना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Compiler का object code बनाना",
+          "text_hi": "Compiler का object code बनाना",
+          "is_correct": true
+        }
+      },
+      "explanation": "Linker का इनपुट object code है, जो compiler बनाता है।",
+      "explanation_hi": "Linker का इनपुट object code है, जो compiler बनाता है।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Swapping के बिना 4 processes (प्रत्येक 3 MB) 10 MB RAM में चलाने की कोशिश पर क्या होगा?",
+      "question_text_hi": "Swapping के बिना 4 processes (प्रत्येक 3 MB) 10 MB RAM में चलाने की कोशिश पर क्या होगा?",
+      "options": {
+        "A": {
+          "text": "RAM बढ़ जाएगी",
+          "text_hi": "RAM बढ़ जाएगी",
+          "is_correct": false
+        },
+        "B": {
+          "text": "एक process memory में नहीं आ पाएगा",
+          "text_hi": "एक process memory में नहीं आ पाएगा",
+          "is_correct": true
+        },
+        "C": {
+          "text": "CPU तेज़ होगा",
+          "text_hi": "CPU तेज़ होगा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सब आ जाएँगे",
+          "text_hi": "सब आ जाएँगे",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल आवश्यकता 12 MB है, जबकि RAM 10 MB है; एक process बाहर रहेगा।",
+      "explanation_hi": "कुल आवश्यकता 12 MB है, जबकि RAM 10 MB है; एक process बाहर रहेगा।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "चार processes (प्रत्येक 3 MB) हैं और RAM केवल 10 MB है। Swapping से क्या संभव है?",
+      "question_text_hi": "चार processes (प्रत्येक 3 MB) हैं और RAM केवल 10 MB है। Swapping से क्या संभव है?",
+      "options": {
+        "A": {
+          "text": "CPU घटेगा",
+          "text_hi": "CPU घटेगा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "RAM बढ़ेगी",
+          "text_hi": "RAM बढ़ेगी",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सभी processes बारी-बारी से चल सकते हैं",
+          "text_hi": "सभी processes बारी-बारी से चल सकते हैं",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई process नहीं चलेगा",
+          "text_hi": "कोई process नहीं चलेगा",
+          "is_correct": false
+        }
+      },
+      "explanation": "Swapping से कुछ processes disk में रखकर बारी-बारी चलाया जा सकता है।",
+      "explanation_hi": "Swapping से कुछ processes disk में रखकर बारी-बारी चलाया जा सकता है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Contiguous allocation में 'लगातार' का अर्थ क्या है?",
+      "question_text_hi": "Contiguous allocation में 'लगातार' का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "Process के सभी bytes memory में एक अखंड क्षेत्र में",
+          "text_hi": "Process के सभी bytes memory में एक अखंड क्षेत्र में",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Process का नाम",
+          "text_hi": "Process का नाम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Process disk पर",
+          "text_hi": "Process disk पर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process के bytes बिखरे हुए",
+          "text_hi": "Process के bytes बिखरे हुए",
+          "is_correct": false
+        }
+      },
+      "explanation": "Contiguous का अर्थ है कि process का पूरा कोड एक सतत क्षेत्र में रहता है।",
+      "explanation_hi": "Contiguous का अर्थ है कि process का पूरा कोड एक सतत क्षेत्र में रहता है।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Fixed partition में process का आकार partition से बड़ा हो तो क्या होगा?",
+      "question_text_hi": "Fixed partition में process का आकार partition से बड़ा हो तो क्या होगा?",
+      "options": {
+        "A": {
+          "text": "वह उस partition में नहीं आ सकता",
+          "text_hi": "वह उस partition में नहीं आ सकता",
+          "is_correct": true
+        },
+        "B": {
+          "text": "वह स्वतः फैल जाएगा",
+          "text_hi": "वह स्वतः फैल जाएगा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "partition बढ़ जाएगा",
+          "text_hi": "partition बढ़ जाएगा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU बंद होगा",
+          "text_hi": "CPU बंद होगा",
+          "is_correct": false
+        }
+      },
+      "explanation": "निश्चित partition में बड़े process का समावेश संभव नहीं।",
+      "explanation_hi": "निश्चित partition में बड़े process का समावेश संभव नहीं।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Variable partition में external fragmentation हटाने का एक तरीका क्या है?",
+      "question_text_hi": "Variable partition में external fragmentation हटाने का एक तरीका क्या है?",
+      "options": {
+        "A": {
+          "text": "Swapping केवल",
+          "text_hi": "Swapping केवल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Compaction",
+          "text_hi": "Compaction",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Paging केवल",
+          "text_hi": "Paging केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "Compaction से खाली टुकड़े जोड़कर एक बड़ा खाली क्षेत्र बनाया जाता है।",
+      "explanation_hi": "Compaction से खाली टुकड़े जोड़कर एक बड़ा खाली क्षेत्र बनाया जाता है।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Compaction किस binding में संभव है?",
+      "question_text_hi": "Compaction किस binding में संभव है?",
+      "options": {
+        "A": {
+          "text": "Compile time binding",
+          "text_hi": "Compile time binding",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Execution time binding",
+          "text_hi": "Execution time binding",
+          "is_correct": true
+        },
+        "C": {
+          "text": "किसी में नहीं",
+          "text_hi": "किसी में नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Load time binding",
+          "text_hi": "Load time binding",
+          "is_correct": false
+        }
+      },
+      "explanation": "Compaction में processes हिलाए जाते हैं, इसलिए runtime relocation चाहिए।",
+      "explanation_hi": "Compaction में processes हिलाए जाते हैं, इसलिए runtime relocation चाहिए।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "कौन सा विकल्प compile-time और run-time binding की सही तुलना करता है?",
+      "question_text_hi": "कौन सा विकल्प compile-time और run-time binding की सही तुलना करता है?",
+      "options": {
+        "A": {
+          "text": "दोनों समान",
+          "text_hi": "दोनों समान",
+          "is_correct": false
+        },
+        "B": {
+          "text": "run में MMU नहीं",
+          "text_hi": "run में MMU नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "compile में MMU चाहिए",
+          "text_hi": "compile में MMU चाहिए",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Compile में absolute address, run में MMU से runtime translation",
+          "text_hi": "Compile में absolute address, run में MMU से runtime translation",
+          "is_correct": true
+        }
+      },
+      "explanation": "Compile time पर पते निश्चित हैं, जबकि run time पर MMU से बदले जाते हैं।",
+      "explanation_hi": "Compile time पर पते निश्चित हैं, जबकि run time पर MMU से बदले जाते हैं।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Linker के बारे में कौन सा तथ्य सही है?",
+      "question_text_hi": "Linker के बारे में कौन सा तथ्य सही है?",
+      "options": {
+        "A": {
+          "text": "Linker source code compile करता है",
+          "text_hi": "Linker source code compile करता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Linker address बदलता है केवल",
+          "text_hi": "Linker address बदलता है केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Linker प्रोग्राम को memory में रखता है",
+          "text_hi": "Linker प्रोग्राम को memory में रखता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Linker object modules को जोड़कर executable बनाता है",
+          "text_hi": "Linker object modules को जोड़कर executable बनाता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "यह linker की परिभाषा है: कई object modules और libraries को जोड़कर एक executable बनाना।",
+      "explanation_hi": "यह linker की परिभाषा है: कई object modules और libraries को जोड़कर एक executable बनाना।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Loader के बारे में कौन सा तथ्य सही है?",
+      "question_text_hi": "Loader के बारे में कौन सा तथ्य सही है?",
+      "options": {
+        "A": {
+          "text": "Loader process मिटाता है",
+          "text_hi": "Loader process मिटाता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Loader executable को memory में लाता है",
+          "text_hi": "Loader executable को memory में लाता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Loader compile करता है",
+          "text_hi": "Loader compile करता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Loader libraries जोड़ता है",
+          "text_hi": "Loader libraries जोड़ता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह loader की परिभाषा है: executable को main memory में लाकर चलने योग्य बनाना।",
+      "explanation_hi": "यह loader की परिभाषा है: executable को main memory में लाकर चलने योग्य बनाना।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Dynamic linking में एक ही library को साझा करने वाले दो processes की memory उपयोग में क्या बचत होती है?",
+      "question_text_hi": "Dynamic linking में एक ही library को साझा करने वाले दो processes की memory उपयोग में क्या बचत होती है?",
+      "options": {
+        "A": {
+          "text": "कोई बचत नहीं",
+          "text_hi": "कोई बचत नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दोनों की अपनी प्रति रहती है",
+          "text_hi": "दोनों की अपनी प्रति रहती है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Library की एक ही प्रति memory में रहती है",
+          "text_hi": "Library की एक ही प्रति memory में रहती है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "memory बढ़ती है",
+          "text_hi": "memory बढ़ती है",
+          "is_correct": false
+        }
+      },
+      "explanation": "साझा library एक बार load होकर दोनों उपयोग करते हैं।",
+      "explanation_hi": "साझा library एक बार load होकर दोनों उपयोग करते हैं।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "कौन सी स्थिति Static linking को Dynamic linking से बेहतर बनाती है?",
+      "question_text_hi": "कौन सी स्थिति Static linking को Dynamic linking से बेहतर बनाती है?",
+      "options": {
+        "A": {
+          "text": "जब प्रोग्राम को बिना बाहरी निर्भरता के अलग से चलाना हो",
+          "text_hi": "जब प्रोग्राम को बिना बाहरी निर्भरता के अलग से चलाना हो",
+          "is_correct": true
+        },
+        "B": {
+          "text": "जब memory बचानी हो",
+          "text_hi": "जब memory बचानी हो",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जब file छोटी रखनी हो",
+          "text_hi": "जब file छोटी रखनी हो",
+          "is_correct": false
+        }
+      },
+      "explanation": "Static linking में अलग से library की जरूरत नहीं होती।",
+      "explanation_hi": "Static linking में अलग से library की जरूरत नहीं होती।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "कौन सी स्थिति Dynamic loading को Static loading से बेहतर बनाती है?",
+      "question_text_hi": "कौन सी स्थिति Dynamic loading को Static loading से बेहतर बनाती है?",
+      "options": {
+        "A": {
+          "text": "जब memory असीमित हो",
+          "text_hi": "जब memory असीमित हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जब बहुत से routines कम ही उपयोग होते हों",
+          "text_hi": "जब बहुत से routines कम ही उपयोग होते हों",
+          "is_correct": true
+        },
+        "C": {
+          "text": "जब सभी routines हमेशा उपयोग हों",
+          "text_hi": "जब सभी routines हमेशा उपयोग हों",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "अप्रयुक्त routines को memory में लाने से बचा जाता है।",
+      "explanation_hi": "अप्रयुक्त routines को memory में लाने से बचा जाता है।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Swapping के समय process की state किसमें सुरक्षित रखी जाती है?",
+      "question_text_hi": "Swapping के समय process की state किसमें सुरक्षित रखी जाती है?",
+      "options": {
+        "A": {
+          "text": "PCB और memory image (backing store में)",
+          "text_hi": "PCB और memory image (backing store में)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल disk",
+          "text_hi": "केवल disk",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल registers",
+          "text_hi": "केवल registers",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल RAM",
+          "text_hi": "केवल RAM",
+          "is_correct": false
+        }
+      },
+      "explanation": "Swap out के समय memory image backing store में जाती है और PCB में स्थिति रहती है।",
+      "explanation_hi": "Swap out के समय memory image backing store में जाती है और PCB में स्थिति रहती है।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "यदि backing store की गति बढ़ाई जाए तो swap समय पर क्या असर होगा?",
+      "question_text_hi": "यदि backing store की गति बढ़ाई जाए तो swap समय पर क्या असर होगा?",
+      "options": {
+        "A": {
+          "text": "बढ़ेगा",
+          "text_hi": "बढ़ेगा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "शून्य होगा",
+          "text_hi": "शून्य होगा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई असर नहीं",
+          "text_hi": "कोई असर नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "घटेगा",
+          "text_hi": "घटेगा",
+          "is_correct": true
+        }
+      },
+      "explanation": "Transfer rate बढ़ने पर swap समय घटता है।",
+      "explanation_hi": "Transfer rate बढ़ने पर swap समय घटता है।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "यदि process का आकार दोगुना हो जाए तो swap समय कितना हो जाएगा (rate स्थिर)?",
+      "question_text_hi": "यदि process का आकार दोगुना हो जाए तो swap समय कितना हो जाएगा (rate स्थिर)?",
+      "options": {
+        "A": {
+          "text": "आधा",
+          "text_hi": "आधा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "चौगुना",
+          "text_hi": "चौगुना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोगुना",
+          "text_hi": "दोगुना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "समान",
+          "text_hi": "समान",
+          "is_correct": false
+        }
+      },
+      "explanation": "Transfer time आकार के समानुपाती है।",
+      "explanation_hi": "Transfer time आकार के समानुपाती है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "यदि disk की transfer rate दोगुनी हो जाए और process का आकार स्थिर रहे, तो swap समय कितना हो जाएगा?",
+      "question_text_hi": "यदि disk की transfer rate दोगुनी हो जाए और process का आकार स्थिर रहे, तो swap समय कितना हो जाएगा?",
+      "options": {
+        "A": {
+          "text": "समान",
+          "text_hi": "समान",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दोगुना",
+          "text_hi": "दोगुना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "चौगुना",
+          "text_hi": "चौगुना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "आधा",
+          "text_hi": "आधा",
+          "is_correct": true
+        }
+      },
+      "explanation": "Transfer time rate के व्युत्क्रमानुपाती है।",
+      "explanation_hi": "Transfer time rate के व्युत्क्रमानुपाती है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Process के आकार को 4 गुना और rate को 2 गुना करने पर swap समय कितना हो जाएगा?",
+      "question_text_hi": "Process के आकार को 4 गुना और rate को 2 गुना करने पर swap समय कितना हो जाएगा?",
+      "options": {
+        "A": {
+          "text": "दोगुना",
+          "text_hi": "दोगुना",
+          "is_correct": true
+        },
+        "B": {
+          "text": "समान",
+          "text_hi": "समान",
+          "is_correct": false
+        },
+        "C": {
+          "text": "चौगुना",
+          "text_hi": "चौगुना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "आधा",
+          "text_hi": "आधा",
+          "is_correct": false
+        }
+      },
+      "explanation": "समय = आकार/rate, इसलिए 4/2 = 2 गुना।",
+      "explanation_hi": "समय = आकार/rate, इसलिए 4/2 = 2 गुना।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Static linking, dynamic linking, static loading, dynamic loading में से किनमें 'चलते समय' कुछ जुड़ता/आता है?",
+      "question_text_hi": "Static linking, dynamic linking, static loading, dynamic loading में से किनमें 'चलते समय' कुछ जुड़ता/आता है?",
+      "options": {
+        "A": {
+          "text": "Static linking और static loading",
+          "text_hi": "Static linking और static loading",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Dynamic linking और dynamic loading",
+          "text_hi": "Dynamic linking और dynamic loading",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल static loading",
+          "text_hi": "केवल static loading",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल static linking",
+          "text_hi": "केवल static linking",
+          "is_correct": false
+        }
+      },
+      "explanation": "Dynamic दोनों रूपों में कार्य runtime पर होता है।",
+      "explanation_hi": "Dynamic दोनों रूपों में कार्य runtime पर होता है।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Loader के बिना क्या संभव नहीं है?",
+      "question_text_hi": "Loader के बिना क्या संभव नहीं है?",
+      "options": {
+        "A": {
+          "text": "फाइल बनाना",
+          "text_hi": "फाइल बनाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "compile करना",
+          "text_hi": "compile करना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Executable का main memory में आकर चलना",
+          "text_hi": "Executable का main memory में आकर चलना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "source लिखना",
+          "text_hi": "source लिखना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Execution के लिए loader की आवश्यकता है।",
+      "explanation_hi": "Execution के लिए loader की आवश्यकता है।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Address binding का सबसे लचीला रूप होने पर भी क्या अतिरिक्त लागत है?",
+      "question_text_hi": "Address binding का सबसे लचीला रूप होने पर भी क्या अतिरिक्त लागत है?",
+      "options": {
+        "A": {
+          "text": "compile की लागत",
+          "text_hi": "compile की लागत",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई लागत नहीं",
+          "text_hi": "कोई लागत नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "MMU जैसा हार्डवेयर समर्थन",
+          "text_hi": "MMU जैसा हार्डवेयर समर्थन",
+          "is_correct": true
+        },
+        "D": {
+          "text": "memory बढ़ना",
+          "text_hi": "memory बढ़ना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Execution time binding हार्डवेयर समर्थन पर निर्भर है।",
+      "explanation_hi": "Execution time binding हार्डवेयर समर्थन पर निर्भर है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "कौन सा विकल्प सही है? Contiguous allocation में process को memory में एक ही 'अखंड' खंड क्यों दिया जाता है?",
+      "question_text_hi": "कौन सा विकल्प सही है? Contiguous allocation में process को memory में एक ही 'अखंड' खंड क्यों दिया जाता है?",
+      "options": {
+        "A": {
+          "text": "Base+limit जैसे सरल हार्डवेयर से सुरक्षा और रूपांतरण संभव हो",
+          "text_hi": "Base+limit जैसे सरल हार्डवेयर से सुरक्षा और रूपांतरण संभव हो",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कोई कारण नहीं",
+          "text_hi": "कोई कारण नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "क्योंकि CPU तेज़ है",
+          "text_hi": "क्योंकि CPU तेज़ है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "क्योंकि disk सरल है",
+          "text_hi": "क्योंकि disk सरल है",
+          "is_correct": false
+        }
+      },
+      "explanation": "एक अखंड खंड में base और limit से सरल रूपांतरण और protection हो जाते हैं।",
+      "explanation_hi": "एक अखंड खंड में base और limit से सरल रूपांतरण और protection हो जाते हैं।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "कौन सा कथन परीक्षा के लिए महत्वपूर्ण है?",
+      "question_text_hi": "कौन सा कथन परीक्षा के लिए महत्वपूर्ण है?",
+      "options": {
+        "A": {
+          "text": "Compile time binding के लिए MMU आवश्यक है",
+          "text_hi": "Compile time binding के लिए MMU आवश्यक है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Load time binding के लिए MMU आवश्यक है",
+          "text_hi": "Load time binding के लिए MMU आवश्यक है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई binding MMU नहीं चाहती",
+          "text_hi": "कोई binding MMU नहीं चाहती",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Run time binding के लिए MMU आवश्यक है",
+          "text_hi": "Run time binding के लिए MMU आवश्यक है",
+          "is_correct": true
+        }
+      },
+      "explanation": "यह तथ्य शिक्षक ने परीक्षा के लिए दोहराया है।",
+      "explanation_hi": "यह तथ्य शिक्षक ने परीक्षा के लिए दोहराया है।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "कौन सी binding में MMU के बिना भी process सही चल सकता है?",
+      "question_text_hi": "कौन सी binding में MMU के बिना भी process सही चल सकता है?",
+      "options": {
+        "A": {
+          "text": "केवल execution time",
+          "text_hi": "केवल execution time",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Compile time और load time",
+          "text_hi": "Compile time और load time",
+          "is_correct": true
+        },
+        "C": {
+          "text": "सभी में MMU चाहिए",
+          "text_hi": "सभी में MMU चाहिए",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "पते पहले ही बँध जाने पर runtime translation की जरूरत नहीं पड़ती।",
+      "explanation_hi": "पते पहले ही बँध जाने पर runtime translation की जरूरत नहीं पड़ती।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Static linking के बाद library में बग सुधार आने पर प्रोग्राम को क्या करना पड़ता है?",
+      "question_text_hi": "Static linking के बाद library में बग सुधार आने पर प्रोग्राम को क्या करना पड़ता है?",
+      "options": {
+        "A": {
+          "text": "CPU बदलना",
+          "text_hi": "CPU बदलना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "OS बदलना",
+          "text_hi": "OS बदलना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोबारा link करके नया executable बनाना",
+          "text_hi": "दोबारा link करके नया executable बनाना",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Library की प्रति executable में समाई होती है, इसलिए सुधार के लिए दोबारा link करना पड़ता है।",
+      "explanation_hi": "Library की प्रति executable में समाई होती है, इसलिए सुधार के लिए दोबारा link करना पड़ता है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Dynamic linking में library का नया संस्करण आने पर सामान्यतः क्या होता है?",
+      "question_text_hi": "Dynamic linking में library का नया संस्करण आने पर सामान्यतः क्या होता है?",
+      "options": {
+        "A": {
+          "text": "प्रोग्राम को दोबारा बनाए बिना नई library उपयोग हो सकती है",
+          "text_hi": "प्रोग्राम को दोबारा बनाए बिना नई library उपयोग हो सकती है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कोई बदलाव नहीं",
+          "text_hi": "कोई बदलाव नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "प्रोग्राम मिट जाता है",
+          "text_hi": "प्रोग्राम मिट जाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "प्रोग्राम को दोबारा compile करना पड़ता है",
+          "text_hi": "प्रोग्राम को दोबारा compile करना पड़ता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Library अलग फाइल होने से बदलना सरल है।",
+      "explanation_hi": "Library अलग फाइल होने से बदलना सरल है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Dynamic loading के लिए OS के विशेष समर्थन की आवश्यकता क्यों नहीं मानी जाती?",
+      "question_text_hi": "Dynamic loading के लिए OS के विशेष समर्थन की आवश्यकता क्यों नहीं मानी जाती?",
+      "options": {
+        "A": {
+          "text": "क्योंकि CPU करता है",
+          "text_hi": "क्योंकि CPU करता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "क्योंकि यह असंभव है",
+          "text_hi": "क्योंकि यह असंभव है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "क्योंकि disk करती है",
+          "text_hi": "क्योंकि disk करती है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "यह प्रोग्रामर की जिम्मेदारी है कि वह प्रोग्राम को इस प्रकार बनाए",
+          "text_hi": "यह प्रोग्रामर की जिम्मेदारी है कि वह प्रोग्राम को इस प्रकार बनाए",
+          "is_correct": true
+        }
+      },
+      "explanation": "Dynamic loading को प्रोग्राम डिज़ाइन से लागू किया जाता है, OS केवल सहायक libraries देता है।",
+      "explanation_hi": "Dynamic loading को प्रोग्राम डिज़ाइन से लागू किया जाता है, OS केवल सहायक libraries देता है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Swapping में 'ready' और 'running' processes में से किसे आमतौर पर पहले swap out किया जाता है?",
+      "question_text_hi": "Swapping में 'ready' और 'running' processes में से किसे आमतौर पर पहले swap out किया जाता है?",
+      "options": {
+        "A": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कम priority वाला या blocked process",
+          "text_hi": "कम priority वाला या blocked process",
+          "is_correct": true
+        },
+        "C": {
+          "text": "चल रहा process",
+          "text_hi": "चल रहा process",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सबसे अधिक priority वाला",
+          "text_hi": "सबसे अधिक priority वाला",
+          "is_correct": false
+        }
+      },
+      "explanation": "चल रहे या उच्च priority processes को सामान्यतः memory में रखा जाता है।",
+      "explanation_hi": "चल रहे या उच्च priority processes को सामान्यतः memory में रखा जाता है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Swapping समय में latency और transfer समय में से कौन आकार पर निर्भर है?",
+      "question_text_hi": "Swapping समय में latency और transfer समय में से कौन आकार पर निर्भर है?",
+      "options": {
+        "A": {
+          "text": "Latency",
+          "text_hi": "Latency",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Transfer time",
+          "text_hi": "Transfer time",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "दोनों",
+          "text_hi": "दोनों",
+          "is_correct": false
+        }
+      },
+      "explanation": "Latency निश्चित होती है; transfer time डेटा की मात्रा पर निर्भर है।",
+      "explanation_hi": "Latency निश्चित होती है; transfer time डेटा की मात्रा पर निर्भर है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "20 MB के process का एक बार swap out, 100 MB/s rate पर, बिना latency के कितने ms लेगा?",
+      "question_text_hi": "20 MB के process का एक बार swap out, 100 MB/s rate पर, बिना latency के कितने ms लेगा?",
+      "options": {
+        "A": {
+          "text": "100",
+          "text_hi": "100",
+          "is_correct": false
+        },
+        "B": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": false
+        },
+        "C": {
+          "text": "200",
+          "text_hi": "200",
+          "is_correct": true
+        },
+        "D": {
+          "text": "2000",
+          "text_hi": "2000",
+          "is_correct": false
+        }
+      },
+      "explanation": "20/100 s = 0.2 s = 200 ms।",
+      "explanation_hi": "20/100 s = 0.2 s = 200 ms।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "50 MB का process और 25 MB/s rate पर swap out + swap in (latency छोड़कर) में कुल कितने ms लगेंगे?",
+      "question_text_hi": "50 MB का process और 25 MB/s rate पर swap out + swap in (latency छोड़कर) में कुल कितने ms लगेंगे?",
+      "options": {
+        "A": {
+          "text": "4000",
+          "text_hi": "4000",
+          "is_correct": true
+        },
+        "B": {
+          "text": "8000",
+          "text_hi": "8000",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2000",
+          "text_hi": "2000",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1000",
+          "text_hi": "1000",
+          "is_correct": false
+        }
+      },
+      "explanation": "एक दिशा 50/25 = 2 s = 2000 ms; दोनों दिशाएँ 4000 ms।",
+      "explanation_hi": "एक दिशा 50/25 = 2 s = 2000 ms; दोनों दिशाएँ 4000 ms।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Compile-time binding में प्रोग्राम को दूसरी जगह चलाने के लिए क्या आवश्यक है?",
+      "question_text_hi": "Compile-time binding में प्रोग्राम को दूसरी जगह चलाने के लिए क्या आवश्यक है?",
+      "options": {
+        "A": {
+          "text": "swap",
+          "text_hi": "swap",
+          "is_correct": false
+        },
+        "B": {
+          "text": "MMU",
+          "text_hi": "MMU",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "दोबारा compile",
+          "text_hi": "दोबारा compile",
+          "is_correct": true
+        }
+      },
+      "explanation": "Absolute पते कंपाइल के समय तय होते हैं, इसलिए जगह बदलने पर दोबारा compile चाहिए।",
+      "explanation_hi": "Absolute पते कंपाइल के समय तय होते हैं, इसलिए जगह बदलने पर दोबारा compile चाहिए।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Dynamic loading, dynamic linking और swapping में से कौन memory उपयोग को सीधे कम करने के साधन हैं?",
+      "question_text_hi": "Dynamic loading, dynamic linking और swapping में से कौन memory उपयोग को सीधे कम करने के साधन हैं?",
+      "options": {
+        "A": {
+          "text": "तीनों किसी न किसी रूप में",
+          "text_hi": "तीनों किसी न किसी रूप में",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल swapping",
+          "text_hi": "केवल swapping",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल linking",
+          "text_hi": "केवल linking",
+          "is_correct": false
+        }
+      },
+      "explanation": "Dynamic loading, dynamic linking और swapping तीनों memory की बचत या अधिक processes चलाने में सहायक हैं।",
+      "explanation_hi": "Dynamic loading, dynamic linking और swapping तीनों memory की बचत या अधिक processes चलाने में सहायक हैं।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1118,
+      "difficulty": "hard",
+      "question_text": "Linker और loader के कार्य किस क्रम में होते हैं?",
+      "question_text_hi": "Linker और loader के कार्य किस क्रम में होते हैं?",
+      "options": {
+        "A": {
+          "text": "पहले loader, फिर linker",
+          "text_hi": "पहले loader, फिर linker",
+          "is_correct": false
+        },
+        "B": {
+          "text": "पहले linker, फिर loader",
+          "text_hi": "पहले linker, फिर loader",
+          "is_correct": true
+        },
+        "C": {
+          "text": "एक साथ",
+          "text_hi": "एक साथ",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई क्रम नहीं",
+          "text_hi": "कोई क्रम नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Executable बनाने के बाद ही उसे memory में लोड किया जा सकता है।",
+      "explanation_hi": "Executable बनाने के बाद ही उसे memory में लोड किया जा सकता है।"
+    }
+  ]
+}

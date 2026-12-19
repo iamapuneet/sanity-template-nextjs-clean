@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 12: Deadlock (भाग 1) – Medium Practice (50 प्रश्न)",
+  "slug": "os-lec-12-deadlock-part1-medium",
+  "description": "Deadlock (भाग 1) पर Medium स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "medium",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1114,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "किसी सिस्टम में 5 processes हैं और हर process को अधिकतम 6 resources (एक ही प्रकार के) चाहिए। deadlock से पूरी तरह मुक्त रहने के लिए न्यूनतम कितने resources चाहिए?",
+      "question_text_hi": "किसी सिस्टम में 5 processes हैं और हर process को अधिकतम 6 resources (एक ही प्रकार के) चाहिए। deadlock से पूरी तरह मुक्त रहने के लिए न्यूनतम कितने resources चाहिए?",
+      "options": {
+        "A": {
+          "text": "26",
+          "text_hi": "26",
+          "is_correct": true
+        },
+        "B": {
+          "text": "31",
+          "text_hi": "31",
+          "is_correct": false
+        },
+        "C": {
+          "text": "30",
+          "text_hi": "30",
+          "is_correct": false
+        },
+        "D": {
+          "text": "25",
+          "text_hi": "25",
+          "is_correct": false
+        }
+      },
+      "explanation": "Deadlock-free की शर्त R ≥ n(m − 1) + 1 है। यहाँ n = 5, m = 6: R = 5(6 − 1) + 1 = 26।",
+      "explanation_hi": "Deadlock-free की शर्त R ≥ n(m − 1) + 1 है। यहाँ n = 5, m = 6: R = 5(6 − 1) + 1 = 26।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "एक सिस्टम में 11 समान resources हैं और हर process को अधिकतम 3 resources चाहिए। अधिकतम कितने processes होने पर deadlock नहीं होगा?",
+      "question_text_hi": "एक सिस्टम में 11 समान resources हैं और हर process को अधिकतम 3 resources चाहिए। अधिकतम कितने processes होने पर deadlock नहीं होगा?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": true
+        }
+      },
+      "explanation": "Deadlock न होने के लिए R ≥ n(m − 1) + 1, यानी n ≤ (R − 1)/(m − 1) = (11 − 1)/(3 − 1) = 5.00; पूर्णांक भाग = 5।",
+      "explanation_hi": "Deadlock न होने के लिए R ≥ n(m − 1) + 1, यानी n ≤ (R − 1)/(m − 1) = (11 − 1)/(3 − 1) = 5.00; पूर्णांक भाग = 5।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "एक सिस्टम में 6 processes और 22 समान resources हैं। हर process की अधिकतम माँग m resources तक हो सकती है। deadlock-free रहने के लिए m का अधिकतम मान कितना हो सकता है?",
+      "question_text_hi": "एक सिस्टम में 6 processes और 22 समान resources हैं। हर process की अधिकतम माँग m resources तक हो सकती है। deadlock-free रहने के लिए m का अधिकतम मान कितना हो सकता है?",
+      "options": {
+        "A": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "R ≥ n(m − 1) + 1 से m ≤ (R − 1)/n + 1 = (22 − 1)/6 + 1; पूर्णांक भाग लेने पर m = 4।",
+      "explanation_hi": "R ≥ n(m − 1) + 1 से m ≤ (R − 1)/n + 1 = (22 − 1)/6 + 1; पूर्णांक भाग लेने पर m = 4।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "3 processes हैं और प्रत्येक को अधिकतम 6 समान resources चाहिए। अधिकतम कितने resources होने पर भी deadlock हो सकता है (सबसे बड़ा R जहाँ deadlock संभव है)?",
+      "question_text_hi": "3 processes हैं और प्रत्येक को अधिकतम 6 समान resources चाहिए। अधिकतम कितने resources होने पर भी deadlock हो सकता है (सबसे बड़ा R जहाँ deadlock संभव है)?",
+      "options": {
+        "A": {
+          "text": "18",
+          "text_hi": "18",
+          "is_correct": false
+        },
+        "B": {
+          "text": "15",
+          "text_hi": "15",
+          "is_correct": true
+        },
+        "C": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "D": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": false
+        }
+      },
+      "explanation": "Deadlock से बचने के लिए न्यूनतम R = n(m − 1) + 1 है, इसलिए उससे एक कम, यानी n(m − 1) = 3(6 − 1) = 15, पर deadlock संभव है।",
+      "explanation_hi": "Deadlock से बचने के लिए न्यूनतम R = n(m − 1) + 1 है, इसलिए उससे एक कम, यानी n(m − 1) = 3(6 − 1) = 15, पर deadlock संभव है।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "2 processes हैं और हर process को अधिकतम 3 समान resources चाहिए। सिस्टम में कुल 4 resources हैं। क्या deadlock संभव है?",
+      "question_text_hi": "2 processes हैं और हर process को अधिकतम 3 समान resources चाहिए। सिस्टम में कुल 4 resources हैं। क्या deadlock संभव है?",
+      "options": {
+        "A": {
+          "text": "नहीं, deadlock नहीं होगा",
+          "text_hi": "नहीं, deadlock नहीं होगा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल तब जब n सम हो",
+          "text_hi": "केवल तब जब n सम हो",
+          "is_correct": false
+        },
+        "C": {
+          "text": "हाँ, संभव है",
+          "text_hi": "हाँ, संभव है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल तब जब R सम हो",
+          "text_hi": "केवल तब जब R सम हो",
+          "is_correct": false
+        }
+      },
+      "explanation": "न्यूनतम सुरक्षित R = n(m − 1) + 1 = 2(3 − 1) + 1 = 5। यहाँ R = 4 है, इसलिए deadlock संभव है (R < न्यूनतम)।",
+      "explanation_hi": "न्यूनतम सुरक्षित R = n(m − 1) + 1 = 2(3 − 1) + 1 = 5। यहाँ R = 4 है, इसलिए deadlock संभव है (R < न्यूनतम)।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "5 processes की अधिकतम resource माँग क्रमशः 3, 3, 5, 5, 5 है (सभी समान प्रकार के resources)। deadlock से सुरक्षित रहने के लिए न्यूनतम कुल कितने resources चाहिए?",
+      "question_text_hi": "5 processes की अधिकतम resource माँग क्रमशः 3, 3, 5, 5, 5 है (सभी समान प्रकार के resources)। deadlock से सुरक्षित रहने के लिए न्यूनतम कुल कितने resources चाहिए?",
+      "options": {
+        "A": {
+          "text": "22",
+          "text_hi": "22",
+          "is_correct": false
+        },
+        "B": {
+          "text": "17",
+          "text_hi": "17",
+          "is_correct": true
+        },
+        "C": {
+          "text": "21",
+          "text_hi": "21",
+          "is_correct": false
+        },
+        "D": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        }
+      },
+      "explanation": "न्यूनतम R = Σ(max_i − 1) + 1 = (2 + 2 + 4 + 4 + 4) + 1 = 17।",
+      "explanation_hi": "न्यूनतम R = Σ(max_i − 1) + 1 = (2 + 2 + 4 + 4 + 4) + 1 = 17।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "किसी सिस्टम में 4 processes हैं और हर process को अधिकतम 3 resources (एक ही प्रकार के) चाहिए। deadlock से पूरी तरह मुक्त रहने के लिए न्यूनतम कितने resources चाहिए?",
+      "question_text_hi": "किसी सिस्टम में 4 processes हैं और हर process को अधिकतम 3 resources (एक ही प्रकार के) चाहिए। deadlock से पूरी तरह मुक्त रहने के लिए न्यूनतम कितने resources चाहिए?",
+      "options": {
+        "A": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "B": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": true
+        }
+      },
+      "explanation": "Deadlock-free की शर्त R ≥ n(m − 1) + 1 है। यहाँ n = 4, m = 3: R = 4(3 − 1) + 1 = 9।",
+      "explanation_hi": "Deadlock-free की शर्त R ≥ n(m − 1) + 1 है। यहाँ n = 4, m = 3: R = 4(3 − 1) + 1 = 9।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "एक सिस्टम में 19 समान resources हैं और हर process को अधिकतम 3 resources चाहिए। अधिकतम कितने processes होने पर deadlock नहीं होगा?",
+      "question_text_hi": "एक सिस्टम में 19 समान resources हैं और हर process को अधिकतम 3 resources चाहिए। अधिकतम कितने processes होने पर deadlock नहीं होगा?",
+      "options": {
+        "A": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": true
+        },
+        "B": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "C": {
+          "text": "18",
+          "text_hi": "18",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        }
+      },
+      "explanation": "Deadlock न होने के लिए R ≥ n(m − 1) + 1, यानी n ≤ (R − 1)/(m − 1) = (19 − 1)/(3 − 1) = 9.00; पूर्णांक भाग = 9।",
+      "explanation_hi": "Deadlock न होने के लिए R ≥ n(m − 1) + 1, यानी n ≤ (R − 1)/(m − 1) = (19 − 1)/(3 − 1) = 9.00; पूर्णांक भाग = 9।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "एक सिस्टम में 6 processes और 19 समान resources हैं। हर process की अधिकतम माँग m resources तक हो सकती है। deadlock-free रहने के लिए m का अधिकतम मान कितना हो सकता है?",
+      "question_text_hi": "एक सिस्टम में 6 processes और 19 समान resources हैं। हर process की अधिकतम माँग m resources तक हो सकती है। deadlock-free रहने के लिए m का अधिकतम मान कितना हो सकता है?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "C": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        }
+      },
+      "explanation": "R ≥ n(m − 1) + 1 से m ≤ (R − 1)/n + 1 = (19 − 1)/6 + 1; पूर्णांक भाग लेने पर m = 4।",
+      "explanation_hi": "R ≥ n(m − 1) + 1 से m ≤ (R − 1)/n + 1 = (19 − 1)/6 + 1; पूर्णांक भाग लेने पर m = 4।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "2 processes हैं और प्रत्येक को अधिकतम 2 समान resources चाहिए। अधिकतम कितने resources होने पर भी deadlock हो सकता है (सबसे बड़ा R जहाँ deadlock संभव है)?",
+      "question_text_hi": "2 processes हैं और प्रत्येक को अधिकतम 2 समान resources चाहिए। अधिकतम कितने resources होने पर भी deadlock हो सकता है (सबसे बड़ा R जहाँ deadlock संभव है)?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        }
+      },
+      "explanation": "Deadlock से बचने के लिए न्यूनतम R = n(m − 1) + 1 है, इसलिए उससे एक कम, यानी n(m − 1) = 2(2 − 1) = 2, पर deadlock संभव है।",
+      "explanation_hi": "Deadlock से बचने के लिए न्यूनतम R = n(m − 1) + 1 है, इसलिए उससे एक कम, यानी n(m − 1) = 2(2 − 1) = 2, पर deadlock संभव है।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "3 processes हैं और हर process को अधिकतम 4 समान resources चाहिए। सिस्टम में कुल 3 resources हैं। क्या deadlock संभव है?",
+      "question_text_hi": "3 processes हैं और हर process को अधिकतम 4 समान resources चाहिए। सिस्टम में कुल 3 resources हैं। क्या deadlock संभव है?",
+      "options": {
+        "A": {
+          "text": "केवल तब जब R सम हो",
+          "text_hi": "केवल तब जब R सम हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल तब जब n सम हो",
+          "text_hi": "केवल तब जब n सम हो",
+          "is_correct": false
+        },
+        "C": {
+          "text": "हाँ, संभव है",
+          "text_hi": "हाँ, संभव है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "नहीं, deadlock नहीं होगा",
+          "text_hi": "नहीं, deadlock नहीं होगा",
+          "is_correct": false
+        }
+      },
+      "explanation": "न्यूनतम सुरक्षित R = n(m − 1) + 1 = 3(4 − 1) + 1 = 10। यहाँ R = 3 है, इसलिए deadlock संभव है (R < न्यूनतम)।",
+      "explanation_hi": "न्यूनतम सुरक्षित R = n(m − 1) + 1 = 3(4 − 1) + 1 = 10। यहाँ R = 3 है, इसलिए deadlock संभव है (R < न्यूनतम)।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "4 processes की अधिकतम resource माँग क्रमशः 2, 4, 5, 5 है (सभी समान प्रकार के resources)। deadlock से सुरक्षित रहने के लिए न्यूनतम कुल कितने resources चाहिए?",
+      "question_text_hi": "4 processes की अधिकतम resource माँग क्रमशः 2, 4, 5, 5 है (सभी समान प्रकार के resources)। deadlock से सुरक्षित रहने के लिए न्यूनतम कुल कितने resources चाहिए?",
+      "options": {
+        "A": {
+          "text": "17",
+          "text_hi": "17",
+          "is_correct": false
+        },
+        "B": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": true
+        },
+        "C": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "D": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        }
+      },
+      "explanation": "न्यूनतम R = Σ(max_i − 1) + 1 = (1 + 3 + 4 + 4) + 1 = 13।",
+      "explanation_hi": "न्यूनतम R = Σ(max_i − 1) + 1 = (1 + 3 + 4 + 4) + 1 = 13।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "किसी सिस्टम में 8 processes हैं और हर process को अधिकतम 5 resources (एक ही प्रकार के) चाहिए। deadlock से पूरी तरह मुक्त रहने के लिए न्यूनतम कितने resources चाहिए?",
+      "question_text_hi": "किसी सिस्टम में 8 processes हैं और हर process को अधिकतम 5 resources (एक ही प्रकार के) चाहिए। deadlock से पूरी तरह मुक्त रहने के लिए न्यूनतम कितने resources चाहिए?",
+      "options": {
+        "A": {
+          "text": "32",
+          "text_hi": "32",
+          "is_correct": false
+        },
+        "B": {
+          "text": "41",
+          "text_hi": "41",
+          "is_correct": false
+        },
+        "C": {
+          "text": "33",
+          "text_hi": "33",
+          "is_correct": true
+        },
+        "D": {
+          "text": "40",
+          "text_hi": "40",
+          "is_correct": false
+        }
+      },
+      "explanation": "Deadlock-free की शर्त R ≥ n(m − 1) + 1 है। यहाँ n = 8, m = 5: R = 8(5 − 1) + 1 = 33।",
+      "explanation_hi": "Deadlock-free की शर्त R ≥ n(m − 1) + 1 है। यहाँ n = 8, m = 5: R = 8(5 − 1) + 1 = 33।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "एक सिस्टम में 20 समान resources हैं और हर process को अधिकतम 5 resources चाहिए। अधिकतम कितने processes होने पर deadlock नहीं होगा?",
+      "question_text_hi": "एक सिस्टम में 20 समान resources हैं और हर process को अधिकतम 5 resources चाहिए। अधिकतम कितने processes होने पर deadlock नहीं होगा?",
+      "options": {
+        "A": {
+          "text": "19",
+          "text_hi": "19",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "C": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "Deadlock न होने के लिए R ≥ n(m − 1) + 1, यानी n ≤ (R − 1)/(m − 1) = (20 − 1)/(5 − 1) = 4.75; पूर्णांक भाग = 4।",
+      "explanation_hi": "Deadlock न होने के लिए R ≥ n(m − 1) + 1, यानी n ≤ (R − 1)/(m − 1) = (20 − 1)/(5 − 1) = 4.75; पूर्णांक भाग = 4।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "एक सिस्टम में 3 processes और 9 समान resources हैं। हर process की अधिकतम माँग m resources तक हो सकती है। deadlock-free रहने के लिए m का अधिकतम मान कितना हो सकता है?",
+      "question_text_hi": "एक सिस्टम में 3 processes और 9 समान resources हैं। हर process की अधिकतम माँग m resources तक हो सकती है। deadlock-free रहने के लिए m का अधिकतम मान कितना हो सकता है?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        }
+      },
+      "explanation": "R ≥ n(m − 1) + 1 से m ≤ (R − 1)/n + 1 = (9 − 1)/3 + 1; पूर्णांक भाग लेने पर m = 3।",
+      "explanation_hi": "R ≥ n(m − 1) + 1 से m ≤ (R − 1)/n + 1 = (9 − 1)/3 + 1; पूर्णांक भाग लेने पर m = 3।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "3 processes हैं और प्रत्येक को अधिकतम 2 समान resources चाहिए। अधिकतम कितने resources होने पर भी deadlock हो सकता है (सबसे बड़ा R जहाँ deadlock संभव है)?",
+      "question_text_hi": "3 processes हैं और प्रत्येक को अधिकतम 2 समान resources चाहिए। अधिकतम कितने resources होने पर भी deadlock हो सकता है (सबसे बड़ा R जहाँ deadlock संभव है)?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        }
+      },
+      "explanation": "Deadlock से बचने के लिए न्यूनतम R = n(m − 1) + 1 है, इसलिए उससे एक कम, यानी n(m − 1) = 3(2 − 1) = 3, पर deadlock संभव है।",
+      "explanation_hi": "Deadlock से बचने के लिए न्यूनतम R = n(m − 1) + 1 है, इसलिए उससे एक कम, यानी n(m − 1) = 3(2 − 1) = 3, पर deadlock संभव है।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "3 processes हैं और हर process को अधिकतम 3 समान resources चाहिए। सिस्टम में कुल 6 resources हैं। क्या deadlock संभव है?",
+      "question_text_hi": "3 processes हैं और हर process को अधिकतम 3 समान resources चाहिए। सिस्टम में कुल 6 resources हैं। क्या deadlock संभव है?",
+      "options": {
+        "A": {
+          "text": "हाँ, संभव है",
+          "text_hi": "हाँ, संभव है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल तब जब n सम हो",
+          "text_hi": "केवल तब जब n सम हो",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल तब जब R सम हो",
+          "text_hi": "केवल तब जब R सम हो",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नहीं, deadlock नहीं होगा",
+          "text_hi": "नहीं, deadlock नहीं होगा",
+          "is_correct": false
+        }
+      },
+      "explanation": "न्यूनतम सुरक्षित R = n(m − 1) + 1 = 3(3 − 1) + 1 = 7। यहाँ R = 6 है, इसलिए deadlock संभव है (R < न्यूनतम)।",
+      "explanation_hi": "न्यूनतम सुरक्षित R = n(m − 1) + 1 = 3(3 − 1) + 1 = 7। यहाँ R = 6 है, इसलिए deadlock संभव है (R < न्यूनतम)।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "4 processes की अधिकतम resource माँग क्रमशः 5, 4, 5, 5 है (सभी समान प्रकार के resources)। deadlock से सुरक्षित रहने के लिए न्यूनतम कुल कितने resources चाहिए?",
+      "question_text_hi": "4 processes की अधिकतम resource माँग क्रमशः 5, 4, 5, 5 है (सभी समान प्रकार के resources)। deadlock से सुरक्षित रहने के लिए न्यूनतम कुल कितने resources चाहिए?",
+      "options": {
+        "A": {
+          "text": "19",
+          "text_hi": "19",
+          "is_correct": false
+        },
+        "B": {
+          "text": "20",
+          "text_hi": "20",
+          "is_correct": false
+        },
+        "C": {
+          "text": "15",
+          "text_hi": "15",
+          "is_correct": false
+        },
+        "D": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": true
+        }
+      },
+      "explanation": "न्यूनतम R = Σ(max_i − 1) + 1 = (4 + 3 + 4 + 4) + 1 = 16।",
+      "explanation_hi": "न्यूनतम R = Σ(max_i − 1) + 1 = (4 + 3 + 4 + 4) + 1 = 16।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "RAG में P1 → R2 और R2 → P2 तथा P2 → R1 और R1 → P1 edges हैं। प्रत्येक resource का एक ही instance है। क्या deadlock है?",
+      "question_text_hi": "RAG में P1 → R2 और R2 → P2 तथा P2 → R1 और R1 → P1 edges हैं। प्रत्येक resource का एक ही instance है। क्या deadlock है?",
+      "options": {
+        "A": {
+          "text": "केवल starvation है",
+          "text_hi": "केवल starvation है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हाँ, चक्र P1→R2→P2→R1→P1 बन रहा है",
+          "text_hi": "हाँ, चक्र P1→R2→P2→R1→P1 बन रहा है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "नहीं, चक्र नहीं है",
+          "text_hi": "नहीं, चक्र नहीं है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        }
+      },
+      "explanation": "चक्र P1 → R2 → P2 → R1 → P1 बनता है और single instance है, इसलिए deadlock निश्चित है।",
+      "explanation_hi": "चक्र P1 → R2 → P2 → R1 → P1 बनता है और single instance है, इसलिए deadlock निश्चित है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "RAG में P1 → R1 और R1 → P2 edges हैं (P2 ने R1 लिया है और P2 कुछ और नहीं माँग रहा)। क्या deadlock है?",
+      "question_text_hi": "RAG में P1 → R1 और R1 → P2 edges हैं (P2 ने R1 लिया है और P2 कुछ और नहीं माँग रहा)। क्या deadlock है?",
+      "options": {
+        "A": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हाँ",
+          "text_hi": "हाँ",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नहीं, कोई चक्र नहीं",
+          "text_hi": "नहीं, कोई चक्र नहीं",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल starvation है",
+          "text_hi": "केवल starvation है",
+          "is_correct": false
+        }
+      },
+      "explanation": "कोई चक्र नहीं बनता और P2 आगे बढ़कर R1 छोड़ देगा, इसलिए deadlock नहीं।",
+      "explanation_hi": "कोई चक्र नहीं बनता और P2 आगे बढ़कर R1 छोड़ देगा, इसलिए deadlock नहीं।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "P1 के पास R1 है और उसे R2 चाहिए; P2 के पास R2 है और उसे R1 चाहिए। कौन सी शर्त स्पष्ट रूप से दिखती है?",
+      "question_text_hi": "P1 के पास R1 है और उसे R2 चाहिए; P2 के पास R2 है और उसे R1 चाहिए। कौन सी शर्त स्पष्ट रूप से दिखती है?",
+      "options": {
+        "A": {
+          "text": "Circular wait और hold and wait",
+          "text_hi": "Circular wait और hold and wait",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल no preemption",
+          "text_hi": "केवल no preemption",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल mutual exclusion",
+          "text_hi": "केवल mutual exclusion",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर process एक resource पकड़कर दूसरे की प्रतीक्षा कर रहा है और दोनों का चक्र बना है।",
+      "explanation_hi": "हर process एक resource पकड़कर दूसरे की प्रतीक्षा कर रहा है और दोनों का चक्र बना है।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "यदि सिस्टम में सभी resources shareable हों, तो deadlock क्यों नहीं होगा?",
+      "question_text_hi": "यदि सिस्टम में सभी resources shareable हों, तो deadlock क्यों नहीं होगा?",
+      "options": {
+        "A": {
+          "text": "क्योंकि circular wait नहीं बनता",
+          "text_hi": "क्योंकि circular wait नहीं बनता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "क्योंकि memory बड़ी है",
+          "text_hi": "क्योंकि memory बड़ी है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "क्योंकि CPU तेज़ है",
+          "text_hi": "क्योंकि CPU तेज़ है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "क्योंकि mutual exclusion की शर्त पूरी नहीं होती",
+          "text_hi": "क्योंकि mutual exclusion की शर्त पूरी नहीं होती",
+          "is_correct": true
+        }
+      },
+      "explanation": "Shareable resources पर किसी को रुकना नहीं पड़ता, इसलिए mutual exclusion टूट जाती है।",
+      "explanation_hi": "Shareable resources पर किसी को रुकना नहीं पड़ता, इसलिए mutual exclusion टूट जाती है।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "यदि process को सभी आवश्यक resources एक साथ ही मिलें (या बिल्कुल न मिलें), तो कौन सी शर्त टूटती है?",
+      "question_text_hi": "यदि process को सभी आवश्यक resources एक साथ ही मिलें (या बिल्कुल न मिलें), तो कौन सी शर्त टूटती है?",
+      "options": {
+        "A": {
+          "text": "Circular wait",
+          "text_hi": "Circular wait",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Hold and wait",
+          "text_hi": "Hold and wait",
+          "is_correct": true
+        },
+        "D": {
+          "text": "No preemption",
+          "text_hi": "No preemption",
+          "is_correct": false
+        }
+      },
+      "explanation": "प्रक्रिया कोई resource पकड़कर दूसरे की प्रतीक्षा नहीं करती, इसलिए hold and wait टूटती है।",
+      "explanation_hi": "प्रक्रिया कोई resource पकड़कर दूसरे की प्रतीक्षा नहीं करती, इसलिए hold and wait टूटती है।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "यदि OS किसी process से उसका resource जबरदस्ती वापस ले सके, तो कौन सी शर्त टूटती है?",
+      "question_text_hi": "यदि OS किसी process से उसका resource जबरदस्ती वापस ले सके, तो कौन सी शर्त टूटती है?",
+      "options": {
+        "A": {
+          "text": "Circular wait",
+          "text_hi": "Circular wait",
+          "is_correct": false
+        },
+        "B": {
+          "text": "No preemption",
+          "text_hi": "No preemption",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Hold and wait",
+          "text_hi": "Hold and wait",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": false
+        }
+      },
+      "explanation": "Resource छीना जा सकता है, इसलिए no preemption की शर्त नहीं रहती।",
+      "explanation_hi": "Resource छीना जा सकता है, इसलिए no preemption की शर्त नहीं रहती।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "यदि सभी resources को क्रमांक देकर processes को केवल बढ़ते क्रम में माँगने की अनुमति हो, तो कौन सी शर्त टूटती है?",
+      "question_text_hi": "यदि सभी resources को क्रमांक देकर processes को केवल बढ़ते क्रम में माँगने की अनुमति हो, तो कौन सी शर्त टूटती है?",
+      "options": {
+        "A": {
+          "text": "No preemption",
+          "text_hi": "No preemption",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Circular wait",
+          "text_hi": "Circular wait",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Hold and wait",
+          "text_hi": "Hold and wait",
+          "is_correct": false
+        }
+      },
+      "explanation": "क्रमबद्ध माँग से चक्र बनना असंभव हो जाता है।",
+      "explanation_hi": "क्रमबद्ध माँग से चक्र बनना असंभव हो जाता है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "4 processes हैं और हर एक को अधिकतम 3 resources चाहिए। न्यूनतम कितने resources पर deadlock नहीं होगा?",
+      "question_text_hi": "4 processes हैं और हर एक को अधिकतम 3 resources चाहिए। न्यूनतम कितने resources पर deadlock नहीं होगा?",
+      "options": {
+        "A": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "B": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "C": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "D": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": true
+        }
+      },
+      "explanation": "Deadlock-free के लिए सूत्र R ≥ n(m − 1) + 1 लगाने पर R = 4(3 − 1) + 1 = 9।",
+      "explanation_hi": "Deadlock-free के लिए सूत्र R ≥ n(m − 1) + 1 लगाने पर R = 4(3 − 1) + 1 = 9।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "5 processes हैं और प्रत्येक को अधिकतम 2 resources चाहिए। न्यूनतम R कितना होना चाहिए?",
+      "question_text_hi": "5 processes हैं और प्रत्येक को अधिकतम 2 resources चाहिए। न्यूनतम R कितना होना चाहिए?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        },
+        "B": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "C": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        }
+      },
+      "explanation": "Deadlock-free के लिए सूत्र R ≥ n(m − 1) + 1 लगाने पर R = 5(2 − 1) + 1 = 6।",
+      "explanation_hi": "Deadlock-free के लिए सूत्र R ≥ n(m − 1) + 1 लगाने पर R = 5(2 − 1) + 1 = 6।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "3 processes हैं और प्रत्येक को अधिकतम 3 resources चाहिए। 6 resources हों तो क्या deadlock संभव है?",
+      "question_text_hi": "3 processes हैं और प्रत्येक को अधिकतम 3 resources चाहिए। 6 resources हों तो क्या deadlock संभव है?",
+      "options": {
+        "A": {
+          "text": "नहीं",
+          "text_hi": "नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हाँ, संभव है",
+          "text_hi": "हाँ, संभव है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल जब R सम हो",
+          "text_hi": "केवल जब R सम हो",
+          "is_correct": false
+        }
+      },
+      "explanation": "न्यूनतम सुरक्षित R = 3(3 − 1) + 1 = 7; 6 < 7 है, इसलिए संभव है।",
+      "explanation_hi": "न्यूनतम सुरक्षित R = 3(3 − 1) + 1 = 7; 6 < 7 है, इसलिए संभव है।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "3 processes हैं और प्रत्येक को अधिकतम 3 resources चाहिए। 7 resources हों तो क्या deadlock संभव है?",
+      "question_text_hi": "3 processes हैं और प्रत्येक को अधिकतम 3 resources चाहिए। 7 resources हों तो क्या deadlock संभव है?",
+      "options": {
+        "A": {
+          "text": "केवल जब R विषम हो",
+          "text_hi": "केवल जब R विषम हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नहीं",
+          "text_hi": "नहीं",
+          "is_correct": true
+        },
+        "C": {
+          "text": "हाँ",
+          "text_hi": "हाँ",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        }
+      },
+      "explanation": "R = 7 ≥ 7 है, इसलिए deadlock नहीं होगा।",
+      "explanation_hi": "R = 7 ≥ 7 है, इसलिए deadlock नहीं होगा।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "एक सिस्टम में 6 समान resources हैं और 3 processes हैं, हर एक को अधिकतम 3 resources चाहिए। सबसे खराब स्थिति में कितने resources बँटने पर भी deadlock हो सकता है?",
+      "question_text_hi": "एक सिस्टम में 6 समान resources हैं और 3 processes हैं, हर एक को अधिकतम 3 resources चाहिए। सबसे खराब स्थिति में कितने resources बँटने पर भी deadlock हो सकता है?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6 (हर process 2 ले ले)",
+          "text_hi": "6 (हर process 2 ले ले)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर process 2-2 लेकर पकड़ ले तो 6 resources बँट जाते हैं और कोई तीसरा नहीं पा सकता; deadlock संभव है।",
+      "explanation_hi": "हर process 2-2 लेकर पकड़ ले तो 6 resources बँट जाते हैं और कोई तीसरा नहीं पा सकता; deadlock संभव है।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "Deadlock का होना किस पर निर्भर नहीं करता?",
+      "question_text_hi": "Deadlock का होना किस पर निर्भर नहीं करता?",
+      "options": {
+        "A": {
+          "text": "CPU की गति पर",
+          "text_hi": "CPU की गति पर",
+          "is_correct": true
+        },
+        "B": {
+          "text": "processes के अनुरोध-क्रम पर",
+          "text_hi": "processes के अनुरोध-क्रम पर",
+          "is_correct": false
+        },
+        "C": {
+          "text": "resource की non-shareability पर",
+          "text_hi": "resource की non-shareability पर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "resources की संख्या पर",
+          "text_hi": "resources की संख्या पर",
+          "is_correct": false
+        }
+      },
+      "explanation": "Deadlock resource आवंटन और माँग के ढाँचे पर निर्भर है, CPU की गति पर नहीं।",
+      "explanation_hi": "Deadlock resource आवंटन और माँग के ढाँचे पर निर्भर है, CPU की गति पर नहीं।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "कौन सा कथन सही है? (RAG)",
+      "question_text_hi": "कौन सा कथन सही है? (RAG)",
+      "options": {
+        "A": {
+          "text": "चक्र का कोई अर्थ नहीं",
+          "text_hi": "चक्र का कोई अर्थ नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हर चक्र = deadlock हमेशा",
+          "text_hi": "हर चक्र = deadlock हमेशा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई चक्र नहीं = deadlock हमेशा",
+          "text_hi": "कोई चक्र नहीं = deadlock हमेशा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Single-instance resources में चक्र = deadlock",
+          "text_hi": "Single-instance resources में चक्र = deadlock",
+          "is_correct": true
+        }
+      },
+      "explanation": "Single instance में चक्र deadlock की पुष्टि करता है।",
+      "explanation_hi": "Single instance में चक्र deadlock की पुष्टि करता है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "Multiple-instance resources वाले RAG में चक्र दिखे पर deadlock न हो, ऐसा कब हो सकता है?",
+      "question_text_hi": "Multiple-instance resources वाले RAG में चक्र दिखे पर deadlock न हो, ऐसा कब हो सकता है?",
+      "options": {
+        "A": {
+          "text": "जब सभी process चक्र में हों",
+          "text_hi": "जब सभी process चक्र में हों",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जब चक्र के बाहर का कोई process resource छोड़कर instance उपलब्ध करा सके",
+          "text_hi": "जब चक्र के बाहर का कोई process resource छोड़कर instance उपलब्ध करा सके",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जब कोई process न हो",
+          "text_hi": "जब कोई process न हो",
+          "is_correct": false
+        }
+      },
+      "explanation": "यदि चक्र से बाहर का process अपना instance छोड़ दे तो चक्र का कोई process आगे बढ़ सकता है।",
+      "explanation_hi": "यदि चक्र से बाहर का process अपना instance छोड़ दे तो चक्र का कोई process आगे बढ़ सकता है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "Request edge के बाद resource उपलब्ध हो जाए तो edge का क्या होता है?",
+      "question_text_hi": "Request edge के बाद resource उपलब्ध हो जाए तो edge का क्या होता है?",
+      "options": {
+        "A": {
+          "text": "दोगुना हो जाता है",
+          "text_hi": "दोगुना हो जाता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "उलट जाता है",
+          "text_hi": "उलट जाता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Request edge assignment edge में बदल जाता है",
+          "text_hi": "Request edge assignment edge में बदल जाता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "मिट जाता है",
+          "text_hi": "मिट जाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Resource मिलने पर P → R का edge R → P में बदल जाता है।",
+      "explanation_hi": "Resource मिलने पर P → R का edge R → P में बदल जाता है।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "Process के समाप्त होने पर RAG से क्या होता है?",
+      "question_text_hi": "Process के समाप्त होने पर RAG से क्या होता है?",
+      "options": {
+        "A": {
+          "text": "कुछ नहीं बदलता",
+          "text_hi": "कुछ नहीं बदलता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "resource मिट जाते हैं",
+          "text_hi": "resource मिट जाते हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "चक्र बन जाता है",
+          "text_hi": "चक्र बन जाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "उसके सारे edges हट जाते हैं",
+          "text_hi": "उसके सारे edges हट जाते हैं",
+          "is_correct": true
+        }
+      },
+      "explanation": "Terminate होने पर resources मुक्त होते हैं और संबंधित edges हट जाते हैं।",
+      "explanation_hi": "Terminate होने पर resources मुक्त होते हैं और संबंधित edges हट जाते हैं।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "Deadlock और Starvation में कौन सा कथन गलत है?",
+      "question_text_hi": "Deadlock और Starvation में कौन सा कथन गलत है?",
+      "options": {
+        "A": {
+          "text": "Starvation में सारे processes रुके रहते हैं",
+          "text_hi": "Starvation में सारे processes रुके रहते हैं",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Starvation में एक process वंचित रहता है",
+          "text_hi": "Starvation में एक process वंचित रहता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Deadlock में processes परस्पर प्रतीक्षा करते हैं",
+          "text_hi": "Deadlock में processes परस्पर प्रतीक्षा करते हैं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Deadlock में कोई आगे नहीं बढ़ता",
+          "text_hi": "Deadlock में कोई आगे नहीं बढ़ता",
+          "is_correct": false
+        }
+      },
+      "explanation": "Starvation में केवल कुछ processes वंचित रहते हैं और बाकी चलते रहते हैं; कथन गलत है।",
+      "explanation_hi": "Starvation में केवल कुछ processes वंचित रहते हैं और बाकी चलते रहते हैं; कथन गलत है।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "2 processes और 2 resources (R1, R2) हैं। P1 पहले R1 फिर R2 माँगता है, P2 भी पहले R1 फिर R2 माँगता है। क्या deadlock संभव है?",
+      "question_text_hi": "2 processes और 2 resources (R1, R2) हैं। P1 पहले R1 फिर R2 माँगता है, P2 भी पहले R1 फिर R2 माँगता है। क्या deadlock संभव है?",
+      "options": {
+        "A": {
+          "text": "हमेशा",
+          "text_hi": "हमेशा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हाँ",
+          "text_hi": "हाँ",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कहा नहीं जा सकता",
+          "text_hi": "कहा नहीं जा सकता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नहीं, क्योंकि दोनों समान क्रम में माँगते हैं (circular wait नहीं बनेगा)",
+          "text_hi": "नहीं, क्योंकि दोनों समान क्रम में माँगते हैं (circular wait नहीं बनेगा)",
+          "is_correct": true
+        }
+      },
+      "explanation": "समान क्रम में माँगने से चक्र नहीं बनता, इसलिए deadlock नहीं होता।",
+      "explanation_hi": "समान क्रम में माँगने से चक्र नहीं बनता, इसलिए deadlock नहीं होता।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "2 processes और 2 resources हैं। P1 पहले R1 फिर R2, और P2 पहले R2 फिर R1 माँगता है। क्या deadlock संभव है?",
+      "question_text_hi": "2 processes और 2 resources हैं। P1 पहले R1 फिर R2, और P2 पहले R2 फिर R1 माँगता है। क्या deadlock संभव है?",
+      "options": {
+        "A": {
+          "text": "हाँ, यदि दोनों अपना पहला resource एक साथ पकड़ लें",
+          "text_hi": "हाँ, यदि दोनों अपना पहला resource एक साथ पकड़ लें",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल एक process हो तब",
+          "text_hi": "केवल एक process हो तब",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कभी नहीं",
+          "text_hi": "कभी नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नहीं",
+          "text_hi": "नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "उल्टे क्रम से चक्र बन सकता है और deadlock हो सकता है।",
+      "explanation_hi": "उल्टे क्रम से चक्र बन सकता है और deadlock हो सकता है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "कौन सी शर्त 'non-shareable' से जुड़ी है?",
+      "question_text_hi": "कौन सी शर्त 'non-shareable' से जुड़ी है?",
+      "options": {
+        "A": {
+          "text": "Preemption",
+          "text_hi": "Preemption",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Circular wait",
+          "text_hi": "Circular wait",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Hold and wait",
+          "text_hi": "Hold and wait",
+          "is_correct": false
+        }
+      },
+      "explanation": "Non-shareable का अर्थ है कि resource साझा नहीं होता, यानी mutual exclusion।",
+      "explanation_hi": "Non-shareable का अर्थ है कि resource साझा नहीं होता, यानी mutual exclusion।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "यदि process सभी resources को छोड़ देता है जब उसे अगला resource न मिले, तो कौन सी शर्त टूटती है?",
+      "question_text_hi": "यदि process सभी resources को छोड़ देता है जब उसे अगला resource न मिले, तो कौन सी शर्त टूटती है?",
+      "options": {
+        "A": {
+          "text": "No preemption",
+          "text_hi": "No preemption",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Circular wait",
+          "text_hi": "Circular wait",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Hold and wait",
+          "text_hi": "Hold and wait",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": false
+        }
+      },
+      "explanation": "Resource पकड़े रहकर इंतजार न करना hold and wait को तोड़ता है।",
+      "explanation_hi": "Resource पकड़े रहकर इंतजार न करना hold and wait को तोड़ता है।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "चार शर्तों में से कौन सी शर्त 'processes का चक्र' से जुड़ी है?",
+      "question_text_hi": "चार शर्तों में से कौन सी शर्त 'processes का चक्र' से जुड़ी है?",
+      "options": {
+        "A": {
+          "text": "No preemption",
+          "text_hi": "No preemption",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Circular wait",
+          "text_hi": "Circular wait",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Hold and wait",
+          "text_hi": "Hold and wait",
+          "is_correct": false
+        }
+      },
+      "explanation": "Circular wait चक्र की शर्त है।",
+      "explanation_hi": "Circular wait चक्र की शर्त है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "Deadlock होने के बाद सिस्टम की स्थिति के बारे में सही कथन क्या है?",
+      "question_text_hi": "Deadlock होने के बाद सिस्टम की स्थिति के बारे में सही कथन क्या है?",
+      "options": {
+        "A": {
+          "text": "वे मिट जाते हैं",
+          "text_hi": "वे मिट जाते हैं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "संबंधित processes बिना बाहरी हस्तक्षेप के आगे नहीं बढ़ सकते",
+          "text_hi": "संबंधित processes बिना बाहरी हस्तक्षेप के आगे नहीं बढ़ सकते",
+          "is_correct": true
+        },
+        "C": {
+          "text": "वे स्वयं हल हो जाते हैं",
+          "text_hi": "वे स्वयं हल हो जाते हैं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "वे तेज़ चलते हैं",
+          "text_hi": "वे तेज़ चलते हैं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Deadlock स्वयं नहीं टूटता।",
+      "explanation_hi": "Deadlock स्वयं नहीं टूटता।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "सिस्टम में 10 समान resources हैं और हर process को अधिकतम 4 resources चाहिए। अधिकतम कितने processes पर deadlock नहीं होगा?",
+      "question_text_hi": "सिस्टम में 10 समान resources हैं और हर process को अधिकतम 4 resources चाहिए। अधिकतम कितने processes पर deadlock नहीं होगा?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        }
+      },
+      "explanation": "n ≤ (R − 1)/(m − 1) = 9/3 = 3।",
+      "explanation_hi": "n ≤ (R − 1)/(m − 1) = 9/3 = 3।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "सिस्टम में 8 समान resources हैं और हर process को अधिकतम 2 resources चाहिए। अधिकतम कितने processes पर deadlock नहीं होगा?",
+      "question_text_hi": "सिस्टम में 8 समान resources हैं और हर process को अधिकतम 2 resources चाहिए। अधिकतम कितने processes पर deadlock नहीं होगा?",
+      "options": {
+        "A": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": true
+        }
+      },
+      "explanation": "n ≤ (R − 1)/(m − 1) = 7/1 = 7।",
+      "explanation_hi": "n ≤ (R − 1)/(m − 1) = 7/1 = 7।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "Deadlock से अधिक सामान्य समस्या कौन सी है जिसमें एक ही process लंबे समय तक वंचित रहता है?",
+      "question_text_hi": "Deadlock से अधिक सामान्य समस्या कौन सी है जिसमें एक ही process लंबे समय तक वंचित रहता है?",
+      "options": {
+        "A": {
+          "text": "Starvation",
+          "text_hi": "Starvation",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Thrashing",
+          "text_hi": "Thrashing",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Convoy",
+          "text_hi": "Convoy",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Fragmentation",
+          "text_hi": "Fragmentation",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह starvation है, deadlock नहीं।",
+      "explanation_hi": "यह starvation है, deadlock नहीं।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "Deadlock का प्रभाव किस पर पड़ता है?",
+      "question_text_hi": "Deadlock का प्रभाव किस पर पड़ता है?",
+      "options": {
+        "A": {
+          "text": "केवल CPU पर",
+          "text_hi": "केवल CPU पर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल संबंधित processes और संसाधनों पर",
+          "text_hi": "केवल संबंधित processes और संसाधनों पर",
+          "is_correct": true
+        },
+        "C": {
+          "text": "पूरे हार्डवेयर पर तुरंत",
+          "text_hi": "पूरे हार्डवेयर पर तुरंत",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल disk पर",
+          "text_hi": "केवल disk पर",
+          "is_correct": false
+        }
+      },
+      "explanation": "Deadlock में फँसे processes और उनके resources प्रभावित होते हैं।",
+      "explanation_hi": "Deadlock में फँसे processes और उनके resources प्रभावित होते हैं।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "Resource Allocation Graph में एक resource के दो instances हों तो उसे कैसे दर्शाते हैं?",
+      "question_text_hi": "Resource Allocation Graph में एक resource के दो instances हों तो उसे कैसे दर्शाते हैं?",
+      "options": {
+        "A": {
+          "text": "दो गोले",
+          "text_hi": "दो गोले",
+          "is_correct": false
+        },
+        "B": {
+          "text": "एक रेखा",
+          "text_hi": "एक रेखा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "डिब्बे के अंदर दो बिंदु",
+          "text_hi": "डिब्बे के अंदर दो बिंदु",
+          "is_correct": true
+        },
+        "D": {
+          "text": "दो त्रिभुज",
+          "text_hi": "दो त्रिभुज",
+          "is_correct": false
+        }
+      },
+      "explanation": "Instances को resource डिब्बे में बिंदुओं से दिखाया जाता है।",
+      "explanation_hi": "Instances को resource डिब्बे में बिंदुओं से दिखाया जाता है।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "सबसे सुरक्षित (deadlock-free) होने के लिए सिस्टम में कम से कम कितने resources हों जब 1 process और max माँग 3 है?",
+      "question_text_hi": "सबसे सुरक्षित (deadlock-free) होने के लिए सिस्टम में कम से कम कितने resources हों जब 1 process और max माँग 3 है?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        }
+      },
+      "explanation": "Deadlock-free के लिए सूत्र R ≥ n(m − 1) + 1 लगाने पर R = 1(3 − 1) + 1 = 3।",
+      "explanation_hi": "Deadlock-free के लिए सूत्र R ≥ n(m − 1) + 1 लगाने पर R = 1(3 − 1) + 1 = 3।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "3 processes हैं और प्रत्येक को अधिकतम 4 resources चाहिए। deadlock न हो इसके लिए न्यूनतम R कितना है?",
+      "question_text_hi": "3 processes हैं और प्रत्येक को अधिकतम 4 resources चाहिए। deadlock न हो इसके लिए न्यूनतम R कितना है?",
+      "options": {
+        "A": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "B": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "C": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "D": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": true
+        }
+      },
+      "explanation": "Deadlock-free के लिए सूत्र R ≥ n(m − 1) + 1 लगाने पर R = 3(4 − 1) + 1 = 10।",
+      "explanation_hi": "Deadlock-free के लिए सूत्र R ≥ n(m − 1) + 1 लगाने पर R = 3(4 − 1) + 1 = 10।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "medium",
+      "question_text": "6 processes हैं और प्रत्येक को अधिकतम 2 resources चाहिए। deadlock न हो इसके लिए न्यूनतम R कितना है?",
+      "question_text_hi": "6 processes हैं और प्रत्येक को अधिकतम 2 resources चाहिए। deadlock न हो इसके लिए न्यूनतम R कितना है?",
+      "options": {
+        "A": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "C": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": true
+        },
+        "D": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        }
+      },
+      "explanation": "Deadlock-free के लिए सूत्र R ≥ n(m − 1) + 1 लगाने पर R = 6(2 − 1) + 1 = 7।",
+      "explanation_hi": "Deadlock-free के लिए सूत्र R ≥ n(m − 1) + 1 लगाने पर R = 6(2 − 1) + 1 = 7।"
+    }
+  ]
+}

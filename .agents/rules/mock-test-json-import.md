@@ -54,6 +54,15 @@ Whenever the user drops a new Mock Test JSON in chat or into `mock_data/`, follo
    - Run `node database/import_json.mjs mock_data/<filename>.json`.
    - The importer idempotently upserts bilingual questions + options, creates/updates the assessment, links `assessment_questions`, and assigns the test to active students in `mock_test_assignments`.
 
+## 3b. Coaching / Source Tag Convention
+- `source` = the coaching institute or origin of a question/test (e.g. `Computech Coaching`, `PYQ`).
+- Questions or tests with **no** tag are the standard bank and are shown as `ExamForge Standard` in every filter. Storage note: on `assessments`/tests an empty source is stored as `NULL`; `database/import_json.mjs` writes the literal `ExamForge Standard` into `questions.source` for untagged questions. The admin questions API treats both `NULL`/blank and the literal as the same "ExamForge Standard" bucket, so either is fine.
+- Do not invent a coaching name for AI-written questions: leave `source` empty (standard) unless the user names the institute.
+- Filters (all driven by live data, no hardcoded institute names):
+  - `/practice` — Coaching / Source filter bar (assessment level)
+  - `/admin/practice-tests` — source dropdown + edit tag
+  - `/admin/questions` — source dropdown (includes `ExamForge Standard`), plus a Coaching / Source Tag field in the add/edit form (empty = standard)
+
 ## 4. Rule Evolution Policy (If JSON Deviates)
 If a newly supplied JSON introduces:
 - New keys / option shapes / extra metadata (like `last_asked_in`, `source`, new `subject_code`, or new topic hierarchy), OR

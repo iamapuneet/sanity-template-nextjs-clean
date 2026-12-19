@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 9: LRTF, HRRN, Multilevel Queue, Starvation और fork() – Easy Practice (50 प्रश्न)",
+  "slug": "os-lec-09-lrtf-hrrn-mlq-fork-easy",
+  "description": "LRTF, HRRN, Multilevel Queue, Starvation और fork() पर Easy स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "easy",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1111,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "LJF scheduling में CPU किसे पहले मिलता है?",
+      "question_text_hi": "LJF scheduling में CPU किसे पहले मिलता है?",
+      "options": {
+        "A": {
+          "text": "सबसे छोटे burst time वाले को",
+          "text_hi": "सबसे छोटे burst time वाले को",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सबसे कम priority वाले को",
+          "text_hi": "सबसे कम priority वाले को",
+          "is_correct": false
+        },
+        "C": {
+          "text": "सबसे पहले आए को",
+          "text_hi": "सबसे पहले आए को",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सबसे बड़े burst time वाले को",
+          "text_hi": "सबसे बड़े burst time वाले को",
+          "is_correct": true
+        }
+      },
+      "explanation": "LJF = Longest Job First, यानी सबसे लंबे burst time वाला पहले।",
+      "explanation_hi": "LJF = Longest Job First, यानी सबसे लंबे burst time वाला पहले।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "LRTF का पूरा नाम क्या है?",
+      "question_text_hi": "LRTF का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Longest Remaining Time First",
+          "text_hi": "Longest Remaining Time First",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Low Ready Task First",
+          "text_hi": "Low Ready Task First",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Last Run Time First",
+          "text_hi": "Last Run Time First",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Longest Response Time First",
+          "text_hi": "Longest Response Time First",
+          "is_correct": false
+        }
+      },
+      "explanation": "LRTF = Longest Remaining Time First।",
+      "explanation_hi": "LRTF = Longest Remaining Time First।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "LRTF किसका preemptive रूप है?",
+      "question_text_hi": "LRTF किसका preemptive रूप है?",
+      "options": {
+        "A": {
+          "text": "SJF का",
+          "text_hi": "SJF का",
+          "is_correct": false
+        },
+        "B": {
+          "text": "LJF का",
+          "text_hi": "LJF का",
+          "is_correct": true
+        },
+        "C": {
+          "text": "FCFS का",
+          "text_hi": "FCFS का",
+          "is_correct": false
+        },
+        "D": {
+          "text": "HRRN का",
+          "text_hi": "HRRN का",
+          "is_correct": false
+        }
+      },
+      "explanation": "LRTF, LJF का preemptive version है।",
+      "explanation_hi": "LRTF, LJF का preemptive version है।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "LJF/LRTF में किस प्रकार के processes starve हो सकते हैं?",
+      "question_text_hi": "LJF/LRTF में किस प्रकार के processes starve हो सकते हैं?",
+      "options": {
+        "A": {
+          "text": "सभी नहीं",
+          "text_hi": "सभी नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "बड़े burst time वाले",
+          "text_hi": "बड़े burst time वाले",
+          "is_correct": false
+        },
+        "C": {
+          "text": "छोटे burst time वाले",
+          "text_hi": "छोटे burst time वाले",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "बड़े jobs आते रहें तो छोटे jobs को CPU नहीं मिल पाता।",
+      "explanation_hi": "बड़े jobs आते रहें तो छोटे jobs को CPU नहीं मिल पाता।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "HRRN का पूरा नाम क्या है?",
+      "question_text_hi": "HRRN का पूरा नाम क्या है?",
+      "options": {
+        "A": {
+          "text": "Hybrid Round Robin Next",
+          "text_hi": "Hybrid Round Robin Next",
+          "is_correct": false
+        },
+        "B": {
+          "text": "High Response Rate Now",
+          "text_hi": "High Response Rate Now",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Highest Ready Run Next",
+          "text_hi": "Highest Ready Run Next",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Highest Response Ratio Next",
+          "text_hi": "Highest Response Ratio Next",
+          "is_correct": true
+        }
+      },
+      "explanation": "HRRN = Highest Response Ratio Next।",
+      "explanation_hi": "HRRN = Highest Response Ratio Next।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "Response Ratio का सूत्र क्या है?",
+      "question_text_hi": "Response Ratio का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "text": "(WT + BT)/BT",
+          "text_hi": "(WT + BT)/BT",
+          "is_correct": true
+        },
+        "B": {
+          "text": "BT/(WT + BT)",
+          "text_hi": "BT/(WT + BT)",
+          "is_correct": false
+        },
+        "C": {
+          "text": "(WT − BT)/BT",
+          "text_hi": "(WT − BT)/BT",
+          "is_correct": false
+        },
+        "D": {
+          "text": "(BT + AT)/BT",
+          "text_hi": "(BT + AT)/BT",
+          "is_correct": false
+        }
+      },
+      "explanation": "Response Ratio = (Waiting Time + Burst Time) / Burst Time।",
+      "explanation_hi": "Response Ratio = (Waiting Time + Burst Time) / Burst Time।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "HRRN में किसे पहले CPU मिलता है?",
+      "question_text_hi": "HRRN में किसे पहले CPU मिलता है?",
+      "options": {
+        "A": {
+          "text": "जिसका ratio सबसे कम हो",
+          "text_hi": "जिसका ratio सबसे कम हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जिसकी priority सबसे कम हो",
+          "text_hi": "जिसकी priority सबसे कम हो",
+          "is_correct": false
+        },
+        "C": {
+          "text": "जिसका response ratio सबसे अधिक हो",
+          "text_hi": "जिसका response ratio सबसे अधिक हो",
+          "is_correct": true
+        },
+        "D": {
+          "text": "जो सबसे पहले आया",
+          "text_hi": "जो सबसे पहले आया",
+          "is_correct": false
+        }
+      },
+      "explanation": "HRRN में उच्चतम response ratio वाला process चुना जाता है।",
+      "explanation_hi": "HRRN में उच्चतम response ratio वाला process चुना जाता है।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "HRRN किस प्रकार की scheduling है?",
+      "question_text_hi": "HRRN किस प्रकार की scheduling है?",
+      "options": {
+        "A": {
+          "text": "Time-sharing",
+          "text_hi": "Time-sharing",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Non-preemptive",
+          "text_hi": "Non-preemptive",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Preemptive",
+          "text_hi": "Preemptive",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Real-time",
+          "text_hi": "Real-time",
+          "is_correct": false
+        }
+      },
+      "explanation": "HRRN non-preemptive है; एक बार चुने जाने पर process अपना पूरा CPU burst चलाता है।",
+      "explanation_hi": "HRRN non-preemptive है; एक बार चुने जाने पर process अपना पूरा CPU burst चलाता है।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "HRRN में starvation क्यों नहीं होता?",
+      "question_text_hi": "HRRN में starvation क्यों नहीं होता?",
+      "options": {
+        "A": {
+          "text": "क्योंकि CPU तेज़ है",
+          "text_hi": "क्योंकि CPU तेज़ है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "इंतजार बढ़ने पर response ratio बढ़ता है",
+          "text_hi": "इंतजार बढ़ने पर response ratio बढ़ता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "क्योंकि preemption है",
+          "text_hi": "क्योंकि preemption है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "क्योंकि BT घटता है",
+          "text_hi": "क्योंकि BT घटता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Waiting time बढ़ने पर ratio बढ़ता जाता है, इसलिए लंबे इंतजार वाले को अंततः CPU मिल जाता है।",
+      "explanation_hi": "Waiting time बढ़ने पर ratio बढ़ता जाता है, इसलिए लंबे इंतजार वाले को अंततः CPU मिल जाता है।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "HRRN का response ratio कम से कम कितना हो सकता है?",
+      "question_text_hi": "HRRN का response ratio कम से कम कितना हो सकता है?",
+      "options": {
+        "A": {
+          "text": "−1",
+          "text_hi": "−1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": true
+        },
+        "D": {
+          "text": "0.5",
+          "text_hi": "0.5",
+          "is_correct": false
+        }
+      },
+      "explanation": "WT ≥ 0 है, इसलिए (WT + BT)/BT ≥ 1।",
+      "explanation_hi": "WT ≥ 0 है, इसलिए (WT + BT)/BT ≥ 1।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "नए आए process का waiting time शून्य हो तो उसका HRRN response ratio क्या होगा?",
+      "question_text_hi": "नए आए process का waiting time शून्य हो तो उसका HRRN response ratio क्या होगा?",
+      "options": {
+        "A": {
+          "text": "BT",
+          "text_hi": "BT",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "C": {
+          "text": "अनंत",
+          "text_hi": "अनंत",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": true
+        }
+      },
+      "explanation": "Waiting time 0 होने पर ratio = (0 + BT)/BT = 1, जो HRRN का न्यूनतम संभव मान है।",
+      "explanation_hi": "Waiting time 0 होने पर ratio = (0 + BT)/BT = 1, जो HRRN का न्यूनतम संभव मान है।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "HRRN में waiting time बढ़ने पर response ratio कैसे बदलता है?",
+      "question_text_hi": "HRRN में waiting time बढ़ने पर response ratio कैसे बदलता है?",
+      "options": {
+        "A": {
+          "text": "बढ़ता है",
+          "text_hi": "बढ़ता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "स्थिर रहता है",
+          "text_hi": "स्थिर रहता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "घटता है",
+          "text_hi": "घटता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "शून्य हो जाता है",
+          "text_hi": "शून्य हो जाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "WT बढ़ने पर अंश बढ़ता है, इसलिए ratio बढ़ता है।",
+      "explanation_hi": "WT बढ़ने पर अंश बढ़ता है, इसलिए ratio बढ़ता है।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "HRRN किन दो बातों का ध्यान रखता है?",
+      "question_text_hi": "HRRN किन दो बातों का ध्यान रखता है?",
+      "options": {
+        "A": {
+          "text": "AT और नाम",
+          "text_hi": "AT और नाम",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Waiting time और burst time",
+          "text_hi": "Waiting time और burst time",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Memory और disk",
+          "text_hi": "Memory और disk",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Priority और रंग",
+          "text_hi": "Priority और रंग",
+          "is_correct": false
+        }
+      },
+      "explanation": "Response ratio WT और BT दोनों पर निर्भर है।",
+      "explanation_hi": "Response ratio WT और BT दोनों पर निर्भर है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "Multilevel queue scheduling में ready queue कैसी होती है?",
+      "question_text_hi": "Multilevel queue scheduling में ready queue कैसी होती है?",
+      "options": {
+        "A": {
+          "text": "केवल एक",
+          "text_hi": "केवल एक",
+          "is_correct": false
+        },
+        "B": {
+          "text": "खाली",
+          "text_hi": "खाली",
+          "is_correct": false
+        },
+        "C": {
+          "text": "disk पर",
+          "text_hi": "disk पर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कई queues में बँटी हुई",
+          "text_hi": "कई queues में बँटी हुई",
+          "is_correct": true
+        }
+      },
+      "explanation": "इसमें ready queue कई अलग queues में विभाजित होती है।",
+      "explanation_hi": "इसमें ready queue कई अलग queues में विभाजित होती है।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "Multilevel queue में हर queue की क्या विशेषता हो सकती है?",
+      "question_text_hi": "Multilevel queue में हर queue की क्या विशेषता हो सकती है?",
+      "options": {
+        "A": {
+          "text": "कोई algorithm नहीं",
+          "text_hi": "कोई algorithm नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "एक ही algorithm सबके लिए",
+          "text_hi": "एक ही algorithm सबके लिए",
+          "is_correct": false
+        },
+        "C": {
+          "text": "अलग priority या प्रकार और अपना algorithm",
+          "text_hi": "अलग priority या प्रकार और अपना algorithm",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल FCFS",
+          "text_hi": "केवल FCFS",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर queue का अपना scheduling algorithm हो सकता है।",
+      "explanation_hi": "हर queue का अपना scheduling algorithm हो सकता है।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "Multilevel queue की मुख्य समस्या क्या है?",
+      "question_text_hi": "Multilevel queue की मुख्य समस्या क्या है?",
+      "options": {
+        "A": {
+          "text": "ऊँची queue हमेशा busy रहे तो नीची queue के processes starve हो सकते हैं",
+          "text_hi": "ऊँची queue हमेशा busy रहे तो नीची queue के processes starve हो सकते हैं",
+          "is_correct": true
+        },
+        "B": {
+          "text": "memory भरती है",
+          "text_hi": "memory भरती है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU बंद होता है",
+          "text_hi": "CPU बंद होता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सभी queue बंद हो जाती हैं",
+          "text_hi": "सभी queue बंद हो जाती हैं",
+          "is_correct": false
+        }
+      },
+      "explanation": "ऊँची priority की queue नीची को CPU नहीं देती।",
+      "explanation_hi": "ऊँची priority की queue नीची को CPU नहीं देती।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "CPU scheduling में 'Starvation' शब्द का क्या अर्थ है?",
+      "question_text_hi": "CPU scheduling में 'Starvation' शब्द का क्या अर्थ है?",
+      "options": {
+        "A": {
+          "text": "file का खो जाना",
+          "text_hi": "file का खो जाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU का बंद होना",
+          "text_hi": "CPU का बंद होना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "memory का भरना",
+          "text_hi": "memory का भरना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process को CPU के लिए बहुत लंबा या अनंत इंतजार",
+          "text_hi": "Process को CPU के लिए बहुत लंबा या अनंत इंतजार",
+          "is_correct": true
+        }
+      },
+      "explanation": "Starvation में process को CPU बहुत देर तक नहीं मिलता।",
+      "explanation_hi": "Starvation में process को CPU बहुत देर तक नहीं मिलता।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "Aging क्या है?",
+      "question_text_hi": "Aging क्या है?",
+      "options": {
+        "A": {
+          "text": "process मिटाना",
+          "text_hi": "process मिटाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "देर से प्रतीक्षा कर रहे process की priority बढ़ाना",
+          "text_hi": "देर से प्रतीक्षा कर रहे process की priority बढ़ाना",
+          "is_correct": true
+        },
+        "C": {
+          "text": "CPU बंद करना",
+          "text_hi": "CPU बंद करना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "priority घटाना",
+          "text_hi": "priority घटाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Aging से starvation की समस्या का समाधान होता है।",
+      "explanation_hi": "Aging से starvation की समस्या का समाधान होता है।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "Non-preemptive SJF में कौन सी समस्या हो सकती है?",
+      "question_text_hi": "Non-preemptive SJF में कौन सी समस्या हो सकती है?",
+      "options": {
+        "A": {
+          "text": "लंबे jobs में starvation",
+          "text_hi": "लंबे jobs में starvation",
+          "is_correct": true
+        },
+        "B": {
+          "text": "सभी processes में deadlock",
+          "text_hi": "सभी processes में deadlock",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU बंद होना",
+          "text_hi": "CPU बंद होना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई समस्या नहीं",
+          "text_hi": "कोई समस्या नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "SJF में छोटे jobs आते रहने पर लंबे jobs को CPU नहीं मिल पाता, यानी starvation हो सकता है।",
+      "explanation_hi": "SJF में छोटे jobs आते रहने पर लंबे jobs को CPU नहीं मिल पाता, यानी starvation हो सकता है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "SRTF (preemptive SJF) में किस प्रकार के processes के भूखे रह जाने की आशंका है?",
+      "question_text_hi": "SRTF (preemptive SJF) में किस प्रकार के processes के भूखे रह जाने की आशंका है?",
+      "options": {
+        "A": {
+          "text": "छोटे remaining time वाले",
+          "text_hi": "छोटे remaining time वाले",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सभी नहीं",
+          "text_hi": "सभी नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "लंबे remaining time वाले",
+          "text_hi": "लंबे remaining time वाले",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "छोटे remaining time वाले processes आते रहने पर लंबे processes को CPU नहीं मिल पाता।",
+      "explanation_hi": "छोटे remaining time वाले processes आते रहने पर लंबे processes को CPU नहीं मिल पाता।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "Priority scheduling में starvation किस प्रकार के processes के साथ होता है?",
+      "question_text_hi": "Priority scheduling में starvation किस प्रकार के processes के साथ होता है?",
+      "options": {
+        "A": {
+          "text": "सभी समान",
+          "text_hi": "सभी समान",
+          "is_correct": false
+        },
+        "B": {
+          "text": "अधिक priority वाले",
+          "text_hi": "अधिक priority वाले",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कम priority वाले",
+          "text_hi": "कम priority वाले",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "उच्च priority processes के आते रहने से कम priority वाले processes को CPU नहीं मिल पाता।",
+      "explanation_hi": "उच्च priority processes के आते रहने से कम priority वाले processes को CPU नहीं मिल पाता।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "FCFS scheduling में starvation की स्थिति के बारे में सही कथन कौन सा है?",
+      "question_text_hi": "FCFS scheduling में starvation की स्थिति के बारे में सही कथन कौन सा है?",
+      "options": {
+        "A": {
+          "text": "हमेशा होता है",
+          "text_hi": "हमेशा होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल बड़े process में",
+          "text_hi": "केवल बड़े process में",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल छोटे process में",
+          "text_hi": "केवल छोटे process में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नहीं होता, हर process को क्रम से बारी मिलती है",
+          "text_hi": "नहीं होता, हर process को क्रम से बारी मिलती है",
+          "is_correct": true
+        }
+      },
+      "explanation": "FCFS में हर process को अपने आने के क्रम से CPU मिलता है, इसलिए starvation नहीं होता।",
+      "explanation_hi": "FCFS में हर process को अपने आने के क्रम से CPU मिलता है, इसलिए starvation नहीं होता।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "Round Robin में starvation के बारे में सही कथन कौन सा है?",
+      "question_text_hi": "Round Robin में starvation के बारे में सही कथन कौन सा है?",
+      "options": {
+        "A": {
+          "text": "हमेशा होता है",
+          "text_hi": "हमेशा होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नहीं होता, सभी को बारी-बारी से quantum मिलता है",
+          "text_hi": "नहीं होता, सभी को बारी-बारी से quantum मिलता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल बड़े process में",
+          "text_hi": "केवल बड़े process में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल छोटे process में",
+          "text_hi": "केवल छोटे process में",
+          "is_correct": false
+        }
+      },
+      "explanation": "RR में हर process को बारी-बारी से time quantum मिलता है, इसलिए starvation नहीं होता।",
+      "explanation_hi": "RR में हर process को बारी-बारी से time quantum मिलता है, इसलिए starvation नहीं होता।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "FCFS की कौन सी समस्या प्रसिद्ध है?",
+      "question_text_hi": "FCFS की कौन सी समस्या प्रसिद्ध है?",
+      "options": {
+        "A": {
+          "text": "Convoy effect",
+          "text_hi": "Convoy effect",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Starvation",
+          "text_hi": "Starvation",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Deadlock",
+          "text_hi": "Deadlock",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Thrashing",
+          "text_hi": "Thrashing",
+          "is_correct": false
+        }
+      },
+      "explanation": "FCFS में convoy effect होता है, starvation नहीं।",
+      "explanation_hi": "FCFS में convoy effect होता है, starvation नहीं।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "User mode में क्या चलता है?",
+      "question_text_hi": "User mode में क्या चलता है?",
+      "options": {
+        "A": {
+          "text": "आम प्रोग्राम (सीमित एक्सेस)",
+          "text_hi": "आम प्रोग्राम (सीमित एक्सेस)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "हार्डवेयर driver केवल",
+          "text_hi": "हार्डवेयर driver केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "OS का kernel",
+          "text_hi": "OS का kernel",
+          "is_correct": false
+        },
+        "D": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        }
+      },
+      "explanation": "User mode में सामान्य application programs सीमित अधिकारों के साथ चलते हैं।",
+      "explanation_hi": "User mode में सामान्य application programs सीमित अधिकारों के साथ चलते हैं।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "Kernel mode में क्या चलता है?",
+      "question_text_hi": "Kernel mode में क्या चलता है?",
+      "options": {
+        "A": {
+          "text": "केवल browser",
+          "text_hi": "केवल browser",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल game",
+          "text_hi": "केवल game",
+          "is_correct": false
+        },
+        "C": {
+          "text": "OS (पूरे हार्डवेयर एक्सेस के साथ)",
+          "text_hi": "OS (पूरे हार्डवेयर एक्सेस के साथ)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "आम प्रोग्राम केवल",
+          "text_hi": "आम प्रोग्राम केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "Kernel mode में OS का कोड चलता है, जिसे हार्डवेयर का पूरा एक्सेस होता है।",
+      "explanation_hi": "Kernel mode में OS का कोड चलता है, जिसे हार्डवेयर का पूरा एक्सेस होता है।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "Privileged instructions कहाँ चलती हैं?",
+      "question_text_hi": "Privileged instructions कहाँ चलती हैं?",
+      "options": {
+        "A": {
+          "text": "दोनों में",
+          "text_hi": "दोनों में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल kernel mode में",
+          "text_hi": "केवल kernel mode में",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कहीं नहीं",
+          "text_hi": "कहीं नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल user mode में",
+          "text_hi": "केवल user mode में",
+          "is_correct": false
+        }
+      },
+      "explanation": "Privileged instructions केवल kernel mode में चलने की अनुमति होती है।",
+      "explanation_hi": "Privileged instructions केवल kernel mode में चलने की अनुमति होती है।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "User program को हार्डवेयर चाहिए तो वह क्या करता है?",
+      "question_text_hi": "User program को हार्डवेयर चाहिए तो वह क्या करता है?",
+      "options": {
+        "A": {
+          "text": "OS बंद करता है",
+          "text_hi": "OS बंद करता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सीधे हार्डवेयर छूता है",
+          "text_hi": "सीधे हार्डवेयर छूता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "BIOS चलाता है",
+          "text_hi": "BIOS चलाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "System call करता है",
+          "text_hi": "System call करता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "System call से user mode से kernel mode में जाकर OS सेवा लेता है।",
+      "explanation_hi": "System call से user mode से kernel mode में जाकर OS सेवा लेता है।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "System call के बाद CPU किस मोड में जाता है?",
+      "question_text_hi": "System call के बाद CPU किस मोड में जाता है?",
+      "options": {
+        "A": {
+          "text": "Kernel mode में",
+          "text_hi": "Kernel mode में",
+          "is_correct": true
+        },
+        "B": {
+          "text": "User mode में ही रहता है",
+          "text_hi": "User mode में ही रहता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Safe mode में",
+          "text_hi": "Safe mode में",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बंद हो जाता है",
+          "text_hi": "बंद हो जाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "System call से mode user से kernel में बदलता है।",
+      "explanation_hi": "System call से mode user से kernel में बदलता है।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "fork() system call क्या बनाता है?",
+      "question_text_hi": "fork() system call क्या बनाता है?",
+      "options": {
+        "A": {
+          "text": "नई फाइल",
+          "text_hi": "नई फाइल",
+          "is_correct": false
+        },
+        "B": {
+          "text": "नया disk",
+          "text_hi": "नया disk",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नया OS",
+          "text_hi": "नया OS",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नया child process",
+          "text_hi": "नया child process",
+          "is_correct": true
+        }
+      },
+      "explanation": "fork() एक नया child process बनाता है जो parent की प्रति होता है।",
+      "explanation_hi": "fork() एक नया child process बनाता है जो parent की प्रति होता है।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "fork() के सफल होने पर child को क्या return मिलता है?",
+      "question_text_hi": "fork() के सफल होने पर child को क्या return मिलता है?",
+      "options": {
+        "A": {
+          "text": "−1",
+          "text_hi": "−1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": true
+        },
+        "C": {
+          "text": "child का PID",
+          "text_hi": "child का PID",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        }
+      },
+      "explanation": "child process को fork() से 0 मिलता है।",
+      "explanation_hi": "child process को fork() से 0 मिलता है।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "fork() के सफल होने पर parent को क्या return मिलता है?",
+      "question_text_hi": "fork() के सफल होने पर parent को क्या return मिलता है?",
+      "options": {
+        "A": {
+          "text": "parent का PID",
+          "text_hi": "parent का PID",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Child का PID",
+          "text_hi": "Child का PID",
+          "is_correct": true
+        },
+        "D": {
+          "text": "−1",
+          "text_hi": "−1",
+          "is_correct": false
+        }
+      },
+      "explanation": "Parent को नए child का PID मिलता है।",
+      "explanation_hi": "Parent को नए child का PID मिलता है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "fork() के विफल होने पर क्या return होता है?",
+      "question_text_hi": "fork() के विफल होने पर क्या return होता है?",
+      "options": {
+        "A": {
+          "text": "PID",
+          "text_hi": "PID",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "D": {
+          "text": "−1",
+          "text_hi": "−1",
+          "is_correct": true
+        }
+      },
+      "explanation": "fork() विफल होने पर −1 लौटाता है।",
+      "explanation_hi": "fork() विफल होने पर −1 लौटाता है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "fork() के बाद का कोड कौन चलाता है?",
+      "question_text_hi": "fork() के बाद का कोड कौन चलाता है?",
+      "options": {
+        "A": {
+          "text": "केवल child",
+          "text_hi": "केवल child",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Parent और child दोनों",
+          "text_hi": "Parent और child दोनों",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल parent",
+          "text_hi": "केवल parent",
+          "is_correct": false
+        }
+      },
+      "explanation": "दोनों processes fork() के बाद का कोड चलाते हैं।",
+      "explanation_hi": "दोनों processes fork() के बाद का कोड चलाते हैं।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "लगातार 1 fork() के बाद कुल कितने processes होते हैं (parent सहित)?",
+      "question_text_hi": "लगातार 1 fork() के बाद कुल कितने processes होते हैं (parent सहित)?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": true
+        },
+        "B": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "एक fork() से मूल process और उसका एक child मिलाकर कुल 2^1 = 2 processes हो जाते हैं।",
+      "explanation_hi": "एक fork() से मूल process और उसका एक child मिलाकर कुल 2^1 = 2 processes हो जाते हैं।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "लगातार 2 fork() के बाद कुल कितने processes होते हैं?",
+      "question_text_hi": "लगातार 2 fork() के बाद कुल कितने processes होते हैं?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "दो लगातार fork() से हर बार processes की संख्या दोगुनी होती है, यानी 2^2 = 4 processes।",
+      "explanation_hi": "दो लगातार fork() से हर बार processes की संख्या दोगुनी होती है, यानी 2^2 = 4 processes।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "लगातार 3 fork() के बाद कुल कितने processes होते हैं?",
+      "question_text_hi": "लगातार 3 fork() के बाद कुल कितने processes होते हैं?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": true
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        }
+      },
+      "explanation": "तीन लगातार fork() से हर बार processes दोगुने होते हैं, यानी 2^3 = 8 processes।",
+      "explanation_hi": "तीन लगातार fork() से हर बार processes दोगुने होते हैं, यानी 2^3 = 8 processes।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "लगातार n fork() के बाद कुल processes का सूत्र क्या है?",
+      "question_text_hi": "लगातार n fork() के बाद कुल processes का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "text": "2n",
+          "text_hi": "2n",
+          "is_correct": false
+        },
+        "B": {
+          "text": "n^2",
+          "text_hi": "n^2",
+          "is_correct": false
+        },
+        "C": {
+          "text": "n + 1",
+          "text_hi": "n + 1",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2^n",
+          "text_hi": "2^n",
+          "is_correct": true
+        }
+      },
+      "explanation": "हर fork() प्रत्येक मौजूदा process को दोगुना कर देता है, इसलिए कुल 2^n।",
+      "explanation_hi": "हर fork() प्रत्येक मौजूदा process को दोगुना कर देता है, इसलिए कुल 2^n।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "लगातार n fork() के बाद child processes (parent के अलावा) की संख्या क्या है?",
+      "question_text_hi": "लगातार n fork() के बाद child processes (parent के अलावा) की संख्या क्या है?",
+      "options": {
+        "A": {
+          "text": "2n",
+          "text_hi": "2n",
+          "is_correct": false
+        },
+        "B": {
+          "text": "n",
+          "text_hi": "n",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2^n − 1",
+          "text_hi": "2^n − 1",
+          "is_correct": true
+        },
+        "D": {
+          "text": "2^n",
+          "text_hi": "2^n",
+          "is_correct": false
+        }
+      },
+      "explanation": "कुल 2^n में से मूल parent हटाने पर 2^n − 1 child।",
+      "explanation_hi": "कुल 2^n में से मूल parent हटाने पर 2^n − 1 child।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "3 fork() के बाद 'Hello' print कितनी बार होगा?",
+      "question_text_hi": "3 fork() के बाद 'Hello' print कितनी बार होगा?",
+      "options": {
+        "A": {
+          "text": "8 बार",
+          "text_hi": "8 बार",
+          "is_correct": true
+        },
+        "B": {
+          "text": "4 बार",
+          "text_hi": "4 बार",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3 बार",
+          "text_hi": "3 बार",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6 बार",
+          "text_hi": "6 बार",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर process Hello छापेगा और कुल 8 processes हैं।",
+      "explanation_hi": "हर process Hello छापेगा और कुल 8 processes हैं।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "n बार चलने वाले for loop में fork() हो तो कितने नए child बनते हैं?",
+      "question_text_hi": "n बार चलने वाले for loop में fork() हो तो कितने नए child बनते हैं?",
+      "options": {
+        "A": {
+          "text": "2n",
+          "text_hi": "2n",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2^n",
+          "text_hi": "2^n",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2^n − 1",
+          "text_hi": "2^n − 1",
+          "is_correct": true
+        },
+        "D": {
+          "text": "n",
+          "text_hi": "n",
+          "is_correct": false
+        }
+      },
+      "explanation": "Loop में fork() लगातार fork() जैसा ही प्रभाव देता है।",
+      "explanation_hi": "Loop में fork() लगातार fork() जैसा ही प्रभाव देता है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "System call का उदाहरण कौन सा है?",
+      "question_text_hi": "System call का उदाहरण कौन सा है?",
+      "options": {
+        "A": {
+          "text": "fork()",
+          "text_hi": "fork()",
+          "is_correct": true
+        },
+        "B": {
+          "text": "comment",
+          "text_hi": "comment",
+          "is_correct": false
+        },
+        "C": {
+          "text": "variable declaration",
+          "text_hi": "variable declaration",
+          "is_correct": false
+        },
+        "D": {
+          "text": "printf formatting",
+          "text_hi": "printf formatting",
+          "is_correct": false
+        }
+      },
+      "explanation": "fork() एक process बनाने वाला system call है।",
+      "explanation_hi": "fork() एक process बनाने वाला system call है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "Mode bit किसके बीच अंतर बताता है?",
+      "question_text_hi": "Mode bit किसके बीच अंतर बताता है?",
+      "options": {
+        "A": {
+          "text": "AT और BT",
+          "text_hi": "AT और BT",
+          "is_correct": false
+        },
+        "B": {
+          "text": "User mode और kernel mode",
+          "text_hi": "User mode और kernel mode",
+          "is_correct": true
+        },
+        "C": {
+          "text": "ON और OFF पावर",
+          "text_hi": "ON और OFF पावर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "RAM और ROM",
+          "text_hi": "RAM और ROM",
+          "is_correct": false
+        }
+      },
+      "explanation": "Mode bit से हार्डवेयर पहचानता है कि कोड user mode में चल रहा है या kernel mode में।",
+      "explanation_hi": "Mode bit से हार्डवेयर पहचानता है कि कोड user mode में चल रहा है या kernel mode में।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "I/O instructions सामान्यतः कैसी होती हैं?",
+      "question_text_hi": "I/O instructions सामान्यतः कैसी होती हैं?",
+      "options": {
+        "A": {
+          "text": "मना की गई",
+          "text_hi": "मना की गई",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Unprivileged",
+          "text_hi": "Unprivileged",
+          "is_correct": false
+        },
+        "C": {
+          "text": "अमान्य",
+          "text_hi": "अमान्य",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Privileged",
+          "text_hi": "Privileged",
+          "is_correct": true
+        }
+      },
+      "explanation": "I/O निर्देश privileged होते हैं और user mode में सीधे नहीं चलते।",
+      "explanation_hi": "I/O निर्देश privileged होते हैं और user mode में सीधे नहीं चलते।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "User mode में कोई privileged instruction चलाने पर क्या होता है?",
+      "question_text_hi": "User mode में कोई privileged instruction चलाने पर क्या होता है?",
+      "options": {
+        "A": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Trap (अपवाद) होकर OS को नियंत्रण मिलता है",
+          "text_hi": "Trap (अपवाद) होकर OS को नियंत्रण मिलता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "वह सफल चलती है",
+          "text_hi": "वह सफल चलती है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कंप्यूटर बंद",
+          "text_hi": "कंप्यूटर बंद",
+          "is_correct": false
+        }
+      },
+      "explanation": "अनधिकृत निर्देश पर हार्डवेयर trap पैदा करता है।",
+      "explanation_hi": "अनधिकृत निर्देश पर हार्डवेयर trap पैदा करता है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "परीक्षा में fork() से जुड़ा कौन सा प्रश्न बार-बार आता है?",
+      "question_text_hi": "परीक्षा में fork() से जुड़ा कौन सा प्रश्न बार-बार आता है?",
+      "options": {
+        "A": {
+          "text": "fork() का रंग",
+          "text_hi": "fork() का रंग",
+          "is_correct": false
+        },
+        "B": {
+          "text": "BIOS का नाम",
+          "text_hi": "BIOS का नाम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कुल processes की गिनती",
+          "text_hi": "कुल processes की गिनती",
+          "is_correct": true
+        },
+        "D": {
+          "text": "फाइल का आकार",
+          "text_hi": "फाइल का आकार",
+          "is_correct": false
+        }
+      },
+      "explanation": "fork() की गिनती वाले सवाल बहुत बार पूछे जाते हैं।",
+      "explanation_hi": "fork() की गिनती वाले सवाल बहुत बार पूछे जाते हैं।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "HRRN में पहली बार चुने जाते समय सबसे अधिक ratio वाला process कैसे तय होता है?",
+      "question_text_hi": "HRRN में पहली बार चुने जाते समय सबसे अधिक ratio वाला process कैसे तय होता है?",
+      "options": {
+        "A": {
+          "text": "PID से",
+          "text_hi": "PID से",
+          "is_correct": false
+        },
+        "B": {
+          "text": "AT से",
+          "text_hi": "AT से",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नाम से",
+          "text_hi": "नाम से",
+          "is_correct": false
+        },
+        "D": {
+          "text": "(WT + BT)/BT की तुलना से",
+          "text_hi": "(WT + BT)/BT की तुलना से",
+          "is_correct": true
+        }
+      },
+      "explanation": "हर बार सभी ready processes के ratio की तुलना कर सबसे बड़ा चुना जाता है।",
+      "explanation_hi": "हर बार सभी ready processes के ratio की तुलना कर सबसे बड़ा चुना जाता है।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "LJF में दो processes का BT बराबर हो तो किसे चुनते हैं?",
+      "question_text_hi": "LJF में दो processes का BT बराबर हो तो किसे चुनते हैं?",
+      "options": {
+        "A": {
+          "text": "जो पहले आया",
+          "text_hi": "जो पहले आया",
+          "is_correct": true
+        },
+        "B": {
+          "text": "जिसकी priority कम",
+          "text_hi": "जिसकी priority कम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "जो बाद में आया",
+          "text_hi": "जो बाद में आया",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जिसका PID बड़ा",
+          "text_hi": "जिसका PID बड़ा",
+          "is_correct": false
+        }
+      },
+      "explanation": "BT बराबर होने पर tie-break के लिए arrival time देखा जाता है।",
+      "explanation_hi": "BT बराबर होने पर tie-break के लिए arrival time देखा जाता है।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "fork() से बना child process किसकी कॉपी होता है?",
+      "question_text_hi": "fork() से बना child process किसकी कॉपी होता है?",
+      "options": {
+        "A": {
+          "text": "Parent की",
+          "text_hi": "Parent की",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Disk की",
+          "text_hi": "Disk की",
+          "is_correct": false
+        },
+        "C": {
+          "text": "File की",
+          "text_hi": "File की",
+          "is_correct": false
+        },
+        "D": {
+          "text": "BIOS की",
+          "text_hi": "BIOS की",
+          "is_correct": false
+        }
+      },
+      "explanation": "child, parent के code, data आदि की प्रति होता है।",
+      "explanation_hi": "child, parent के code, data आदि की प्रति होता है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1111,
+      "difficulty": "easy",
+      "question_text": "Multilevel queue का एक सामान्य उदाहरण कौन सा है?",
+      "question_text_hi": "Multilevel queue का एक सामान्य उदाहरण कौन सा है?",
+      "options": {
+        "A": {
+          "text": "कोई queue नहीं",
+          "text_hi": "कोई queue नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल एक queue",
+          "text_hi": "केवल एक queue",
+          "is_correct": false
+        },
+        "C": {
+          "text": "System, interactive और batch queues",
+          "text_hi": "System, interactive और batch queues",
+          "is_correct": true
+        },
+        "D": {
+          "text": "केवल disk queue",
+          "text_hi": "केवल disk queue",
+          "is_correct": false
+        }
+      },
+      "explanation": "प्रकार के आधार पर processes को अलग-अलग queues में रखा जाता है।",
+      "explanation_hi": "प्रकार के आधार पर processes को अलग-अलग queues में रखा जाता है।"
+    }
+  ]
+}

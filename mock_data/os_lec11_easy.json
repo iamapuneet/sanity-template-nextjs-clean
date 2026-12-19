@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 11: Semaphore, Zombie, Orphan और Daemon Process – Easy Practice (50 प्रश्न)",
+  "slug": "os-lec-11-semaphore-zombie-orphan-easy",
+  "description": "Semaphore, Zombie, Orphan और Daemon Process पर Easy स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "easy",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1113,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Semaphore क्या है?",
+      "question_text_hi": "Semaphore क्या है?",
+      "options": {
+        "A": {
+          "text": "एक integer variable जिसे केवल दो atomic operations से बदला जाता है",
+          "text_hi": "एक integer variable जिसे केवल दो atomic operations से बदला जाता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "एक नेटवर्क",
+          "text_hi": "एक नेटवर्क",
+          "is_correct": false
+        },
+        "C": {
+          "text": "एक फाइल",
+          "text_hi": "एक फाइल",
+          "is_correct": false
+        },
+        "D": {
+          "text": "एक हार्डवेयर",
+          "text_hi": "एक हार्डवेयर",
+          "is_correct": false
+        }
+      },
+      "explanation": "Semaphore एक integer variable है जिसे wait और signal जैसे atomic operations से ही बदला जाता है।",
+      "explanation_hi": "Semaphore एक integer variable है जिसे wait और signal जैसे atomic operations से ही बदला जाता है।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Semaphore के दो atomic operations कौन से हैं?",
+      "question_text_hi": "Semaphore के दो atomic operations कौन से हैं?",
+      "options": {
+        "A": {
+          "text": "read और write",
+          "text_hi": "read और write",
+          "is_correct": false
+        },
+        "B": {
+          "text": "wait(S) और signal(S)",
+          "text_hi": "wait(S) और signal(S)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "fork और exec",
+          "text_hi": "fork और exec",
+          "is_correct": false
+        },
+        "D": {
+          "text": "open और close",
+          "text_hi": "open और close",
+          "is_correct": false
+        }
+      },
+      "explanation": "Semaphore पर केवल wait (P) और signal (V) operations होते हैं।",
+      "explanation_hi": "Semaphore पर केवल wait (P) और signal (V) operations होते हैं।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "wait(S) operation को और किस नाम से जाना जाता है?",
+      "question_text_hi": "wait(S) operation को और किस नाम से जाना जाता है?",
+      "options": {
+        "A": {
+          "text": "V operation",
+          "text_hi": "V operation",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Q operation",
+          "text_hi": "Q operation",
+          "is_correct": false
+        },
+        "C": {
+          "text": "P operation",
+          "text_hi": "P operation",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Z operation",
+          "text_hi": "Z operation",
+          "is_correct": false
+        }
+      },
+      "explanation": "wait(S) को P (Proberen) operation कहते हैं।",
+      "explanation_hi": "wait(S) को P (Proberen) operation कहते हैं।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "signal(S) operation को और किस नाम से जाना जाता है?",
+      "question_text_hi": "signal(S) operation को और किस नाम से जाना जाता है?",
+      "options": {
+        "A": {
+          "text": "Z operation",
+          "text_hi": "Z operation",
+          "is_correct": false
+        },
+        "B": {
+          "text": "P operation",
+          "text_hi": "P operation",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Q operation",
+          "text_hi": "Q operation",
+          "is_correct": false
+        },
+        "D": {
+          "text": "V operation",
+          "text_hi": "V operation",
+          "is_correct": true
+        }
+      },
+      "explanation": "signal(S) को V (Verhogen) operation कहते हैं।",
+      "explanation_hi": "signal(S) को V (Verhogen) operation कहते हैं।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "wait(S) का काम क्या है?",
+      "question_text_hi": "wait(S) का काम क्या है?",
+      "options": {
+        "A": {
+          "text": "process मिटाना",
+          "text_hi": "process मिटाना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "S = 0 करना",
+          "text_hi": "S = 0 करना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "S = S + 1",
+          "text_hi": "S = S + 1",
+          "is_correct": false
+        },
+        "D": {
+          "text": "जब तक S ≤ 0 इंतजार करना, फिर S = S − 1",
+          "text_hi": "जब तक S ≤ 0 इंतजार करना, फिर S = S − 1",
+          "is_correct": true
+        }
+      },
+      "explanation": "wait में S > 0 होने तक रुका जाता है और फिर S को 1 घटाया जाता है।",
+      "explanation_hi": "wait में S > 0 होने तक रुका जाता है और फिर S को 1 घटाया जाता है।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "signal(S) का काम क्या है?",
+      "question_text_hi": "signal(S) का काम क्या है?",
+      "options": {
+        "A": {
+          "text": "S = S − 1",
+          "text_hi": "S = S − 1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "S = 0",
+          "text_hi": "S = 0",
+          "is_correct": false
+        },
+        "C": {
+          "text": "S = S + 1",
+          "text_hi": "S = S + 1",
+          "is_correct": true
+        },
+        "D": {
+          "text": "S को मिटाना",
+          "text_hi": "S को मिटाना",
+          "is_correct": false
+        }
+      },
+      "explanation": "signal(S) semaphore का मान 1 बढ़ाता है।",
+      "explanation_hi": "signal(S) semaphore का मान 1 बढ़ाता है।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Atomic operation का अर्थ क्या है?",
+      "question_text_hi": "Atomic operation का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "Operation बीच में रुकता नहीं",
+          "text_hi": "Operation बीच में रुकता नहीं",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Operation बहुत धीमा होता है",
+          "text_hi": "Operation बहुत धीमा होता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Operation disk पर चलता है",
+          "text_hi": "Operation disk पर चलता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Operation केवल एक बार चलता है",
+          "text_hi": "Operation केवल एक बार चलता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Atomic का अर्थ है कि operation अविभाज्य है और बीच में बाधित नहीं होता।",
+      "explanation_hi": "Atomic का अर्थ है कि operation अविभाज्य है और बीच में बाधित नहीं होता।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Binary semaphore का मान क्या हो सकता है?",
+      "question_text_hi": "Binary semaphore का मान क्या हो सकता है?",
+      "options": {
+        "A": {
+          "text": "केवल 2",
+          "text_hi": "केवल 2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल 0 या 1",
+          "text_hi": "केवल 0 या 1",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कोई भी पूर्णांक",
+          "text_hi": "कोई भी पूर्णांक",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल ऋणात्मक",
+          "text_hi": "केवल ऋणात्मक",
+          "is_correct": false
+        }
+      },
+      "explanation": "Binary semaphore का मान केवल 0 या 1 होता है।",
+      "explanation_hi": "Binary semaphore का मान केवल 0 या 1 होता है।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Binary semaphore का उपयोग किस लिए होता है?",
+      "question_text_hi": "Binary semaphore का उपयोग किस लिए होता है?",
+      "options": {
+        "A": {
+          "text": "दो प्रोग्राम जोड़ने के लिए",
+          "text_hi": "दो प्रोग्राम जोड़ने के लिए",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Mutual exclusion के लिए",
+          "text_hi": "Mutual exclusion के लिए",
+          "is_correct": true
+        },
+        "C": {
+          "text": "memory बढ़ाने के लिए",
+          "text_hi": "memory बढ़ाने के लिए",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU तेज़ करने के लिए",
+          "text_hi": "CPU तेज़ करने के लिए",
+          "is_correct": false
+        }
+      },
+      "explanation": "Binary semaphore से critical section में एक समय में एक process रखा जाता है।",
+      "explanation_hi": "Binary semaphore से critical section में एक समय में एक process रखा जाता है।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Mutual exclusion के लिए binary semaphore का प्रारंभिक मान क्या रखा जाता है?",
+      "question_text_hi": "Mutual exclusion के लिए binary semaphore का प्रारंभिक मान क्या रखा जाता है?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": true
+        },
+        "D": {
+          "text": "−1",
+          "text_hi": "−1",
+          "is_correct": false
+        }
+      },
+      "explanation": "Initial value 1 होने पर पहला process wait करके अंदर जा सकता है।",
+      "explanation_hi": "Initial value 1 होने पर पहला process wait करके अंदर जा सकता है।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Counting semaphore का मान क्या हो सकता है?",
+      "question_text_hi": "Counting semaphore का मान क्या हो सकता है?",
+      "options": {
+        "A": {
+          "text": "केवल 0 या 1",
+          "text_hi": "केवल 0 या 1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल 10",
+          "text_hi": "केवल 10",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल ऋणात्मक",
+          "text_hi": "केवल ऋणात्मक",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई भी ≥ 0 पूर्णांक",
+          "text_hi": "कोई भी ≥ 0 पूर्णांक",
+          "is_correct": true
+        }
+      },
+      "explanation": "Counting semaphore का मान उपलब्ध resource instances की संख्या दर्शाता है।",
+      "explanation_hi": "Counting semaphore का मान उपलब्ध resource instances की संख्या दर्शाता है।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Counting semaphore का मान क्या दर्शाता है?",
+      "question_text_hi": "Counting semaphore का मान क्या दर्शाता है?",
+      "options": {
+        "A": {
+          "text": "उपलब्ध resource instances की संख्या",
+          "text_hi": "उपलब्ध resource instances की संख्या",
+          "is_correct": true
+        },
+        "B": {
+          "text": "process की उम्र",
+          "text_hi": "process की उम्र",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU की गति",
+          "text_hi": "CPU की गति",
+          "is_correct": false
+        },
+        "D": {
+          "text": "memory का आकार",
+          "text_hi": "memory का आकार",
+          "is_correct": false
+        }
+      },
+      "explanation": "मान बताता है कि अभी कितने instances उपलब्ध हैं।",
+      "explanation_hi": "मान बताता है कि अभी कितने instances उपलब्ध हैं।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Counting semaphore का initial value कितना रखा जाता है?",
+      "question_text_hi": "Counting semaphore का initial value कितना रखा जाता है?",
+      "options": {
+        "A": {
+          "text": "हमेशा 10",
+          "text_hi": "हमेशा 10",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हमेशा 1",
+          "text_hi": "हमेशा 1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Resource instances की संख्या के बराबर",
+          "text_hi": "Resource instances की संख्या के बराबर",
+          "is_correct": true
+        },
+        "D": {
+          "text": "हमेशा 0",
+          "text_hi": "हमेशा 0",
+          "is_correct": false
+        }
+      },
+      "explanation": "Instances जितने हों, initial value उतनी रखी जाती है।",
+      "explanation_hi": "Instances जितने हों, initial value उतनी रखी जाती है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Critical section से पहले कौन सा operation लगाया जाता है?",
+      "question_text_hi": "Critical section से पहले कौन सा operation लगाया जाता है?",
+      "options": {
+        "A": {
+          "text": "wait()",
+          "text_hi": "wait()",
+          "is_correct": true
+        },
+        "B": {
+          "text": "exit()",
+          "text_hi": "exit()",
+          "is_correct": false
+        },
+        "C": {
+          "text": "signal()",
+          "text_hi": "signal()",
+          "is_correct": false
+        },
+        "D": {
+          "text": "fork()",
+          "text_hi": "fork()",
+          "is_correct": false
+        }
+      },
+      "explanation": "प्रवेश से पहले wait() और निकलने के बाद signal() लगाया जाता है।",
+      "explanation_hi": "प्रवेश से पहले wait() और निकलने के बाद signal() लगाया जाता है।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Critical section के बाद कौन सा operation लगाया जाता है?",
+      "question_text_hi": "Critical section के बाद कौन सा operation लगाया जाता है?",
+      "options": {
+        "A": {
+          "text": "fork()",
+          "text_hi": "fork()",
+          "is_correct": false
+        },
+        "B": {
+          "text": "exec()",
+          "text_hi": "exec()",
+          "is_correct": false
+        },
+        "C": {
+          "text": "wait()",
+          "text_hi": "wait()",
+          "is_correct": false
+        },
+        "D": {
+          "text": "signal()",
+          "text_hi": "signal()",
+          "is_correct": true
+        }
+      },
+      "explanation": "Critical section छोड़ने पर signal() से semaphore का मान बढ़ाकर अगले process को अवसर दिया जाता है।",
+      "explanation_hi": "Critical section छोड़ने पर signal() से semaphore का मान बढ़ाकर अगले process को अवसर दिया जाता है।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Mutex किस प्रकार की व्यवस्था है?",
+      "question_text_hi": "Mutex किस प्रकार की व्यवस्था है?",
+      "options": {
+        "A": {
+          "text": "Scheduling mechanism",
+          "text_hi": "Scheduling mechanism",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Locking mechanism",
+          "text_hi": "Locking mechanism",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Signalling mechanism",
+          "text_hi": "Signalling mechanism",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Paging mechanism",
+          "text_hi": "Paging mechanism",
+          "is_correct": false
+        }
+      },
+      "explanation": "Mutex एक locking mechanism है।",
+      "explanation_hi": "Mutex एक locking mechanism है।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Semaphore किस प्रकार की व्यवस्था है?",
+      "question_text_hi": "Semaphore किस प्रकार की व्यवस्था है?",
+      "options": {
+        "A": {
+          "text": "Memory mechanism",
+          "text_hi": "Memory mechanism",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Locking mechanism केवल",
+          "text_hi": "Locking mechanism केवल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Paging mechanism",
+          "text_hi": "Paging mechanism",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Signalling mechanism",
+          "text_hi": "Signalling mechanism",
+          "is_correct": true
+        }
+      },
+      "explanation": "Semaphore मूलतः signalling mechanism है।",
+      "explanation_hi": "Semaphore मूलतः signalling mechanism है।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Mutex में lock किसे खोलने का अधिकार होता है?",
+      "question_text_hi": "Mutex में lock किसे खोलने का अधिकार होता है?",
+      "options": {
+        "A": {
+          "text": "केवल OS",
+          "text_hi": "केवल OS",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जिसने lock लिया है वही (ownership)",
+          "text_hi": "जिसने lock लिया है वही (ownership)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल parent",
+          "text_hi": "केवल parent",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई भी process",
+          "text_hi": "कोई भी process",
+          "is_correct": false
+        }
+      },
+      "explanation": "Mutex में lock लेने वाला process ही उसे unlock करता है।",
+      "explanation_hi": "Mutex में lock लेने वाला process ही उसे unlock करता है।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Semaphore में signal कौन कर सकता है?",
+      "question_text_hi": "Semaphore में signal कौन कर सकता है?",
+      "options": {
+        "A": {
+          "text": "केवल OS",
+          "text_hi": "केवल OS",
+          "is_correct": false
+        },
+        "B": {
+          "text": "केवल lock लेने वाला",
+          "text_hi": "केवल lock लेने वाला",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई दूसरा process भी",
+          "text_hi": "कोई दूसरा process भी",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Semaphore में ownership नहीं है, इसलिए कोई अन्य process भी signal कर सकता है।",
+      "explanation_hi": "Semaphore में ownership नहीं है, इसलिए कोई अन्य process भी signal कर सकता है।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Mutex और semaphore की तुलना में mutex की states की संख्या कितनी होती है?",
+      "question_text_hi": "Mutex और semaphore की तुलना में mutex की states की संख्या कितनी होती है?",
+      "options": {
+        "A": {
+          "text": "दो (locked/unlocked)",
+          "text_hi": "दो (locked/unlocked)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "तीन",
+          "text_hi": "तीन",
+          "is_correct": false
+        },
+        "C": {
+          "text": "अनेक",
+          "text_hi": "अनेक",
+          "is_correct": false
+        },
+        "D": {
+          "text": "एक",
+          "text_hi": "एक",
+          "is_correct": false
+        }
+      },
+      "explanation": "Mutex केवल locked या unlocked हो सकता है।",
+      "explanation_hi": "Mutex केवल locked या unlocked हो सकता है।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "कई resource instances के लिए कौन सा उपकरण उपयुक्त है?",
+      "question_text_hi": "कई resource instances के लिए कौन सा उपकरण उपयुक्त है?",
+      "options": {
+        "A": {
+          "text": "Flag",
+          "text_hi": "Flag",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Counting semaphore",
+          "text_hi": "Counting semaphore",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Mutex",
+          "text_hi": "Mutex",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Binary lock",
+          "text_hi": "Binary lock",
+          "is_correct": false
+        }
+      },
+      "explanation": "Counting semaphore एक से अधिक instances संभाल सकता है।",
+      "explanation_hi": "Counting semaphore एक से अधिक instances संभाल सकता है।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "एक अकेले resource के लिए कौन सा उपकरण सरल रूप से उपयुक्त है?",
+      "question_text_hi": "एक अकेले resource के लिए कौन सा उपकरण सरल रूप से उपयुक्त है?",
+      "options": {
+        "A": {
+          "text": "Mutex (या binary semaphore)",
+          "text_hi": "Mutex (या binary semaphore)",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Scheduler",
+          "text_hi": "Scheduler",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Paging",
+          "text_hi": "Paging",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Counting semaphore केवल",
+          "text_hi": "Counting semaphore केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "एक resource के लिए mutex या binary semaphore पर्याप्त है।",
+      "explanation_hi": "एक resource के लिए mutex या binary semaphore पर्याप्त है।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Producer-Consumer समस्या को और किस नाम से जाना जाता है?",
+      "question_text_hi": "Producer-Consumer समस्या को और किस नाम से जाना जाता है?",
+      "options": {
+        "A": {
+          "text": "Reader समस्या",
+          "text_hi": "Reader समस्या",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Dining समस्या",
+          "text_hi": "Dining समस्या",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Writer समस्या",
+          "text_hi": "Writer समस्या",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Bounded Buffer समस्या",
+          "text_hi": "Bounded Buffer समस्या",
+          "is_correct": true
+        }
+      },
+      "explanation": "Producer-Consumer को bounded buffer problem भी कहते हैं।",
+      "explanation_hi": "Producer-Consumer को bounded buffer problem भी कहते हैं।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Producer-Consumer में कितने semaphores का सामान्य उपयोग होता है?",
+      "question_text_hi": "Producer-Consumer में कितने semaphores का सामान्य उपयोग होता है?",
+      "options": {
+        "A": {
+          "text": "पाँच",
+          "text_hi": "पाँच",
+          "is_correct": false
+        },
+        "B": {
+          "text": "एक",
+          "text_hi": "एक",
+          "is_correct": false
+        },
+        "C": {
+          "text": "तीन (mutex, empty, full)",
+          "text_hi": "तीन (mutex, empty, full)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "दो केवल",
+          "text_hi": "दो केवल",
+          "is_correct": false
+        }
+      },
+      "explanation": "Mutex, empty और full: तीन semaphores।",
+      "explanation_hi": "Mutex, empty और full: तीन semaphores।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Producer-Consumer में mutex का प्रारंभिक मान क्या है?",
+      "question_text_hi": "Producer-Consumer में mutex का प्रारंभिक मान क्या है?",
+      "options": {
+        "A": {
+          "text": "N",
+          "text_hi": "N",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": true
+        },
+        "D": {
+          "text": "−1",
+          "text_hi": "−1",
+          "is_correct": false
+        }
+      },
+      "explanation": "Mutex = 1 से शुरू होता है ताकि buffer तक एक समय में एक ही पहुँचे।",
+      "explanation_hi": "Mutex = 1 से शुरू होता है ताकि buffer तक एक समय में एक ही पहुँचे।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Producer-Consumer में empty semaphore का प्रारंभिक मान क्या है?",
+      "question_text_hi": "Producer-Consumer में empty semaphore का प्रारंभिक मान क्या है?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "C": {
+          "text": "−1",
+          "text_hi": "−1",
+          "is_correct": false
+        },
+        "D": {
+          "text": "N (buffer का आकार)",
+          "text_hi": "N (buffer का आकार)",
+          "is_correct": true
+        }
+      },
+      "explanation": "शुरू में buffer के सभी N स्थान खाली होते हैं।",
+      "explanation_hi": "शुरू में buffer के सभी N स्थान खाली होते हैं।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Producer-Consumer में full semaphore का प्रारंभिक मान क्या है?",
+      "question_text_hi": "Producer-Consumer में full semaphore का प्रारंभिक मान क्या है?",
+      "options": {
+        "A": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": true
+        },
+        "B": {
+          "text": "−1",
+          "text_hi": "−1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "N",
+          "text_hi": "N",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        }
+      },
+      "explanation": "शुरू में buffer में कोई item नहीं होता।",
+      "explanation_hi": "शुरू में buffer में कोई item नहीं होता।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Readers-Writers समस्या में क्या अनुमति है?",
+      "question_text_hi": "Readers-Writers समस्या में क्या अनुमति है?",
+      "options": {
+        "A": {
+          "text": "कई writers एक साथ लिख सकते हैं",
+          "text_hi": "कई writers एक साथ लिख सकते हैं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कई readers एक साथ पढ़ सकते हैं",
+          "text_hi": "कई readers एक साथ पढ़ सकते हैं",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "reader और writer एक साथ",
+          "text_hi": "reader और writer एक साथ",
+          "is_correct": false
+        }
+      },
+      "explanation": "कई reader साथ पढ़ सकते हैं पर writer अकेला होना चाहिए।",
+      "explanation_hi": "कई reader साथ पढ़ सकते हैं पर writer अकेला होना चाहिए।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Readers-Writers में writer को कैसा एक्सेस मिलता है?",
+      "question_text_hi": "Readers-Writers में writer को कैसा एक्सेस मिलता है?",
+      "options": {
+        "A": {
+          "text": "साझा",
+          "text_hi": "साझा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हमेशा readers के साथ",
+          "text_hi": "हमेशा readers के साथ",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "अकेला (exclusive)",
+          "text_hi": "अकेला (exclusive)",
+          "is_correct": true
+        }
+      },
+      "explanation": "Writer को डेटा बदलना होता है, इसलिए उसे अकेले एक्सेस चाहिए।",
+      "explanation_hi": "Writer को डेटा बदलना होता है, इसलिए उसे अकेले एक्सेस चाहिए।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Dining Philosophers समस्या में कितने philosophers और chopsticks हैं?",
+      "question_text_hi": "Dining Philosophers समस्या में कितने philosophers और chopsticks हैं?",
+      "options": {
+        "A": {
+          "text": "5 और 3",
+          "text_hi": "5 और 3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "10 और 5",
+          "text_hi": "10 और 5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "5 और 5",
+          "text_hi": "5 और 5",
+          "is_correct": true
+        },
+        "D": {
+          "text": "3 और 3",
+          "text_hi": "3 और 3",
+          "is_correct": false
+        }
+      },
+      "explanation": "मानक समस्या में 5 philosophers और 5 chopsticks होते हैं।",
+      "explanation_hi": "मानक समस्या में 5 philosophers और 5 chopsticks होते हैं।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Dining Philosophers में गलत तरीके से chopsticks उठाने पर क्या हो सकता है?",
+      "question_text_hi": "Dining Philosophers में गलत तरीके से chopsticks उठाने पर क्या हो सकता है?",
+      "options": {
+        "A": {
+          "text": "Deadlock",
+          "text_hi": "Deadlock",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Swapping",
+          "text_hi": "Swapping",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Paging",
+          "text_hi": "Paging",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Thrashing",
+          "text_hi": "Thrashing",
+          "is_correct": false
+        }
+      },
+      "explanation": "सभी एक साथ बायाँ chopstick उठा लें तो सब दूसरे का इंतजार करते रहते हैं।",
+      "explanation_hi": "सभी एक साथ बायाँ chopstick उठा लें तो सब दूसरे का इंतजार करते रहते हैं।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Peterson's solution किसके लिए है?",
+      "question_text_hi": "Peterson's solution किसके लिए है?",
+      "options": {
+        "A": {
+          "text": "केवल disk के लिए",
+          "text_hi": "केवल disk के लिए",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दो processes के लिए software solution",
+          "text_hi": "दो processes के लिए software solution",
+          "is_correct": true
+        },
+        "C": {
+          "text": "केवल kernel के लिए",
+          "text_hi": "केवल kernel के लिए",
+          "is_correct": false
+        },
+        "D": {
+          "text": "दस processes के लिए",
+          "text_hi": "दस processes के लिए",
+          "is_correct": false
+        }
+      },
+      "explanation": "Peterson's solution दो processes के बीच critical section समस्या का software हल है।",
+      "explanation_hi": "Peterson's solution दो processes के बीच critical section समस्या का software हल है।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Peterson's solution में कौन से variables होते हैं?",
+      "question_text_hi": "Peterson's solution में कौन से variables होते हैं?",
+      "options": {
+        "A": {
+          "text": "empty और full",
+          "text_hi": "empty और full",
+          "is_correct": false
+        },
+        "B": {
+          "text": "lock और key",
+          "text_hi": "lock और key",
+          "is_correct": false
+        },
+        "C": {
+          "text": "flag[] और turn",
+          "text_hi": "flag[] और turn",
+          "is_correct": true
+        },
+        "D": {
+          "text": "mutex और full",
+          "text_hi": "mutex और full",
+          "is_correct": false
+        }
+      },
+      "explanation": "Peterson's solution flag array और turn variable का उपयोग करता है।",
+      "explanation_hi": "Peterson's solution flag array और turn variable का उपयोग करता है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Test-and-Set क्या है?",
+      "question_text_hi": "Test-and-Set क्या है?",
+      "options": {
+        "A": {
+          "text": "एक disk",
+          "text_hi": "एक disk",
+          "is_correct": false
+        },
+        "B": {
+          "text": "software फ़ाइल",
+          "text_hi": "software फ़ाइल",
+          "is_correct": false
+        },
+        "C": {
+          "text": "एक network protocol",
+          "text_hi": "एक network protocol",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Hardware का atomic instruction",
+          "text_hi": "Hardware का atomic instruction",
+          "is_correct": true
+        }
+      },
+      "explanation": "Test-and-Set हार्डवेयर द्वारा दिया गया atomic instruction है।",
+      "explanation_hi": "Test-and-Set हार्डवेयर द्वारा दिया गया atomic instruction है।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Zombie process क्या है?",
+      "question_text_hi": "Zombie process क्या है?",
+      "options": {
+        "A": {
+          "text": "नया process",
+          "text_hi": "नया process",
+          "is_correct": false
+        },
+        "B": {
+          "text": "खत्म हो चुका process जिसका parent ने wait() नहीं किया",
+          "text_hi": "खत्म हो चुका process जिसका parent ने wait() नहीं किया",
+          "is_correct": true
+        },
+        "C": {
+          "text": "चलता हुआ बिना parent",
+          "text_hi": "चलता हुआ बिना parent",
+          "is_correct": false
+        },
+        "D": {
+          "text": "background सेवा",
+          "text_hi": "background सेवा",
+          "is_correct": false
+        }
+      },
+      "explanation": "Zombie की entry process table में बची रहती है क्योंकि parent ने status नहीं ली।",
+      "explanation_hi": "Zombie की entry process table में बची रहती है क्योंकि parent ने status नहीं ली।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Zombie process की state क्या होती है?",
+      "question_text_hi": "Zombie process की state क्या होती है?",
+      "options": {
+        "A": {
+          "text": "Terminated",
+          "text_hi": "Terminated",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Ready",
+          "text_hi": "Ready",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Waiting",
+          "text_hi": "Waiting",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Running",
+          "text_hi": "Running",
+          "is_correct": false
+        }
+      },
+      "explanation": "Zombie terminated state में होता है।",
+      "explanation_hi": "Zombie terminated state में होता है।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Orphan process क्या है?",
+      "question_text_hi": "Orphan process क्या है?",
+      "options": {
+        "A": {
+          "text": "Child खत्म पर parent ने wait नहीं किया",
+          "text_hi": "Child खत्म पर parent ने wait नहीं किया",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Parent पहले खत्म हो गया पर child चल रहा है",
+          "text_hi": "Parent पहले खत्म हो गया पर child चल रहा है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "background सेवा",
+          "text_hi": "background सेवा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "नया process",
+          "text_hi": "नया process",
+          "is_correct": false
+        }
+      },
+      "explanation": "Orphan में parent समाप्त हो चुका होता है और child चल रहा होता है।",
+      "explanation_hi": "Orphan में parent समाप्त हो चुका होता है और child चल रहा होता है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Orphan process को कौन अपना लेता है?",
+      "question_text_hi": "Orphan process को कौन अपना लेता है?",
+      "options": {
+        "A": {
+          "text": "compiler",
+          "text_hi": "compiler",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "init (PID 1) / systemd",
+          "text_hi": "init (PID 1) / systemd",
+          "is_correct": true
+        },
+        "D": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        }
+      },
+      "explanation": "Orphan को init/systemd अपना लेता है।",
+      "explanation_hi": "Orphan को init/systemd अपना लेता है।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "init process का PID क्या होता है?",
+      "question_text_hi": "init process का PID क्या होता है?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": true
+        },
+        "B": {
+          "text": "100",
+          "text_hi": "100",
+          "is_correct": false
+        },
+        "C": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "D": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        }
+      },
+      "explanation": "Unix/Linux में init का PID 1 होता है।",
+      "explanation_hi": "Unix/Linux में init का PID 1 होता है।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Daemon process क्या है?",
+      "question_text_hi": "Daemon process क्या है?",
+      "options": {
+        "A": {
+          "text": "खत्म हो चुका process",
+          "text_hi": "खत्म हो चुका process",
+          "is_correct": false
+        },
+        "B": {
+          "text": "foreground प्रोग्राम",
+          "text_hi": "foreground प्रोग्राम",
+          "is_correct": false
+        },
+        "C": {
+          "text": "नया process",
+          "text_hi": "नया process",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Background में बिना terminal के चलने वाला process",
+          "text_hi": "Background में बिना terminal के चलने वाला process",
+          "is_correct": true
+        }
+      },
+      "explanation": "Daemon background में चलने वाली सेवा है, जैसे server services।",
+      "explanation_hi": "Daemon background में चलने वाली सेवा है, जैसे server services।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Daemon processes के उदाहरण कौन से हैं?",
+      "question_text_hi": "Daemon processes के उदाहरण कौन से हैं?",
+      "options": {
+        "A": {
+          "text": "word, excel",
+          "text_hi": "word, excel",
+          "is_correct": false
+        },
+        "B": {
+          "text": "bios, cmos",
+          "text_hi": "bios, cmos",
+          "is_correct": false
+        },
+        "C": {
+          "text": "sshd, httpd",
+          "text_hi": "sshd, httpd",
+          "is_correct": true
+        },
+        "D": {
+          "text": "notepad, paint",
+          "text_hi": "notepad, paint",
+          "is_correct": false
+        }
+      },
+      "explanation": "sshd और httpd सर्वर सेवाएँ हैं।",
+      "explanation_hi": "sshd और httpd सर्वर सेवाएँ हैं।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Daemon process के नाम अक्सर किस अक्षर पर खत्म होते हैं?",
+      "question_text_hi": "Daemon process के नाम अक्सर किस अक्षर पर खत्म होते हैं?",
+      "options": {
+        "A": {
+          "text": "s",
+          "text_hi": "s",
+          "is_correct": false
+        },
+        "B": {
+          "text": "d",
+          "text_hi": "d",
+          "is_correct": true
+        },
+        "C": {
+          "text": "x",
+          "text_hi": "x",
+          "is_correct": false
+        },
+        "D": {
+          "text": "z",
+          "text_hi": "z",
+          "is_correct": false
+        }
+      },
+      "explanation": "नाम प्रायः 'd' पर खत्म होते हैं, जैसे sshd, httpd।",
+      "explanation_hi": "नाम प्रायः 'd' पर खत्म होते हैं, जैसे sshd, httpd।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Zombie और Orphan में मुख्य अंतर क्या है?",
+      "question_text_hi": "Zombie और Orphan में मुख्य अंतर क्या है?",
+      "options": {
+        "A": {
+          "text": "Zombie में parent खत्म",
+          "text_hi": "Zombie में parent खत्म",
+          "is_correct": false
+        },
+        "B": {
+          "text": "दोनों समान",
+          "text_hi": "दोनों समान",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Orphan में child खत्म",
+          "text_hi": "Orphan में child खत्म",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Zombie में child खत्म, parent ने wait नहीं किया; Orphan में parent खत्म, child चालू",
+          "text_hi": "Zombie में child खत्म, parent ने wait नहीं किया; Orphan में parent खत्म, child चालू",
+          "is_correct": true
+        }
+      },
+      "explanation": "दोनों की परिभाषा उलटी-सी है, इसे साफ याद रखना चाहिए।",
+      "explanation_hi": "दोनों की परिभाषा उलटी-सी है, इसे साफ याद रखना चाहिए।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "परीक्षा में बार-बार क्या पूछा जाता है?",
+      "question_text_hi": "परीक्षा में बार-बार क्या पूछा जाता है?",
+      "options": {
+        "A": {
+          "text": "Semaphore का initial value और binary/counting का फर्क",
+          "text_hi": "Semaphore का initial value और binary/counting का फर्क",
+          "is_correct": true
+        },
+        "B": {
+          "text": "CPU का रंग",
+          "text_hi": "CPU का रंग",
+          "is_correct": false
+        },
+        "C": {
+          "text": "BIOS का नाम",
+          "text_hi": "BIOS का नाम",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कीबोर्ड",
+          "text_hi": "कीबोर्ड",
+          "is_correct": false
+        }
+      },
+      "explanation": "Semaphore का initial value और प्रकारों का फर्क बार-बार पूछा जाता है।",
+      "explanation_hi": "Semaphore का initial value और प्रकारों का फर्क बार-बार पूछा जाता है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Semaphore के संदर्भ में P का क्या अर्थ है?",
+      "question_text_hi": "Semaphore के संदर्भ में P का क्या अर्थ है?",
+      "options": {
+        "A": {
+          "text": "signal",
+          "text_hi": "signal",
+          "is_correct": false
+        },
+        "B": {
+          "text": "exit",
+          "text_hi": "exit",
+          "is_correct": false
+        },
+        "C": {
+          "text": "wait",
+          "text_hi": "wait",
+          "is_correct": true
+        },
+        "D": {
+          "text": "fork",
+          "text_hi": "fork",
+          "is_correct": false
+        }
+      },
+      "explanation": "Semaphore के संदर्भ में P का अर्थ wait operation है, जो डच शब्द Proberen से आया है।",
+      "explanation_hi": "Semaphore के संदर्भ में P का अर्थ wait operation है, जो डच शब्द Proberen से आया है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Semaphore के संदर्भ में V का क्या अर्थ है?",
+      "question_text_hi": "Semaphore के संदर्भ में V का क्या अर्थ है?",
+      "options": {
+        "A": {
+          "text": "exec",
+          "text_hi": "exec",
+          "is_correct": false
+        },
+        "B": {
+          "text": "wait",
+          "text_hi": "wait",
+          "is_correct": false
+        },
+        "C": {
+          "text": "fork",
+          "text_hi": "fork",
+          "is_correct": false
+        },
+        "D": {
+          "text": "signal",
+          "text_hi": "signal",
+          "is_correct": true
+        }
+      },
+      "explanation": "Semaphore के संदर्भ में V का अर्थ signal operation है, जो डच शब्द Verhogen से आया है।",
+      "explanation_hi": "Semaphore के संदर्भ में V का अर्थ signal operation है, जो डच शब्द Verhogen से आया है।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Critical section समस्या की तीन शर्तों में कौन सी शामिल है?",
+      "question_text_hi": "Critical section समस्या की तीन शर्तों में कौन सी शामिल है?",
+      "options": {
+        "A": {
+          "text": "Swapping",
+          "text_hi": "Swapping",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Bounded waiting",
+          "text_hi": "Bounded waiting",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Aging",
+          "text_hi": "Aging",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Paging",
+          "text_hi": "Paging",
+          "is_correct": false
+        }
+      },
+      "explanation": "तीन शर्तें: mutual exclusion, progress, bounded waiting।",
+      "explanation_hi": "तीन शर्तें: mutual exclusion, progress, bounded waiting।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Binary semaphore और mutex में समानता क्या है?",
+      "question_text_hi": "Binary semaphore और mutex में समानता क्या है?",
+      "options": {
+        "A": {
+          "text": "दोनों से mutual exclusion प्राप्त की जा सकती है",
+          "text_hi": "दोनों से mutual exclusion प्राप्त की जा सकती है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "दोनों बेकार हैं",
+          "text_hi": "दोनों बेकार हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोनों में ownership समान है",
+          "text_hi": "दोनों में ownership समान है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "दोनों counting हैं",
+          "text_hi": "दोनों counting हैं",
+          "is_correct": false
+        }
+      },
+      "explanation": "दोनों के माध्यम से critical section की सुरक्षा की जा सकती है।",
+      "explanation_hi": "दोनों के माध्यम से critical section की सुरक्षा की जा सकती है।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Producer-Consumer में buffer भरा हो तो producer क्या करता है?",
+      "question_text_hi": "Producer-Consumer में buffer भरा हो तो producer क्या करता है?",
+      "options": {
+        "A": {
+          "text": "इंतजार करता है",
+          "text_hi": "इंतजार करता है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "item जोड़ देता है",
+          "text_hi": "item जोड़ देता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "बफर मिटाता है",
+          "text_hi": "बफर मिटाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "consumer बन जाता है",
+          "text_hi": "consumer बन जाता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Buffer भरा होने पर empty = 0 होता है और producer wait में रुक जाता है।",
+      "explanation_hi": "Buffer भरा होने पर empty = 0 होता है और producer wait में रुक जाता है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1113,
+      "difficulty": "easy",
+      "question_text": "Producer-Consumer में buffer खाली हो तो consumer क्या करता है?",
+      "question_text_hi": "Producer-Consumer में buffer खाली हो तो consumer क्या करता है?",
+      "options": {
+        "A": {
+          "text": "item निकाल लेता है",
+          "text_hi": "item निकाल लेता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "buffer भरता है",
+          "text_hi": "buffer भरता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "producer बन जाता है",
+          "text_hi": "producer बन जाता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "इंतजार करता है",
+          "text_hi": "इंतजार करता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "Buffer खाली होने पर full = 0 होता है और consumer wait में रुक जाता है।",
+      "explanation_hi": "Buffer खाली होने पर full = 0 होता है और consumer wait में रुक जाता है।"
+    }
+  ]
+}

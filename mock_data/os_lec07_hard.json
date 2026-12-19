@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 7: Numericals: SJF, SRTF, Round Robin – Hard Practice (50 प्रश्न)",
+  "slug": "os-lec-07-sjf-srtf-rr-numericals-hard",
+  "description": "Numericals: SJF, SRTF, Round Robin पर Hard स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "hard",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1109,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "SJF और SRTF दोनों में एक ही dataset पर औसत WT की तुलना में कौन सा हमेशा सही होता है?",
+      "question_text_hi": "SJF और SRTF दोनों में एक ही dataset पर औसत WT की तुलना में कौन सा हमेशा सही होता है?",
+      "options": {
+        "A": {
+          "text": "SRTF का औसत WT ≤ SJF का",
+          "text_hi": "SRTF का औसत WT ≤ SJF का",
+          "is_correct": true
+        },
+        "B": {
+          "text": "SRTF का औसत WT > SJF का",
+          "text_hi": "SRTF का औसत WT > SJF का",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोनों हमेशा बराबर",
+          "text_hi": "दोनों हमेशा बराबर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई संबंध नहीं",
+          "text_hi": "कोई संबंध नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "Preemption अतिरिक्त अनुकूलन देता है, इसलिए SRTF का औसत WT कभी SJF से अधिक नहीं होता।",
+      "explanation_hi": "Preemption अतिरिक्त अनुकूलन देता है, इसलिए SRTF का औसत WT कभी SJF से अधिक नहीं होता।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। SRTF में P1 का Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8), P4 (AT 3, BT 6) हैं। SRTF में P1 का Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → P2(1–4) → P1(4–8) → P4(8–14) → P3(14–22)। इसलिए P1 का CT = 8, TAT = 8, WT = 3, RT = 0; माँगा गया Waiting Time = 3।",
+      "explanation_hi": "Gantt chart: P1(0–1) → P2(1–4) → P1(4–8) → P4(8–14) → P3(14–22)। इसलिए P1 का CT = 8, TAT = 8, WT = 3, RT = 0; माँगा गया Waiting Time = 3।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 6), P2 (AT 6, BT 6), P3 (AT 4, BT 5), P4 (AT 5, BT 3), P5 (AT 6, BT 1) हैं। Round Robin (time quantum = 3) में P4 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 6), P2 (AT 6, BT 6), P3 (AT 4, BT 5), P4 (AT 5, BT 3), P5 (AT 6, BT 1) हैं। Round Robin (time quantum = 3) में P4 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "B": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": true
+        },
+        "C": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–6) → P3(6–9) → P4(9–12) → P2(12–15) → P5(15–16) → P3(16–18) → P2(18–21)। इसलिए P4 का CT = 12, TAT = 7, WT = 4, RT = 4; माँगा गया Turnaround Time = 7।",
+      "explanation_hi": "Gantt chart: P1(0–6) → P3(6–9) → P4(9–12) → P2(12–15) → P5(15–16) → P3(16–18) → P2(18–21)। इसलिए P4 का CT = 12, TAT = 7, WT = 4, RT = 4; माँगा गया Turnaround Time = 7।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 7), P2 (AT 1, BT 5), P3 (AT 3, BT 6), P4 (AT 2, BT 2) हैं। SJF (non-preemptive) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 7), P2 (AT 1, BT 5), P3 (AT 3, BT 6), P4 (AT 2, BT 2) हैं। SJF (non-preemptive) में औसत Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "B": {
+          "text": "13.75",
+          "text_hi": "13.75",
+          "is_correct": false
+        },
+        "C": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": true
+        },
+        "D": {
+          "text": "11.75",
+          "text_hi": "11.75",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–7) → P4(7–9) → P2(9–14) → P3(14–20)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 7, P2 का TAT = 13, P3 का TAT = 17, P4 का TAT = 7; औसत = 44/4 = 11।",
+      "explanation_hi": "Gantt chart: P1(0–7) → P4(7–9) → P2(9–14) → P3(14–20)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 7, P2 का TAT = 13, P3 का TAT = 17, P4 का TAT = 7; औसत = 44/4 = 11।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 1), P2 (AT 1, BT 6), P3 (AT 6, BT 7), P4 (AT 6, BT 4) हैं। Round Robin (time quantum = 2) में औसत Response Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 1, BT 6), P3 (AT 6, BT 7), P4 (AT 6, BT 4) हैं। Round Robin (time quantum = 2) में औसत Response Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": true
+        },
+        "B": {
+          "text": "1.25",
+          "text_hi": "1.25",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1.5",
+          "text_hi": "1.5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2.25",
+          "text_hi": "2.25",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → P2(1–7) → P3(7–9) → P4(9–11) → P3(11–13) → P4(13–15) → P3(15–18)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 0, P3: 1, P4: 3; औसत = 1।",
+      "explanation_hi": "Gantt chart: P1(0–1) → P2(1–7) → P3(7–9) → P4(9–11) → P3(11–13) → P4(13–15) → P3(15–18)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 0, P3: 1, P4: 3; औसत = 1।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 2), P2 (AT 1, BT 8), P3 (AT 5, BT 9), P4 (AT 6, BT 6), P5 (AT 1, BT 4) हैं। SRTF में P2 का Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 2), P2 (AT 1, BT 8), P3 (AT 5, BT 9), P4 (AT 6, BT 6), P5 (AT 1, BT 4) हैं। SRTF में P2 का Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": false
+        },
+        "C": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": true
+        },
+        "D": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–2) → P5(2–6) → P4(6–12) → P2(12–20) → P3(20–29)। इसलिए P2 का CT = 20, TAT = 19, WT = 11, RT = 11; माँगा गया Waiting Time = 11।",
+      "explanation_hi": "Gantt chart: P1(0–2) → P5(2–6) → P4(6–12) → P2(12–20) → P3(20–29)। इसलिए P2 का CT = 20, TAT = 19, WT = 11, RT = 11; माँगा गया Waiting Time = 11।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 1), P2 (AT 0, BT 6), P3 (AT 1, BT 4), P4 (AT 1, BT 9) हैं। Round Robin (time quantum = 4) में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 0, BT 6), P3 (AT 1, BT 4), P4 (AT 1, BT 9) हैं। Round Robin (time quantum = 4) में औसत Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "3.75",
+          "text_hi": "3.75",
+          "is_correct": false
+        },
+        "B": {
+          "text": "6.25",
+          "text_hi": "6.25",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4.25",
+          "text_hi": "4.25",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5.75",
+          "text_hi": "5.75",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → P2(1–5) → P3(5–9) → P4(9–13) → P2(13–15) → P4(15–20)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 9, P3 का WT = 4, P4 का WT = 10; औसत = 23/4 = 5.75।",
+      "explanation_hi": "Gantt chart: P1(0–1) → P2(1–5) → P3(5–9) → P4(9–13) → P2(13–15) → P4(15–20)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 9, P3 का WT = 4, P4 का WT = 10; औसत = 23/4 = 5.75।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 9), P2 (AT 1, BT 3), P3 (AT 0, BT 8), P4 (AT 4, BT 2), P5 (AT 3, BT 1) हैं। SRTF में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 9), P2 (AT 1, BT 3), P3 (AT 0, BT 8), P4 (AT 4, BT 2), P5 (AT 3, BT 1) हैं। SRTF में औसत Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "16.4",
+          "text_hi": "16.4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": true
+        },
+        "C": {
+          "text": "11.4",
+          "text_hi": "11.4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "14.2",
+          "text_hi": "14.2",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P3(0–1) → P2(1–4) → P5(4–5) → P4(5–7) → P3(7–14) → P1(14–23)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 23, P2 का TAT = 3, P3 का TAT = 14, P4 का TAT = 3, P5 का TAT = 2; औसत = 45/5 = 9।",
+      "explanation_hi": "Gantt chart: P3(0–1) → P2(1–4) → P5(4–5) → P4(5–7) → P3(7–14) → P1(14–23)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 23, P2 का TAT = 3, P3 का TAT = 14, P4 का TAT = 3, P5 का TAT = 2; औसत = 45/5 = 9।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 3), P2 (AT 1, BT 6), P3 (AT 0, BT 2), P4 (AT 4, BT 1), P5 (AT 1, BT 4) हैं। Round Robin (time quantum = 3) में औसत Response Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 3), P2 (AT 1, BT 6), P3 (AT 0, BT 2), P4 (AT 4, BT 1), P5 (AT 1, BT 4) हैं। Round Robin (time quantum = 3) में औसत Response Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3.4",
+          "text_hi": "3.4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "5.6",
+          "text_hi": "5.6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4.2",
+          "text_hi": "4.2",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P1(0–3) → P3(3–5) → P2(5–8) → P5(8–11) → P4(11–12) → P2(12–15) → P5(15–16)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 4, P3: 3, P4: 7, P5: 7; औसत = 4.2।",
+      "explanation_hi": "Gantt chart: P1(0–3) → P3(3–5) → P2(5–8) → P5(8–11) → P4(11–12) → P2(12–15) → P5(15–16)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 4, P3: 3, P4: 7, P5: 7; औसत = 4.2।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 8), P2 (AT 1, BT 6), P3 (AT 3, BT 1), P4 (AT 0, BT 9), P5 (AT 5, BT 2) हैं। SJF (non-preemptive) में P5 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 8), P2 (AT 1, BT 6), P3 (AT 3, BT 1), P4 (AT 0, BT 9), P5 (AT 5, BT 2) हैं। SJF (non-preemptive) में P5 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "21",
+          "text_hi": "21",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–8) → P3(8–9) → P5(9–11) → P2(11–17) → P4(17–26)। इसलिए P5 का CT = 11, TAT = 6, WT = 4, RT = 4; माँगा गया Turnaround Time = 6।",
+      "explanation_hi": "Gantt chart: P1(0–8) → P3(8–9) → P5(9–11) → P2(11–17) → P4(17–26)। इसलिए P5 का CT = 11, TAT = 6, WT = 4, RT = 4; माँगा गया Turnaround Time = 6।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 1), P2 (AT 6, BT 5), P3 (AT 6, BT 7), P4 (AT 6, BT 4), P5 (AT 4, BT 1) हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 6, BT 5), P3 (AT 6, BT 7), P4 (AT 6, BT 4), P5 (AT 4, BT 1) हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": true
+        },
+        "D": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → idle(1–4) → P5(4–5) → idle(5–6) → P2(6–8) → P3(8–10) → P4(10–12) → P2(12–14) → P3(14–16) → P4(16–18) → P2(18–19) → P3(19–22)। इसलिए P1 का CT = 1, TAT = 1, WT = 0, RT = 0; माँगा गया Turnaround Time = 1।",
+      "explanation_hi": "Gantt chart: P1(0–1) → idle(1–4) → P5(4–5) → idle(5–6) → P2(6–8) → P3(8–10) → P4(10–12) → P2(12–14) → P3(14–16) → P4(16–18) → P2(18–19) → P3(19–22)। इसलिए P1 का CT = 1, TAT = 1, WT = 0, RT = 0; माँगा गया Turnaround Time = 1।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 6), P2 (AT 1, BT 5), P3 (AT 7, BT 1), P4 (AT 0, BT 9), P5 (AT 3, BT 2) हैं। SRTF में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 6), P2 (AT 1, BT 5), P3 (AT 7, BT 1), P4 (AT 0, BT 9), P5 (AT 3, BT 2) हैं। SRTF में औसत Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "9.6",
+          "text_hi": "9.6",
+          "is_correct": true
+        },
+        "B": {
+          "text": "9.8",
+          "text_hi": "9.8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "14.8",
+          "text_hi": "14.8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "15",
+          "text_hi": "15",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–3) → P5(3–5) → P1(5–8) → P3(8–9) → P2(9–14) → P4(14–23)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 8, P2 का TAT = 13, P3 का TAT = 2, P4 का TAT = 23, P5 का TAT = 2; औसत = 48/5 = 9.6।",
+      "explanation_hi": "Gantt chart: P1(0–3) → P5(3–5) → P1(5–8) → P3(8–9) → P2(9–14) → P4(14–23)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 8, P2 का TAT = 13, P3 का TAT = 2, P4 का TAT = 23, P5 का TAT = 2; औसत = 48/5 = 9.6।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 7), P2 (AT 6, BT 8), P3 (AT 6, BT 8), P4 (AT 5, BT 8), P5 (AT 7, BT 9) हैं। Round Robin (time quantum = 4) में P4 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 7), P2 (AT 6, BT 8), P3 (AT 6, BT 8), P4 (AT 5, BT 8), P5 (AT 7, BT 9) हैं। Round Robin (time quantum = 4) में P4 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "23",
+          "text_hi": "23",
+          "is_correct": false
+        },
+        "B": {
+          "text": "22",
+          "text_hi": "22",
+          "is_correct": true
+        },
+        "C": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "D": {
+          "text": "28",
+          "text_hi": "28",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–7) → P4(7–11) → P2(11–15) → P3(15–19) → P5(19–23) → P4(23–27) → P2(27–31) → P3(31–35) → P5(35–40)। इसलिए P4 का CT = 27, TAT = 22, WT = 14, RT = 2; माँगा गया Turnaround Time = 22।",
+      "explanation_hi": "Gantt chart: P1(0–7) → P4(7–11) → P2(11–15) → P3(15–19) → P5(19–23) → P4(23–27) → P2(27–31) → P3(31–35) → P5(35–40)। इसलिए P4 का CT = 27, TAT = 22, WT = 14, RT = 2; माँगा गया Turnaround Time = 22।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 1), P2 (AT 6, BT 4), P3 (AT 4, BT 9), P4 (AT 4, BT 8) हैं। SRTF में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 6, BT 4), P3 (AT 4, BT 9), P4 (AT 4, BT 8) हैं। SRTF में औसत Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "7.5",
+          "text_hi": "7.5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4.5",
+          "text_hi": "4.5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → idle(1–4) → P4(4–6) → P2(6–10) → P4(10–16) → P3(16–25)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 0, P3 का WT = 12, P4 का WT = 4; औसत = 16/4 = 4।",
+      "explanation_hi": "Gantt chart: P1(0–1) → idle(1–4) → P4(4–6) → P2(6–10) → P4(10–16) → P3(16–25)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 0, P3 का WT = 12, P4 का WT = 4; औसत = 16/4 = 4।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 3), P2 (AT 5, BT 3), P3 (AT 5, BT 4), P4 (AT 7, BT 5) हैं। Round Robin (time quantum = 3) में P3 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 3), P2 (AT 5, BT 3), P3 (AT 5, BT 4), P4 (AT 7, BT 5) हैं। Round Robin (time quantum = 3) में P3 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "B": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "C": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": true
+        },
+        "D": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–3) → idle(3–5) → P2(5–8) → P3(8–11) → P4(11–14) → P3(14–15) → P4(15–17)। इसलिए P3 का CT = 15, TAT = 10, WT = 6, RT = 3; माँगा गया Turnaround Time = 10।",
+      "explanation_hi": "Gantt chart: P1(0–3) → idle(3–5) → P2(5–8) → P3(8–11) → P4(11–14) → P3(14–15) → P4(15–17)। इसलिए P3 का CT = 15, TAT = 10, WT = 6, RT = 3; माँगा गया Turnaround Time = 10।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 1), P2 (AT 6, BT 3), P3 (AT 0, BT 7), P4 (AT 1, BT 2) हैं। SJF (non-preemptive) में P3 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 6, BT 3), P3 (AT 0, BT 7), P4 (AT 1, BT 2) हैं। SJF (non-preemptive) में P3 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": true
+        },
+        "B": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": false
+        },
+        "C": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        },
+        "D": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → P4(1–3) → P3(3–10) → P2(10–13)। इसलिए P3 का CT = 10, TAT = 10, WT = 3, RT = 3; माँगा गया Turnaround Time = 10।",
+      "explanation_hi": "Gantt chart: P1(0–1) → P4(1–3) → P3(3–10) → P2(10–13)। इसलिए P3 का CT = 10, TAT = 10, WT = 3, RT = 3; माँगा गया Turnaround Time = 10।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 6), P2 (AT 5, BT 2), P3 (AT 6, BT 6), P4 (AT 6, BT 2), P5 (AT 7, BT 8) हैं। Round Robin (time quantum = 2) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 6), P2 (AT 5, BT 2), P3 (AT 6, BT 6), P4 (AT 6, BT 2), P5 (AT 7, BT 8) हैं। Round Robin (time quantum = 2) में औसत Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "8.8",
+          "text_hi": "8.8",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "10.2",
+          "text_hi": "10.2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "9.2",
+          "text_hi": "9.2",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P1(0–6) → P2(6–8) → P3(8–10) → P4(10–12) → P5(12–14) → P3(14–16) → P5(16–18) → P3(18–20) → P5(20–24)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 6, P2 का TAT = 3, P3 का TAT = 14, P4 का TAT = 6, P5 का TAT = 17; औसत = 46/5 = 9.2।",
+      "explanation_hi": "Gantt chart: P1(0–6) → P2(6–8) → P3(8–10) → P4(10–12) → P5(12–14) → P3(14–16) → P5(16–18) → P3(18–20) → P5(20–24)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 6, P2 का TAT = 3, P3 का TAT = 14, P4 का TAT = 6, P5 का TAT = 17; औसत = 46/5 = 9.2।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 4), P2 (AT 0, BT 9), P3 (AT 7, BT 5), P4 (AT 7, BT 1), P5 (AT 3, BT 7) हैं। SRTF में औसत Response Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 4), P2 (AT 0, BT 9), P3 (AT 7, BT 5), P4 (AT 7, BT 1), P5 (AT 3, BT 7) हैं। SRTF में औसत Response Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "4.6",
+          "text_hi": "4.6",
+          "is_correct": true
+        },
+        "B": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "C": {
+          "text": "5.4",
+          "text_hi": "5.4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2.6",
+          "text_hi": "2.6",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–4) → P5(4–7) → P4(7–8) → P5(8–12) → P3(12–17) → P2(17–26)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 17, P3: 5, P4: 0, P5: 1; औसत = 4.6।",
+      "explanation_hi": "Gantt chart: P1(0–4) → P5(4–7) → P4(7–8) → P5(8–12) → P3(12–17) → P2(17–26)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 17, P3: 5, P4: 0, P5: 1; औसत = 4.6।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 3), P2 (AT 4, BT 6), P3 (AT 5, BT 8), P4 (AT 1, BT 3), P5 (AT 1, BT 4) हैं। Round Robin (time quantum = 4) में P2 का Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 3), P2 (AT 4, BT 6), P3 (AT 5, BT 8), P4 (AT 1, BT 3), P5 (AT 1, BT 4) हैं। Round Robin (time quantum = 4) में P2 का Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        },
+        "B": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": true
+        },
+        "C": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–3) → P4(3–6) → P5(6–10) → P2(10–14) → P3(14–18) → P2(18–20) → P3(20–24)। इसलिए P2 का CT = 20, TAT = 16, WT = 10, RT = 6; माँगा गया Waiting Time = 10।",
+      "explanation_hi": "Gantt chart: P1(0–3) → P4(3–6) → P5(6–10) → P2(10–14) → P3(14–18) → P2(18–20) → P3(20–24)। इसलिए P2 का CT = 20, TAT = 16, WT = 10, RT = 6; माँगा गया Waiting Time = 10।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 1), P2 (AT 0, BT 4), P3 (AT 1, BT 8), P4 (AT 3, BT 3), P5 (AT 5, BT 5) हैं। SRTF में P5 का Completion Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 0, BT 4), P3 (AT 1, BT 8), P4 (AT 3, BT 3), P5 (AT 5, BT 5) हैं। SRTF में P5 का Completion Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "19",
+          "text_hi": "19",
+          "is_correct": false
+        },
+        "B": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": false
+        },
+        "C": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": true
+        },
+        "D": {
+          "text": "21",
+          "text_hi": "21",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → P2(1–5) → P4(5–8) → P5(8–13) → P3(13–21)। इसलिए P5 का CT = 13, TAT = 8, WT = 3, RT = 3; माँगा गया Completion Time = 13।",
+      "explanation_hi": "Gantt chart: P1(0–1) → P2(1–5) → P4(5–8) → P5(8–13) → P3(13–21)। इसलिए P5 का CT = 13, TAT = 8, WT = 3, RT = 3; माँगा गया Completion Time = 13।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 2), P2 (AT 6, BT 1), P3 (AT 7, BT 6), P4 (AT 6, BT 9), P5 (AT 2, BT 4) हैं। Round Robin (time quantum = 3) में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 2), P2 (AT 6, BT 1), P3 (AT 7, BT 6), P4 (AT 6, BT 9), P5 (AT 2, BT 4) हैं। Round Robin (time quantum = 3) में औसत Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "2.6",
+          "text_hi": "2.6",
+          "is_correct": true
+        },
+        "B": {
+          "text": "3.6",
+          "text_hi": "3.6",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "1.4",
+          "text_hi": "1.4",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–2) → P5(2–6) → P2(6–7) → P4(7–10) → P3(10–13) → P4(13–16) → P3(16–19) → P4(19–22)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 0, P3 का WT = 6, P4 का WT = 7, P5 का WT = 0; औसत = 13/5 = 2.6।",
+      "explanation_hi": "Gantt chart: P1(0–2) → P5(2–6) → P2(6–7) → P4(7–10) → P3(10–13) → P4(13–16) → P3(16–19) → P4(19–22)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 0, P3 का WT = 6, P4 का WT = 7, P5 का WT = 0; औसत = 13/5 = 2.6।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 2), P2 (AT 4, BT 5), P3 (AT 2, BT 6), P4 (AT 1, BT 7), P5 (AT 2, BT 1) हैं। SJF (non-preemptive) में औसत Response Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 2), P2 (AT 4, BT 5), P3 (AT 2, BT 6), P4 (AT 1, BT 7), P5 (AT 2, BT 1) हैं। SJF (non-preemptive) में औसत Response Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "B": {
+          "text": "6.6",
+          "text_hi": "6.6",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3.8",
+          "text_hi": "3.8",
+          "is_correct": true
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–2) → P5(2–3) → P3(3–9) → P2(9–14) → P4(14–21)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 5, P3: 1, P4: 13, P5: 0; औसत = 3.8।",
+      "explanation_hi": "Gantt chart: P1(0–2) → P5(2–3) → P3(3–9) → P2(9–14) → P4(14–21)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 5, P3: 1, P4: 13, P5: 0; औसत = 3.8।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 1), P2 (AT 6, BT 5), P3 (AT 5, BT 2), P4 (AT 7, BT 6), P5 (AT 5, BT 9) हैं। Round Robin (time quantum = 2) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 6, BT 5), P3 (AT 5, BT 2), P4 (AT 7, BT 6), P5 (AT 5, BT 9) हैं। Round Robin (time quantum = 2) में औसत Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "9.8",
+          "text_hi": "9.8",
+          "is_correct": false
+        },
+        "B": {
+          "text": "11.4",
+          "text_hi": "11.4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8.4",
+          "text_hi": "8.4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "11.6",
+          "text_hi": "11.6",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → idle(1–5) → P3(5–7) → P5(7–9) → P2(9–11) → P4(11–13) → P5(13–15) → P2(15–17) → P4(17–19) → P5(19–21) → P2(21–22) → P4(22–24) → P5(24–27)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 1, P2 का TAT = 16, P3 का TAT = 2, P4 का TAT = 17, P5 का TAT = 22; औसत = 58/5 = 11.6।",
+      "explanation_hi": "Gantt chart: P1(0–1) → idle(1–5) → P3(5–7) → P5(7–9) → P2(9–11) → P4(11–13) → P5(13–15) → P2(15–17) → P4(17–19) → P5(19–21) → P2(21–22) → P4(22–24) → P5(24–27)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 1, P2 का TAT = 16, P3 का TAT = 2, P4 का TAT = 17, P5 का TAT = 22; औसत = 58/5 = 11.6।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 9), P2 (AT 5, BT 7), P3 (AT 4, BT 6), P4 (AT 5, BT 5) हैं। SRTF में P4 का Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 9), P2 (AT 5, BT 7), P3 (AT 4, BT 6), P4 (AT 5, BT 5) हैं। SRTF में P4 का Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "B": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        },
+        "C": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "17",
+          "text_hi": "17",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–9) → P4(9–14) → P3(14–20) → P2(20–27)। इसलिए P4 का CT = 14, TAT = 9, WT = 4, RT = 4; माँगा गया Waiting Time = 4।",
+      "explanation_hi": "Gantt chart: P1(0–9) → P4(9–14) → P3(14–20) → P2(20–27)। इसलिए P4 का CT = 14, TAT = 9, WT = 4, RT = 4; माँगा गया Waiting Time = 4।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 3), P2 (AT 2, BT 3), P3 (AT 3, BT 5), P4 (AT 5, BT 9) हैं। Round Robin (time quantum = 4) में P3 का Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 3), P2 (AT 2, BT 3), P3 (AT 3, BT 5), P4 (AT 5, BT 9) हैं। Round Robin (time quantum = 4) में P3 का Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": true
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "C": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–3) → P2(3–6) → P3(6–10) → P4(10–14) → P3(14–15) → P4(15–20)। इसलिए P3 का CT = 15, TAT = 12, WT = 7, RT = 3; माँगा गया Waiting Time = 7।",
+      "explanation_hi": "Gantt chart: P1(0–3) → P2(3–6) → P3(6–10) → P4(10–14) → P3(14–15) → P4(15–20)। इसलिए P3 का CT = 15, TAT = 12, WT = 7, RT = 3; माँगा गया Waiting Time = 7।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 6), P2 (AT 6, BT 3), P3 (AT 2, BT 2), P4 (AT 0, BT 5) हैं। SRTF में औसत Response Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 6), P2 (AT 6, BT 3), P3 (AT 2, BT 2), P4 (AT 0, BT 5) हैं। SRTF में औसत Response Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "5.5",
+          "text_hi": "5.5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3.5",
+          "text_hi": "3.5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2.75",
+          "text_hi": "2.75",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P4(0–2) → P3(2–4) → P4(4–7) → P2(7–10) → P1(10–16)। RT = पहली बार CPU मिलने का समय − AT; P1: 10, P2: 1, P3: 0, P4: 0; औसत = 2.75।",
+      "explanation_hi": "Gantt chart: P4(0–2) → P3(2–4) → P4(4–7) → P2(7–10) → P1(10–16)। RT = पहली बार CPU मिलने का समय − AT; P1: 10, P2: 1, P3: 0, P4: 0; औसत = 2.75।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 7), P2 (AT 7, BT 2), P3 (AT 0, BT 1), P4 (AT 0, BT 3) हैं। Round Robin (time quantum = 3) में P2 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 7), P2 (AT 7, BT 2), P3 (AT 0, BT 1), P4 (AT 0, BT 3) हैं। Round Robin (time quantum = 3) में P2 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": true
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–3) → P3(3–4) → P4(4–7) → P1(7–10) → P2(10–12) → P1(12–13)। इसलिए P2 का CT = 12, TAT = 5, WT = 3, RT = 3; माँगा गया Turnaround Time = 5।",
+      "explanation_hi": "Gantt chart: P1(0–3) → P3(3–4) → P4(4–7) → P1(7–10) → P2(10–12) → P1(12–13)। इसलिए P2 का CT = 12, TAT = 5, WT = 3, RT = 3; माँगा गया Turnaround Time = 5।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 9), P2 (AT 5, BT 2), P3 (AT 1, BT 6), P4 (AT 1, BT 5) हैं। SJF (non-preemptive) में P3 का Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 9), P2 (AT 5, BT 2), P3 (AT 1, BT 6), P4 (AT 1, BT 5) हैं। SJF (non-preemptive) में P3 का Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        },
+        "B": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "15",
+          "text_hi": "15",
+          "is_correct": true
+        },
+        "D": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–9) → P2(9–11) → P4(11–16) → P3(16–22)। इसलिए P3 का CT = 22, TAT = 21, WT = 15, RT = 15; माँगा गया Waiting Time = 15।",
+      "explanation_hi": "Gantt chart: P1(0–9) → P2(9–11) → P4(11–16) → P3(16–22)। इसलिए P3 का CT = 22, TAT = 21, WT = 15, RT = 15; माँगा गया Waiting Time = 15।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 6), P2 (AT 0, BT 8), P3 (AT 0, BT 2), P4 (AT 6, BT 5) हैं। Round Robin (time quantum = 2) में P3 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 6), P2 (AT 0, BT 8), P3 (AT 0, BT 2), P4 (AT 6, BT 5) हैं। Round Robin (time quantum = 2) में P3 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": true
+        },
+        "B": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–2) → P2(2–4) → P3(4–6) → P1(6–8) → P2(8–10) → P4(10–12) → P1(12–14) → P2(14–16) → P4(16–18) → P2(18–20) → P4(20–21)। इसलिए P3 का CT = 6, TAT = 6, WT = 4, RT = 4; माँगा गया Turnaround Time = 6।",
+      "explanation_hi": "Gantt chart: P1(0–2) → P2(2–4) → P3(4–6) → P1(6–8) → P2(8–10) → P4(10–12) → P1(12–14) → P2(14–16) → P4(16–18) → P2(18–20) → P4(20–21)। इसलिए P3 का CT = 6, TAT = 6, WT = 4, RT = 4; माँगा गया Turnaround Time = 6।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 1), P2 (AT 7, BT 2), P3 (AT 0, BT 6), P4 (AT 1, BT 9) हैं। SRTF में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 7, BT 2), P3 (AT 0, BT 6), P4 (AT 1, BT 9) हैं। SRTF में औसत Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2.25",
+          "text_hi": "2.25",
+          "is_correct": true
+        },
+        "C": {
+          "text": "4.25",
+          "text_hi": "4.25",
+          "is_correct": false
+        },
+        "D": {
+          "text": "3.75",
+          "text_hi": "3.75",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → P3(1–7) → P2(7–9) → P4(9–18)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 0, P3 का WT = 1, P4 का WT = 8; औसत = 9/4 = 2.25।",
+      "explanation_hi": "Gantt chart: P1(0–1) → P3(1–7) → P2(7–9) → P4(9–18)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 0, P3 का WT = 1, P4 का WT = 8; औसत = 9/4 = 2.25।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 1), P2 (AT 4, BT 3), P3 (AT 7, BT 9), P4 (AT 7, BT 7) हैं। Round Robin (time quantum = 4) में P1 का Completion Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 4, BT 3), P3 (AT 7, BT 9), P4 (AT 7, BT 7) हैं। Round Robin (time quantum = 4) में P1 का Completion Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "C": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": true
+        },
+        "D": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → idle(1–4) → P2(4–7) → P3(7–11) → P4(11–15) → P3(15–19) → P4(19–22) → P3(22–23)। इसलिए P1 का CT = 1, TAT = 1, WT = 0, RT = 0; माँगा गया Completion Time = 1।",
+      "explanation_hi": "Gantt chart: P1(0–1) → idle(1–4) → P2(4–7) → P3(7–11) → P4(11–15) → P3(15–19) → P4(19–22) → P3(22–23)। इसलिए P1 का CT = 1, TAT = 1, WT = 0, RT = 0; माँगा गया Completion Time = 1।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 5), P2 (AT 5, BT 7), P3 (AT 3, BT 9), P4 (AT 0, BT 1) हैं। SRTF में P2 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 5, BT 7), P3 (AT 3, BT 9), P4 (AT 0, BT 1) हैं। SRTF में P2 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "B": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "C": {
+          "text": "17",
+          "text_hi": "17",
+          "is_correct": false
+        },
+        "D": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P4(0–1) → P1(1–6) → P2(6–13) → P3(13–22)। इसलिए P2 का CT = 13, TAT = 8, WT = 1, RT = 1; माँगा गया Turnaround Time = 8।",
+      "explanation_hi": "Gantt chart: P4(0–1) → P1(1–6) → P2(6–13) → P3(13–22)। इसलिए P2 का CT = 13, TAT = 8, WT = 1, RT = 1; माँगा गया Turnaround Time = 8।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 2), P2 (AT 3, BT 6), P3 (AT 0, BT 3), P4 (AT 3, BT 3), P5 (AT 5, BT 5) हैं। Round Robin (time quantum = 3) में P3 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 2), P2 (AT 3, BT 6), P3 (AT 0, BT 3), P4 (AT 3, BT 3), P5 (AT 5, BT 5) हैं। Round Robin (time quantum = 3) में P3 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        },
+        "B": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": true
+        },
+        "C": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "D": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–2) → P3(2–5) → P2(5–8) → P4(8–11) → P5(11–14) → P2(14–17) → P5(17–19)। इसलिए P3 का CT = 5, TAT = 5, WT = 2, RT = 2; माँगा गया Turnaround Time = 5।",
+      "explanation_hi": "Gantt chart: P1(0–2) → P3(2–5) → P2(5–8) → P4(8–11) → P5(11–14) → P2(14–17) → P5(17–19)। इसलिए P3 का CT = 5, TAT = 5, WT = 2, RT = 2; माँगा गया Turnaround Time = 5।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 8), P2 (AT 3, BT 1), P3 (AT 5, BT 7), P4 (AT 1, BT 9), P5 (AT 7, BT 5) हैं। SJF (non-preemptive) में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 8), P2 (AT 3, BT 1), P3 (AT 5, BT 7), P4 (AT 1, BT 9), P5 (AT 7, BT 5) हैं। SJF (non-preemptive) में औसत Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "6.4",
+          "text_hi": "6.4",
+          "is_correct": false
+        },
+        "B": {
+          "text": "10.4",
+          "text_hi": "10.4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "13.8",
+          "text_hi": "13.8",
+          "is_correct": false
+        },
+        "D": {
+          "text": "7.2",
+          "text_hi": "7.2",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P1(0–8) → P2(8–9) → P5(9–14) → P3(14–21) → P4(21–30)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 5, P3 का WT = 9, P4 का WT = 20, P5 का WT = 2; औसत = 36/5 = 7.2।",
+      "explanation_hi": "Gantt chart: P1(0–8) → P2(8–9) → P5(9–14) → P3(14–21) → P4(21–30)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 5, P3 का WT = 9, P4 का WT = 20, P5 का WT = 2; औसत = 36/5 = 7.2।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 1), P2 (AT 0, BT 2), P3 (AT 7, BT 5), P4 (AT 4, BT 2), P5 (AT 7, BT 4) हैं। Round Robin (time quantum = 2) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 0, BT 2), P3 (AT 7, BT 5), P4 (AT 4, BT 2), P5 (AT 7, BT 4) हैं। Round Robin (time quantum = 2) में औसत Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "4.6",
+          "text_hi": "4.6",
+          "is_correct": true
+        },
+        "B": {
+          "text": "3.8",
+          "text_hi": "3.8",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5.6",
+          "text_hi": "5.6",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → P2(1–3) → idle(3–4) → P4(4–6) → idle(6–7) → P3(7–9) → P5(9–11) → P3(11–13) → P5(13–15) → P3(15–16)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 1, P2 का TAT = 3, P3 का TAT = 9, P4 का TAT = 2, P5 का TAT = 8; औसत = 23/5 = 4.6।",
+      "explanation_hi": "Gantt chart: P1(0–1) → P2(1–3) → idle(3–4) → P4(4–6) → idle(6–7) → P3(7–9) → P5(9–11) → P3(11–13) → P5(13–15) → P3(15–16)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 1, P2 का TAT = 3, P3 का TAT = 9, P4 का TAT = 2, P5 का TAT = 8; औसत = 23/5 = 4.6।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 1), P2 (AT 4, BT 6), P3 (AT 7, BT 2), P4 (AT 3, BT 7), P5 (AT 4, BT 9) हैं। SRTF में P2 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 4, BT 6), P3 (AT 7, BT 2), P4 (AT 3, BT 7), P5 (AT 4, BT 9) हैं। SRTF में P2 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "17",
+          "text_hi": "17",
+          "is_correct": false
+        },
+        "B": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "C": {
+          "text": "14",
+          "text_hi": "14",
+          "is_correct": true
+        },
+        "D": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → idle(1–3) → P4(3–7) → P3(7–9) → P4(9–12) → P2(12–18) → P5(18–27)। इसलिए P2 का CT = 18, TAT = 14, WT = 8, RT = 8; माँगा गया Turnaround Time = 14।",
+      "explanation_hi": "Gantt chart: P1(0–1) → idle(1–3) → P4(3–7) → P3(7–9) → P4(9–12) → P2(12–18) → P5(18–27)। इसलिए P2 का CT = 18, TAT = 14, WT = 8, RT = 8; माँगा गया Turnaround Time = 14।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 3), P2 (AT 3, BT 8), P3 (AT 4, BT 4), P4 (AT 2, BT 3), P5 (AT 1, BT 4) हैं। Round Robin (time quantum = 4) में औसत Response Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 3), P2 (AT 3, BT 8), P3 (AT 4, BT 4), P4 (AT 2, BT 3), P5 (AT 1, BT 4) हैं। Round Robin (time quantum = 4) में औसत Response Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "5.6",
+          "text_hi": "5.6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "2.4",
+          "text_hi": "2.4",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4.6",
+          "text_hi": "4.6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4.8",
+          "text_hi": "4.8",
+          "is_correct": true
+        }
+      },
+      "explanation": "Gantt chart: P1(0–3) → P5(3–7) → P4(7–10) → P2(10–14) → P3(14–18) → P2(18–22)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 7, P3: 10, P4: 5, P5: 2; औसत = 4.8।",
+      "explanation_hi": "Gantt chart: P1(0–3) → P5(3–7) → P4(7–10) → P2(10–14) → P3(14–18) → P2(18–22)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 7, P3: 10, P4: 5, P5: 2; औसत = 4.8।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 1), P2 (AT 5, BT 3), P3 (AT 7, BT 4), P4 (AT 6, BT 9) हैं। SRTF में P4 का Turnaround Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 5, BT 3), P3 (AT 7, BT 4), P4 (AT 6, BT 9) हैं। SRTF में P4 का Turnaround Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "15",
+          "text_hi": "15",
+          "is_correct": true
+        },
+        "B": {
+          "text": "16",
+          "text_hi": "16",
+          "is_correct": false
+        },
+        "C": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        },
+        "D": {
+          "text": "17",
+          "text_hi": "17",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–1) → idle(1–5) → P2(5–8) → P3(8–12) → P4(12–21)। इसलिए P4 का CT = 21, TAT = 15, WT = 6, RT = 6; माँगा गया Turnaround Time = 15।",
+      "explanation_hi": "Gantt chart: P1(0–1) → idle(1–5) → P2(5–8) → P3(8–12) → P4(12–21)। इसलिए P4 का CT = 21, TAT = 15, WT = 6, RT = 6; माँगा गया Turnaround Time = 15।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 3), P2 (AT 7, BT 3), P3 (AT 0, BT 6), P4 (AT 2, BT 3) हैं। Round Robin (time quantum = 3) में औसत Response Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 3), P2 (AT 7, BT 3), P3 (AT 0, BT 6), P4 (AT 2, BT 3) हैं। Round Robin (time quantum = 3) में औसत Response Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "1.75",
+          "text_hi": "1.75",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "C": {
+          "text": "3.75",
+          "text_hi": "3.75",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–3) → P3(3–6) → P4(6–9) → P3(9–12) → P2(12–15)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 5, P3: 3, P4: 4; औसत = 3।",
+      "explanation_hi": "Gantt chart: P1(0–3) → P3(3–6) → P4(6–9) → P3(9–12) → P2(12–15)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 5, P3: 3, P4: 4; औसत = 3।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 9), P2 (AT 4, BT 1), P3 (AT 7, BT 5), P4 (AT 1, BT 3) हैं। SJF (non-preemptive) में P4 का Completion Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 9), P2 (AT 4, BT 1), P3 (AT 7, BT 5), P4 (AT 1, BT 3) हैं। SJF (non-preemptive) में P4 का Completion Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "8",
+          "text_hi": "8",
+          "is_correct": false
+        },
+        "B": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "C": {
+          "text": "13",
+          "text_hi": "13",
+          "is_correct": true
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–9) → P2(9–10) → P4(10–13) → P3(13–18)। इसलिए P4 का CT = 13, TAT = 12, WT = 9, RT = 9; माँगा गया Completion Time = 13।",
+      "explanation_hi": "Gantt chart: P1(0–9) → P2(9–10) → P4(10–13) → P3(13–18)। इसलिए P4 का CT = 13, TAT = 12, WT = 9, RT = 9; माँगा गया Completion Time = 13।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "P1 (AT 0, BT 2), P2 (AT 0, BT 4), P3 (AT 1, BT 4), P4 (AT 0, BT 6) हैं। Round Robin (time quantum = 2) में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "P1 (AT 0, BT 2), P2 (AT 0, BT 4), P3 (AT 1, BT 4), P4 (AT 0, BT 6) हैं। Round Robin (time quantum = 2) में औसत Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "6.25",
+          "text_hi": "6.25",
+          "is_correct": true
+        },
+        "B": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4.25",
+          "text_hi": "4.25",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4.75",
+          "text_hi": "4.75",
+          "is_correct": false
+        }
+      },
+      "explanation": "Gantt chart: P1(0–2) → P2(2–4) → P4(4–6) → P3(6–8) → P2(8–10) → P4(10–12) → P3(12–14) → P4(14–16)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 6, P3 का WT = 9, P4 का WT = 10; औसत = 25/4 = 6.25।",
+      "explanation_hi": "Gantt chart: P1(0–2) → P2(2–4) → P4(4–6) → P3(6–8) → P2(8–10) → P4(10–12) → P3(12–14) → P4(14–16)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 6, P3 का WT = 9, P4 का WT = 10; औसत = 25/4 = 6.25।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "SJF (non-preemptive) में P1 (AT 0, BT 10) चल रहा है। समय 1 पर P2 (BT 1) आता है। P2 को CPU कब मिलेगा?",
+      "question_text_hi": "SJF (non-preemptive) में P1 (AT 0, BT 10) चल रहा है। समय 1 पर P2 (BT 1) आता है। P2 को CPU कब मिलेगा?",
+      "options": {
+        "A": {
+          "text": "समय 2 पर",
+          "text_hi": "समय 2 पर",
+          "is_correct": false
+        },
+        "B": {
+          "text": "समय 10 पर",
+          "text_hi": "समय 10 पर",
+          "is_correct": true
+        },
+        "C": {
+          "text": "समय 5 पर",
+          "text_hi": "समय 5 पर",
+          "is_correct": false
+        },
+        "D": {
+          "text": "समय 1 पर",
+          "text_hi": "समय 1 पर",
+          "is_correct": false
+        }
+      },
+      "explanation": "Non-preemptive SJF में P1 बीच में नहीं रुकता, इसलिए P2 को समय 10 पर CPU मिलेगा।",
+      "explanation_hi": "Non-preemptive SJF में P1 बीच में नहीं रुकता, इसलिए P2 को समय 10 पर CPU मिलेगा।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "SRTF में P1 (AT 0, BT 10) चल रहा है और P2 (AT 1, BT 1) आता है। P2 का Waiting Time कितना होगा?",
+      "question_text_hi": "SRTF में P1 (AT 0, BT 10) चल रहा है और P2 (AT 1, BT 1) आता है। P2 का Waiting Time कितना होगा?",
+      "options": {
+        "A": {
+          "text": "10",
+          "text_hi": "10",
+          "is_correct": false
+        },
+        "B": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": true
+        },
+        "D": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        }
+      },
+      "explanation": "SRTF में P2 का BT 1 है जो P1 के शेष 9 से कम है, इसलिए P2 तुरंत चलता है और उसका WT = 0 होता है।",
+      "explanation_hi": "SRTF में P2 का BT 1 है जो P1 के शेष 9 से कम है, इसलिए P2 तुरंत चलता है और उसका WT = 0 होता है।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "Round Robin में time quantum को ∞ कर देने पर किसके समान व्यवहार होगा और time quantum → 0 पर क्या होगा?",
+      "question_text_hi": "Round Robin में time quantum को ∞ कर देने पर किसके समान व्यवहार होगा और time quantum → 0 पर क्या होगा?",
+      "options": {
+        "A": {
+          "text": "SRTF के समान; memory भरना",
+          "text_hi": "SRTF के समान; memory भरना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "FCFS के समान; deadlock",
+          "text_hi": "FCFS के समान; deadlock",
+          "is_correct": false
+        },
+        "C": {
+          "text": "SJF के समान; CPU बंद",
+          "text_hi": "SJF के समान; CPU बंद",
+          "is_correct": false
+        },
+        "D": {
+          "text": "FCFS के समान; processor sharing (बहुत अधिक context switch)",
+          "text_hi": "FCFS के समान; processor sharing (बहुत अधिक context switch)",
+          "is_correct": true
+        }
+      },
+      "explanation": "बहुत बड़ा quantum FCFS जैसा हो जाता है और बहुत छोटा quantum लगभग processor sharing बन जाता है पर context switch ओवरहेड बहुत बढ़ जाता है।",
+      "explanation_hi": "बहुत बड़ा quantum FCFS जैसा हो जाता है और बहुत छोटा quantum लगभग processor sharing बन जाता है पर context switch ओवरहेड बहुत बढ़ जाता है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "Round Robin में 3 processes हैं (सभी AT = 0) जिनके BT 3, 3, 3 और quantum 3 है। औसत Waiting Time कितना है?",
+      "question_text_hi": "Round Robin में 3 processes हैं (सभी AT = 0) जिनके BT 3, 3, 3 और quantum 3 है। औसत Waiting Time कितना है?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "0",
+          "text_hi": "0",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "D": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        }
+      },
+      "explanation": "क्रम P1 0–3, P2 3–6, P3 6–9; WT = 0, 3, 6; औसत 9/3 = 3।",
+      "explanation_hi": "क्रम P1 0–3, P2 3–6, P3 6–9; WT = 0, 3, 6; औसत 9/3 = 3।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "Round Robin में 2 processes (AT 0) के BT 6 और 3 हैं, quantum = 2। P2 का Completion Time कितना है?",
+      "question_text_hi": "Round Robin में 2 processes (AT 0) के BT 6 और 3 हैं, quantum = 2। P2 का Completion Time कितना है?",
+      "options": {
+        "A": {
+          "text": "11",
+          "text_hi": "11",
+          "is_correct": false
+        },
+        "B": {
+          "text": "7",
+          "text_hi": "7",
+          "is_correct": true
+        },
+        "C": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "D": {
+          "text": "9",
+          "text_hi": "9",
+          "is_correct": false
+        }
+      },
+      "explanation": "P1 0–2, P2 2–4, P1 4–6, P2 6–7 (P2 का BT 3 पूरा), इसलिए P2 का CT = 7।",
+      "explanation_hi": "P1 0–2, P2 2–4, P1 4–6, P2 6–7 (P2 का BT 3 पूरा), इसलिए P2 का CT = 7।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "कुल BT 24 वाले 4 processes (सभी AT = 0) की RR scheduling में CPU कभी idle नहीं रहता। सभी का अंतिम Completion Time कितना होगा (context switch का समय अनदेखा करें)?",
+      "question_text_hi": "कुल BT 24 वाले 4 processes (सभी AT = 0) की RR scheduling में CPU कभी idle नहीं रहता। सभी का अंतिम Completion Time कितना होगा (context switch का समय अनदेखा करें)?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "12",
+          "text_hi": "12",
+          "is_correct": false
+        },
+        "C": {
+          "text": "48",
+          "text_hi": "48",
+          "is_correct": false
+        },
+        "D": {
+          "text": "24",
+          "text_hi": "24",
+          "is_correct": true
+        }
+      },
+      "explanation": "CPU हमेशा व्यस्त रहता है, इसलिए अंतिम CT = कुल BT = 24।",
+      "explanation_hi": "CPU हमेशा व्यस्त रहता है, इसलिए अंतिम CT = कुल BT = 24।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "किसी scheduling में कुल idle समय 6 है और कुल BT 30 है (AT के अंतराल के कारण)। अंतिम Completion Time (makespan) कितना होगा?",
+      "question_text_hi": "किसी scheduling में कुल idle समय 6 है और कुल BT 30 है (AT के अंतराल के कारण)। अंतिम Completion Time (makespan) कितना होगा?",
+      "options": {
+        "A": {
+          "text": "36",
+          "text_hi": "36",
+          "is_correct": true
+        },
+        "B": {
+          "text": "30",
+          "text_hi": "30",
+          "is_correct": false
+        },
+        "C": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "D": {
+          "text": "24",
+          "text_hi": "24",
+          "is_correct": false
+        }
+      },
+      "explanation": "Makespan = कुल BT + idle समय = 30 + 6 = 36।",
+      "explanation_hi": "Makespan = कुल BT + idle समय = 30 + 6 = 36।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "SJF में P1 (AT 0, BT 4), P2 (AT 1, BT 2), P3 (AT 2, BT 1)। क्रम क्या होगा?",
+      "question_text_hi": "SJF में P1 (AT 0, BT 4), P2 (AT 1, BT 2), P3 (AT 2, BT 1)। क्रम क्या होगा?",
+      "options": {
+        "A": {
+          "text": "P2, P1, P3",
+          "text_hi": "P2, P1, P3",
+          "is_correct": false
+        },
+        "B": {
+          "text": "P3, P2, P1",
+          "text_hi": "P3, P2, P1",
+          "is_correct": false
+        },
+        "C": {
+          "text": "P1, P3, P2",
+          "text_hi": "P1, P3, P2",
+          "is_correct": true
+        },
+        "D": {
+          "text": "P1, P2, P3",
+          "text_hi": "P1, P2, P3",
+          "is_correct": false
+        }
+      },
+      "explanation": "P1 0–4 के बाद उपलब्ध P2 (2) और P3 (1) में से छोटा P3 आता है, फिर P2।",
+      "explanation_hi": "P1 0–4 के बाद उपलब्ध P2 (2) और P3 (1) में से छोटा P3 आता है, फिर P2।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1109,
+      "difficulty": "hard",
+      "question_text": "SRTF में किसी process का Response Time और Waiting Time के बीच संबंध क्या हो सकता है?",
+      "question_text_hi": "SRTF में किसी process का Response Time और Waiting Time के बीच संबंध क्या हो सकता है?",
+      "options": {
+        "A": {
+          "text": "RT = TAT",
+          "text_hi": "RT = TAT",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई संबंध नहीं",
+          "text_hi": "कोई संबंध नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "RT > WT हमेशा",
+          "text_hi": "RT > WT हमेशा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "RT ≤ WT",
+          "text_hi": "RT ≤ WT",
+          "is_correct": true
+        }
+      },
+      "explanation": "Response time पहली बार CPU मिलने तक की प्रतीक्षा है और waiting time कुल प्रतीक्षा, इसलिए RT ≤ WT।",
+      "explanation_hi": "Response time पहली बार CPU मिलने तक की प्रतीक्षा है और waiting time कुल प्रतीक्षा, इसलिए RT ≤ WT।"
+    }
+  ]
+}

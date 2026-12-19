@@ -1,0 +1,1616 @@
+{
+  "exam_code": "RAJ_IA_2026",
+  "title": "OS Lec 12: Deadlock (भाग 1) – Easy Practice (50 प्रश्न)",
+  "slug": "os-lec-12-deadlock-part1-easy",
+  "description": "Deadlock (भाग 1) पर Easy स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
+  "source": "",
+  "assessment_type": "practice",
+  "difficulty_level": "easy",
+  "duration_minutes": 40,
+  "passing_percentage": 40,
+  "marks_per_question": 1,
+  "negative_marks_per_question": 0.25,
+  "main_topic_id": 1114,
+  "questions": [
+    {
+      "question_number": 1,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Deadlock क्या है?",
+      "question_text_hi": "Deadlock क्या है?",
+      "options": {
+        "A": {
+          "text": "दो या अधिक processes एक-दूसरे के पास रखे resource का इंतजार करते हुए हमेशा के लिए रुक जाएँ",
+          "text_hi": "दो या अधिक processes एक-दूसरे के पास रखे resource का इंतजार करते हुए हमेशा के लिए रुक जाएँ",
+          "is_correct": true
+        },
+        "B": {
+          "text": "memory का भरना",
+          "text_hi": "memory का भरना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU का बंद होना",
+          "text_hi": "CPU का बंद होना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "process का समाप्त होना",
+          "text_hi": "process का समाप्त होना",
+          "is_correct": false
+        }
+      },
+      "explanation": "Deadlock में processes परस्पर प्रतीक्षा करते हुए अनिश्चित काल तक अटक जाते हैं।",
+      "explanation_hi": "Deadlock में processes परस्पर प्रतीक्षा करते हुए अनिश्चित काल तक अटक जाते हैं।"
+    },
+    {
+      "question_number": 2,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Deadlock के लिए कितनी आवश्यक शर्तें हैं?",
+      "question_text_hi": "Deadlock के लिए कितनी आवश्यक शर्तें हैं?",
+      "options": {
+        "A": {
+          "text": "दो",
+          "text_hi": "दो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "तीन",
+          "text_hi": "तीन",
+          "is_correct": false
+        },
+        "C": {
+          "text": "चार",
+          "text_hi": "चार",
+          "is_correct": true
+        },
+        "D": {
+          "text": "पाँच",
+          "text_hi": "पाँच",
+          "is_correct": false
+        }
+      },
+      "explanation": "Mutual exclusion, hold and wait, no preemption और circular wait: चार शर्तें।",
+      "explanation_hi": "Mutual exclusion, hold and wait, no preemption और circular wait: चार शर्तें।"
+    },
+    {
+      "question_number": 3,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Deadlock होने के लिए चारों शर्तें कैसे होनी चाहिए?",
+      "question_text_hi": "Deadlock होने के लिए चारों शर्तें कैसे होनी चाहिए?",
+      "options": {
+        "A": {
+          "text": "कोई दो",
+          "text_hi": "कोई दो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई एक",
+          "text_hi": "कोई एक",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई तीन",
+          "text_hi": "कोई तीन",
+          "is_correct": false
+        },
+        "D": {
+          "text": "सभी एक साथ",
+          "text_hi": "सभी एक साथ",
+          "is_correct": true
+        }
+      },
+      "explanation": "चारों आवश्यक शर्तें एक साथ पूरी होने पर ही deadlock संभव है।",
+      "explanation_hi": "चारों आवश्यक शर्तें एक साथ पूरी होने पर ही deadlock संभव है।"
+    },
+    {
+      "question_number": 4,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "यदि चार शर्तों में से कोई एक भी न हो तो क्या होगा?",
+      "question_text_hi": "यदि चार शर्तों में से कोई एक भी न हो तो क्या होगा?",
+      "options": {
+        "A": {
+          "text": "Starvation होगा",
+          "text_hi": "Starvation होगा",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Deadlock नहीं होगा",
+          "text_hi": "Deadlock नहीं होगा",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Deadlock होगा",
+          "text_hi": "Deadlock होगा",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU बंद होगा",
+          "text_hi": "CPU बंद होगा",
+          "is_correct": false
+        }
+      },
+      "explanation": "चारों शर्तें साथ चाहिए, इसलिए एक भी न होने पर deadlock नहीं होता।",
+      "explanation_hi": "चारों शर्तें साथ चाहिए, इसलिए एक भी न होने पर deadlock नहीं होता।"
+    },
+    {
+      "question_number": 5,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Mutual exclusion शर्त का अर्थ क्या है?",
+      "question_text_hi": "Mutual exclusion शर्त का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "Resource सभी साझा कर सकते हैं",
+          "text_hi": "Resource सभी साझा कर सकते हैं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Resource मिटाया जाता है",
+          "text_hi": "Resource मिटाया जाता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Resource नहीं होता",
+          "text_hi": "Resource नहीं होता",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Resource एक समय में एक ही process इस्तेमाल कर सकता है",
+          "text_hi": "Resource एक समय में एक ही process इस्तेमाल कर सकता है",
+          "is_correct": true
+        }
+      },
+      "explanation": "यह non-shareable resources की शर्त है।",
+      "explanation_hi": "यह non-shareable resources की शर्त है।"
+    },
+    {
+      "question_number": 6,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Hold and wait शर्त का अर्थ क्या है?",
+      "question_text_hi": "Hold and wait शर्त का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "Process कोई resource नहीं पकड़ता",
+          "text_hi": "Process कोई resource नहीं पकड़ता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Process कुछ resource पकड़े हुए है और दूसरे का इंतजार कर रहा है",
+          "text_hi": "Process कुछ resource पकड़े हुए है और दूसरे का इंतजार कर रहा है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Process समाप्त होता है",
+          "text_hi": "Process समाप्त होता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Process सब छोड़ देता है",
+          "text_hi": "Process सब छोड़ देता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Process एक resource रखकर दूसरे के लिए प्रतीक्षा करता है।",
+      "explanation_hi": "Process एक resource रखकर दूसरे के लिए प्रतीक्षा करता है।"
+    },
+    {
+      "question_number": 7,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "No preemption शर्त का अर्थ क्या है?",
+      "question_text_hi": "No preemption शर्त का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "Process नहीं हटता",
+          "text_hi": "Process नहीं हटता",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU नहीं चलता",
+          "text_hi": "CPU नहीं चलता",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Resource जबरदस्ती वापस नहीं लिया जा सकता",
+          "text_hi": "Resource जबरदस्ती वापस नहीं लिया जा सकता",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Resource जबरदस्ती लिया जा सकता है",
+          "text_hi": "Resource जबरदस्ती लिया जा सकता है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Process स्वयं छोड़े तभी resource मुक्त होता है।",
+      "explanation_hi": "Process स्वयं छोड़े तभी resource मुक्त होता है।"
+    },
+    {
+      "question_number": 8,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Circular wait शर्त का अर्थ क्या है?",
+      "question_text_hi": "Circular wait शर्त का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "Processes का चक्र जिसमें हर एक अगले के resource का इंतजार करे",
+          "text_hi": "Processes का चक्र जिसमें हर एक अगले के resource का इंतजार करे",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कोई प्रतीक्षा नहीं",
+          "text_hi": "कोई प्रतीक्षा नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल एक process",
+          "text_hi": "केवल एक process",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Processes एक सीधी रेखा में चलें",
+          "text_hi": "Processes एक सीधी रेखा में चलें",
+          "is_correct": false
+        }
+      },
+      "explanation": "चक्र में P1, P2 का, P2, P3 का ... और अंतिम P1 का इंतजार करता है।",
+      "explanation_hi": "चक्र में P1, P2 का, P2, P3 का ... और अंतिम P1 का इंतजार करता है।"
+    },
+    {
+      "question_number": 9,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Resource Allocation Graph में process को किस आकृति से दिखाया जाता है?",
+      "question_text_hi": "Resource Allocation Graph में process को किस आकृति से दिखाया जाता है?",
+      "options": {
+        "A": {
+          "text": "डिब्बा (square)",
+          "text_hi": "डिब्बा (square)",
+          "is_correct": false
+        },
+        "B": {
+          "text": "रेखा",
+          "text_hi": "रेखा",
+          "is_correct": false
+        },
+        "C": {
+          "text": "त्रिभुज",
+          "text_hi": "त्रिभुज",
+          "is_correct": false
+        },
+        "D": {
+          "text": "गोला (circle)",
+          "text_hi": "गोला (circle)",
+          "is_correct": true
+        }
+      },
+      "explanation": "RAG में process गोले और resource डिब्बे से दिखाए जाते हैं।",
+      "explanation_hi": "RAG में process गोले और resource डिब्बे से दिखाए जाते हैं।"
+    },
+    {
+      "question_number": 10,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Resource Allocation Graph में resource को किस आकृति से दिखाया जाता है?",
+      "question_text_hi": "Resource Allocation Graph में resource को किस आकृति से दिखाया जाता है?",
+      "options": {
+        "A": {
+          "text": "बिंदु",
+          "text_hi": "बिंदु",
+          "is_correct": false
+        },
+        "B": {
+          "text": "डिब्बा (square)",
+          "text_hi": "डिब्बा (square)",
+          "is_correct": true
+        },
+        "C": {
+          "text": "त्रिभुज",
+          "text_hi": "त्रिभुज",
+          "is_correct": false
+        },
+        "D": {
+          "text": "गोला",
+          "text_hi": "गोला",
+          "is_correct": false
+        }
+      },
+      "explanation": "Resource को वर्ग/डिब्बे से दर्शाया जाता है।",
+      "explanation_hi": "Resource को वर्ग/डिब्बे से दर्शाया जाता है।"
+    },
+    {
+      "question_number": 11,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Request edge की दिशा क्या होती है?",
+      "question_text_hi": "Request edge की दिशा क्या होती है?",
+      "options": {
+        "A": {
+          "text": "R → R",
+          "text_hi": "R → R",
+          "is_correct": false
+        },
+        "B": {
+          "text": "P → P",
+          "text_hi": "P → P",
+          "is_correct": false
+        },
+        "C": {
+          "text": "P → R",
+          "text_hi": "P → R",
+          "is_correct": true
+        },
+        "D": {
+          "text": "R → P",
+          "text_hi": "R → P",
+          "is_correct": false
+        }
+      },
+      "explanation": "Request edge process से resource की ओर जाता है।",
+      "explanation_hi": "Request edge process से resource की ओर जाता है।"
+    },
+    {
+      "question_number": 12,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Assignment edge की दिशा क्या होती है?",
+      "question_text_hi": "Assignment edge की दिशा क्या होती है?",
+      "options": {
+        "A": {
+          "text": "R → P",
+          "text_hi": "R → P",
+          "is_correct": true
+        },
+        "B": {
+          "text": "R → R",
+          "text_hi": "R → R",
+          "is_correct": false
+        },
+        "C": {
+          "text": "P → P",
+          "text_hi": "P → P",
+          "is_correct": false
+        },
+        "D": {
+          "text": "P → R",
+          "text_hi": "P → R",
+          "is_correct": false
+        }
+      },
+      "explanation": "Assignment edge resource से process की ओर होता है, यानी resource process को दिया गया।",
+      "explanation_hi": "Assignment edge resource से process की ओर होता है, यानी resource process को दिया गया।"
+    },
+    {
+      "question_number": 13,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "यदि हर resource का केवल एक instance है और RAG में चक्र है, तो क्या निष्कर्ष है?",
+      "question_text_hi": "यदि हर resource का केवल एक instance है और RAG में चक्र है, तो क्या निष्कर्ष है?",
+      "options": {
+        "A": {
+          "text": "कुछ कह नहीं सकते",
+          "text_hi": "कुछ कह नहीं सकते",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Starvation है",
+          "text_hi": "Starvation है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Deadlock पक्का है",
+          "text_hi": "Deadlock पक्का है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Deadlock नहीं है",
+          "text_hi": "Deadlock नहीं है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Single instance वाले resources में चक्र का अर्थ deadlock है।",
+      "explanation_hi": "Single instance वाले resources में चक्र का अर्थ deadlock है।"
+    },
+    {
+      "question_number": 14,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "यदि RAG में कोई चक्र नहीं है, तो क्या निष्कर्ष है?",
+      "question_text_hi": "यदि RAG में कोई चक्र नहीं है, तो क्या निष्कर्ष है?",
+      "options": {
+        "A": {
+          "text": "Paging है",
+          "text_hi": "Paging है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Starvation है",
+          "text_hi": "Starvation है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Deadlock है",
+          "text_hi": "Deadlock है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Deadlock नहीं है",
+          "text_hi": "Deadlock नहीं है",
+          "is_correct": true
+        }
+      },
+      "explanation": "चक्र न होने पर deadlock नहीं होता।",
+      "explanation_hi": "चक्र न होने पर deadlock नहीं होता।"
+    },
+    {
+      "question_number": 15,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "यदि resources के कई instances हों, तो RAG में चक्र होने का अर्थ क्या है?",
+      "question_text_hi": "यदि resources के कई instances हों, तो RAG में चक्र होने का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "Deadlock असंभव",
+          "text_hi": "Deadlock असंभव",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Deadlock की आवश्यक पर पर्याप्त नहीं शर्त",
+          "text_hi": "Deadlock की आवश्यक पर पर्याप्त नहीं शर्त",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Deadlock पक्का",
+          "text_hi": "Deadlock पक्का",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई अर्थ नहीं",
+          "text_hi": "कोई अर्थ नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "चक्र होने पर भी deadlock हो, यह जरूरी नहीं।",
+      "explanation_hi": "चक्र होने पर भी deadlock हो, यह जरूरी नहीं।"
+    },
+    {
+      "question_number": 16,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Deadlock और Starvation में अंतर क्या है?",
+      "question_text_hi": "Deadlock और Starvation में अंतर क्या है?",
+      "options": {
+        "A": {
+          "text": "Deadlock में कई processes आपस में रुके हैं; Starvation में एक process को बहुत देर तक resource नहीं मिलता",
+          "text_hi": "Deadlock में कई processes आपस में रुके हैं; Starvation में एक process को बहुत देर तक resource नहीं मिलता",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Deadlock में एक ही process होता है",
+          "text_hi": "Deadlock में एक ही process होता है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Starvation में सभी रुकते हैं",
+          "text_hi": "Starvation में सभी रुकते हैं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "दोनों समान",
+          "text_hi": "दोनों समान",
+          "is_correct": false
+        }
+      },
+      "explanation": "Deadlock सामूहिक अटकाव है, जबकि starvation में बाकी processes चलते रहते हैं।",
+      "explanation_hi": "Deadlock सामूहिक अटकाव है, जबकि starvation में बाकी processes चलते रहते हैं।"
+    },
+    {
+      "question_number": 17,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Deadlock-free होने की शर्त का सूत्र क्या है (n processes, प्रत्येक की अधिकतम माँग m, कुल R)?",
+      "question_text_hi": "Deadlock-free होने की शर्त का सूत्र क्या है (n processes, प्रत्येक की अधिकतम माँग m, कुल R)?",
+      "options": {
+        "A": {
+          "text": "R ≥ n × m",
+          "text_hi": "R ≥ n × m",
+          "is_correct": false
+        },
+        "B": {
+          "text": "R ≥ n(m − 1) + 1",
+          "text_hi": "R ≥ n(m − 1) + 1",
+          "is_correct": true
+        },
+        "C": {
+          "text": "R ≥ n + m",
+          "text_hi": "R ≥ n + m",
+          "is_correct": false
+        },
+        "D": {
+          "text": "R ≥ n(m + 1)",
+          "text_hi": "R ≥ n(m + 1)",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह मानक सूत्र है जो deadlock से सुरक्षा देता है।",
+      "explanation_hi": "यह मानक सूत्र है जो deadlock से सुरक्षा देता है।"
+    },
+    {
+      "question_number": 18,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "3 processes हैं और हर एक को अधिकतम 2 resources चाहिए। deadlock से बचने के लिए न्यूनतम R कितना है?",
+      "question_text_hi": "3 processes हैं और हर एक को अधिकतम 2 resources चाहिए। deadlock से बचने के लिए न्यूनतम R कितना है?",
+      "options": {
+        "A": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "B": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "C": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": true
+        }
+      },
+      "explanation": "Deadlock-free के लिए सूत्र R ≥ n(m − 1) + 1 लगाने पर R = 3(2 − 1) + 1 = 4।",
+      "explanation_hi": "Deadlock-free के लिए सूत्र R ≥ n(m − 1) + 1 लगाने पर R = 3(2 − 1) + 1 = 4।"
+    },
+    {
+      "question_number": 19,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Deadlock का एक सरल उदाहरण क्या है?",
+      "question_text_hi": "Deadlock का एक सरल उदाहरण क्या है?",
+      "options": {
+        "A": {
+          "text": "P1 के पास R1 है और R2 चाहिए; P2 के पास R2 है और R1 चाहिए",
+          "text_hi": "P1 के पास R1 है और R2 चाहिए; P2 के पास R2 है और R1 चाहिए",
+          "is_correct": true
+        },
+        "B": {
+          "text": "P1 और P2 दोनों स्वतंत्र हैं",
+          "text_hi": "P1 और P2 दोनों स्वतंत्र हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "P1 अकेला चलता है",
+          "text_hi": "P1 अकेला चलता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई resource नहीं",
+          "text_hi": "कोई resource नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "दोनों एक-दूसरे का इंतजार हमेशा करते रहेंगे।",
+      "explanation_hi": "दोनों एक-दूसरे का इंतजार हमेशा करते रहेंगे।"
+    },
+    {
+      "question_number": 20,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Deadlock की स्थिति में processes की state क्या होती है?",
+      "question_text_hi": "Deadlock की स्थिति में processes की state क्या होती है?",
+      "options": {
+        "A": {
+          "text": "Terminated",
+          "text_hi": "Terminated",
+          "is_correct": false
+        },
+        "B": {
+          "text": "New",
+          "text_hi": "New",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Waiting (blocked)",
+          "text_hi": "Waiting (blocked)",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Running",
+          "text_hi": "Running",
+          "is_correct": false
+        }
+      },
+      "explanation": "Deadlock के प्रत्येक process प्रतीक्षा की स्थिति में अटके होते हैं।",
+      "explanation_hi": "Deadlock के प्रत्येक process प्रतीक्षा की स्थिति में अटके होते हैं।"
+    },
+    {
+      "question_number": 21,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "परीक्षा में सबसे आम प्रश्न कौन सा है?",
+      "question_text_hi": "परीक्षा में सबसे आम प्रश्न कौन सा है?",
+      "options": {
+        "A": {
+          "text": "BIOS",
+          "text_hi": "BIOS",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Deadlock की 4 शर्तें",
+          "text_hi": "Deadlock की 4 शर्तें",
+          "is_correct": true
+        },
+        "C": {
+          "text": "CPU का आकार",
+          "text_hi": "CPU का आकार",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कीबोर्ड",
+          "text_hi": "कीबोर्ड",
+          "is_correct": false
+        }
+      },
+      "explanation": "चार शर्तें पूछना सबसे सामान्य है।",
+      "explanation_hi": "चार शर्तें पूछना सबसे सामान्य है।"
+    },
+    {
+      "question_number": 22,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "कौन सी शर्त हटाने पर deadlock रुकेगा?",
+      "question_text_hi": "कौन सी शर्त हटाने पर deadlock रुकेगा?",
+      "options": {
+        "A": {
+          "text": "चारों में से कोई एक",
+          "text_hi": "चारों में से कोई एक",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल mutual exclusion",
+          "text_hi": "केवल mutual exclusion",
+          "is_correct": false
+        },
+        "C": {
+          "text": "केवल hold and wait",
+          "text_hi": "केवल hold and wait",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        }
+      },
+      "explanation": "चारों में से किसी एक को भी तोड़ने पर deadlock नहीं हो सकता।",
+      "explanation_hi": "चारों में से किसी एक को भी तोड़ने पर deadlock नहीं हो सकता।"
+    },
+    {
+      "question_number": 23,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Resource Allocation Graph का उपयोग किसलिए होता है?",
+      "question_text_hi": "Resource Allocation Graph का उपयोग किसलिए होता है?",
+      "options": {
+        "A": {
+          "text": "BIOS के लिए",
+          "text_hi": "BIOS के लिए",
+          "is_correct": false
+        },
+        "B": {
+          "text": "फाइल बनाने के लिए",
+          "text_hi": "फाइल बनाने के लिए",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Deadlock की स्थिति दर्शाने और जाँचने के लिए",
+          "text_hi": "Deadlock की स्थिति दर्शाने और जाँचने के लिए",
+          "is_correct": true
+        },
+        "D": {
+          "text": "नेटवर्क के लिए",
+          "text_hi": "नेटवर्क के लिए",
+          "is_correct": false
+        }
+      },
+      "explanation": "RAG से process और resource के संबंध का चित्रण होता है।",
+      "explanation_hi": "RAG से process और resource के संबंध का चित्रण होता है।"
+    },
+    {
+      "question_number": 24,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Mutual exclusion किन resources के लिए लागू होती है?",
+      "question_text_hi": "Mutual exclusion किन resources के लिए लागू होती है?",
+      "options": {
+        "A": {
+          "text": "Shareable (read-only) resources",
+          "text_hi": "Shareable (read-only) resources",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सभी resources",
+          "text_hi": "सभी resources",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Non-shareable resources",
+          "text_hi": "Non-shareable resources",
+          "is_correct": true
+        }
+      },
+      "explanation": "Printer जैसे non-shareable resources एक समय में एक ही process के उपयोग में आते हैं।",
+      "explanation_hi": "Printer जैसे non-shareable resources एक समय में एक ही process के उपयोग में आते हैं।"
+    },
+    {
+      "question_number": 25,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Read-only file किस प्रकार का resource है?",
+      "question_text_hi": "Read-only file किस प्रकार का resource है?",
+      "options": {
+        "A": {
+          "text": "Deadlock",
+          "text_hi": "Deadlock",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Shareable",
+          "text_hi": "Shareable",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Non-shareable",
+          "text_hi": "Non-shareable",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Zombie",
+          "text_hi": "Zombie",
+          "is_correct": false
+        }
+      },
+      "explanation": "Read-only फाइल एक साथ कई process पढ़ सकते हैं, इसलिए shareable है।",
+      "explanation_hi": "Read-only फाइल एक साथ कई process पढ़ सकते हैं, इसलिए shareable है।"
+    },
+    {
+      "question_number": 26,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Printer किस प्रकार का resource है?",
+      "question_text_hi": "Printer किस प्रकार का resource है?",
+      "options": {
+        "A": {
+          "text": "Read-only",
+          "text_hi": "Read-only",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Shareable",
+          "text_hi": "Shareable",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Non-shareable",
+          "text_hi": "Non-shareable",
+          "is_correct": true
+        },
+        "D": {
+          "text": "Virtual",
+          "text_hi": "Virtual",
+          "is_correct": false
+        }
+      },
+      "explanation": "Printer एक समय में एक process ही उपयोग कर सकता है।",
+      "explanation_hi": "Printer एक समय में एक process ही उपयोग कर सकता है।"
+    },
+    {
+      "question_number": 27,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "RAG में 'P1 → R1' का अर्थ क्या है?",
+      "question_text_hi": "RAG में 'P1 → R1' का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "P1 resource R1 माँग रहा है",
+          "text_hi": "P1 resource R1 माँग रहा है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "R1 को P1 मिला है",
+          "text_hi": "R1 को P1 मिला है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई अर्थ नहीं",
+          "text_hi": "कोई अर्थ नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "P1 ने R1 मिटाया",
+          "text_hi": "P1 ने R1 मिटाया",
+          "is_correct": false
+        }
+      },
+      "explanation": "RAG में process से resource की ओर जाने वाला तीर request edge कहलाता है, यानी process उस resource को माँग रहा है।",
+      "explanation_hi": "RAG में process से resource की ओर जाने वाला तीर request edge कहलाता है, यानी process उस resource को माँग रहा है।"
+    },
+    {
+      "question_number": 28,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "RAG में 'R1 → P1' का अर्थ क्या है?",
+      "question_text_hi": "RAG में 'R1 → P1' का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "P1 समाप्त हुआ",
+          "text_hi": "P1 समाप्त हुआ",
+          "is_correct": false
+        },
+        "B": {
+          "text": "कोई अर्थ नहीं",
+          "text_hi": "कोई अर्थ नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "P1 ने R1 माँगा है",
+          "text_hi": "P1 ने R1 माँगा है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "R1 process P1 को दिया गया है",
+          "text_hi": "R1 process P1 को दिया गया है",
+          "is_correct": true
+        }
+      },
+      "explanation": "RAG में resource से process की ओर जाने वाला तीर assignment edge कहलाता है, यानी resource उस process को दिया जा चुका है।",
+      "explanation_hi": "RAG में resource से process की ओर जाने वाला तीर assignment edge कहलाता है, यानी resource उस process को दिया जा चुका है।"
+    },
+    {
+      "question_number": 29,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Hold and wait शर्त में process क्या करता है?",
+      "question_text_hi": "Hold and wait शर्त में process क्या करता है?",
+      "options": {
+        "A": {
+          "text": "समाप्त होता है",
+          "text_hi": "समाप्त होता है",
+          "is_correct": false
+        },
+        "B": {
+          "text": "एक resource रखकर दूसरा माँगता है",
+          "text_hi": "एक resource रखकर दूसरा माँगता है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "सब resources छोड़ देता है",
+          "text_hi": "सब resources छोड़ देता है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "कोई resource नहीं माँगता",
+          "text_hi": "कोई resource नहीं माँगता",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह शर्त पकड़े हुए संसाधन के साथ और माँग करने की है।",
+      "explanation_hi": "यह शर्त पकड़े हुए संसाधन के साथ और माँग करने की है।"
+    },
+    {
+      "question_number": 30,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Circular wait में चक्र किसके बीच बनता है?",
+      "question_text_hi": "Circular wait में चक्र किसके बीच बनता है?",
+      "options": {
+        "A": {
+          "text": "केवल files के बीच",
+          "text_hi": "केवल files के बीच",
+          "is_correct": false
+        },
+        "B": {
+          "text": "CPU और RAM के बीच",
+          "text_hi": "CPU और RAM के बीच",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Processes और उनके द्वारा माँगे गए resources के बीच",
+          "text_hi": "Processes और उनके द्वारा माँगे गए resources के बीच",
+          "is_correct": true
+        },
+        "D": {
+          "text": "disk और file के बीच",
+          "text_hi": "disk और file के बीच",
+          "is_correct": false
+        }
+      },
+      "explanation": "हर process अगले process के resource का इंतजार करता है।",
+      "explanation_hi": "हर process अगले process के resource का इंतजार करता है।"
+    },
+    {
+      "question_number": 31,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Deadlock और Starvation में से किसमें बाकी processes चलते रहते हैं?",
+      "question_text_hi": "Deadlock और Starvation में से किसमें बाकी processes चलते रहते हैं?",
+      "options": {
+        "A": {
+          "text": "Starvation",
+          "text_hi": "Starvation",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कोई नहीं",
+          "text_hi": "कोई नहीं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोनों",
+          "text_hi": "दोनों",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Deadlock",
+          "text_hi": "Deadlock",
+          "is_correct": false
+        }
+      },
+      "explanation": "Starvation में केवल एक process वंचित रहता है और बाकी चलते हैं।",
+      "explanation_hi": "Starvation में केवल एक process वंचित रहता है और बाकी चलते हैं।"
+    },
+    {
+      "question_number": 32,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Deadlock और Starvation में से किसमें कोई भी आगे नहीं बढ़ पाता?",
+      "question_text_hi": "Deadlock और Starvation में से किसमें कोई भी आगे नहीं बढ़ पाता?",
+      "options": {
+        "A": {
+          "text": "केवल Starvation",
+          "text_hi": "केवल Starvation",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Starvation",
+          "text_hi": "Starvation",
+          "is_correct": false
+        },
+        "C": {
+          "text": "दोनों नहीं",
+          "text_hi": "दोनों नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Deadlock",
+          "text_hi": "Deadlock",
+          "is_correct": true
+        }
+      },
+      "explanation": "Deadlock में संबंधित processes सभी रुक जाते हैं।",
+      "explanation_hi": "Deadlock में संबंधित processes सभी रुक जाते हैं।"
+    },
+    {
+      "question_number": 33,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "n processes के लिए deadlock-free न्यूनतम resource सूत्र में m का अर्थ क्या है?",
+      "question_text_hi": "n processes के लिए deadlock-free न्यूनतम resource सूत्र में m का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "प्रत्येक process की अधिकतम resource माँग",
+          "text_hi": "प्रत्येक process की अधिकतम resource माँग",
+          "is_correct": true
+        },
+        "B": {
+          "text": "कुल resources",
+          "text_hi": "कुल resources",
+          "is_correct": false
+        },
+        "C": {
+          "text": "processes की संख्या",
+          "text_hi": "processes की संख्या",
+          "is_correct": false
+        },
+        "D": {
+          "text": "CPU की गति",
+          "text_hi": "CPU की गति",
+          "is_correct": false
+        }
+      },
+      "explanation": "सूत्र में m प्रति process अधिकतम माँग है।",
+      "explanation_hi": "सूत्र में m प्रति process अधिकतम माँग है।"
+    },
+    {
+      "question_number": 34,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "n processes के लिए deadlock-free सूत्र में R का अर्थ क्या है?",
+      "question_text_hi": "n processes के लिए deadlock-free सूत्र में R का अर्थ क्या है?",
+      "options": {
+        "A": {
+          "text": "processes की संख्या",
+          "text_hi": "processes की संख्या",
+          "is_correct": false
+        },
+        "B": {
+          "text": "प्रति process माँग",
+          "text_hi": "प्रति process माँग",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कुल उपलब्ध resources",
+          "text_hi": "कुल उपलब्ध resources",
+          "is_correct": true
+        },
+        "D": {
+          "text": "CPU",
+          "text_hi": "CPU",
+          "is_correct": false
+        }
+      },
+      "explanation": "R सिस्टम में कुल resources की संख्या है।",
+      "explanation_hi": "R सिस्टम में कुल resources की संख्या है।"
+    },
+    {
+      "question_number": 35,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "2 processes हैं और हर एक को अधिकतम 2 resources चाहिए। deadlock से बचने के लिए न्यूनतम R कितना है?",
+      "question_text_hi": "2 processes हैं और हर एक को अधिकतम 2 resources चाहिए। deadlock से बचने के लिए न्यूनतम R कितना है?",
+      "options": {
+        "A": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": false
+        },
+        "B": {
+          "text": "3",
+          "text_hi": "3",
+          "is_correct": true
+        },
+        "C": {
+          "text": "2",
+          "text_hi": "2",
+          "is_correct": false
+        },
+        "D": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        }
+      },
+      "explanation": "Deadlock-free के लिए सूत्र R ≥ n(m − 1) + 1 लगाने पर R = 2(2 − 1) + 1 = 3।",
+      "explanation_hi": "Deadlock-free के लिए सूत्र R ≥ n(m − 1) + 1 लगाने पर R = 2(2 − 1) + 1 = 3।"
+    },
+    {
+      "question_number": 36,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "1 process है और उसे अधिकतम 5 resources चाहिए। deadlock से बचने के लिए न्यूनतम R कितना है?",
+      "question_text_hi": "1 process है और उसे अधिकतम 5 resources चाहिए। deadlock से बचने के लिए न्यूनतम R कितना है?",
+      "options": {
+        "A": {
+          "text": "1",
+          "text_hi": "1",
+          "is_correct": false
+        },
+        "B": {
+          "text": "6",
+          "text_hi": "6",
+          "is_correct": false
+        },
+        "C": {
+          "text": "4",
+          "text_hi": "4",
+          "is_correct": false
+        },
+        "D": {
+          "text": "5",
+          "text_hi": "5",
+          "is_correct": true
+        }
+      },
+      "explanation": "R = 1(5 − 1) + 1 = 5; अकेले process के लिए अपनी पूरी माँग चाहिए।",
+      "explanation_hi": "R = 1(5 − 1) + 1 = 5; अकेले process के लिए अपनी पूरी माँग चाहिए।"
+    },
+    {
+      "question_number": 37,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "कौन सी चार शर्तों में 'Circular wait' शामिल है?",
+      "question_text_hi": "कौन सी चार शर्तों में 'Circular wait' शामिल है?",
+      "options": {
+        "A": {
+          "text": "नहीं",
+          "text_hi": "नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "हाँ, यह चौथी शर्त है",
+          "text_hi": "हाँ, यह चौथी शर्त है",
+          "is_correct": true
+        },
+        "C": {
+          "text": "कोई शर्त नहीं",
+          "text_hi": "कोई शर्त नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "केवल कभी-कभी",
+          "text_hi": "केवल कभी-कभी",
+          "is_correct": false
+        }
+      },
+      "explanation": "Circular wait चार आवश्यक शर्तों में से एक है।",
+      "explanation_hi": "Circular wait चार आवश्यक शर्तों में से एक है।"
+    },
+    {
+      "question_number": 38,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Deadlock को OS की भाषा में क्या कहा जाता है?",
+      "question_text_hi": "Deadlock को OS की भाषा में क्या कहा जाता है?",
+      "options": {
+        "A": {
+          "text": "memory का फैलना",
+          "text_hi": "memory का फैलना",
+          "is_correct": false
+        },
+        "B": {
+          "text": "file का भरना",
+          "text_hi": "file का भरना",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU का तेज़ चलना",
+          "text_hi": "CPU का तेज़ चलना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Processes का आपसी अवरोध",
+          "text_hi": "Processes का आपसी अवरोध",
+          "is_correct": true
+        }
+      },
+      "explanation": "प्रक्रियाएँ आपस में एक-दूसरे को रोके रखती हैं।",
+      "explanation_hi": "प्रक्रियाएँ आपस में एक-दूसरे को रोके रखती हैं।"
+    },
+    {
+      "question_number": 39,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Deadlock की चार आवश्यक शर्तों के बारे में कौन सा कथन सही है?",
+      "question_text_hi": "Deadlock की चार आवश्यक शर्तों के बारे में कौन सा कथन सही है?",
+      "options": {
+        "A": {
+          "text": "Deadlock की चारों शर्तें एक साथ आवश्यक हैं",
+          "text_hi": "Deadlock की चारों शर्तें एक साथ आवश्यक हैं",
+          "is_correct": true
+        },
+        "B": {
+          "text": "केवल एक शर्त पर्याप्त है",
+          "text_hi": "केवल एक शर्त पर्याप्त है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "कोई शर्त आवश्यक नहीं",
+          "text_hi": "कोई शर्त आवश्यक नहीं",
+          "is_correct": false
+        },
+        "D": {
+          "text": "दो शर्तें पर्याप्त हैं",
+          "text_hi": "दो शर्तें पर्याप्त हैं",
+          "is_correct": false
+        }
+      },
+      "explanation": "चारों शर्तें एक साथ आवश्यक हैं।",
+      "explanation_hi": "चारों शर्तें एक साथ आवश्यक हैं।"
+    },
+    {
+      "question_number": 40,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Deadlock की स्थिति में processes के बीच क्या होता है?",
+      "question_text_hi": "Deadlock की स्थिति में processes के बीच क्या होता है?",
+      "options": {
+        "A": {
+          "text": "सभी समाप्त होते हैं",
+          "text_hi": "सभी समाप्त होते हैं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "सभी आगे बढ़ते हैं",
+          "text_hi": "सभी आगे बढ़ते हैं",
+          "is_correct": false
+        },
+        "C": {
+          "text": "हर कोई किसी दूसरे के resource की प्रतीक्षा करता है",
+          "text_hi": "हर कोई किसी दूसरे के resource की प्रतीक्षा करता है",
+          "is_correct": true
+        },
+        "D": {
+          "text": "कोई resource नहीं माँगता",
+          "text_hi": "कोई resource नहीं माँगता",
+          "is_correct": false
+        }
+      },
+      "explanation": "Deadlock में सभी एक-दूसरे पर निर्भर होकर रुके रहते हैं।",
+      "explanation_hi": "Deadlock में सभी एक-दूसरे पर निर्भर होकर रुके रहते हैं।"
+    },
+    {
+      "question_number": 41,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "RAG में चक्र की अनुपस्थिति क्या दर्शाती है?",
+      "question_text_hi": "RAG में चक्र की अनुपस्थिति क्या दर्शाती है?",
+      "options": {
+        "A": {
+          "text": "Deadlock नहीं",
+          "text_hi": "Deadlock नहीं",
+          "is_correct": true
+        },
+        "B": {
+          "text": "Thrashing",
+          "text_hi": "Thrashing",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Deadlock पक्का",
+          "text_hi": "Deadlock पक्का",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Starvation",
+          "text_hi": "Starvation",
+          "is_correct": false
+        }
+      },
+      "explanation": "चक्र नहीं है तो deadlock नहीं है।",
+      "explanation_hi": "चक्र नहीं है तो deadlock नहीं है।"
+    },
+    {
+      "question_number": 42,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Deadlock की समस्या सबसे अधिक किस प्रकार की प्रणाली में होती है?",
+      "question_text_hi": "Deadlock की समस्या सबसे अधिक किस प्रकार की प्रणाली में होती है?",
+      "options": {
+        "A": {
+          "text": "जहाँ एक process हो",
+          "text_hi": "जहाँ एक process हो",
+          "is_correct": false
+        },
+        "B": {
+          "text": "जहाँ कोई resource न हो",
+          "text_hi": "जहाँ कोई resource न हो",
+          "is_correct": false
+        },
+        "C": {
+          "text": "जहाँ कई processes सीमित resources साझा करते हैं",
+          "text_hi": "जहाँ कई processes सीमित resources साझा करते हैं",
+          "is_correct": true
+        },
+        "D": {
+          "text": "जहाँ CPU न हो",
+          "text_hi": "जहाँ CPU न हो",
+          "is_correct": false
+        }
+      },
+      "explanation": "संसाधनों की प्रतिस्पर्धा से deadlock की संभावना बनती है।",
+      "explanation_hi": "संसाधनों की प्रतिस्पर्धा से deadlock की संभावना बनती है।"
+    },
+    {
+      "question_number": 43,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "'Hold and wait' और 'Circular wait' में अंतर क्या है?",
+      "question_text_hi": "'Hold and wait' और 'Circular wait' में अंतर क्या है?",
+      "options": {
+        "A": {
+          "text": "दोनों केवल CPU के बारे में",
+          "text_hi": "दोनों केवल CPU के बारे में",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Hold and wait एक process के बारे में है; Circular wait कई processes के चक्र के बारे में",
+          "text_hi": "Hold and wait एक process के बारे में है; Circular wait कई processes के चक्र के बारे में",
+          "is_correct": true
+        },
+        "C": {
+          "text": "दोनों समान",
+          "text_hi": "दोनों समान",
+          "is_correct": false
+        },
+        "D": {
+          "text": "दोनों केवल disk के बारे में",
+          "text_hi": "दोनों केवल disk के बारे में",
+          "is_correct": false
+        }
+      },
+      "explanation": "पहला व्यक्तिगत स्थिति है, दूसरा processes के बीच चक्र।",
+      "explanation_hi": "पहला व्यक्तिगत स्थिति है, दूसरा processes के बीच चक्र।"
+    },
+    {
+      "question_number": 44,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "कौन सी शर्त बताती है कि resource जबरदस्ती नहीं छीना जा सकता?",
+      "question_text_hi": "कौन सी शर्त बताती है कि resource जबरदस्ती नहीं छीना जा सकता?",
+      "options": {
+        "A": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Hold and wait",
+          "text_hi": "Hold and wait",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Circular wait",
+          "text_hi": "Circular wait",
+          "is_correct": false
+        },
+        "D": {
+          "text": "No preemption",
+          "text_hi": "No preemption",
+          "is_correct": true
+        }
+      },
+      "explanation": "No preemption यही कहती है।",
+      "explanation_hi": "No preemption यही कहती है।"
+    },
+    {
+      "question_number": 45,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "कौन सी शर्त बताती है कि resource एक समय में एक ही उपयोग कर सकता है?",
+      "question_text_hi": "कौन सी शर्त बताती है कि resource एक समय में एक ही उपयोग कर सकता है?",
+      "options": {
+        "A": {
+          "text": "Mutual exclusion",
+          "text_hi": "Mutual exclusion",
+          "is_correct": true
+        },
+        "B": {
+          "text": "No preemption",
+          "text_hi": "No preemption",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Hold and wait",
+          "text_hi": "Hold and wait",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Circular wait",
+          "text_hi": "Circular wait",
+          "is_correct": false
+        }
+      },
+      "explanation": "Mutual exclusion non-shareable resource की शर्त है।",
+      "explanation_hi": "Mutual exclusion non-shareable resource की शर्त है।"
+    },
+    {
+      "question_number": 46,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Deadlock पर आधारित परीक्षा-प्रश्नों में किस सूत्र के numerical याद रखने की सलाह है?",
+      "question_text_hi": "Deadlock पर आधारित परीक्षा-प्रश्नों में किस सूत्र के numerical याद रखने की सलाह है?",
+      "options": {
+        "A": {
+          "text": "n × m",
+          "text_hi": "n × m",
+          "is_correct": false
+        },
+        "B": {
+          "text": "n/m",
+          "text_hi": "n/m",
+          "is_correct": false
+        },
+        "C": {
+          "text": "n(m − 1) + 1",
+          "text_hi": "n(m − 1) + 1",
+          "is_correct": true
+        },
+        "D": {
+          "text": "n + m",
+          "text_hi": "n + m",
+          "is_correct": false
+        }
+      },
+      "explanation": "यह सूत्र परीक्षा में बार-बार आता है।",
+      "explanation_hi": "यह सूत्र परीक्षा में बार-बार आता है।"
+    },
+    {
+      "question_number": 47,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Deadlock के संदर्भ में 'resource' का उदाहरण कौन सा नहीं है?",
+      "question_text_hi": "Deadlock के संदर्भ में 'resource' का उदाहरण कौन सा नहीं है?",
+      "options": {
+        "A": {
+          "text": "Printer",
+          "text_hi": "Printer",
+          "is_correct": false
+        },
+        "B": {
+          "text": "File",
+          "text_hi": "File",
+          "is_correct": false
+        },
+        "C": {
+          "text": "Tape drive",
+          "text_hi": "Tape drive",
+          "is_correct": false
+        },
+        "D": {
+          "text": "आपका नाम",
+          "text_hi": "आपका नाम",
+          "is_correct": true
+        }
+      },
+      "explanation": "नाम process का resource नहीं है; प्रिंटर, फाइल आदि हैं।",
+      "explanation_hi": "नाम process का resource नहीं है; प्रिंटर, फाइल आदि हैं।"
+    },
+    {
+      "question_number": 48,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Deadlock की चार शर्तों में 'Mutual exclusion' के बाद क्रम में दूसरी शर्त कौन सी मानी जाती है?",
+      "question_text_hi": "Deadlock की चार शर्तों में 'Mutual exclusion' के बाद क्रम में दूसरी शर्त कौन सी मानी जाती है?",
+      "options": {
+        "A": {
+          "text": "No preemption",
+          "text_hi": "No preemption",
+          "is_correct": false
+        },
+        "B": {
+          "text": "Hold and wait",
+          "text_hi": "Hold and wait",
+          "is_correct": true
+        },
+        "C": {
+          "text": "Circular wait",
+          "text_hi": "Circular wait",
+          "is_correct": false
+        },
+        "D": {
+          "text": "Starvation",
+          "text_hi": "Starvation",
+          "is_correct": false
+        }
+      },
+      "explanation": "मानक क्रम: mutual exclusion, hold and wait, no preemption, circular wait।",
+      "explanation_hi": "मानक क्रम: mutual exclusion, hold and wait, no preemption, circular wait।"
+    },
+    {
+      "question_number": 49,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Resource Allocation Graph में हर resource का केवल एक instance हो, तो चक्र के संदर्भ में क्या शर्त पूरी होती है?",
+      "question_text_hi": "Resource Allocation Graph में हर resource का केवल एक instance हो, तो चक्र के संदर्भ में क्या शर्त पूरी होती है?",
+      "options": {
+        "A": {
+          "text": "चक्र deadlock के लिए आवश्यक और पर्याप्त दोनों है",
+          "text_hi": "चक्र deadlock के लिए आवश्यक और पर्याप्त दोनों है",
+          "is_correct": true
+        },
+        "B": {
+          "text": "चक्र केवल आवश्यक है",
+          "text_hi": "चक्र केवल आवश्यक है",
+          "is_correct": false
+        },
+        "C": {
+          "text": "चक्र अप्रासंगिक है",
+          "text_hi": "चक्र अप्रासंगिक है",
+          "is_correct": false
+        },
+        "D": {
+          "text": "चक्र हमेशा गलत है",
+          "text_hi": "चक्र हमेशा गलत है",
+          "is_correct": false
+        }
+      },
+      "explanation": "Single instance में चक्र होना deadlock का निश्चित संकेत है।",
+      "explanation_hi": "Single instance में चक्र होना deadlock का निश्चित संकेत है।"
+    },
+    {
+      "question_number": 50,
+      "subject_code": "CIT",
+      "topic_id": 1114,
+      "difficulty": "easy",
+      "question_text": "Deadlock की स्थिति में फँसे processes को आगे बढ़ने के लिए सामान्यतः क्या चाहिए?",
+      "question_text_hi": "Deadlock की स्थिति में फँसे processes को आगे बढ़ने के लिए सामान्यतः क्या चाहिए?",
+      "options": {
+        "A": {
+          "text": "कुछ नहीं",
+          "text_hi": "कुछ नहीं",
+          "is_correct": false
+        },
+        "B": {
+          "text": "और processes",
+          "text_hi": "और processes",
+          "is_correct": false
+        },
+        "C": {
+          "text": "CPU बदलना",
+          "text_hi": "CPU बदलना",
+          "is_correct": false
+        },
+        "D": {
+          "text": "बाहरी हस्तक्षेप (जैसे किसी process को रोकना या resource छुड़वाना)",
+          "text_hi": "बाहरी हस्तक्षेप (जैसे किसी process को रोकना या resource छुड़वाना)",
+          "is_correct": true
+        }
+      },
+      "explanation": "Deadlock स्वयं नहीं टूटता, इसलिए OS या उपयोगकर्ता का हस्तक्षेप चाहिए।",
+      "explanation_hi": "Deadlock स्वयं नहीं टूटता, इसलिए OS या उपयोगकर्ता का हस्तक्षेप चाहिए।"
+    }
+  ]
+}
