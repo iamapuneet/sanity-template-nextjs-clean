@@ -3,7 +3,7 @@
   "title": "OS Lec 9: LRTF, HRRN, Multilevel Queue, Starvation और fork() – Medium Practice (50 प्रश्न)",
   "slug": "os-lec-09-lrtf-hrrn-mlq-fork-medium",
   "description": "LRTF, HRRN, Multilevel Queue, Starvation और fork() पर Medium स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
-  "source": "",
+  "source": "Computech Coaching",
   "assessment_type": "practice",
   "difficulty_level": "medium",
   "duration_minutes": 40,
@@ -17,8 +17,8 @@
       "subject_code": "CIT",
       "topic_id": 1111,
       "difficulty": "medium",
-      "question_text": "P1 (AT 0, BT 3), P2 (AT 4, BT 2), P3 (AT 1, BT 6) हैं। HRRN में P3 का Completion Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 3), P2 (AT 4, BT 2), P3 (AT 1, BT 6) हैं। HRRN में P3 का Completion Time कितना होगा?",
+      "question_text": "तालिका-108 में दिए गए processes हैं। HRRN में P3 का Completion Time कितना होगा?",
+      "question_text_hi": "तालिका-108 में दिए गए processes हैं। HRRN में P3 का Completion Time कितना होगा?",
       "options": {
         "A": {
           "text": "10",
@@ -42,15 +42,40 @@
         }
       },
       "explanation": "Gantt chart: P1(0–3) → P3(3–9) → P2(9–11)। इसलिए P3 का CT = 9, TAT = 8, WT = 2, RT = 2; माँगा गया Completion Time = 9।",
-      "explanation_hi": "Gantt chart: P1(0–3) → P3(3–9) → P2(9–11)। इसलिए P3 का CT = 9, TAT = 8, WT = 2, RT = 2; माँगा गया Completion Time = 9।"
+      "explanation_hi": "Gantt chart: P1(0–3) → P3(3–9) → P2(9–11)। इसलिए P3 का CT = 9, TAT = 8, WT = 2, RT = 2; माँगा गया Completion Time = 9।",
+      "table": {
+        "caption": "तालिका-108",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "3"
+          ],
+          [
+            "P2",
+            "4",
+            "2"
+          ],
+          [
+            "P3",
+            "1",
+            "6"
+          ]
+        ]
+      }
     },
     {
       "question_number": 2,
       "subject_code": "CIT",
       "topic_id": 1111,
       "difficulty": "medium",
-      "question_text": "P1 (AT 0, BT 4), P2 (AT 1, BT 2), P3 (AT 1, BT 5) हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 4), P2 (AT 1, BT 2), P3 (AT 1, BT 5) हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?",
+      "question_text": "तालिका-109 में दिए गए processes हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?",
+      "question_text_hi": "तालिका-109 में दिए गए processes हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?",
       "options": {
         "A": {
           "text": "10",
@@ -74,15 +99,40 @@
         }
       },
       "explanation": "Gantt chart: P1(0–4) → P3(4–9) → P2(9–11)। इसलिए P3 का CT = 9, TAT = 8, WT = 3, RT = 3; माँगा गया Completion Time = 9।",
-      "explanation_hi": "Gantt chart: P1(0–4) → P3(4–9) → P2(9–11)। इसलिए P3 का CT = 9, TAT = 8, WT = 3, RT = 3; माँगा गया Completion Time = 9।"
+      "explanation_hi": "Gantt chart: P1(0–4) → P3(4–9) → P2(9–11)। इसलिए P3 का CT = 9, TAT = 8, WT = 3, RT = 3; माँगा गया Completion Time = 9।",
+      "table": {
+        "caption": "तालिका-109",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "4"
+          ],
+          [
+            "P2",
+            "1",
+            "2"
+          ],
+          [
+            "P3",
+            "1",
+            "5"
+          ]
+        ]
+      }
     },
     {
       "question_number": 3,
       "subject_code": "CIT",
       "topic_id": 1111,
       "difficulty": "medium",
-      "question_text": "P1 (AT 0, BT 1), P2 (AT 2, BT 4), P3 (AT 4, BT 6) हैं। HRRN में P3 का Completion Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 2, BT 4), P3 (AT 4, BT 6) हैं। HRRN में P3 का Completion Time कितना होगा?",
+      "question_text": "तालिका-108 में दिए गए processes हैं। HRRN में P3 का Completion Time कितना होगा?",
+      "question_text_hi": "तालिका-108 में दिए गए processes हैं। HRRN में P3 का Completion Time कितना होगा?",
       "options": {
         "A": {
           "text": "14",
@@ -106,15 +156,40 @@
         }
       },
       "explanation": "Gantt chart: P1(0–1) → idle(1–2) → P2(2–6) → P3(6–12)। इसलिए P3 का CT = 12, TAT = 8, WT = 2, RT = 2; माँगा गया Completion Time = 12।",
-      "explanation_hi": "Gantt chart: P1(0–1) → idle(1–2) → P2(2–6) → P3(6–12)। इसलिए P3 का CT = 12, TAT = 8, WT = 2, RT = 2; माँगा गया Completion Time = 12।"
+      "explanation_hi": "Gantt chart: P1(0–1) → idle(1–2) → P2(2–6) → P3(6–12)। इसलिए P3 का CT = 12, TAT = 8, WT = 2, RT = 2; माँगा गया Completion Time = 12।",
+      "table": {
+        "caption": "तालिका-108",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "3"
+          ],
+          [
+            "P2",
+            "4",
+            "2"
+          ],
+          [
+            "P3",
+            "1",
+            "6"
+          ]
+        ]
+      }
     },
     {
       "question_number": 4,
       "subject_code": "CIT",
       "topic_id": 1111,
       "difficulty": "medium",
-      "question_text": "P1 (AT 0, BT 1), P2 (AT 1, BT 4), P3 (AT 1, BT 3) हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 1), P2 (AT 1, BT 4), P3 (AT 1, BT 3) हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?",
+      "question_text": "तालिका-109 में दिए गए processes हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?",
+      "question_text_hi": "तालिका-109 में दिए गए processes हैं। LJF (Longest Job First) में P3 का Completion Time कितना होगा?",
       "options": {
         "A": {
           "text": "8",
@@ -138,15 +213,40 @@
         }
       },
       "explanation": "Gantt chart: P1(0–1) → P2(1–5) → P3(5–8)। इसलिए P3 का CT = 8, TAT = 7, WT = 4, RT = 4; माँगा गया Completion Time = 8।",
-      "explanation_hi": "Gantt chart: P1(0–1) → P2(1–5) → P3(5–8)। इसलिए P3 का CT = 8, TAT = 7, WT = 4, RT = 4; माँगा गया Completion Time = 8।"
+      "explanation_hi": "Gantt chart: P1(0–1) → P2(1–5) → P3(5–8)। इसलिए P3 का CT = 8, TAT = 7, WT = 4, RT = 4; माँगा गया Completion Time = 8।",
+      "table": {
+        "caption": "तालिका-109",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "4"
+          ],
+          [
+            "P2",
+            "1",
+            "2"
+          ],
+          [
+            "P3",
+            "1",
+            "5"
+          ]
+        ]
+      }
     },
     {
       "question_number": 5,
       "subject_code": "CIT",
       "topic_id": 1111,
       "difficulty": "medium",
-      "question_text": "P1 (AT 0, BT 5), P2 (AT 4, BT 6), P3 (AT 1, BT 1) हैं। HRRN में P2 का Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 4, BT 6), P3 (AT 1, BT 1) हैं। HRRN में P2 का Waiting Time कितना होगा?",
+      "question_text": "तालिका में दिए गए processes हैं। HRRN में P2 का Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका में दिए गए processes हैं। HRRN में P2 का Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "4",
@@ -170,15 +270,40 @@
         }
       },
       "explanation": "Gantt chart: P1(0–5) → P3(5–6) → P2(6–12)। इसलिए P2 का CT = 12, TAT = 8, WT = 2, RT = 2; माँगा गया Waiting Time = 2।",
-      "explanation_hi": "Gantt chart: P1(0–5) → P3(5–6) → P2(6–12)। इसलिए P2 का CT = 12, TAT = 8, WT = 2, RT = 2; माँगा गया Waiting Time = 2।"
+      "explanation_hi": "Gantt chart: P1(0–5) → P3(5–6) → P2(6–12)। इसलिए P2 का CT = 12, TAT = 8, WT = 2, RT = 2; माँगा गया Waiting Time = 2।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "5"
+          ],
+          [
+            "P2",
+            "4",
+            "6"
+          ],
+          [
+            "P3",
+            "1",
+            "1"
+          ]
+        ]
+      }
     },
     {
       "question_number": 6,
       "subject_code": "CIT",
       "topic_id": 1111,
       "difficulty": "medium",
-      "question_text": "P1 (AT 0, BT 4), P2 (AT 0, BT 1), P3 (AT 4, BT 6) हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 4), P2 (AT 0, BT 1), P3 (AT 4, BT 6) हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?",
+      "question_text": "तालिका-112 में दिए गए processes हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "तालिका-112 में दिए गए processes हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?",
       "options": {
         "A": {
           "text": "7",
@@ -202,15 +327,40 @@
         }
       },
       "explanation": "Gantt chart: P1(0–4) → P3(4–10) → P2(10–11)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 4, P2 का TAT = 11, P3 का TAT = 6; औसत = 21/3 = 7।",
-      "explanation_hi": "Gantt chart: P1(0–4) → P3(4–10) → P2(10–11)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 4, P2 का TAT = 11, P3 का TAT = 6; औसत = 21/3 = 7।"
+      "explanation_hi": "Gantt chart: P1(0–4) → P3(4–10) → P2(10–11)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 4, P2 का TAT = 11, P3 का TAT = 6; औसत = 21/3 = 7।",
+      "table": {
+        "caption": "तालिका-112",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "4"
+          ],
+          [
+            "P2",
+            "0",
+            "1"
+          ],
+          [
+            "P3",
+            "4",
+            "6"
+          ]
+        ]
+      }
     },
     {
       "question_number": 7,
       "subject_code": "CIT",
       "topic_id": 1111,
       "difficulty": "medium",
-      "question_text": "P1 (AT 0, BT 6), P2 (AT 1, BT 4), P3 (AT 1, BT 1) हैं। HRRN में P3 का Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 6), P2 (AT 1, BT 4), P3 (AT 1, BT 1) हैं। HRRN में P3 का Waiting Time कितना होगा?",
+      "question_text": "तालिका-113 में दिए गए processes हैं। HRRN में P3 का Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका-113 में दिए गए processes हैं। HRRN में P3 का Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "9",
@@ -234,15 +384,40 @@
         }
       },
       "explanation": "Gantt chart: P1(0–6) → P3(6–7) → P2(7–11)। इसलिए P3 का CT = 7, TAT = 6, WT = 5, RT = 5; माँगा गया Waiting Time = 5।",
-      "explanation_hi": "Gantt chart: P1(0–6) → P3(6–7) → P2(7–11)। इसलिए P3 का CT = 7, TAT = 6, WT = 5, RT = 5; माँगा गया Waiting Time = 5।"
+      "explanation_hi": "Gantt chart: P1(0–6) → P3(6–7) → P2(7–11)। इसलिए P3 का CT = 7, TAT = 6, WT = 5, RT = 5; माँगा गया Waiting Time = 5।",
+      "table": {
+        "caption": "तालिका-113",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "6"
+          ],
+          [
+            "P2",
+            "1",
+            "4"
+          ],
+          [
+            "P3",
+            "1",
+            "1"
+          ]
+        ]
+      }
     },
     {
       "question_number": 8,
       "subject_code": "CIT",
       "topic_id": 1111,
       "difficulty": "medium",
-      "question_text": "P1 (AT 0, BT 5), P2 (AT 3, BT 3), P3 (AT 1, BT 1) हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 3, BT 3), P3 (AT 1, BT 1) हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?",
+      "question_text": "तालिका-114 में दिए गए processes हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका-114 में दिए गए processes हैं। LJF (Longest Job First) में औसत Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "4",
@@ -266,15 +441,40 @@
         }
       },
       "explanation": "Gantt chart: P1(0–5) → P2(5–8) → P3(8–9)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 2, P3 का WT = 7; औसत = 9/3 = 3।",
-      "explanation_hi": "Gantt chart: P1(0–5) → P2(5–8) → P3(8–9)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 2, P3 का WT = 7; औसत = 9/3 = 3।"
+      "explanation_hi": "Gantt chart: P1(0–5) → P2(5–8) → P3(8–9)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 2, P3 का WT = 7; औसत = 9/3 = 3।",
+      "table": {
+        "caption": "तालिका-114",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "5"
+          ],
+          [
+            "P2",
+            "3",
+            "3"
+          ],
+          [
+            "P3",
+            "1",
+            "1"
+          ]
+        ]
+      }
     },
     {
       "question_number": 9,
       "subject_code": "CIT",
       "topic_id": 1111,
       "difficulty": "medium",
-      "question_text": "P1 (AT 0, BT 5), P2 (AT 2, BT 4), P3 (AT 2, BT 6) हैं। HRRN में P2 का Completion Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 2, BT 4), P3 (AT 2, BT 6) हैं। HRRN में P2 का Completion Time कितना होगा?",
+      "question_text": "तालिका में दिए गए processes हैं। HRRN में P2 का Completion Time कितना होगा?",
+      "question_text_hi": "तालिका में दिए गए processes हैं। HRRN में P2 का Completion Time कितना होगा?",
       "options": {
         "A": {
           "text": "10",
@@ -298,15 +498,40 @@
         }
       },
       "explanation": "Gantt chart: P1(0–5) → P2(5–9) → P3(9–15)। इसलिए P2 का CT = 9, TAT = 7, WT = 3, RT = 3; माँगा गया Completion Time = 9।",
-      "explanation_hi": "Gantt chart: P1(0–5) → P2(5–9) → P3(9–15)। इसलिए P2 का CT = 9, TAT = 7, WT = 3, RT = 3; माँगा गया Completion Time = 9।"
+      "explanation_hi": "Gantt chart: P1(0–5) → P2(5–9) → P3(9–15)। इसलिए P2 का CT = 9, TAT = 7, WT = 3, RT = 3; माँगा गया Completion Time = 9।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "5"
+          ],
+          [
+            "P2",
+            "2",
+            "4"
+          ],
+          [
+            "P3",
+            "2",
+            "6"
+          ]
+        ]
+      }
     },
     {
       "question_number": 10,
       "subject_code": "CIT",
       "topic_id": 1111,
       "difficulty": "medium",
-      "question_text": "P1 (AT 0, BT 5), P2 (AT 3, BT 1), P3 (AT 3, BT 2) हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 5), P2 (AT 3, BT 1), P3 (AT 3, BT 2) हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?",
+      "question_text": "तालिका-112 में दिए गए processes हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "तालिका-112 में दिए गए processes हैं। LJF (Longest Job First) में औसत Turnaround Time कितना होगा?",
       "options": {
         "A": {
           "text": "5.67",
@@ -330,7 +555,32 @@
         }
       },
       "explanation": "Gantt chart: P1(0–5) → P3(5–7) → P2(7–8)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 5, P2 का TAT = 5, P3 का TAT = 4; औसत = 14/3 = 4.67।",
-      "explanation_hi": "Gantt chart: P1(0–5) → P3(5–7) → P2(7–8)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 5, P2 का TAT = 5, P3 का TAT = 4; औसत = 14/3 = 4.67।"
+      "explanation_hi": "Gantt chart: P1(0–5) → P3(5–7) → P2(7–8)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 5, P2 का TAT = 5, P3 का TAT = 4; औसत = 14/3 = 4.67।",
+      "table": {
+        "caption": "तालिका-112",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "4"
+          ],
+          [
+            "P2",
+            "0",
+            "1"
+          ],
+          [
+            "P3",
+            "4",
+            "6"
+          ]
+        ]
+      }
     },
     {
       "question_number": 11,

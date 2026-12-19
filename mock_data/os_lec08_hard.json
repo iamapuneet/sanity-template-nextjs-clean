@@ -3,7 +3,7 @@
   "title": "OS Lec 8: Round Robin और Priority Scheduling – Hard Practice (50 प्रश्न)",
   "slug": "os-lec-08-rr-and-priority-hard",
   "description": "Round Robin और Priority Scheduling पर Hard स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
-  "source": "",
+  "source": "Computech Coaching",
   "assessment_type": "practice",
   "difficulty_level": "hard",
   "duration_minutes": 40,
@@ -113,8 +113,8 @@
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "Preemptive priority में 3 processes: P1 (AT 0, BT 4, pr 3), P2 (AT 1, BT 2, pr 1), P3 (AT 2, BT 1, pr 2) हैं। (1 = सबसे ऊँची)। P3 का Completion Time कितना है?",
-      "question_text_hi": "Preemptive priority में 3 processes: P1 (AT 0, BT 4, pr 3), P2 (AT 1, BT 2, pr 1), P3 (AT 2, BT 1, pr 2) हैं। (1 = सबसे ऊँची)। P3 का Completion Time कितना है?",
+      "question_text": "Preemptive priority में 3 processes: तालिका में दिए गए processes हैं। (1 = सबसे ऊँची)। P3 का Completion Time कितना है?",
+      "question_text_hi": "Preemptive priority में 3 processes: तालिका में दिए गए processes हैं। (1 = सबसे ऊँची)। P3 का Completion Time कितना है?",
       "options": {
         "A": {
           "text": "3",
@@ -138,15 +138,40 @@
         }
       },
       "explanation": "P1 0–1, P2 1–3, P3 3–4, P1 4–7; P3 का CT = 4।",
-      "explanation_hi": "P1 0–1, P2 1–3, P3 3–4, P1 4–7; P3 का CT = 4।"
+      "explanation_hi": "P1 0–1, P2 1–3, P3 3–4, P1 4–7; P3 का CT = 4।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "4"
+          ],
+          [
+            "P2",
+            "1",
+            "2"
+          ],
+          [
+            "P3",
+            "2",
+            "1"
+          ]
+        ]
+      }
     },
     {
       "question_number": 5,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "Preemptive priority में P1 (AT 0, BT 4, pr 3), P2 (AT 1, BT 2, pr 1), P3 (AT 2, BT 1, pr 2) हैं। P1 का Waiting Time कितना है?",
-      "question_text_hi": "Preemptive priority में P1 (AT 0, BT 4, pr 3), P2 (AT 1, BT 2, pr 1), P3 (AT 2, BT 1, pr 2) हैं। P1 का Waiting Time कितना है?",
+      "question_text": "Preemptive priority में तालिका में दिए गए processes हैं। P1 का Waiting Time कितना है?",
+      "question_text_hi": "Preemptive priority में तालिका में दिए गए processes हैं। P1 का Waiting Time कितना है?",
       "options": {
         "A": {
           "text": "7",
@@ -170,15 +195,40 @@
         }
       },
       "explanation": "P1 का CT = 7 और TAT = 7; WT = 7 − 4 = 3।",
-      "explanation_hi": "P1 का CT = 7 और TAT = 7; WT = 7 − 4 = 3।"
+      "explanation_hi": "P1 का CT = 7 और TAT = 7; WT = 7 − 4 = 3।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "4"
+          ],
+          [
+            "P2",
+            "1",
+            "2"
+          ],
+          [
+            "P3",
+            "2",
+            "1"
+          ]
+        ]
+      }
     },
     {
       "question_number": 6,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "Non-preemptive priority में P1 (AT 0, BT 4, pr 3), P2 (AT 1, BT 2, pr 1), P3 (AT 2, BT 1, pr 2) हैं (1 = सबसे ऊँची)। P2 का Waiting Time कितना है?",
-      "question_text_hi": "Non-preemptive priority में P1 (AT 0, BT 4, pr 3), P2 (AT 1, BT 2, pr 1), P3 (AT 2, BT 1, pr 2) हैं (1 = सबसे ऊँची)। P2 का Waiting Time कितना है?",
+      "question_text": "Non-preemptive priority में तालिका में दिए गए processes हैं (1 = सबसे ऊँची)। P2 का Waiting Time कितना है?",
+      "question_text_hi": "Non-preemptive priority में तालिका में दिए गए processes हैं (1 = सबसे ऊँची)। P2 का Waiting Time कितना है?",
       "options": {
         "A": {
           "text": "4",
@@ -202,7 +252,32 @@
         }
       },
       "explanation": "P1 0–4 पूरा; फिर P2 4–6 और P3 6–7; P2 का TAT = 6 − 1 = 5, WT = 5 − 2 = 3।",
-      "explanation_hi": "P1 0–4 पूरा; फिर P2 4–6 और P3 6–7; P2 का TAT = 6 − 1 = 5, WT = 5 − 2 = 3।"
+      "explanation_hi": "P1 0–4 पूरा; फिर P2 4–6 और P3 6–7; P2 का TAT = 6 − 1 = 5, WT = 5 − 2 = 3।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "4"
+          ],
+          [
+            "P2",
+            "1",
+            "2"
+          ],
+          [
+            "P3",
+            "2",
+            "1"
+          ]
+        ]
+      }
     },
     {
       "question_number": 7,
@@ -369,8 +444,8 @@
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 5, Priority 3), P2 (AT 1, BT 3, Priority 1), P3 (AT 2, BT 8, Priority 4), P4 (AT 3, BT 6, Priority 2) हैं। Priority (preemptive) में P3 का Turnaround Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 5, Priority 3), P2 (AT 1, BT 3, Priority 1), P3 (AT 2, BT 8, Priority 4), P4 (AT 3, BT 6, Priority 2) हैं। Priority (preemptive) में P3 का Turnaround Time कितना होगा?",
+      "question_text": "तालिका-58 में दिए गए processes हैं। Priority (preemptive) में P3 का Turnaround Time कितना होगा?",
+      "question_text_hi": "तालिका-58 में दिए गए processes हैं। Priority (preemptive) में P3 का Turnaround Time कितना होगा?",
       "options": {
         "A": {
           "text": "22",
@@ -394,15 +469,50 @@
         }
       },
       "explanation": "Gantt chart: P1(0–1) → P2(1–4) → P4(4–10) → P1(10–14) → P3(14–22)। इसलिए P3 का CT = 22, TAT = 20, WT = 12, RT = 12; माँगा गया Turnaround Time = 20।",
-      "explanation_hi": "Gantt chart: P1(0–1) → P2(1–4) → P4(4–10) → P1(10–14) → P3(14–22)। इसलिए P3 का CT = 22, TAT = 20, WT = 12, RT = 12; माँगा गया Turnaround Time = 20।"
+      "explanation_hi": "Gantt chart: P1(0–1) → P2(1–4) → P4(4–10) → P1(10–14) → P3(14–22)। इसलिए P3 का CT = 22, TAT = 20, WT = 12, RT = 12; माँगा गया Turnaround Time = 20।",
+      "table": {
+        "caption": "तालिका-58",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "5",
+            "3"
+          ],
+          [
+            "P2",
+            "1",
+            "3",
+            "1"
+          ],
+          [
+            "P3",
+            "2",
+            "8",
+            "4"
+          ],
+          [
+            "P4",
+            "3",
+            "6",
+            "2"
+          ]
+        ]
+      }
     },
     {
       "question_number": 13,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 1, Priority 2), P2 (AT 1, BT 4, Priority 4), P3 (AT 3, BT 6, Priority 3), P4 (AT 0, BT 2, Priority 1) हैं। Round Robin (time quantum = 3) में औसत Turnaround Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 1, Priority 2), P2 (AT 1, BT 4, Priority 4), P3 (AT 3, BT 6, Priority 3), P4 (AT 0, BT 2, Priority 1) हैं। Round Robin (time quantum = 3) में औसत Turnaround Time कितना होगा?",
+      "question_text": "तालिका-15 में दिए गए processes हैं। Round Robin (time quantum = 3) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "तालिका-15 में दिए गए processes हैं। Round Robin (time quantum = 3) में औसत Turnaround Time कितना होगा?",
       "options": {
         "A": {
           "text": "5.75",
@@ -426,15 +536,40 @@
         }
       },
       "explanation": "Gantt chart: P1(0–1) → P4(1–3) → P2(3–6) → P3(6–9) → P2(9–10) → P3(10–13)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 1, P2 का TAT = 9, P3 का TAT = 10, P4 का TAT = 3; औसत = 23/4 = 5.75।",
-      "explanation_hi": "Gantt chart: P1(0–1) → P4(1–3) → P2(3–6) → P3(6–9) → P2(9–10) → P3(10–13)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 1, P2 का TAT = 9, P3 का TAT = 10, P4 का TAT = 3; औसत = 23/4 = 5.75।"
+      "explanation_hi": "Gantt chart: P1(0–1) → P4(1–3) → P2(3–6) → P3(6–9) → P2(9–10) → P3(10–13)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 1, P2 का TAT = 9, P3 का TAT = 10, P4 का TAT = 3; औसत = 23/4 = 5.75।",
+      "table": {
+        "caption": "तालिका-15",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "5"
+          ],
+          [
+            "P2",
+            "4",
+            "1"
+          ],
+          [
+            "P3",
+            "0",
+            "2"
+          ]
+        ]
+      }
     },
     {
       "question_number": 14,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 9, Priority 5), P2 (AT 3, BT 7, Priority 1), P3 (AT 1, BT 7, Priority 3), P4 (AT 3, BT 2, Priority 2) हैं। Priority (non-preemptive) में P2 का Completion Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 9, Priority 5), P2 (AT 3, BT 7, Priority 1), P3 (AT 1, BT 7, Priority 3), P4 (AT 3, BT 2, Priority 2) हैं। Priority (non-preemptive) में P2 का Completion Time कितना होगा?",
+      "question_text": "तालिका-66 में दिए गए processes हैं। Priority (non-preemptive) में P2 का Completion Time कितना होगा?",
+      "question_text_hi": "तालिका-66 में दिए गए processes हैं। Priority (non-preemptive) में P2 का Completion Time कितना होगा?",
       "options": {
         "A": {
           "text": "10",
@@ -458,15 +593,44 @@
         }
       },
       "explanation": "Gantt chart: P1(0–9) → P2(9–16) → P4(16–18) → P3(18–25)। इसलिए P2 का CT = 16, TAT = 13, WT = 6, RT = 6; माँगा गया Completion Time = 16।",
-      "explanation_hi": "Gantt chart: P1(0–9) → P2(9–16) → P4(16–18) → P3(18–25)। इसलिए P2 का CT = 16, TAT = 13, WT = 6, RT = 6; माँगा गया Completion Time = 16।"
+      "explanation_hi": "Gantt chart: P1(0–9) → P2(9–16) → P4(16–18) → P3(18–25)। इसलिए P2 का CT = 16, TAT = 13, WT = 6, RT = 6; माँगा गया Completion Time = 16।",
+      "table": {
+        "caption": "तालिका-66",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "3",
+            "3"
+          ],
+          [
+            "P2",
+            "1",
+            "4",
+            "2"
+          ],
+          [
+            "P3",
+            "0",
+            "1",
+            "4"
+          ]
+        ]
+      }
     },
     {
       "question_number": 15,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 8, Priority 1), P2 (AT 0, BT 1, Priority 4), P3 (AT 5, BT 4, Priority 2), P4 (AT 7, BT 4, Priority 5) हैं। Round Robin (time quantum = 4) में P4 का Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 8, Priority 1), P2 (AT 0, BT 1, Priority 4), P3 (AT 5, BT 4, Priority 2), P4 (AT 7, BT 4, Priority 5) हैं। Round Robin (time quantum = 4) में P4 का Waiting Time कितना होगा?",
+      "question_text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 4) में P4 का Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 4) में P4 का Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "7",
@@ -490,15 +654,50 @@
         }
       },
       "explanation": "Gantt chart: P1(0–4) → P2(4–5) → P1(5–9) → P3(9–13) → P4(13–17)। इसलिए P4 का CT = 17, TAT = 10, WT = 6, RT = 6; माँगा गया Waiting Time = 6।",
-      "explanation_hi": "Gantt chart: P1(0–4) → P2(4–5) → P1(5–9) → P3(9–13) → P4(13–17)। इसलिए P4 का CT = 17, TAT = 10, WT = 6, RT = 6; माँगा गया Waiting Time = 6।"
+      "explanation_hi": "Gantt chart: P1(0–4) → P2(4–5) → P1(5–9) → P3(9–13) → P4(13–17)। इसलिए P4 का CT = 17, TAT = 10, WT = 6, RT = 6; माँगा गया Waiting Time = 6।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "8",
+            "1"
+          ],
+          [
+            "P2",
+            "0",
+            "1",
+            "4"
+          ],
+          [
+            "P3",
+            "5",
+            "4",
+            "2"
+          ],
+          [
+            "P4",
+            "7",
+            "4",
+            "5"
+          ]
+        ]
+      }
     },
     {
       "question_number": 16,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 7, Priority 1), P2 (AT 6, BT 2, Priority 5), P3 (AT 1, BT 4, Priority 3), P4 (AT 0, BT 3, Priority 4) हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 7, Priority 1), P2 (AT 6, BT 2, Priority 5), P3 (AT 1, BT 4, Priority 3), P4 (AT 0, BT 3, Priority 4) हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?",
+      "question_text": "तालिका-65 में दिए गए processes हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका-65 में दिए गए processes हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "7",
@@ -522,15 +721,44 @@
         }
       },
       "explanation": "Gantt chart: P1(0–7) → P3(7–11) → P4(11–14) → P2(14–16)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 8, P3 का WT = 6, P4 का WT = 11; औसत = 25/4 = 6.25।",
-      "explanation_hi": "Gantt chart: P1(0–7) → P3(7–11) → P4(11–14) → P2(14–16)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 8, P3 का WT = 6, P4 का WT = 11; औसत = 25/4 = 6.25।"
+      "explanation_hi": "Gantt chart: P1(0–7) → P3(7–11) → P4(11–14) → P2(14–16)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 8, P3 का WT = 6, P4 का WT = 11; औसत = 25/4 = 6.25।",
+      "table": {
+        "caption": "तालिका-65",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "5",
+            "2"
+          ],
+          [
+            "P2",
+            "3",
+            "2",
+            "1"
+          ],
+          [
+            "P3",
+            "1",
+            "5",
+            "4"
+          ]
+        ]
+      }
     },
     {
       "question_number": 17,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 1, Priority 2), P2 (AT 1, BT 2, Priority 5), P3 (AT 1, BT 6, Priority 1), P4 (AT 1, BT 1, Priority 3) हैं। Round Robin (time quantum = 2) में P2 का Turnaround Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 1, Priority 2), P2 (AT 1, BT 2, Priority 5), P3 (AT 1, BT 6, Priority 1), P4 (AT 1, BT 1, Priority 3) हैं। Round Robin (time quantum = 2) में P2 का Turnaround Time कितना होगा?",
+      "question_text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 2) में P2 का Turnaround Time कितना होगा?",
+      "question_text_hi": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 2) में P2 का Turnaround Time कितना होगा?",
       "options": {
         "A": {
           "text": "4",
@@ -554,15 +782,50 @@
         }
       },
       "explanation": "Gantt chart: P1(0–1) → P2(1–3) → P3(3–5) → P4(5–6) → P3(6–10)। इसलिए P2 का CT = 3, TAT = 2, WT = 0, RT = 0; माँगा गया Turnaround Time = 2।",
-      "explanation_hi": "Gantt chart: P1(0–1) → P2(1–3) → P3(3–5) → P4(5–6) → P3(6–10)। इसलिए P2 का CT = 3, TAT = 2, WT = 0, RT = 0; माँगा गया Turnaround Time = 2।"
+      "explanation_hi": "Gantt chart: P1(0–1) → P2(1–3) → P3(3–5) → P4(5–6) → P3(6–10)। इसलिए P2 का CT = 3, TAT = 2, WT = 0, RT = 0; माँगा गया Turnaround Time = 2।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "1",
+            "2"
+          ],
+          [
+            "P2",
+            "1",
+            "2",
+            "5"
+          ],
+          [
+            "P3",
+            "1",
+            "6",
+            "1"
+          ],
+          [
+            "P4",
+            "1",
+            "1",
+            "3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 18,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 3, Priority 5), P2 (AT 4, BT 1, Priority 2), P3 (AT 2, BT 6, Priority 1), P4 (AT 6, BT 1, Priority 3), P5 (AT 4, BT 2, Priority 6) हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 3, Priority 5), P2 (AT 4, BT 1, Priority 2), P3 (AT 2, BT 6, Priority 1), P4 (AT 6, BT 1, Priority 3), P5 (AT 4, BT 2, Priority 6) हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?",
+      "question_text": "तालिका-65 में दिए गए processes हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका-65 में दिए गए processes हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "4.4",
@@ -586,15 +849,44 @@
         }
       },
       "explanation": "Gantt chart: P1(0–2) → P3(2–8) → P2(8–9) → P4(9–10) → P1(10–11) → P5(11–13)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 8, P2 का WT = 4, P3 का WT = 0, P4 का WT = 3, P5 का WT = 7; औसत = 22/5 = 4.4।",
-      "explanation_hi": "Gantt chart: P1(0–2) → P3(2–8) → P2(8–9) → P4(9–10) → P1(10–11) → P5(11–13)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 8, P2 का WT = 4, P3 का WT = 0, P4 का WT = 3, P5 का WT = 7; औसत = 22/5 = 4.4।"
+      "explanation_hi": "Gantt chart: P1(0–2) → P3(2–8) → P2(8–9) → P4(9–10) → P1(10–11) → P5(11–13)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 8, P2 का WT = 4, P3 का WT = 0, P4 का WT = 3, P5 का WT = 7; औसत = 22/5 = 4.4।",
+      "table": {
+        "caption": "तालिका-65",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "5",
+            "2"
+          ],
+          [
+            "P2",
+            "3",
+            "2",
+            "1"
+          ],
+          [
+            "P3",
+            "1",
+            "5",
+            "4"
+          ]
+        ]
+      }
     },
     {
       "question_number": 19,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 3, Priority 3), P2 (AT 5, BT 3, Priority 2), P3 (AT 5, BT 1, Priority 4), P4 (AT 4, BT 6, Priority 5), P5 (AT 0, BT 3, Priority 1) हैं। Round Robin (time quantum = 3) में औसत Response Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 3, Priority 3), P2 (AT 5, BT 3, Priority 2), P3 (AT 5, BT 1, Priority 4), P4 (AT 4, BT 6, Priority 5), P5 (AT 0, BT 3, Priority 1) हैं। Round Robin (time quantum = 3) में औसत Response Time कितना होगा?",
+      "question_text": "तालिका-36 में दिए गए processes हैं। Round Robin (time quantum = 3) में औसत Response Time कितना होगा?",
+      "question_text_hi": "तालिका-36 में दिए गए processes हैं। Round Robin (time quantum = 3) में औसत Response Time कितना होगा?",
       "options": {
         "A": {
           "text": "2.4",
@@ -618,15 +910,50 @@
         }
       },
       "explanation": "Gantt chart: P1(0–3) → P5(3–6) → P4(6–9) → P2(9–12) → P3(12–13) → P4(13–16)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 4, P3: 7, P4: 2, P5: 3; औसत = 3.2।",
-      "explanation_hi": "Gantt chart: P1(0–3) → P5(3–6) → P4(6–9) → P2(9–12) → P3(12–13) → P4(13–16)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 4, P3: 7, P4: 2, P5: 3; औसत = 3.2।"
+      "explanation_hi": "Gantt chart: P1(0–3) → P5(3–6) → P4(6–9) → P2(9–12) → P3(12–13) → P4(13–16)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 4, P3: 7, P4: 2, P5: 3; औसत = 3.2।",
+      "table": {
+        "caption": "तालिका-36",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "3"
+          ],
+          [
+            "P2",
+            "1",
+            "6"
+          ],
+          [
+            "P3",
+            "0",
+            "2"
+          ],
+          [
+            "P4",
+            "4",
+            "1"
+          ],
+          [
+            "P5",
+            "1",
+            "4"
+          ]
+        ]
+      }
     },
     {
       "question_number": 20,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 9, Priority 4), P2 (AT 2, BT 7, Priority 2), P3 (AT 3, BT 9, Priority 5), P4 (AT 3, BT 7, Priority 1) हैं। Priority (non-preemptive) में औसत Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 9, Priority 4), P2 (AT 2, BT 7, Priority 2), P3 (AT 3, BT 9, Priority 5), P4 (AT 3, BT 7, Priority 1) हैं। Priority (non-preemptive) में औसत Waiting Time कितना होगा?",
+      "question_text": "तालिका-72 में दिए गए processes हैं। Priority (non-preemptive) में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका-72 में दिए गए processes हैं। Priority (non-preemptive) में औसत Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "19.5",
@@ -650,15 +977,44 @@
         }
       },
       "explanation": "Gantt chart: P1(0–9) → P4(9–16) → P2(16–23) → P3(23–32)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 14, P3 का WT = 20, P4 का WT = 6; औसत = 40/4 = 10।",
-      "explanation_hi": "Gantt chart: P1(0–9) → P4(9–16) → P2(16–23) → P3(23–32)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 14, P3 का WT = 20, P4 का WT = 6; औसत = 40/4 = 10।"
+      "explanation_hi": "Gantt chart: P1(0–9) → P4(9–16) → P2(16–23) → P3(23–32)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 14, P3 का WT = 20, P4 का WT = 6; औसत = 40/4 = 10।",
+      "table": {
+        "caption": "तालिका-72",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "6",
+            "1"
+          ],
+          [
+            "P2",
+            "3",
+            "6",
+            "3"
+          ],
+          [
+            "P3",
+            "0",
+            "3",
+            "4"
+          ]
+        ]
+      }
     },
     {
       "question_number": 21,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 4, Priority 6), P2 (AT 0, BT 3, Priority 1), P3 (AT 6, BT 5, Priority 3), P4 (AT 5, BT 6, Priority 2), P5 (AT 5, BT 9, Priority 4) हैं। Round Robin (time quantum = 4) में औसत Turnaround Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 4, Priority 6), P2 (AT 0, BT 3, Priority 1), P3 (AT 6, BT 5, Priority 3), P4 (AT 5, BT 6, Priority 2), P5 (AT 5, BT 9, Priority 4) हैं। Round Robin (time quantum = 4) में औसत Turnaround Time कितना होगा?",
+      "question_text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 4) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 4) में औसत Turnaround Time कितना होगा?",
       "options": {
         "A": {
           "text": "13.8",
@@ -682,15 +1038,56 @@
         }
       },
       "explanation": "Gantt chart: P1(0–4) → P2(4–7) → P4(7–11) → P5(11–15) → P3(15–19) → P4(19–21) → P5(21–25) → P3(25–26) → P5(26–27)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 4, P2 का TAT = 7, P3 का TAT = 20, P4 का TAT = 16, P5 का TAT = 22; औसत = 69/5 = 13.8।",
-      "explanation_hi": "Gantt chart: P1(0–4) → P2(4–7) → P4(7–11) → P5(11–15) → P3(15–19) → P4(19–21) → P5(21–25) → P3(25–26) → P5(26–27)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 4, P2 का TAT = 7, P3 का TAT = 20, P4 का TAT = 16, P5 का TAT = 22; औसत = 69/5 = 13.8।"
+      "explanation_hi": "Gantt chart: P1(0–4) → P2(4–7) → P4(7–11) → P5(11–15) → P3(15–19) → P4(19–21) → P5(21–25) → P3(25–26) → P5(26–27)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 4, P2 का TAT = 7, P3 का TAT = 20, P4 का TAT = 16, P5 का TAT = 22; औसत = 69/5 = 13.8।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "4",
+            "6"
+          ],
+          [
+            "P2",
+            "0",
+            "3",
+            "1"
+          ],
+          [
+            "P3",
+            "6",
+            "5",
+            "3"
+          ],
+          [
+            "P4",
+            "5",
+            "6",
+            "2"
+          ],
+          [
+            "P5",
+            "5",
+            "9",
+            "4"
+          ]
+        ]
+      }
     },
     {
       "question_number": 22,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 4, Priority 2), P2 (AT 0, BT 5, Priority 5), P3 (AT 7, BT 6, Priority 1), P4 (AT 5, BT 9, Priority 3) हैं। Priority (preemptive) में P1 का Completion Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 4, Priority 2), P2 (AT 0, BT 5, Priority 5), P3 (AT 7, BT 6, Priority 1), P4 (AT 5, BT 9, Priority 3) हैं। Priority (preemptive) में P1 का Completion Time कितना होगा?",
+      "question_text": "तालिका-63 में दिए गए processes हैं। Priority (preemptive) में P1 का Completion Time कितना होगा?",
+      "question_text_hi": "तालिका-63 में दिए गए processes हैं। Priority (preemptive) में P1 का Completion Time कितना होगा?",
       "options": {
         "A": {
           "text": "7",
@@ -714,15 +1111,44 @@
         }
       },
       "explanation": "Gantt chart: P1(0–4) → P2(4–5) → P4(5–7) → P3(7–13) → P4(13–20) → P2(20–24)। इसलिए P1 का CT = 4, TAT = 4, WT = 0, RT = 0; माँगा गया Completion Time = 4।",
-      "explanation_hi": "Gantt chart: P1(0–4) → P2(4–5) → P4(5–7) → P3(7–13) → P4(13–20) → P2(20–24)। इसलिए P1 का CT = 4, TAT = 4, WT = 0, RT = 0; माँगा गया Completion Time = 4।"
+      "explanation_hi": "Gantt chart: P1(0–4) → P2(4–5) → P4(5–7) → P3(7–13) → P4(13–20) → P2(20–24)। इसलिए P1 का CT = 4, TAT = 4, WT = 0, RT = 0; माँगा गया Completion Time = 4।",
+      "table": {
+        "caption": "तालिका-63",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "4",
+            "4"
+          ],
+          [
+            "P2",
+            "3",
+            "2",
+            "2"
+          ],
+          [
+            "P3",
+            "0",
+            "4",
+            "3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 23,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 3, Priority 5), P2 (AT 3, BT 1, Priority 3), P3 (AT 5, BT 2, Priority 4), P4 (AT 0, BT 2, Priority 1) हैं। Round Robin (time quantum = 2) में P2 का Completion Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 3, Priority 5), P2 (AT 3, BT 1, Priority 3), P3 (AT 5, BT 2, Priority 4), P4 (AT 0, BT 2, Priority 1) हैं। Round Robin (time quantum = 2) में P2 का Completion Time कितना होगा?",
+      "question_text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 2) में P2 का Completion Time कितना होगा?",
+      "question_text_hi": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 2) में P2 का Completion Time कितना होगा?",
       "options": {
         "A": {
           "text": "4",
@@ -746,15 +1172,50 @@
         }
       },
       "explanation": "Gantt chart: P1(0–2) → P4(2–4) → P1(4–5) → P2(5–6) → P3(6–8)। इसलिए P2 का CT = 6, TAT = 3, WT = 2, RT = 2; माँगा गया Completion Time = 6।",
-      "explanation_hi": "Gantt chart: P1(0–2) → P4(2–4) → P1(4–5) → P2(5–6) → P3(6–8)। इसलिए P2 का CT = 6, TAT = 3, WT = 2, RT = 2; माँगा गया Completion Time = 6।"
+      "explanation_hi": "Gantt chart: P1(0–2) → P4(2–4) → P1(4–5) → P2(5–6) → P3(6–8)। इसलिए P2 का CT = 6, TAT = 3, WT = 2, RT = 2; माँगा गया Completion Time = 6।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "3",
+            "5"
+          ],
+          [
+            "P2",
+            "3",
+            "1",
+            "3"
+          ],
+          [
+            "P3",
+            "5",
+            "2",
+            "4"
+          ],
+          [
+            "P4",
+            "0",
+            "2",
+            "1"
+          ]
+        ]
+      }
     },
     {
       "question_number": 24,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 4, Priority 5), P2 (AT 6, BT 6, Priority 1), P3 (AT 1, BT 2, Priority 4), P4 (AT 4, BT 9, Priority 2) हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 4, Priority 5), P2 (AT 6, BT 6, Priority 1), P3 (AT 1, BT 2, Priority 4), P4 (AT 4, BT 9, Priority 2) हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?",
+      "question_text": "तालिका-65 में दिए गए processes हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका-65 में दिए गए processes हैं। Priority (preemptive) में औसत Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "6.25",
@@ -778,15 +1239,44 @@
         }
       },
       "explanation": "Gantt chart: P1(0–1) → P3(1–3) → P1(3–4) → P4(4–6) → P2(6–12) → P4(12–19) → P1(19–21)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 17, P2 का WT = 0, P3 का WT = 0, P4 का WT = 6; औसत = 23/4 = 5.75।",
-      "explanation_hi": "Gantt chart: P1(0–1) → P3(1–3) → P1(3–4) → P4(4–6) → P2(6–12) → P4(12–19) → P1(19–21)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 17, P2 का WT = 0, P3 का WT = 0, P4 का WT = 6; औसत = 23/4 = 5.75।"
+      "explanation_hi": "Gantt chart: P1(0–1) → P3(1–3) → P1(3–4) → P4(4–6) → P2(6–12) → P4(12–19) → P1(19–21)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 17, P2 का WT = 0, P3 का WT = 0, P4 का WT = 6; औसत = 23/4 = 5.75।",
+      "table": {
+        "caption": "तालिका-65",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "5",
+            "2"
+          ],
+          [
+            "P2",
+            "3",
+            "2",
+            "1"
+          ],
+          [
+            "P3",
+            "1",
+            "5",
+            "4"
+          ]
+        ]
+      }
     },
     {
       "question_number": 25,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 2, Priority 1), P2 (AT 6, BT 2, Priority 6), P3 (AT 7, BT 6, Priority 4), P4 (AT 6, BT 4, Priority 3), P5 (AT 7, BT 4, Priority 5) हैं। Round Robin (time quantum = 3) में P3 का Turnaround Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 2, Priority 1), P2 (AT 6, BT 2, Priority 6), P3 (AT 7, BT 6, Priority 4), P4 (AT 6, BT 4, Priority 3), P5 (AT 7, BT 4, Priority 5) हैं। Round Robin (time quantum = 3) में P3 का Turnaround Time कितना होगा?",
+      "question_text": "तालिका-40 में दिए गए processes हैं। Round Robin (time quantum = 3) में P3 का Turnaround Time कितना होगा?",
+      "question_text_hi": "तालिका-40 में दिए गए processes हैं। Round Robin (time quantum = 3) में P3 का Turnaround Time कितना होगा?",
       "options": {
         "A": {
           "text": "9",
@@ -810,15 +1300,45 @@
         }
       },
       "explanation": "Gantt chart: P1(0–2) → idle(2–6) → P2(6–8) → P4(8–11) → P3(11–14) → P5(14–17) → P4(17–18) → P3(18–21) → P5(21–22)। इसलिए P3 का CT = 21, TAT = 14, WT = 8, RT = 4; माँगा गया Turnaround Time = 14।",
-      "explanation_hi": "Gantt chart: P1(0–2) → idle(2–6) → P2(6–8) → P4(8–11) → P3(11–14) → P5(14–17) → P4(17–18) → P3(18–21) → P5(21–22)। इसलिए P3 का CT = 21, TAT = 14, WT = 8, RT = 4; माँगा गया Turnaround Time = 14।"
+      "explanation_hi": "Gantt chart: P1(0–2) → idle(2–6) → P2(6–8) → P4(8–11) → P3(11–14) → P5(14–17) → P4(17–18) → P3(18–21) → P5(21–22)। इसलिए P3 का CT = 21, TAT = 14, WT = 8, RT = 4; माँगा गया Turnaround Time = 14।",
+      "table": {
+        "caption": "तालिका-40",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "3"
+          ],
+          [
+            "P2",
+            "5",
+            "3"
+          ],
+          [
+            "P3",
+            "5",
+            "4"
+          ],
+          [
+            "P4",
+            "7",
+            "5"
+          ]
+        ]
+      }
     },
     {
       "question_number": 26,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 2, Priority 5), P2 (AT 2, BT 2, Priority 2), P3 (AT 1, BT 9, Priority 1), P4 (AT 1, BT 8, Priority 3) हैं। Priority (non-preemptive) में P2 का Turnaround Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 2, Priority 5), P2 (AT 2, BT 2, Priority 2), P3 (AT 1, BT 9, Priority 1), P4 (AT 1, BT 8, Priority 3) हैं। Priority (non-preemptive) में P2 का Turnaround Time कितना होगा?",
+      "question_text": "तालिका में दिए गए processes हैं। Priority (non-preemptive) में P2 का Turnaround Time कितना होगा?",
+      "question_text_hi": "तालिका में दिए गए processes हैं। Priority (non-preemptive) में P2 का Turnaround Time कितना होगा?",
       "options": {
         "A": {
           "text": "11",
@@ -842,15 +1362,50 @@
         }
       },
       "explanation": "Gantt chart: P1(0–2) → P3(2–11) → P2(11–13) → P4(13–21)। इसलिए P2 का CT = 13, TAT = 11, WT = 9, RT = 9; माँगा गया Turnaround Time = 11।",
-      "explanation_hi": "Gantt chart: P1(0–2) → P3(2–11) → P2(11–13) → P4(13–21)। इसलिए P2 का CT = 13, TAT = 11, WT = 9, RT = 9; माँगा गया Turnaround Time = 11।"
+      "explanation_hi": "Gantt chart: P1(0–2) → P3(2–11) → P2(11–13) → P4(13–21)। इसलिए P2 का CT = 13, TAT = 11, WT = 9, RT = 9; माँगा गया Turnaround Time = 11।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "2",
+            "5"
+          ],
+          [
+            "P2",
+            "2",
+            "2",
+            "2"
+          ],
+          [
+            "P3",
+            "1",
+            "9",
+            "1"
+          ],
+          [
+            "P4",
+            "1",
+            "8",
+            "3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 27,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 6, Priority 4), P2 (AT 6, BT 5, Priority 3), P3 (AT 0, BT 3, Priority 1), P4 (AT 6, BT 1, Priority 2) हैं। Round Robin (time quantum = 4) में P1 का Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 6, Priority 4), P2 (AT 6, BT 5, Priority 3), P3 (AT 0, BT 3, Priority 1), P4 (AT 6, BT 1, Priority 2) हैं। Round Robin (time quantum = 4) में P1 का Waiting Time कितना होगा?",
+      "question_text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 4) में P1 का Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 4) में P1 का Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "4",
@@ -874,15 +1429,50 @@
         }
       },
       "explanation": "Gantt chart: P1(0–4) → P3(4–7) → P1(7–9) → P2(9–13) → P4(13–14) → P2(14–15)। इसलिए P1 का CT = 9, TAT = 9, WT = 3, RT = 0; माँगा गया Waiting Time = 3।",
-      "explanation_hi": "Gantt chart: P1(0–4) → P3(4–7) → P1(7–9) → P2(9–13) → P4(13–14) → P2(14–15)। इसलिए P1 का CT = 9, TAT = 9, WT = 3, RT = 0; माँगा गया Waiting Time = 3।"
+      "explanation_hi": "Gantt chart: P1(0–4) → P3(4–7) → P1(7–9) → P2(9–13) → P4(13–14) → P2(14–15)। इसलिए P1 का CT = 9, TAT = 9, WT = 3, RT = 0; माँगा गया Waiting Time = 3।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "6",
+            "4"
+          ],
+          [
+            "P2",
+            "6",
+            "5",
+            "3"
+          ],
+          [
+            "P3",
+            "0",
+            "3",
+            "1"
+          ],
+          [
+            "P4",
+            "6",
+            "1",
+            "2"
+          ]
+        ]
+      }
     },
     {
       "question_number": 28,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 9, Priority 4), P2 (AT 5, BT 3, Priority 3), P3 (AT 7, BT 8, Priority 2), P4 (AT 2, BT 7, Priority 6), P5 (AT 7, BT 8, Priority 1) हैं। Priority (preemptive) में औसत Turnaround Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 9, Priority 4), P2 (AT 5, BT 3, Priority 3), P3 (AT 7, BT 8, Priority 2), P4 (AT 2, BT 7, Priority 6), P5 (AT 7, BT 8, Priority 1) हैं। Priority (preemptive) में औसत Turnaround Time कितना होगा?",
+      "question_text": "तालिका-61 में दिए गए processes हैं। Priority (preemptive) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "तालिका-61 में दिए गए processes हैं। Priority (preemptive) में औसत Turnaround Time कितना होगा?",
       "options": {
         "A": {
           "text": "18.6",
@@ -906,15 +1496,44 @@
         }
       },
       "explanation": "Gantt chart: P1(0–5) → P2(5–7) → P5(7–15) → P3(15–23) → P2(23–24) → P1(24–28) → P4(28–35)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 28, P2 का TAT = 19, P3 का TAT = 16, P4 का TAT = 33, P5 का TAT = 8; औसत = 104/5 = 20.8।",
-      "explanation_hi": "Gantt chart: P1(0–5) → P2(5–7) → P5(7–15) → P3(15–23) → P2(23–24) → P1(24–28) → P4(28–35)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 28, P2 का TAT = 19, P3 का TAT = 16, P4 का TAT = 33, P5 का TAT = 8; औसत = 104/5 = 20.8।"
+      "explanation_hi": "Gantt chart: P1(0–5) → P2(5–7) → P5(7–15) → P3(15–23) → P2(23–24) → P1(24–28) → P4(28–35)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 28, P2 का TAT = 19, P3 का TAT = 16, P4 का TAT = 33, P5 का TAT = 8; औसत = 104/5 = 20.8।",
+      "table": {
+        "caption": "तालिका-61",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "6",
+            "3"
+          ],
+          [
+            "P2",
+            "1",
+            "6",
+            "1"
+          ],
+          [
+            "P3",
+            "2",
+            "4",
+            "4"
+          ]
+        ]
+      }
     },
     {
       "question_number": 29,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 1, Priority 2), P2 (AT 2, BT 2, Priority 1), P3 (AT 1, BT 1, Priority 6), P4 (AT 3, BT 5, Priority 5), P5 (AT 4, BT 2, Priority 4) हैं। Round Robin (time quantum = 2) में औसत Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 1, Priority 2), P2 (AT 2, BT 2, Priority 1), P3 (AT 1, BT 1, Priority 6), P4 (AT 3, BT 5, Priority 5), P5 (AT 4, BT 2, Priority 4) हैं। Round Robin (time quantum = 2) में औसत Waiting Time कितना होगा?",
+      "question_text": "तालिका-57 में दिए गए processes हैं। Round Robin (time quantum = 2) में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका-57 में दिए गए processes हैं। Round Robin (time quantum = 2) में औसत Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "0.6",
@@ -938,15 +1557,45 @@
         }
       },
       "explanation": "Gantt chart: P1(0–1) → P3(1–2) → P2(2–4) → P4(4–6) → P5(6–8) → P4(8–11)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 0, P3 का WT = 0, P4 का WT = 3, P5 का WT = 2; औसत = 5/5 = 1।",
-      "explanation_hi": "Gantt chart: P1(0–1) → P3(1–2) → P2(2–4) → P4(4–6) → P5(6–8) → P4(8–11)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 0, P3 का WT = 0, P4 का WT = 3, P5 का WT = 2; औसत = 5/5 = 1।"
+      "explanation_hi": "Gantt chart: P1(0–1) → P3(1–2) → P2(2–4) → P4(4–6) → P5(6–8) → P4(8–11)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 0, P3 का WT = 0, P4 का WT = 3, P5 का WT = 2; औसत = 5/5 = 1।",
+      "table": {
+        "caption": "तालिका-57",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "2"
+          ],
+          [
+            "P2",
+            "0",
+            "4"
+          ],
+          [
+            "P3",
+            "1",
+            "4"
+          ],
+          [
+            "P4",
+            "0",
+            "6"
+          ]
+        ]
+      }
     },
     {
       "question_number": 30,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 9, Priority 5), P2 (AT 0, BT 8, Priority 1), P3 (AT 2, BT 6, Priority 3), P4 (AT 7, BT 6, Priority 2) हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 9, Priority 5), P2 (AT 0, BT 8, Priority 1), P3 (AT 2, BT 6, Priority 3), P4 (AT 7, BT 6, Priority 2) हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
+      "question_text": "तालिका-92 में दिए गए processes हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
+      "question_text_hi": "तालिका-92 में दिए गए processes हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
       "options": {
         "A": {
           "text": "3.75",
@@ -970,15 +1619,50 @@
         }
       },
       "explanation": "Gantt chart: P2(0–8) → P4(8–14) → P3(14–20) → P1(20–29)। RT = पहली बार CPU मिलने का समय − AT; P1: 20, P2: 0, P3: 12, P4: 1; औसत = 8.25।",
-      "explanation_hi": "Gantt chart: P2(0–8) → P4(8–14) → P3(14–20) → P1(20–29)। RT = पहली बार CPU मिलने का समय − AT; P1: 20, P2: 0, P3: 12, P4: 1; औसत = 8.25।"
+      "explanation_hi": "Gantt chart: P2(0–8) → P4(8–14) → P3(14–20) → P1(20–29)। RT = पहली बार CPU मिलने का समय − AT; P1: 20, P2: 0, P3: 12, P4: 1; औसत = 8.25।",
+      "table": {
+        "caption": "तालिका-92",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "9",
+            "5"
+          ],
+          [
+            "P2",
+            "0",
+            "8",
+            "1"
+          ],
+          [
+            "P3",
+            "2",
+            "6",
+            "3"
+          ],
+          [
+            "P4",
+            "7",
+            "6",
+            "2"
+          ]
+        ]
+      }
     },
     {
       "question_number": 31,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 2, Priority 4), P2 (AT 5, BT 6, Priority 5), P3 (AT 3, BT 2, Priority 3), P4 (AT 4, BT 9, Priority 1) हैं। Round Robin (time quantum = 3) में P2 का Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 2, Priority 4), P2 (AT 5, BT 6, Priority 5), P3 (AT 3, BT 2, Priority 3), P4 (AT 4, BT 9, Priority 1) हैं। Round Robin (time quantum = 3) में P2 का Waiting Time कितना होगा?",
+      "question_text": "तालिका-27 में दिए गए processes हैं। Round Robin (time quantum = 3) में P2 का Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका-27 में दिए गए processes हैं। Round Robin (time quantum = 3) में P2 का Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "7",
@@ -1002,15 +1686,40 @@
         }
       },
       "explanation": "Gantt chart: P1(0–2) → idle(2–3) → P3(3–5) → P4(5–8) → P2(8–11) → P4(11–14) → P2(14–17) → P4(17–20)। इसलिए P2 का CT = 17, TAT = 12, WT = 6, RT = 3; माँगा गया Waiting Time = 6।",
-      "explanation_hi": "Gantt chart: P1(0–2) → idle(2–3) → P3(3–5) → P4(5–8) → P2(8–11) → P4(11–14) → P2(14–17) → P4(17–20)। इसलिए P2 का CT = 17, TAT = 12, WT = 6, RT = 3; माँगा गया Waiting Time = 6।"
+      "explanation_hi": "Gantt chart: P1(0–2) → idle(2–3) → P3(3–5) → P4(5–8) → P2(8–11) → P4(11–14) → P2(14–17) → P4(17–20)। इसलिए P2 का CT = 17, TAT = 12, WT = 6, RT = 3; माँगा गया Waiting Time = 6।",
+      "table": {
+        "caption": "तालिका-27",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "6"
+          ],
+          [
+            "P2",
+            "0",
+            "6"
+          ],
+          [
+            "P3",
+            "0",
+            "1"
+          ]
+        ]
+      }
     },
     {
       "question_number": 32,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 1, Priority 6), P2 (AT 7, BT 3, Priority 5), P3 (AT 1, BT 5, Priority 2), P4 (AT 2, BT 5, Priority 4), P5 (AT 0, BT 6, Priority 3) हैं। Priority (non-preemptive) में P1 का Completion Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 1, Priority 6), P2 (AT 7, BT 3, Priority 5), P3 (AT 1, BT 5, Priority 2), P4 (AT 2, BT 5, Priority 4), P5 (AT 0, BT 6, Priority 3) हैं। Priority (non-preemptive) में P1 का Completion Time कितना होगा?",
+      "question_text": "तालिका में दिए गए processes हैं। Priority (non-preemptive) में P1 का Completion Time कितना होगा?",
+      "question_text_hi": "तालिका में दिए गए processes हैं। Priority (non-preemptive) में P1 का Completion Time कितना होगा?",
       "options": {
         "A": {
           "text": "20",
@@ -1034,15 +1743,56 @@
         }
       },
       "explanation": "Gantt chart: P5(0–6) → P3(6–11) → P4(11–16) → P2(16–19) → P1(19–20)। इसलिए P1 का CT = 20, TAT = 20, WT = 19, RT = 19; माँगा गया Completion Time = 20।",
-      "explanation_hi": "Gantt chart: P5(0–6) → P3(6–11) → P4(11–16) → P2(16–19) → P1(19–20)। इसलिए P1 का CT = 20, TAT = 20, WT = 19, RT = 19; माँगा गया Completion Time = 20।"
+      "explanation_hi": "Gantt chart: P5(0–6) → P3(6–11) → P4(11–16) → P2(16–19) → P1(19–20)। इसलिए P1 का CT = 20, TAT = 20, WT = 19, RT = 19; माँगा गया Completion Time = 20।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "1",
+            "6"
+          ],
+          [
+            "P2",
+            "7",
+            "3",
+            "5"
+          ],
+          [
+            "P3",
+            "1",
+            "5",
+            "2"
+          ],
+          [
+            "P4",
+            "2",
+            "5",
+            "4"
+          ],
+          [
+            "P5",
+            "0",
+            "6",
+            "3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 33,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 2, Priority 6), P2 (AT 0, BT 2, Priority 2), P3 (AT 2, BT 2, Priority 4), P4 (AT 2, BT 7, Priority 1), P5 (AT 2, BT 9, Priority 5) हैं। Round Robin (time quantum = 4) में P5 का Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 2, Priority 6), P2 (AT 0, BT 2, Priority 2), P3 (AT 2, BT 2, Priority 4), P4 (AT 2, BT 7, Priority 1), P5 (AT 2, BT 9, Priority 5) हैं। Round Robin (time quantum = 4) में P5 का Waiting Time कितना होगा?",
+      "question_text": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 4) में P5 का Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका में दिए गए processes हैं। Round Robin (time quantum = 4) में P5 का Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "13",
@@ -1066,15 +1816,56 @@
         }
       },
       "explanation": "Gantt chart: P1(0–2) → P2(2–4) → P3(4–6) → P4(6–10) → P5(10–14) → P4(14–17) → P5(17–22)। इसलिए P5 का CT = 22, TAT = 20, WT = 11, RT = 8; माँगा गया Waiting Time = 11।",
-      "explanation_hi": "Gantt chart: P1(0–2) → P2(2–4) → P3(4–6) → P4(6–10) → P5(10–14) → P4(14–17) → P5(17–22)। इसलिए P5 का CT = 22, TAT = 20, WT = 11, RT = 8; माँगा गया Waiting Time = 11।"
+      "explanation_hi": "Gantt chart: P1(0–2) → P2(2–4) → P3(4–6) → P4(6–10) → P5(10–14) → P4(14–17) → P5(17–22)। इसलिए P5 का CT = 22, TAT = 20, WT = 11, RT = 8; माँगा गया Waiting Time = 11।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "2",
+            "6"
+          ],
+          [
+            "P2",
+            "0",
+            "2",
+            "2"
+          ],
+          [
+            "P3",
+            "2",
+            "2",
+            "4"
+          ],
+          [
+            "P4",
+            "2",
+            "7",
+            "1"
+          ],
+          [
+            "P5",
+            "2",
+            "9",
+            "5"
+          ]
+        ]
+      }
     },
     {
       "question_number": 34,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 4, Priority 2), P2 (AT 6, BT 2, Priority 5), P3 (AT 0, BT 2, Priority 3), P4 (AT 0, BT 5, Priority 1), P5 (AT 0, BT 6, Priority 6) हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 4, Priority 2), P2 (AT 6, BT 2, Priority 5), P3 (AT 0, BT 2, Priority 3), P4 (AT 0, BT 5, Priority 1), P5 (AT 0, BT 6, Priority 6) हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
+      "question_text": "तालिका-92 में दिए गए processes हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
+      "question_text_hi": "तालिका-92 में दिए गए processes हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
       "options": {
         "A": {
           "text": "4.4",
@@ -1098,15 +1889,50 @@
         }
       },
       "explanation": "Gantt chart: P4(0–5) → P1(5–9) → P3(9–11) → P2(11–13) → P5(13–19)। RT = पहली बार CPU मिलने का समय − AT; P1: 5, P2: 5, P3: 9, P4: 0, P5: 13; औसत = 6.4।",
-      "explanation_hi": "Gantt chart: P4(0–5) → P1(5–9) → P3(9–11) → P2(11–13) → P5(13–19)। RT = पहली बार CPU मिलने का समय − AT; P1: 5, P2: 5, P3: 9, P4: 0, P5: 13; औसत = 6.4।"
+      "explanation_hi": "Gantt chart: P4(0–5) → P1(5–9) → P3(9–11) → P2(11–13) → P5(13–19)। RT = पहली बार CPU मिलने का समय − AT; P1: 5, P2: 5, P3: 9, P4: 0, P5: 13; औसत = 6.4।",
+      "table": {
+        "caption": "तालिका-92",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "9",
+            "5"
+          ],
+          [
+            "P2",
+            "0",
+            "8",
+            "1"
+          ],
+          [
+            "P3",
+            "2",
+            "6",
+            "3"
+          ],
+          [
+            "P4",
+            "7",
+            "6",
+            "2"
+          ]
+        ]
+      }
     },
     {
       "question_number": 35,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 6, Priority 5), P2 (AT 5, BT 3, Priority 3), P3 (AT 5, BT 1, Priority 1), P4 (AT 5, BT 4, Priority 4) हैं। Round Robin (time quantum = 2) में औसत Response Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 6, Priority 5), P2 (AT 5, BT 3, Priority 3), P3 (AT 5, BT 1, Priority 1), P4 (AT 5, BT 4, Priority 4) हैं। Round Robin (time quantum = 2) में औसत Response Time कितना होगा?",
+      "question_text": "तालिका-33 में दिए गए processes हैं। Round Robin (time quantum = 2) में औसत Response Time कितना होगा?",
+      "question_text_hi": "तालिका-33 में दिए गए processes हैं। Round Robin (time quantum = 2) में औसत Response Time कितना होगा?",
       "options": {
         "A": {
           "text": "2.5",
@@ -1130,15 +1956,45 @@
         }
       },
       "explanation": "Gantt chart: P1(0–6) → P2(6–8) → P3(8–9) → P4(9–11) → P2(11–12) → P4(12–14)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 1, P3: 3, P4: 4; औसत = 2।",
-      "explanation_hi": "Gantt chart: P1(0–6) → P2(6–8) → P3(8–9) → P4(9–11) → P2(11–12) → P4(12–14)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 1, P3: 3, P4: 4; औसत = 2।"
+      "explanation_hi": "Gantt chart: P1(0–6) → P2(6–8) → P3(8–9) → P4(9–11) → P2(11–12) → P4(12–14)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 1, P3: 3, P4: 4; औसत = 2।",
+      "table": {
+        "caption": "तालिका-33",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "1"
+          ],
+          [
+            "P2",
+            "1",
+            "6"
+          ],
+          [
+            "P3",
+            "6",
+            "7"
+          ],
+          [
+            "P4",
+            "6",
+            "4"
+          ]
+        ]
+      }
     },
     {
       "question_number": 36,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 1, Priority 4), P2 (AT 7, BT 4, Priority 3), P3 (AT 4, BT 7, Priority 2), P4 (AT 6, BT 9, Priority 1) हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 1, Priority 4), P2 (AT 7, BT 4, Priority 3), P3 (AT 4, BT 7, Priority 2), P4 (AT 6, BT 9, Priority 1) हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
+      "question_text": "तालिका-92 में दिए गए processes हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
+      "question_text_hi": "तालिका-92 में दिए गए processes हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
       "options": {
         "A": {
           "text": "3.25",
@@ -1162,15 +2018,50 @@
         }
       },
       "explanation": "Gantt chart: P1(0–1) → idle(1–4) → P3(4–6) → P4(6–15) → P3(15–20) → P2(20–24)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 13, P3: 0, P4: 0; औसत = 3.25।",
-      "explanation_hi": "Gantt chart: P1(0–1) → idle(1–4) → P3(4–6) → P4(6–15) → P3(15–20) → P2(20–24)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 13, P3: 0, P4: 0; औसत = 3.25।"
+      "explanation_hi": "Gantt chart: P1(0–1) → idle(1–4) → P3(4–6) → P4(6–15) → P3(15–20) → P2(20–24)। RT = पहली बार CPU मिलने का समय − AT; P1: 0, P2: 13, P3: 0, P4: 0; औसत = 3.25।",
+      "table": {
+        "caption": "तालिका-92",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "9",
+            "5"
+          ],
+          [
+            "P2",
+            "0",
+            "8",
+            "1"
+          ],
+          [
+            "P3",
+            "2",
+            "6",
+            "3"
+          ],
+          [
+            "P4",
+            "7",
+            "6",
+            "2"
+          ]
+        ]
+      }
     },
     {
       "question_number": 37,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 3, Priority 3), P2 (AT 1, BT 9, Priority 5), P3 (AT 1, BT 5, Priority 1), P4 (AT 0, BT 5, Priority 2), P5 (AT 1, BT 1, Priority 4) हैं। Round Robin (time quantum = 3) में P4 का Turnaround Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 3, Priority 3), P2 (AT 1, BT 9, Priority 5), P3 (AT 1, BT 5, Priority 1), P4 (AT 0, BT 5, Priority 2), P5 (AT 1, BT 1, Priority 4) हैं। Round Robin (time quantum = 3) में P4 का Turnaround Time कितना होगा?",
+      "question_text": "तालिका-31 में दिए गए processes हैं। Round Robin (time quantum = 3) में P4 का Turnaround Time कितना होगा?",
+      "question_text_hi": "तालिका-31 में दिए गए processes हैं। Round Robin (time quantum = 3) में P4 का Turnaround Time कितना होगा?",
       "options": {
         "A": {
           "text": "5",
@@ -1194,15 +2085,50 @@
         }
       },
       "explanation": "Gantt chart: P1(0–3) → P4(3–6) → P2(6–9) → P3(9–12) → P5(12–13) → P4(13–15) → P2(15–18) → P3(18–20) → P2(20–23)। इसलिए P4 का CT = 15, TAT = 15, WT = 10, RT = 3; माँगा गया Turnaround Time = 15।",
-      "explanation_hi": "Gantt chart: P1(0–3) → P4(3–6) → P2(6–9) → P3(9–12) → P5(12–13) → P4(13–15) → P2(15–18) → P3(18–20) → P2(20–23)। इसलिए P4 का CT = 15, TAT = 15, WT = 10, RT = 3; माँगा गया Turnaround Time = 15।"
+      "explanation_hi": "Gantt chart: P1(0–3) → P4(3–6) → P2(6–9) → P3(9–12) → P5(12–13) → P4(13–15) → P2(15–18) → P3(18–20) → P2(20–23)। इसलिए P4 का CT = 15, TAT = 15, WT = 10, RT = 3; माँगा गया Turnaround Time = 15।",
+      "table": {
+        "caption": "तालिका-31",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "6"
+          ],
+          [
+            "P2",
+            "6",
+            "6"
+          ],
+          [
+            "P3",
+            "4",
+            "5"
+          ],
+          [
+            "P4",
+            "5",
+            "3"
+          ],
+          [
+            "P5",
+            "6",
+            "1"
+          ]
+        ]
+      }
     },
     {
       "question_number": 38,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 5, Priority 1), P2 (AT 7, BT 8, Priority 5), P3 (AT 2, BT 8, Priority 4), P4 (AT 4, BT 5, Priority 2) हैं। Priority (non-preemptive) में औसत Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 5, Priority 1), P2 (AT 7, BT 8, Priority 5), P3 (AT 2, BT 8, Priority 4), P4 (AT 4, BT 5, Priority 2) हैं। Priority (non-preemptive) में औसत Waiting Time कितना होगा?",
+      "question_text": "तालिका-72 में दिए गए processes हैं। Priority (non-preemptive) में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका-72 में दिए गए processes हैं। Priority (non-preemptive) में औसत Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "5",
@@ -1226,15 +2152,44 @@
         }
       },
       "explanation": "Gantt chart: P1(0–5) → P4(5–10) → P3(10–18) → P2(18–26)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 11, P3 का WT = 8, P4 का WT = 1; औसत = 20/4 = 5।",
-      "explanation_hi": "Gantt chart: P1(0–5) → P4(5–10) → P3(10–18) → P2(18–26)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 11, P3 का WT = 8, P4 का WT = 1; औसत = 20/4 = 5।"
+      "explanation_hi": "Gantt chart: P1(0–5) → P4(5–10) → P3(10–18) → P2(18–26)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 11, P3 का WT = 8, P4 का WT = 1; औसत = 20/4 = 5।",
+      "table": {
+        "caption": "तालिका-72",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "6",
+            "1"
+          ],
+          [
+            "P2",
+            "3",
+            "6",
+            "3"
+          ],
+          [
+            "P3",
+            "0",
+            "3",
+            "4"
+          ]
+        ]
+      }
     },
     {
       "question_number": 39,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 3, Priority 3), P2 (AT 3, BT 8, Priority 5), P3 (AT 1, BT 4, Priority 4), P4 (AT 1, BT 9, Priority 2) हैं। Round Robin (time quantum = 4) में औसत Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 3, Priority 3), P2 (AT 3, BT 8, Priority 5), P3 (AT 1, BT 4, Priority 4), P4 (AT 1, BT 9, Priority 2) हैं। Round Robin (time quantum = 4) में औसत Waiting Time कितना होगा?",
+      "question_text": "तालिका-34 में दिए गए processes हैं। Round Robin (time quantum = 4) में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका-34 में दिए गए processes हैं। Round Robin (time quantum = 4) में औसत Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "5.25",
@@ -1258,15 +2213,45 @@
         }
       },
       "explanation": "Gantt chart: P1(0–3) → P3(3–7) → P4(7–11) → P2(11–15) → P4(15–19) → P2(19–23) → P4(23–24)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 12, P3 का WT = 2, P4 का WT = 14; औसत = 28/4 = 7।",
-      "explanation_hi": "Gantt chart: P1(0–3) → P3(3–7) → P4(7–11) → P2(11–15) → P4(15–19) → P2(19–23) → P4(23–24)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 12, P3 का WT = 2, P4 का WT = 14; औसत = 28/4 = 7।"
+      "explanation_hi": "Gantt chart: P1(0–3) → P3(3–7) → P4(7–11) → P2(11–15) → P4(15–19) → P2(19–23) → P4(23–24)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 12, P3 का WT = 2, P4 का WT = 14; औसत = 28/4 = 7।",
+      "table": {
+        "caption": "तालिका-34",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "1"
+          ],
+          [
+            "P2",
+            "0",
+            "6"
+          ],
+          [
+            "P3",
+            "1",
+            "4"
+          ],
+          [
+            "P4",
+            "1",
+            "9"
+          ]
+        ]
+      }
     },
     {
       "question_number": 40,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 7, Priority 3), P2 (AT 6, BT 1, Priority 2), P3 (AT 4, BT 6, Priority 1), P4 (AT 1, BT 5, Priority 5) हैं। Priority (preemptive) में P4 का Turnaround Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 7, Priority 3), P2 (AT 6, BT 1, Priority 2), P3 (AT 4, BT 6, Priority 1), P4 (AT 1, BT 5, Priority 5) हैं। Priority (preemptive) में P4 का Turnaround Time कितना होगा?",
+      "question_text": "तालिका में दिए गए processes हैं। Priority (preemptive) में P4 का Turnaround Time कितना होगा?",
+      "question_text_hi": "तालिका में दिए गए processes हैं। Priority (preemptive) में P4 का Turnaround Time कितना होगा?",
       "options": {
         "A": {
           "text": "12",
@@ -1290,15 +2275,50 @@
         }
       },
       "explanation": "Gantt chart: P1(0–4) → P3(4–10) → P2(10–11) → P1(11–14) → P4(14–19)। इसलिए P4 का CT = 19, TAT = 18, WT = 13, RT = 13; माँगा गया Turnaround Time = 18।",
-      "explanation_hi": "Gantt chart: P1(0–4) → P3(4–10) → P2(10–11) → P1(11–14) → P4(14–19)। इसलिए P4 का CT = 19, TAT = 18, WT = 13, RT = 13; माँगा गया Turnaround Time = 18।"
+      "explanation_hi": "Gantt chart: P1(0–4) → P3(4–10) → P2(10–11) → P1(11–14) → P4(14–19)। इसलिए P4 का CT = 19, TAT = 18, WT = 13, RT = 13; माँगा गया Turnaround Time = 18।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "7",
+            "3"
+          ],
+          [
+            "P2",
+            "6",
+            "1",
+            "2"
+          ],
+          [
+            "P3",
+            "4",
+            "6",
+            "1"
+          ],
+          [
+            "P4",
+            "1",
+            "5",
+            "5"
+          ]
+        ]
+      }
     },
     {
       "question_number": 41,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 4, Priority 1), P2 (AT 4, BT 1, Priority 3), P3 (AT 5, BT 2, Priority 5), P4 (AT 0, BT 1, Priority 2) हैं। Round Robin (time quantum = 2) में औसत Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 4, Priority 1), P2 (AT 4, BT 1, Priority 3), P3 (AT 5, BT 2, Priority 5), P4 (AT 0, BT 1, Priority 2) हैं। Round Robin (time quantum = 2) में औसत Waiting Time कितना होगा?",
+      "question_text": "तालिका-57 में दिए गए processes हैं। Round Robin (time quantum = 2) में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका-57 में दिए गए processes हैं। Round Robin (time quantum = 2) में औसत Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "1.5",
@@ -1322,15 +2342,45 @@
         }
       },
       "explanation": "Gantt chart: P1(0–2) → P4(2–3) → P1(3–5) → P2(5–6) → P3(6–8)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 1, P2 का WT = 1, P3 का WT = 1, P4 का WT = 2; औसत = 5/4 = 1.25।",
-      "explanation_hi": "Gantt chart: P1(0–2) → P4(2–3) → P1(3–5) → P2(5–6) → P3(6–8)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 1, P2 का WT = 1, P3 का WT = 1, P4 का WT = 2; औसत = 5/4 = 1.25।"
+      "explanation_hi": "Gantt chart: P1(0–2) → P4(2–3) → P1(3–5) → P2(5–6) → P3(6–8)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 1, P2 का WT = 1, P3 का WT = 1, P4 का WT = 2; औसत = 5/4 = 1.25।",
+      "table": {
+        "caption": "तालिका-57",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "2"
+          ],
+          [
+            "P2",
+            "0",
+            "4"
+          ],
+          [
+            "P3",
+            "1",
+            "4"
+          ],
+          [
+            "P4",
+            "0",
+            "6"
+          ]
+        ]
+      }
     },
     {
       "question_number": 42,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 3, Priority 4), P2 (AT 1, BT 1, Priority 3), P3 (AT 5, BT 5, Priority 2), P4 (AT 6, BT 4, Priority 6), P5 (AT 6, BT 9, Priority 5) हैं। Priority (preemptive) में P1 का Turnaround Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 3, Priority 4), P2 (AT 1, BT 1, Priority 3), P3 (AT 5, BT 5, Priority 2), P4 (AT 6, BT 4, Priority 6), P5 (AT 6, BT 9, Priority 5) हैं। Priority (preemptive) में P1 का Turnaround Time कितना होगा?",
+      "question_text": "तालिका-77 में दिए गए processes हैं। Priority (preemptive) में P1 का Turnaround Time कितना होगा?",
+      "question_text_hi": "तालिका-77 में दिए गए processes हैं। Priority (preemptive) में P1 का Turnaround Time कितना होगा?",
       "options": {
         "A": {
           "text": "4",
@@ -1354,15 +2404,44 @@
         }
       },
       "explanation": "Gantt chart: P1(0–1) → P2(1–2) → P1(2–4) → idle(4–5) → P3(5–10) → P5(10–19) → P4(19–23)। इसलिए P1 का CT = 4, TAT = 4, WT = 1, RT = 0; माँगा गया Turnaround Time = 4।",
-      "explanation_hi": "Gantt chart: P1(0–1) → P2(1–2) → P1(2–4) → idle(4–5) → P3(5–10) → P5(10–19) → P4(19–23)। इसलिए P1 का CT = 4, TAT = 4, WT = 1, RT = 0; माँगा गया Turnaround Time = 4।"
+      "explanation_hi": "Gantt chart: P1(0–1) → P2(1–2) → P1(2–4) → idle(4–5) → P3(5–10) → P5(10–19) → P4(19–23)। इसलिए P1 का CT = 4, TAT = 4, WT = 1, RT = 0; माँगा गया Turnaround Time = 4।",
+      "table": {
+        "caption": "तालिका-77",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "3",
+            "1"
+          ],
+          [
+            "P2",
+            "4",
+            "4",
+            "2"
+          ],
+          [
+            "P3",
+            "2",
+            "4",
+            "3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 43,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 1, Priority 5), P2 (AT 3, BT 7, Priority 2), P3 (AT 2, BT 3, Priority 3), P4 (AT 7, BT 4, Priority 4), P5 (AT 2, BT 3, Priority 1) हैं। Round Robin (time quantum = 3) में औसत Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 1, Priority 5), P2 (AT 3, BT 7, Priority 2), P3 (AT 2, BT 3, Priority 3), P4 (AT 7, BT 4, Priority 4), P5 (AT 2, BT 3, Priority 1) हैं। Round Robin (time quantum = 3) में औसत Waiting Time कितना होगा?",
+      "question_text": "तालिका-44 में दिए गए processes हैं। Round Robin (time quantum = 3) में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका-44 में दिए गए processes हैं। Round Robin (time quantum = 3) में औसत Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "2.6",
@@ -1386,15 +2465,50 @@
         }
       },
       "explanation": "Gantt chart: P1(0–1) → idle(1–2) → P3(2–5) → P5(5–8) → P2(8–11) → P4(11–14) → P2(14–17) → P4(17–18) → P2(18–19)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 9, P3 का WT = 0, P4 का WT = 7, P5 का WT = 3; औसत = 19/5 = 3.8।",
-      "explanation_hi": "Gantt chart: P1(0–1) → idle(1–2) → P3(2–5) → P5(5–8) → P2(8–11) → P4(11–14) → P2(14–17) → P4(17–18) → P2(18–19)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 9, P3 का WT = 0, P4 का WT = 7, P5 का WT = 3; औसत = 19/5 = 3.8।"
+      "explanation_hi": "Gantt chart: P1(0–1) → idle(1–2) → P3(2–5) → P5(5–8) → P2(8–11) → P4(11–14) → P2(14–17) → P4(17–18) → P2(18–19)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 9, P3 का WT = 0, P4 का WT = 7, P5 का WT = 3; औसत = 19/5 = 3.8।",
+      "table": {
+        "caption": "तालिका-44",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "2"
+          ],
+          [
+            "P2",
+            "6",
+            "1"
+          ],
+          [
+            "P3",
+            "7",
+            "6"
+          ],
+          [
+            "P4",
+            "6",
+            "9"
+          ],
+          [
+            "P5",
+            "2",
+            "4"
+          ]
+        ]
+      }
     },
     {
       "question_number": 44,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 5, Priority 1), P2 (AT 0, BT 9, Priority 3), P3 (AT 1, BT 6, Priority 2), P4 (AT 3, BT 1, Priority 4) हैं। Priority (non-preemptive) में P2 का Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 5, Priority 1), P2 (AT 0, BT 9, Priority 3), P3 (AT 1, BT 6, Priority 2), P4 (AT 3, BT 1, Priority 4) हैं। Priority (non-preemptive) में P2 का Waiting Time कितना होगा?",
+      "question_text": "तालिका में दिए गए processes हैं। Priority (non-preemptive) में P2 का Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका में दिए गए processes हैं। Priority (non-preemptive) में P2 का Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "5",
@@ -1418,15 +2532,50 @@
         }
       },
       "explanation": "Gantt chart: P1(0–5) → P3(5–11) → P2(11–20) → P4(20–21)। इसलिए P2 का CT = 20, TAT = 20, WT = 11, RT = 11; माँगा गया Waiting Time = 11।",
-      "explanation_hi": "Gantt chart: P1(0–5) → P3(5–11) → P2(11–20) → P4(20–21)। इसलिए P2 का CT = 20, TAT = 20, WT = 11, RT = 11; माँगा गया Waiting Time = 11।"
+      "explanation_hi": "Gantt chart: P1(0–5) → P3(5–11) → P2(11–20) → P4(20–21)। इसलिए P2 का CT = 20, TAT = 20, WT = 11, RT = 11; माँगा गया Waiting Time = 11।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "5",
+            "1"
+          ],
+          [
+            "P2",
+            "0",
+            "9",
+            "3"
+          ],
+          [
+            "P3",
+            "1",
+            "6",
+            "2"
+          ],
+          [
+            "P4",
+            "3",
+            "1",
+            "4"
+          ]
+        ]
+      }
     },
     {
       "question_number": 45,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 4, Priority 1), P2 (AT 0, BT 8, Priority 4), P3 (AT 0, BT 7, Priority 5), P4 (AT 1, BT 5, Priority 6), P5 (AT 3, BT 1, Priority 3) हैं। Round Robin (time quantum = 4) में औसत Waiting Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 4, Priority 1), P2 (AT 0, BT 8, Priority 4), P3 (AT 0, BT 7, Priority 5), P4 (AT 1, BT 5, Priority 6), P5 (AT 3, BT 1, Priority 3) हैं। Round Robin (time quantum = 4) में औसत Waiting Time कितना होगा?",
+      "question_text": "तालिका-34 में दिए गए processes हैं। Round Robin (time quantum = 4) में औसत Waiting Time कितना होगा?",
+      "question_text_hi": "तालिका-34 में दिए गए processes हैं। Round Robin (time quantum = 4) में औसत Waiting Time कितना होगा?",
       "options": {
         "A": {
           "text": "6.4",
@@ -1450,15 +2599,45 @@
         }
       },
       "explanation": "Gantt chart: P1(0–4) → P2(4–8) → P3(8–12) → P4(12–16) → P5(16–17) → P2(17–21) → P3(21–24) → P4(24–25)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 13, P3 का WT = 17, P4 का WT = 19, P5 का WT = 13; औसत = 62/5 = 12.4।",
-      "explanation_hi": "Gantt chart: P1(0–4) → P2(4–8) → P3(8–12) → P4(12–16) → P5(16–17) → P2(17–21) → P3(21–24) → P4(24–25)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 13, P3 का WT = 17, P4 का WT = 19, P5 का WT = 13; औसत = 62/5 = 12.4।"
+      "explanation_hi": "Gantt chart: P1(0–4) → P2(4–8) → P3(8–12) → P4(12–16) → P5(16–17) → P2(17–21) → P3(21–24) → P4(24–25)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का WT = 0, P2 का WT = 13, P3 का WT = 17, P4 का WT = 19, P5 का WT = 13; औसत = 62/5 = 12.4।",
+      "table": {
+        "caption": "तालिका-34",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "1"
+          ],
+          [
+            "P2",
+            "0",
+            "6"
+          ],
+          [
+            "P3",
+            "1",
+            "4"
+          ],
+          [
+            "P4",
+            "1",
+            "9"
+          ]
+        ]
+      }
     },
     {
       "question_number": 46,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 1, Priority 4), P2 (AT 0, BT 8, Priority 3), P3 (AT 2, BT 6, Priority 6), P4 (AT 0, BT 8, Priority 2), P5 (AT 2, BT 5, Priority 1) हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 1, Priority 4), P2 (AT 0, BT 8, Priority 3), P3 (AT 2, BT 6, Priority 6), P4 (AT 0, BT 8, Priority 2), P5 (AT 2, BT 5, Priority 1) हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
+      "question_text": "तालिका-92 में दिए गए processes हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
+      "question_text_hi": "तालिका-92 में दिए गए processes हैं। Priority (preemptive) में औसत Response Time कितना होगा?",
       "options": {
         "A": {
           "text": "10.8",
@@ -1482,15 +2661,50 @@
         }
       },
       "explanation": "Gantt chart: P4(0–2) → P5(2–7) → P4(7–13) → P2(13–21) → P1(21–22) → P3(22–28)। RT = पहली बार CPU मिलने का समय − AT; P1: 21, P2: 13, P3: 20, P4: 0, P5: 0; औसत = 10.8।",
-      "explanation_hi": "Gantt chart: P4(0–2) → P5(2–7) → P4(7–13) → P2(13–21) → P1(21–22) → P3(22–28)। RT = पहली बार CPU मिलने का समय − AT; P1: 21, P2: 13, P3: 20, P4: 0, P5: 0; औसत = 10.8।"
+      "explanation_hi": "Gantt chart: P4(0–2) → P5(2–7) → P4(7–13) → P2(13–21) → P1(21–22) → P3(22–28)। RT = पहली बार CPU मिलने का समय − AT; P1: 21, P2: 13, P3: 20, P4: 0, P5: 0; औसत = 10.8।",
+      "table": {
+        "caption": "तालिका-92",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "9",
+            "5"
+          ],
+          [
+            "P2",
+            "0",
+            "8",
+            "1"
+          ],
+          [
+            "P3",
+            "2",
+            "6",
+            "3"
+          ],
+          [
+            "P4",
+            "7",
+            "6",
+            "2"
+          ]
+        ]
+      }
     },
     {
       "question_number": 47,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 2, Priority 3), P2 (AT 7, BT 7, Priority 2), P3 (AT 0, BT 4, Priority 1), P4 (AT 7, BT 9, Priority 4), P5 (AT 2, BT 8, Priority 6) हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 2, Priority 3), P2 (AT 7, BT 7, Priority 2), P3 (AT 0, BT 4, Priority 1), P4 (AT 7, BT 9, Priority 4), P5 (AT 2, BT 8, Priority 6) हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?",
+      "question_text": "तालिका-13 में दिए गए processes हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?",
+      "question_text_hi": "तालिका-13 में दिए गए processes हैं। Round Robin (time quantum = 2) में P1 का Turnaround Time कितना होगा?",
       "options": {
         "A": {
           "text": "6",
@@ -1514,15 +2728,40 @@
         }
       },
       "explanation": "Gantt chart: P1(0–2) → P3(2–4) → P5(4–6) → P3(6–8) → P5(8–10) → P2(10–12) → P4(12–14) → P5(14–16) → P2(16–18) → P4(18–20) → P5(20–22) → P2(22–24) → P4(24–26) → P2(26–27) → P4(27–30)। इसलिए P1 का CT = 2, TAT = 2, WT = 0, RT = 0; माँगा गया Turnaround Time = 2।",
-      "explanation_hi": "Gantt chart: P1(0–2) → P3(2–4) → P5(4–6) → P3(6–8) → P5(8–10) → P2(10–12) → P4(12–14) → P5(14–16) → P2(16–18) → P4(18–20) → P5(20–22) → P2(22–24) → P4(24–26) → P2(26–27) → P4(27–30)। इसलिए P1 का CT = 2, TAT = 2, WT = 0, RT = 0; माँगा गया Turnaround Time = 2।"
+      "explanation_hi": "Gantt chart: P1(0–2) → P3(2–4) → P5(4–6) → P3(6–8) → P5(8–10) → P2(10–12) → P4(12–14) → P5(14–16) → P2(16–18) → P4(18–20) → P5(20–22) → P2(22–24) → P4(24–26) → P2(26–27) → P4(27–30)। इसलिए P1 का CT = 2, TAT = 2, WT = 0, RT = 0; माँगा गया Turnaround Time = 2।",
+      "table": {
+        "caption": "तालिका-13",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "5"
+          ],
+          [
+            "P2",
+            "0",
+            "4"
+          ],
+          [
+            "P3",
+            "0",
+            "3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 48,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 4, Priority 5), P2 (AT 3, BT 9, Priority 1), P3 (AT 0, BT 4, Priority 4), P4 (AT 2, BT 8, Priority 3) हैं। Priority (preemptive) में औसत Turnaround Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 4, Priority 5), P2 (AT 3, BT 9, Priority 1), P3 (AT 0, BT 4, Priority 4), P4 (AT 2, BT 8, Priority 3) हैं। Priority (preemptive) में औसत Turnaround Time कितना होगा?",
+      "question_text": "तालिका-61 में दिए गए processes हैं। Priority (preemptive) में औसत Turnaround Time कितना होगा?",
+      "question_text_hi": "तालिका-61 में दिए गए processes हैं। Priority (preemptive) में औसत Turnaround Time कितना होगा?",
       "options": {
         "A": {
           "text": "12",
@@ -1546,15 +2785,44 @@
         }
       },
       "explanation": "Gantt chart: P3(0–2) → P4(2–3) → P2(3–12) → P4(12–19) → P3(19–21) → P1(21–25)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 25, P2 का TAT = 9, P3 का TAT = 21, P4 का TAT = 17; औसत = 72/4 = 18।",
-      "explanation_hi": "Gantt chart: P3(0–2) → P4(2–3) → P2(3–12) → P4(12–19) → P3(19–21) → P1(21–25)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 25, P2 का TAT = 9, P3 का TAT = 21, P4 का TAT = 17; औसत = 72/4 = 18।"
+      "explanation_hi": "Gantt chart: P3(0–2) → P4(2–3) → P2(3–12) → P4(12–19) → P3(19–21) → P1(21–25)। CT, TAT = CT − AT और WT = TAT − BT निकालने पर P1 का TAT = 25, P2 का TAT = 9, P3 का TAT = 21, P4 का TAT = 17; औसत = 72/4 = 18।",
+      "table": {
+        "caption": "तालिका-61",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)",
+          "Priority"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "6",
+            "3"
+          ],
+          [
+            "P2",
+            "1",
+            "6",
+            "1"
+          ],
+          [
+            "P3",
+            "2",
+            "4",
+            "4"
+          ]
+        ]
+      }
     },
     {
       "question_number": 49,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 3, Priority 5), P2 (AT 3, BT 3, Priority 4), P3 (AT 5, BT 6, Priority 6), P4 (AT 6, BT 6, Priority 1), P5 (AT 6, BT 6, Priority 3) हैं। Round Robin (time quantum = 3) में P2 का Turnaround Time कितना होगा?",
-      "question_text_hi": "P1 (AT 0, BT 3, Priority 5), P2 (AT 3, BT 3, Priority 4), P3 (AT 5, BT 6, Priority 6), P4 (AT 6, BT 6, Priority 1), P5 (AT 6, BT 6, Priority 3) हैं। Round Robin (time quantum = 3) में P2 का Turnaround Time कितना होगा?",
+      "question_text": "तालिका-47 में दिए गए processes हैं। Round Robin (time quantum = 3) में P2 का Turnaround Time कितना होगा?",
+      "question_text_hi": "तालिका-47 में दिए गए processes हैं। Round Robin (time quantum = 3) में P2 का Turnaround Time कितना होगा?",
       "options": {
         "A": {
           "text": "5",
@@ -1578,15 +2846,45 @@
         }
       },
       "explanation": "Gantt chart: P1(0–3) → P2(3–6) → P3(6–9) → P4(9–12) → P5(12–15) → P3(15–18) → P4(18–21) → P5(21–24)। इसलिए P2 का CT = 6, TAT = 3, WT = 0, RT = 0; माँगा गया Turnaround Time = 3।",
-      "explanation_hi": "Gantt chart: P1(0–3) → P2(3–6) → P3(6–9) → P4(9–12) → P5(12–15) → P3(15–18) → P4(18–21) → P5(21–24)। इसलिए P2 का CT = 6, TAT = 3, WT = 0, RT = 0; माँगा गया Turnaround Time = 3।"
+      "explanation_hi": "Gantt chart: P1(0–3) → P2(3–6) → P3(6–9) → P4(9–12) → P5(12–15) → P3(15–18) → P4(18–21) → P5(21–24)। इसलिए P2 का CT = 6, TAT = 3, WT = 0, RT = 0; माँगा गया Turnaround Time = 3।",
+      "table": {
+        "caption": "तालिका-47",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "7"
+          ],
+          [
+            "P2",
+            "7",
+            "2"
+          ],
+          [
+            "P3",
+            "0",
+            "1"
+          ],
+          [
+            "P4",
+            "0",
+            "3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 50,
       "subject_code": "CIT",
       "topic_id": 1110,
       "difficulty": "hard",
-      "question_text": "Non-preemptive priority में P1 (AT 0, BT 3, pr 2), P2 (AT 1, BT 2, pr 1), P3 (AT 2, BT 4, pr 3) हैं (1 = सबसे ऊँची)। औसत Waiting Time कितना है?",
-      "question_text_hi": "Non-preemptive priority में P1 (AT 0, BT 3, pr 2), P2 (AT 1, BT 2, pr 1), P3 (AT 2, BT 4, pr 3) हैं (1 = सबसे ऊँची)। औसत Waiting Time कितना है?",
+      "question_text": "Non-preemptive priority में तालिका में दिए गए processes हैं (1 = सबसे ऊँची)। औसत Waiting Time कितना है?",
+      "question_text_hi": "Non-preemptive priority में तालिका में दिए गए processes हैं (1 = सबसे ऊँची)। औसत Waiting Time कितना है?",
       "options": {
         "A": {
           "text": "3",
@@ -1610,7 +2908,32 @@
         }
       },
       "explanation": "क्रम: P1 0–3, P2 3–5, P3 5–9; WT = 0, 2, 3; औसत 5/3 ≈ 1.67।",
-      "explanation_hi": "क्रम: P1 0–3, P2 3–5, P3 5–9; WT = 0, 2, 3; औसत 5/3 ≈ 1.67।"
+      "explanation_hi": "क्रम: P1 0–3, P2 3–5, P3 5–9; WT = 0, 2, 3; औसत 5/3 ≈ 1.67।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "3"
+          ],
+          [
+            "P2",
+            "1",
+            "2"
+          ],
+          [
+            "P3",
+            "2",
+            "4"
+          ]
+        ]
+      }
     }
   ]
 }

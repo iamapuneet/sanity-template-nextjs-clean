@@ -3,7 +3,7 @@
   "title": "OS Lec 6: PCB, Dispatcher, FCFS और Convoy Effect – Hard Practice (50 प्रश्न)",
   "slug": "os-lec-06-pcb-dispatcher-fcfs-hard",
   "description": "PCB, Dispatcher, FCFS और Convoy Effect पर Hard स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
-  "source": "",
+  "source": "Computech Coaching",
   "assessment_type": "practice",
   "difficulty_level": "hard",
   "duration_minutes": 40,
@@ -17,8 +17,8 @@
       "subject_code": "CIT",
       "topic_id": 1108,
       "difficulty": "hard",
-      "question_text": "FCFS में P1 (AT 0, BT 4), P2 (AT 1, BT 2), P3 (AT 2, BT 1), P4 (AT 3, BT 3) हैं। औसत Turnaround Time कितना है?",
-      "question_text_hi": "FCFS में P1 (AT 0, BT 4), P2 (AT 1, BT 2), P3 (AT 2, BT 1), P4 (AT 3, BT 3) हैं। औसत Turnaround Time कितना है?",
+      "question_text": "FCFS में तालिका-1 में दिए गए processes हैं। औसत Turnaround Time कितना है?",
+      "question_text_hi": "FCFS में तालिका-1 में दिए गए processes हैं। औसत Turnaround Time कितना है?",
       "options": {
         "A": {
           "text": "5.25",
@@ -42,15 +42,45 @@
         }
       },
       "explanation": "CT = 4, 6, 7, 10; TAT = 4, 5, 5, 7; योग 21; औसत 21/4 = 5.25।",
-      "explanation_hi": "CT = 4, 6, 7, 10; TAT = 4, 5, 5, 7; योग 21; औसत 21/4 = 5.25।"
+      "explanation_hi": "CT = 4, 6, 7, 10; TAT = 4, 5, 5, 7; योग 21; औसत 21/4 = 5.25।",
+      "table": {
+        "caption": "तालिका-1",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "7"
+          ],
+          [
+            "P2",
+            "2",
+            "4"
+          ],
+          [
+            "P3",
+            "4",
+            "1"
+          ],
+          [
+            "P4",
+            "5",
+            "4"
+          ]
+        ]
+      }
     },
     {
       "question_number": 2,
       "subject_code": "CIT",
       "topic_id": 1108,
       "difficulty": "hard",
-      "question_text": "FCFS में P1 (AT 0, BT 4), P2 (AT 1, BT 2), P3 (AT 2, BT 1), P4 (AT 3, BT 3) हैं। औसत Waiting Time कितना है?",
-      "question_text_hi": "FCFS में P1 (AT 0, BT 4), P2 (AT 1, BT 2), P3 (AT 2, BT 1), P4 (AT 3, BT 3) हैं। औसत Waiting Time कितना है?",
+      "question_text": "FCFS में तालिका-2 में दिए गए processes हैं। औसत Waiting Time कितना है?",
+      "question_text_hi": "FCFS में तालिका-2 में दिए गए processes हैं। औसत Waiting Time कितना है?",
       "options": {
         "A": {
           "text": "3.5",
@@ -74,7 +104,42 @@
         }
       },
       "explanation": "WT = 0, 3, 4, 4; योग 11; औसत 11/4 = 2.75।",
-      "explanation_hi": "WT = 0, 3, 4, 4; योग 11; औसत 11/4 = 2.75।"
+      "explanation_hi": "WT = 0, 3, 4, 4; योग 11; औसत 11/4 = 2.75।",
+      "table": {
+        "caption": "तालिका-2",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "3"
+          ],
+          [
+            "P2",
+            "2",
+            "6"
+          ],
+          [
+            "P3",
+            "4",
+            "4"
+          ],
+          [
+            "P4",
+            "6",
+            "5"
+          ],
+          [
+            "P5",
+            "8",
+            "2"
+          ]
+        ]
+      }
     },
     {
       "question_number": 3,
@@ -209,8 +274,8 @@
       "subject_code": "CIT",
       "topic_id": 1108,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 24), P2 (AT 0, BT 3), P3 (AT 0, BT 3) FCFS में हैं। औसत Turnaround Time कितना है?",
-      "question_text_hi": "P1 (AT 0, BT 24), P2 (AT 0, BT 3), P3 (AT 0, BT 3) FCFS में हैं। औसत Turnaround Time कितना है?",
+      "question_text": "तालिका-6 में दिए गए processes FCFS में हैं। औसत Turnaround Time कितना है?",
+      "question_text_hi": "तालिका-6 में दिए गए processes FCFS में हैं। औसत Turnaround Time कितना है?",
       "options": {
         "A": {
           "text": "27",
@@ -234,7 +299,37 @@
         }
       },
       "explanation": "CT = 24, 27, 30; TAT (AT = 0) = 24, 27, 30; औसत 81/3 = 27।",
-      "explanation_hi": "CT = 24, 27, 30; TAT (AT = 0) = 24, 27, 30; औसत 81/3 = 27।"
+      "explanation_hi": "CT = 24, 27, 30; TAT (AT = 0) = 24, 27, 30; औसत 81/3 = 27।",
+      "table": {
+        "caption": "तालिका-6",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "8"
+          ],
+          [
+            "P2",
+            "1",
+            "4"
+          ],
+          [
+            "P3",
+            "2",
+            "9"
+          ],
+          [
+            "P4",
+            "3",
+            "5"
+          ]
+        ]
+      }
     },
     {
       "question_number": 8,
@@ -305,8 +400,8 @@
       "subject_code": "CIT",
       "topic_id": 1108,
       "difficulty": "hard",
-      "question_text": "P1 (AT 0, BT 20), P2 (AT 1, BT 2), P3 (AT 2, BT 2) में औसत Turnaround Time कितना है?",
-      "question_text_hi": "P1 (AT 0, BT 20), P2 (AT 1, BT 2), P3 (AT 2, BT 2) में औसत Turnaround Time कितना है?",
+      "question_text": "तालिका में दिए गए processes में औसत Turnaround Time कितना है?",
+      "question_text_hi": "तालिका में दिए गए processes में औसत Turnaround Time कितना है?",
       "options": {
         "A": {
           "text": "21",
@@ -330,15 +425,40 @@
         }
       },
       "explanation": "CT = 20, 22, 24; TAT = 20, 21, 22; योग 63; औसत 63/3 = 21।",
-      "explanation_hi": "CT = 20, 22, 24; TAT = 20, 21, 22; योग 63; औसत 63/3 = 21।"
+      "explanation_hi": "CT = 20, 22, 24; TAT = 20, 21, 22; योग 63; औसत 63/3 = 21।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "20"
+          ],
+          [
+            "P2",
+            "1",
+            "2"
+          ],
+          [
+            "P3",
+            "2",
+            "2"
+          ]
+        ]
+      }
     },
     {
       "question_number": 11,
       "subject_code": "CIT",
       "topic_id": 1108,
       "difficulty": "hard",
-      "question_text": "P1 (AT 1, BT 3), P2 (AT 2, BT 5), P3 (AT 3, BT 2) FCFS में हैं। CPU utilization (0 से अंत तक) कितना है?",
-      "question_text_hi": "P1 (AT 1, BT 3), P2 (AT 2, BT 5), P3 (AT 3, BT 2) FCFS में हैं। CPU utilization (0 से अंत तक) कितना है?",
+      "question_text": "तालिका में दिए गए processes FCFS में हैं। CPU utilization (0 से अंत तक) कितना है?",
+      "question_text_hi": "तालिका में दिए गए processes FCFS में हैं। CPU utilization (0 से अंत तक) कितना है?",
       "options": {
         "A": {
           "text": "80%",
@@ -362,7 +482,32 @@
         }
       },
       "explanation": "कुल अवधि 0–11; समय 0–1 में CPU idle; व्यस्त 10 इकाई; 10/11 ≈ 90.9%।",
-      "explanation_hi": "कुल अवधि 0–11; समय 0–1 में CPU idle; व्यस्त 10 इकाई; 10/11 ≈ 90.9%।"
+      "explanation_hi": "कुल अवधि 0–11; समय 0–1 में CPU idle; व्यस्त 10 इकाई; 10/11 ≈ 90.9%।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "1",
+            "3"
+          ],
+          [
+            "P2",
+            "2",
+            "5"
+          ],
+          [
+            "P3",
+            "3",
+            "2"
+          ]
+        ]
+      }
     },
     {
       "question_number": 12,
@@ -913,8 +1058,8 @@
       "subject_code": "CIT",
       "topic_id": 1108,
       "difficulty": "hard",
-      "question_text": "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8) में सबसे अधिक Turnaround Time किसका है और कितना?",
-      "question_text_hi": "FCFS में P1 (AT 0, BT 5), P2 (AT 1, BT 3), P3 (AT 2, BT 8) में सबसे अधिक Turnaround Time किसका है और कितना?",
+      "question_text": "FCFS में तालिका में दिए गए processes में सबसे अधिक Turnaround Time किसका है और कितना?",
+      "question_text_hi": "FCFS में तालिका में दिए गए processes में सबसे अधिक Turnaround Time किसका है और कितना?",
       "options": {
         "A": {
           "text": "P2 का 7",
@@ -938,7 +1083,32 @@
         }
       },
       "explanation": "TAT = 5, 7, 14; सबसे अधिक P3 का 14।",
-      "explanation_hi": "TAT = 5, 7, 14; सबसे अधिक P3 का 14।"
+      "explanation_hi": "TAT = 5, 7, 14; सबसे अधिक P3 का 14।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "5"
+          ],
+          [
+            "P2",
+            "1",
+            "3"
+          ],
+          [
+            "P3",
+            "2",
+            "8"
+          ]
+        ]
+      }
     },
     {
       "question_number": 30,
@@ -1137,8 +1307,8 @@
       "subject_code": "CIT",
       "topic_id": 1108,
       "difficulty": "hard",
-      "question_text": "FCFS में P1 (AT 0, BT 3), P2 (AT 1, BT 100) और P3 (AT 2, BT 1) हैं। P3 का Turnaround Time कितना है?",
-      "question_text_hi": "FCFS में P1 (AT 0, BT 3), P2 (AT 1, BT 100) और P3 (AT 2, BT 1) हैं। P3 का Turnaround Time कितना है?",
+      "question_text": "FCFS में तालिका में दिए गए processes हैं। P3 का Turnaround Time कितना है?",
+      "question_text_hi": "FCFS में तालिका में दिए गए processes हैं। P3 का Turnaround Time कितना है?",
       "options": {
         "A": {
           "text": "101",
@@ -1162,7 +1332,32 @@
         }
       },
       "explanation": "क्रम P1 0–3, P2 3–103, P3 103–104; P3 का CT = 104, इसलिए TAT = 104 − 2 = 102।",
-      "explanation_hi": "क्रम P1 0–3, P2 3–103, P3 103–104; P3 का CT = 104, इसलिए TAT = 104 − 2 = 102।"
+      "explanation_hi": "क्रम P1 0–3, P2 3–103, P3 103–104; P3 का CT = 104, इसलिए TAT = 104 − 2 = 102।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "3"
+          ],
+          [
+            "P2",
+            "1",
+            "100"
+          ],
+          [
+            "P3",
+            "2",
+            "1"
+          ]
+        ]
+      }
     },
     {
       "question_number": 37,
@@ -1233,8 +1428,8 @@
       "subject_code": "CIT",
       "topic_id": 1108,
       "difficulty": "hard",
-      "question_text": "किसी सिस्टम में P1 (AT 0, BT 6), P2 (AT 2, BT 2), P3 (AT 4, BT 4) है। FCFS में सही Gantt chart कौन सा है?",
-      "question_text_hi": "किसी सिस्टम में P1 (AT 0, BT 6), P2 (AT 2, BT 2), P3 (AT 4, BT 4) है। FCFS में सही Gantt chart कौन सा है?",
+      "question_text": "किसी सिस्टम में तालिका में दिए गए processes है। FCFS में सही Gantt chart कौन सा है?",
+      "question_text_hi": "किसी सिस्टम में तालिका में दिए गए processes है। FCFS में सही Gantt chart कौन सा है?",
       "options": {
         "A": {
           "text": "P1(0–6), P3(6–10), P2(10–12)",
@@ -1258,15 +1453,40 @@
         }
       },
       "explanation": "आने के क्रम से सेवा: P1 0–6, P2 6–8, P3 8–12।",
-      "explanation_hi": "आने के क्रम से सेवा: P1 0–6, P2 6–8, P3 8–12।"
+      "explanation_hi": "आने के क्रम से सेवा: P1 0–6, P2 6–8, P3 8–12।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "6"
+          ],
+          [
+            "P2",
+            "2",
+            "2"
+          ],
+          [
+            "P3",
+            "4",
+            "4"
+          ]
+        ]
+      }
     },
     {
       "question_number": 40,
       "subject_code": "CIT",
       "topic_id": 1108,
       "difficulty": "hard",
-      "question_text": "FCFS में P1 (AT 0, BT 6), P2 (AT 2, BT 2) और P3 (AT 4, BT 4) हैं। औसत Waiting Time कितना है?",
-      "question_text_hi": "FCFS में P1 (AT 0, BT 6), P2 (AT 2, BT 2) और P3 (AT 4, BT 4) हैं। औसत Waiting Time कितना है?",
+      "question_text": "FCFS में तालिका-2 में दिए गए processes हैं। औसत Waiting Time कितना है?",
+      "question_text_hi": "FCFS में तालिका-2 में दिए गए processes हैं। औसत Waiting Time कितना है?",
       "options": {
         "A": {
           "text": "2.67",
@@ -1290,7 +1510,42 @@
         }
       },
       "explanation": "Gantt: P1 0–6, P2 6–8, P3 8–12; WT = 0, 4, 4; औसत 8/3 ≈ 2.67।",
-      "explanation_hi": "Gantt: P1 0–6, P2 6–8, P3 8–12; WT = 0, 4, 4; औसत 8/3 ≈ 2.67।"
+      "explanation_hi": "Gantt: P1 0–6, P2 6–8, P3 8–12; WT = 0, 4, 4; औसत 8/3 ≈ 2.67।",
+      "table": {
+        "caption": "तालिका-2",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "3"
+          ],
+          [
+            "P2",
+            "2",
+            "6"
+          ],
+          [
+            "P3",
+            "4",
+            "4"
+          ],
+          [
+            "P4",
+            "6",
+            "5"
+          ],
+          [
+            "P5",
+            "8",
+            "2"
+          ]
+        ]
+      }
     },
     {
       "question_number": 41,
@@ -1553,8 +1808,8 @@
       "subject_code": "CIT",
       "topic_id": 1108,
       "difficulty": "hard",
-      "question_text": "FCFS में P1 (AT 0, BT 3), P2 (AT 10, BT 4), P3 (AT 11, BT 2) का औसत Turnaround Time कितना है?",
-      "question_text_hi": "FCFS में P1 (AT 0, BT 3), P2 (AT 10, BT 4), P3 (AT 11, BT 2) का औसत Turnaround Time कितना है?",
+      "question_text": "FCFS में तालिका में दिए गए processes का औसत Turnaround Time कितना है?",
+      "question_text_hi": "FCFS में तालिका में दिए गए processes का औसत Turnaround Time कितना है?",
       "options": {
         "A": {
           "text": "5",
@@ -1578,7 +1833,32 @@
         }
       },
       "explanation": "CT = 3, 14, 16; TAT = 3, 4, 5; योग 12; औसत 4।",
-      "explanation_hi": "CT = 3, 14, 16; TAT = 3, 4, 5; योग 12; औसत 4।"
+      "explanation_hi": "CT = 3, 14, 16; TAT = 3, 4, 5; योग 12; औसत 4।",
+      "table": {
+        "caption": "Processes",
+        "headers": [
+          "Process",
+          "AT (Arrival)",
+          "BT (Burst)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "0",
+            "3"
+          ],
+          [
+            "P2",
+            "10",
+            "4"
+          ],
+          [
+            "P3",
+            "11",
+            "2"
+          ]
+        ]
+      }
     },
     {
       "question_number": 50,

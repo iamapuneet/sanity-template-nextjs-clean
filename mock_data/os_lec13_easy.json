@@ -3,7 +3,7 @@
   "title": "OS Lec 13: Deadlock (भाग 2): संभालने के तरीके – Easy Practice (50 प्रश्न)",
   "slug": "os-lec-13-deadlock-part2-easy",
   "description": "Deadlock (भाग 2): संभालने के तरीके पर Easy स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
-  "source": "",
+  "source": "Computech Coaching",
   "assessment_type": "practice",
   "difficulty_level": "easy",
   "duration_minutes": 40,
@@ -1073,8 +1073,8 @@
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "easy",
-      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P1 की Need (1, 2, 2) कितनी है?",
-      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P1 की Need (1, 2, 2) कितनी है?",
+      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। P1 की Need (1, 2, 2) कितनी है?",
+      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। P1 की Need (1, 2, 2) कितनी है?",
       "options": {
         "A": {
           "text": "(3, 2, 2)",
@@ -1098,7 +1098,42 @@
         }
       },
       "explanation": "P1: Max (3, 2, 2) − Allocation (2, 0, 0) = (1, 2, 2)।",
-      "explanation_hi": "P1: Max (3, 2, 2) − Allocation (2, 0, 0) = (1, 2, 2)।"
+      "explanation_hi": "P1: Max (3, 2, 2) − Allocation (2, 0, 0) = (1, 2, 2)।",
+      "table": {
+        "caption": "तालिका-1: Banker's data — Available = (3, 3, 2)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 1 0",
+            "7 5 3"
+          ],
+          [
+            "P1",
+            "2 0 0",
+            "3 2 2"
+          ],
+          [
+            "P2",
+            "3 0 2",
+            "9 0 2"
+          ],
+          [
+            "P3",
+            "2 1 1",
+            "2 2 2"
+          ],
+          [
+            "P4",
+            "0 0 2",
+            "4 3 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 35,
@@ -1233,8 +1268,8 @@
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "easy",
-      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। इसमें नोट्स के अनुसार एक safe sequence कौन सी है?",
-      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। इसमें नोट्स के अनुसार एक safe sequence कौन सी है?",
+      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। इसमें नोट्स के अनुसार एक safe sequence कौन सी है?",
+      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। इसमें नोट्स के अनुसार एक safe sequence कौन सी है?",
       "options": {
         "A": {
           "text": "P0 → P1 → P2 → P3 → P4",
@@ -1258,15 +1293,50 @@
         }
       },
       "explanation": "नोट्स के अनुसार एक safe sequence P1 → P3 → P4 → P0 → P2 है।",
-      "explanation_hi": "नोट्स के अनुसार एक safe sequence P1 → P3 → P4 → P0 → P2 है।"
+      "explanation_hi": "नोट्स के अनुसार एक safe sequence P1 → P3 → P4 → P0 → P2 है।",
+      "table": {
+        "caption": "तालिका-1: Banker's data — Available = (3, 3, 2)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 1 0",
+            "7 5 3"
+          ],
+          [
+            "P1",
+            "2 0 0",
+            "3 2 2"
+          ],
+          [
+            "P2",
+            "3 0 2",
+            "9 0 2"
+          ],
+          [
+            "P3",
+            "2 1 1",
+            "2 2 2"
+          ],
+          [
+            "P4",
+            "0 0 2",
+            "4 3 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 40,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "easy",
-      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P1 सबसे पहले क्यों चल सकता है?",
-      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P1 सबसे पहले क्यों चल सकता है?",
+      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। P1 सबसे पहले क्यों चल सकता है?",
+      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। P1 सबसे पहले क्यों चल सकता है?",
       "options": {
         "A": {
           "text": "क्योंकि P1 सबसे बड़ा है",
@@ -1290,15 +1360,50 @@
         }
       },
       "explanation": "Need ≤ Available होने पर ही process पूरा हो सकता है।",
-      "explanation_hi": "Need ≤ Available होने पर ही process पूरा हो सकता है।"
+      "explanation_hi": "Need ≤ Available होने पर ही process पूरा हो सकता है।",
+      "table": {
+        "caption": "तालिका-1: Banker's data — Available = (3, 3, 2)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 1 0",
+            "7 5 3"
+          ],
+          [
+            "P1",
+            "2 0 0",
+            "3 2 2"
+          ],
+          [
+            "P2",
+            "3 0 2",
+            "9 0 2"
+          ],
+          [
+            "P3",
+            "2 1 1",
+            "2 2 2"
+          ],
+          [
+            "P4",
+            "0 0 2",
+            "4 3 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 41,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "easy",
-      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P1 सबसे पहले पूरा होने पर Available कितना हो जाता है?",
-      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P1 सबसे पहले पूरा होने पर Available कितना हो जाता है?",
+      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P1 सबसे पहले पूरा होने पर Available कितना हो जाता है?",
+      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P1 सबसे पहले पूरा होने पर Available कितना हो जाता है?",
       "options": {
         "A": {
           "text": "(3, 3, 2)",
@@ -1322,15 +1427,50 @@
         }
       },
       "explanation": "(3, 3, 2) + (2, 0, 0) = (5, 3, 2)।",
-      "explanation_hi": "(3, 3, 2) + (2, 0, 0) = (5, 3, 2)।"
+      "explanation_hi": "(3, 3, 2) + (2, 0, 0) = (5, 3, 2)।",
+      "table": {
+        "caption": "तालिका-1: Banker's data — Available = (3, 3, 2)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 1 0",
+            "7 5 3"
+          ],
+          [
+            "P1",
+            "2 0 0",
+            "3 2 2"
+          ],
+          [
+            "P2",
+            "3 0 2",
+            "9 0 2"
+          ],
+          [
+            "P3",
+            "2 1 1",
+            "2 2 2"
+          ],
+          [
+            "P4",
+            "0 0 2",
+            "4 3 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 42,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "easy",
-      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। क्रम P1 → P3 में P3 पूरा होने पर Available कितना हो जाता है?",
-      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। क्रम P1 → P3 में P3 पूरा होने पर Available कितना हो जाता है?",
+      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। क्रम P1 → P3 में P3 पूरा होने पर Available कितना हो जाता है?",
+      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। क्रम P1 → P3 में P3 पूरा होने पर Available कितना हो जाता है?",
       "options": {
         "A": {
           "text": "(7, 4, 3)",
@@ -1354,15 +1494,50 @@
         }
       },
       "explanation": "(5, 3, 2) + (2, 1, 1) = (7, 4, 3)।",
-      "explanation_hi": "(5, 3, 2) + (2, 1, 1) = (7, 4, 3)।"
+      "explanation_hi": "(5, 3, 2) + (2, 1, 1) = (7, 4, 3)।",
+      "table": {
+        "caption": "तालिका-1: Banker's data — Available = (3, 3, 2)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 1 0",
+            "7 5 3"
+          ],
+          [
+            "P1",
+            "2 0 0",
+            "3 2 2"
+          ],
+          [
+            "P2",
+            "3 0 2",
+            "9 0 2"
+          ],
+          [
+            "P3",
+            "2 1 1",
+            "2 2 2"
+          ],
+          [
+            "P4",
+            "0 0 2",
+            "4 3 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 43,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "easy",
-      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। क्रम P1 → P3 → P4 में P4 पूरा होने पर Available कितना हो जाता है?",
-      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। क्रम P1 → P3 → P4 में P4 पूरा होने पर Available कितना हो जाता है?",
+      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। क्रम P1 → P3 → P4 में P4 पूरा होने पर Available कितना हो जाता है?",
+      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। क्रम P1 → P3 → P4 में P4 पूरा होने पर Available कितना हो जाता है?",
       "options": {
         "A": {
           "text": "(0, 0, 2)",
@@ -1386,15 +1561,50 @@
         }
       },
       "explanation": "(7, 4, 3) + (0, 0, 2) = (7, 4, 5)।",
-      "explanation_hi": "(7, 4, 3) + (0, 0, 2) = (7, 4, 5)।"
+      "explanation_hi": "(7, 4, 3) + (0, 0, 2) = (7, 4, 5)।",
+      "table": {
+        "caption": "तालिका-1: Banker's data — Available = (3, 3, 2)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 1 0",
+            "7 5 3"
+          ],
+          [
+            "P1",
+            "2 0 0",
+            "3 2 2"
+          ],
+          [
+            "P2",
+            "3 0 2",
+            "9 0 2"
+          ],
+          [
+            "P3",
+            "2 1 1",
+            "2 2 2"
+          ],
+          [
+            "P4",
+            "0 0 2",
+            "4 3 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 44,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "easy",
-      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। क्रम P1 → P3 → P4 → P0 में P0 पूरा होने पर Available कितना हो जाता है?",
-      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। क्रम P1 → P3 → P4 → P0 में P0 पूरा होने पर Available कितना हो जाता है?",
+      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। क्रम P1 → P3 → P4 → P0 में P0 पूरा होने पर Available कितना हो जाता है?",
+      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। क्रम P1 → P3 → P4 → P0 में P0 पूरा होने पर Available कितना हो जाता है?",
       "options": {
         "A": {
           "text": "(10, 5, 7)",
@@ -1418,15 +1628,50 @@
         }
       },
       "explanation": "(7, 4, 5) + (0, 1, 0) = (7, 5, 5)।",
-      "explanation_hi": "(7, 4, 5) + (0, 1, 0) = (7, 5, 5)।"
+      "explanation_hi": "(7, 4, 5) + (0, 1, 0) = (7, 5, 5)।",
+      "table": {
+        "caption": "तालिका-1: Banker's data — Available = (3, 3, 2)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 1 0",
+            "7 5 3"
+          ],
+          [
+            "P1",
+            "2 0 0",
+            "3 2 2"
+          ],
+          [
+            "P2",
+            "3 0 2",
+            "9 0 2"
+          ],
+          [
+            "P3",
+            "2 1 1",
+            "2 2 2"
+          ],
+          [
+            "P4",
+            "0 0 2",
+            "4 3 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 45,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "easy",
-      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। क्रम P1 → P3 → P4 → P0 → P2 में अंत में P2 पूरा होने पर Available कितना हो जाता है?",
-      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। क्रम P1 → P3 → P4 → P0 → P2 में अंत में P2 पूरा होने पर Available कितना हो जाता है?",
+      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। क्रम P1 → P3 → P4 → P0 → P2 में अंत में P2 पूरा होने पर Available कितना हो जाता है?",
+      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। क्रम P1 → P3 → P4 → P0 → P2 में अंत में P2 पूरा होने पर Available कितना हो जाता है?",
       "options": {
         "A": {
           "text": "(3, 0, 2)",
@@ -1450,7 +1695,42 @@
         }
       },
       "explanation": "(7, 5, 5) + (3, 0, 2) = (10, 5, 7)।",
-      "explanation_hi": "(7, 5, 5) + (3, 0, 2) = (10, 5, 7)।"
+      "explanation_hi": "(7, 5, 5) + (3, 0, 2) = (10, 5, 7)।",
+      "table": {
+        "caption": "तालिका-1: Banker's data — Available = (3, 3, 2)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 1 0",
+            "7 5 3"
+          ],
+          [
+            "P1",
+            "2 0 0",
+            "3 2 2"
+          ],
+          [
+            "P2",
+            "3 0 2",
+            "9 0 2"
+          ],
+          [
+            "P3",
+            "2 1 1",
+            "2 2 2"
+          ],
+          [
+            "P4",
+            "0 0 2",
+            "4 3 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 46,

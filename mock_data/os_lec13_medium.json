@@ -3,7 +3,7 @@
   "title": "OS Lec 13: Deadlock (भाग 2): संभालने के तरीके – Medium Practice (50 प्रश्न)",
   "slug": "os-lec-13-deadlock-part2-medium",
   "description": "Deadlock (भाग 2): संभालने के तरीके पर Medium स्तर के 50 अभ्यास प्रश्न (हिंदी, व्याख्या सहित)",
-  "source": "",
+  "source": "Computech Coaching",
   "assessment_type": "practice",
   "difficulty_level": "medium",
   "duration_minutes": 40,
@@ -17,8 +17,8 @@
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 2, 0), Max (1, 3, 0); P1: Allocation (1, 0, 0), Max (4, 5, 0); P2: Allocation (0, 2, 1), Max (0, 4, 3); P3: Allocation (0, 1, 2), Max (1, 2, 7)। Available = (5, 1, 5)। P0 का Need (Max − Allocation) कितना है?",
-      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 2, 0), Max (1, 3, 0); P1: Allocation (1, 0, 0), Max (4, 5, 0); P2: Allocation (0, 2, 1), Max (0, 4, 3); P3: Allocation (0, 1, 2), Max (1, 2, 7)। Available = (5, 1, 5)। P0 का Need (Max − Allocation) कितना है?",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-2 में दिया है। P0 का Need (Max − Allocation) कितना है?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-2 में दिया है। P0 का Need (Max − Allocation) कितना है?",
       "options": {
         "A": {
           "text": "(0, 2, 0)",
@@ -42,15 +42,45 @@
         }
       },
       "explanation": "Need = Max − Allocation = (1, 3, 0) − (0, 2, 0) = (1, 1, 0)।",
-      "explanation_hi": "Need = Max − Allocation = (1, 3, 0) − (0, 2, 0) = (1, 1, 0)।"
+      "explanation_hi": "Need = Max − Allocation = (1, 3, 0) − (0, 2, 0) = (1, 1, 0)।",
+      "table": {
+        "caption": "तालिका-2: Banker's data — Available = (5, 1, 5)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 2 0",
+            "1 3 0"
+          ],
+          [
+            "P1",
+            "1 0 0",
+            "4 5 0"
+          ],
+          [
+            "P2",
+            "0 2 1",
+            "0 4 3"
+          ],
+          [
+            "P3",
+            "0 1 2",
+            "1 2 7"
+          ]
+        ]
+      }
     },
     {
       "question_number": 2,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 1, 0), Max (5, 2, 4); P1: Allocation (3, 1, 0), Max (6, 6, 2); P2: Allocation (1, 1, 3), Max (3, 6, 6); P3: Allocation (0, 2, 0), Max (2, 6, 0)। Available = (1, 1, 3)। वर्तमान Available से कितने processes की Need तुरंत पूरी की जा सकती है (बिना किसी process के पूरे हुए)?",
-      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 1, 0), Max (5, 2, 4); P1: Allocation (3, 1, 0), Max (6, 6, 2); P2: Allocation (1, 1, 3), Max (3, 6, 6); P3: Allocation (0, 2, 0), Max (2, 6, 0)। Available = (1, 1, 3)। वर्तमान Available से कितने processes की Need तुरंत पूरी की जा सकती है (बिना किसी process के पूरे हुए)?",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-3 में दिया है। 4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 1, 0), Max (5, 2, 4); P1: Allocation (3, 1, 0), Max (6, 6, 2); P2: Allocation (1, 1, 3), Max (3, 6, 6); P3: Allocation (0, 2, 0), Max (2, 6, 0)। Available = (1, 1, 3)। वर्तमान Available से कितने processes की Need तुरंत पूरी की जा सकती है (बिना किसी process के पूरे हुए)?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-3 में दिया है। 4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 1, 0), Max (5, 2, 4); P1: Allocation (3, 1, 0), Max (6, 6, 2); P2: Allocation (1, 1, 3), Max (3, 6, 6); P3: Allocation (0, 2, 0), Max (2, 6, 0)। Available = (1, 1, 3)। वर्तमान Available से कितने processes की Need तुरंत पूरी की जा सकती है (बिना किसी process के पूरे हुए)?",
       "options": {
         "A": {
           "text": "0",
@@ -74,15 +104,45 @@
         }
       },
       "explanation": "Need = P0(4, 1, 4), P1(3, 5, 2), P2(2, 5, 3), P3(2, 4, 0); Available (1, 1, 3) से 0 processes की Need ≤ Available है।",
-      "explanation_hi": "Need = P0(4, 1, 4), P1(3, 5, 2), P2(2, 5, 3), P3(2, 4, 0); Available (1, 1, 3) से 0 processes की Need ≤ Available है।"
+      "explanation_hi": "Need = P0(4, 1, 4), P1(3, 5, 2), P2(2, 5, 3), P3(2, 4, 0); Available (1, 1, 3) से 0 processes की Need ≤ Available है।",
+      "table": {
+        "caption": "तालिका-3: Banker's data — Available = ()",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "1 1 0",
+            "5 2 4"
+          ],
+          [
+            "P1",
+            "3 1 0",
+            "6 6 2"
+          ],
+          [
+            "P2",
+            "1 1 3",
+            "3 6 6"
+          ],
+          [
+            "P3",
+            "0 2 0",
+            "2 6 0"
+          ]
+        ]
+      }
     },
     {
       "question_number": 3,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 0, 0), Max (5, 5, 3); P1: Allocation (1, 0, 0), Max (4, 2, 4); P2: Allocation (0, 1, 1), Max (5, 4, 2); P3: Allocation (0, 1, 0), Max (5, 2, 5)। Available = (4, 7, 8)। क्या सिस्टम safe state में है?",
-      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 0, 0), Max (5, 5, 3); P1: Allocation (1, 0, 0), Max (4, 2, 4); P2: Allocation (0, 1, 1), Max (5, 4, 2); P3: Allocation (0, 1, 0), Max (5, 2, 5)। Available = (4, 7, 8)। क्या सिस्टम safe state में है?",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-4 में दिया है। क्या सिस्टम safe state में है?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-4 में दिया है। क्या सिस्टम safe state में है?",
       "options": {
         "A": {
           "text": "इसे Banker's algorithm से तय नहीं किया जा सकता",
@@ -106,15 +166,45 @@
         }
       },
       "explanation": "Need = P0(4, 5, 3), P1(3, 2, 4), P2(5, 3, 1), P3(5, 1, 5)। safe sequence: P0 → P1 → P2 → P3 मिलती है, इसलिए safe।",
-      "explanation_hi": "Need = P0(4, 5, 3), P1(3, 2, 4), P2(5, 3, 1), P3(5, 1, 5)। safe sequence: P0 → P1 → P2 → P3 मिलती है, इसलिए safe।"
+      "explanation_hi": "Need = P0(4, 5, 3), P1(3, 2, 4), P2(5, 3, 1), P3(5, 1, 5)। safe sequence: P0 → P1 → P2 → P3 मिलती है, इसलिए safe।",
+      "table": {
+        "caption": "तालिका-4: Banker's data — Available = (4, 7, 8)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "1 0 0",
+            "5 5 3"
+          ],
+          [
+            "P1",
+            "1 0 0",
+            "4 2 4"
+          ],
+          [
+            "P2",
+            "0 1 1",
+            "5 4 2"
+          ],
+          [
+            "P3",
+            "0 1 0",
+            "5 2 5"
+          ]
+        ]
+      }
     },
     {
       "question_number": 4,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (3, 2, 2), Max (6, 5, 4); P1: Allocation (0, 2, 1), Max (1, 4, 5); P2: Allocation (1, 1, 0), Max (5, 1, 2); P3: Allocation (2, 2, 0), Max (7, 7, 4); P4: Allocation (1, 1, 0), Max (4, 2, 0)। Available = (2, 2, 3)। P3 का Need (Max − Allocation) कितना है?",
-      "question_text_hi": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (3, 2, 2), Max (6, 5, 4); P1: Allocation (0, 2, 1), Max (1, 4, 5); P2: Allocation (1, 1, 0), Max (5, 1, 2); P3: Allocation (2, 2, 0), Max (7, 7, 4); P4: Allocation (1, 1, 0), Max (4, 2, 0)। Available = (2, 2, 3)। P3 का Need (Max − Allocation) कितना है?",
+      "question_text": "5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-5 में दिया है। P3 का Need (Max − Allocation) कितना है?",
+      "question_text_hi": "5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-5 में दिया है। P3 का Need (Max − Allocation) कितना है?",
       "options": {
         "A": {
           "text": "(7, 7, 4)",
@@ -138,15 +228,50 @@
         }
       },
       "explanation": "Need = Max − Allocation = (7, 7, 4) − (2, 2, 0) = (5, 5, 4)।",
-      "explanation_hi": "Need = Max − Allocation = (7, 7, 4) − (2, 2, 0) = (5, 5, 4)।"
+      "explanation_hi": "Need = Max − Allocation = (7, 7, 4) − (2, 2, 0) = (5, 5, 4)।",
+      "table": {
+        "caption": "तालिका-5: Banker's data — Available = (2, 2, 3)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "3 2 2",
+            "6 5 4"
+          ],
+          [
+            "P1",
+            "0 2 1",
+            "1 4 5"
+          ],
+          [
+            "P2",
+            "1 1 0",
+            "5 1 2"
+          ],
+          [
+            "P3",
+            "2 2 0",
+            "7 7 4"
+          ],
+          [
+            "P4",
+            "1 1 0",
+            "4 2 0"
+          ]
+        ]
+      }
     },
     {
       "question_number": 5,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 0, 1), Max (5, 1, 2); P1: Allocation (1, 1, 3), Max (5, 3, 3); P2: Allocation (0, 1, 0), Max (5, 2, 0); P3: Allocation (2, 3, 0), Max (3, 6, 5)। Available = (7, 1, 8)। safe sequence P0 → P2 → P1 → P3 में पहले दो processes (P0 → P2) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
-      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 0, 1), Max (5, 1, 2); P1: Allocation (1, 1, 3), Max (5, 3, 3); P2: Allocation (0, 1, 0), Max (5, 2, 0); P3: Allocation (2, 3, 0), Max (3, 6, 5)। Available = (7, 1, 8)। safe sequence P0 → P2 → P1 → P3 में पहले दो processes (P0 → P2) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-6 में दिया है। 4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 0, 1), Max (5, 1, 2); P1: Allocation (1, 1, 3), Max (5, 3, 3); P2: Allocation (0, 1, 0), Max (5, 2, 0); P3: Allocation (2, 3, 0), Max (3, 6, 5)। Available = (7, 1, 8)। safe sequence P0 → P2 → P1 → P3 में पहले दो processes (P0 → P2) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-6 में दिया है। 4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 0, 1), Max (5, 1, 2); P1: Allocation (1, 1, 3), Max (5, 3, 3); P2: Allocation (0, 1, 0), Max (5, 2, 0); P3: Allocation (2, 3, 0), Max (3, 6, 5)। Available = (7, 1, 8)। safe sequence P0 → P2 → P1 → P3 में पहले दो processes (P0 → P2) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
       "options": {
         "A": {
           "text": "(7, 1, 9)",
@@ -170,15 +295,45 @@
         }
       },
       "explanation": "Available (7, 1, 8) में क्रम से P0 और P2 का Allocation जोड़ने पर (7, 2, 9) मिलता है।",
-      "explanation_hi": "Available (7, 1, 8) में क्रम से P0 और P2 का Allocation जोड़ने पर (7, 2, 9) मिलता है।"
+      "explanation_hi": "Available (7, 1, 8) में क्रम से P0 और P2 का Allocation जोड़ने पर (7, 2, 9) मिलता है।",
+      "table": {
+        "caption": "तालिका-6: Banker's data — Available = ()",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 0 1",
+            "5 1 2"
+          ],
+          [
+            "P1",
+            "1 1 3",
+            "5 3 3"
+          ],
+          [
+            "P2",
+            "0 1 0",
+            "5 2 0"
+          ],
+          [
+            "P3",
+            "2 3 0",
+            "3 6 5"
+          ]
+        ]
+      }
     },
     {
       "question_number": 6,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 0, 1), Max (2, 1, 3); P1: Allocation (2, 3, 1), Max (2, 5, 5); P2: Allocation (1, 2, 1), Max (3, 6, 6); P3: Allocation (2, 0, 0), Max (4, 3, 0)। Available = (5, 1, 8)। क्या सिस्टम safe state में है?",
-      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 0, 1), Max (2, 1, 3); P1: Allocation (2, 3, 1), Max (2, 5, 5); P2: Allocation (1, 2, 1), Max (3, 6, 6); P3: Allocation (2, 0, 0), Max (4, 3, 0)। Available = (5, 1, 8)। क्या सिस्टम safe state में है?",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-4 में दिया है। क्या सिस्टम safe state में है?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-4 में दिया है। क्या सिस्टम safe state में है?",
       "options": {
         "A": {
           "text": "नहीं, सिस्टम unsafe state में है",
@@ -202,15 +357,45 @@
         }
       },
       "explanation": "Need = P0(0, 1, 2), P1(0, 2, 4), P2(2, 4, 5), P3(2, 3, 0)। Available (5, 1, 8) से कोई पूरा क्रम नहीं बनता, इसलिए unsafe।",
-      "explanation_hi": "Need = P0(0, 1, 2), P1(0, 2, 4), P2(2, 4, 5), P3(2, 3, 0)। Available (5, 1, 8) से कोई पूरा क्रम नहीं बनता, इसलिए unsafe।"
+      "explanation_hi": "Need = P0(0, 1, 2), P1(0, 2, 4), P2(2, 4, 5), P3(2, 3, 0)। Available (5, 1, 8) से कोई पूरा क्रम नहीं बनता, इसलिए unsafe।",
+      "table": {
+        "caption": "तालिका-4: Banker's data — Available = (4, 7, 8)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "1 0 0",
+            "5 5 3"
+          ],
+          [
+            "P1",
+            "1 0 0",
+            "4 2 4"
+          ],
+          [
+            "P2",
+            "0 1 1",
+            "5 4 2"
+          ],
+          [
+            "P3",
+            "0 1 0",
+            "5 2 5"
+          ]
+        ]
+      }
     },
     {
       "question_number": 7,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 2, 1), Max (2, 6, 6); P1: Allocation (1, 2, 3), Max (4, 5, 3); P2: Allocation (3, 1, 1), Max (6, 4, 4); P3: Allocation (0, 2, 1), Max (3, 5, 3)। Available = (3, 3, 4)। P1 का Need (Max − Allocation) कितना है?",
-      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 2, 1), Max (2, 6, 6); P1: Allocation (1, 2, 3), Max (4, 5, 3); P2: Allocation (3, 1, 1), Max (6, 4, 4); P3: Allocation (0, 2, 1), Max (3, 5, 3)। Available = (3, 3, 4)। P1 का Need (Max − Allocation) कितना है?",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-8 में दिया है। P1 का Need (Max − Allocation) कितना है?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-8 में दिया है। P1 का Need (Max − Allocation) कितना है?",
       "options": {
         "A": {
           "text": "(1, 2, 3)",
@@ -234,15 +419,45 @@
         }
       },
       "explanation": "Need = Max − Allocation = (4, 5, 3) − (1, 2, 3) = (3, 3, 0)।",
-      "explanation_hi": "Need = Max − Allocation = (4, 5, 3) − (1, 2, 3) = (3, 3, 0)।"
+      "explanation_hi": "Need = Max − Allocation = (4, 5, 3) − (1, 2, 3) = (3, 3, 0)।",
+      "table": {
+        "caption": "तालिका-8: Banker's data — Available = (3, 3, 4)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "1 2 1",
+            "2 6 6"
+          ],
+          [
+            "P1",
+            "1 2 3",
+            "4 5 3"
+          ],
+          [
+            "P2",
+            "3 1 1",
+            "6 4 4"
+          ],
+          [
+            "P3",
+            "0 2 1",
+            "3 5 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 8,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 3, 1), Max (1, 6, 1); P1: Allocation (2, 0, 0), Max (6, 1, 5); P2: Allocation (3, 0, 1), Max (5, 0, 6); P3: Allocation (1, 1, 2), Max (5, 5, 2)। Available = (1, 2, 6)। वर्तमान Available से कितने processes की Need तुरंत पूरी की जा सकती है (बिना किसी process के पूरे हुए)?",
-      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 3, 1), Max (1, 6, 1); P1: Allocation (2, 0, 0), Max (6, 1, 5); P2: Allocation (3, 0, 1), Max (5, 0, 6); P3: Allocation (1, 1, 2), Max (5, 5, 2)। Available = (1, 2, 6)। वर्तमान Available से कितने processes की Need तुरंत पूरी की जा सकती है (बिना किसी process के पूरे हुए)?",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-9 में दिया है। 4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 3, 1), Max (1, 6, 1); P1: Allocation (2, 0, 0), Max (6, 1, 5); P2: Allocation (3, 0, 1), Max (5, 0, 6); P3: Allocation (1, 1, 2), Max (5, 5, 2)। Available = (1, 2, 6)। वर्तमान Available से कितने processes की Need तुरंत पूरी की जा सकती है (बिना किसी process के पूरे हुए)?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-9 में दिया है। 4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 3, 1), Max (1, 6, 1); P1: Allocation (2, 0, 0), Max (6, 1, 5); P2: Allocation (3, 0, 1), Max (5, 0, 6); P3: Allocation (1, 1, 2), Max (5, 5, 2)। Available = (1, 2, 6)। वर्तमान Available से कितने processes की Need तुरंत पूरी की जा सकती है (बिना किसी process के पूरे हुए)?",
       "options": {
         "A": {
           "text": "3",
@@ -266,15 +481,45 @@
         }
       },
       "explanation": "Need = P0(1, 3, 0), P1(4, 1, 5), P2(2, 0, 5), P3(4, 4, 0); Available (1, 2, 6) से 0 processes की Need ≤ Available है।",
-      "explanation_hi": "Need = P0(1, 3, 0), P1(4, 1, 5), P2(2, 0, 5), P3(4, 4, 0); Available (1, 2, 6) से 0 processes की Need ≤ Available है।"
+      "explanation_hi": "Need = P0(1, 3, 0), P1(4, 1, 5), P2(2, 0, 5), P3(4, 4, 0); Available (1, 2, 6) से 0 processes की Need ≤ Available है।",
+      "table": {
+        "caption": "तालिका-9: Banker's data — Available = ()",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 3 1",
+            "1 6 1"
+          ],
+          [
+            "P1",
+            "2 0 0",
+            "6 1 5"
+          ],
+          [
+            "P2",
+            "3 0 1",
+            "5 0 6"
+          ],
+          [
+            "P3",
+            "1 1 2",
+            "5 5 2"
+          ]
+        ]
+      }
     },
     {
       "question_number": 9,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 3, 2), Max (7, 7, 6); P1: Allocation (1, 0, 0), Max (5, 3, 3); P2: Allocation (2, 3, 0), Max (5, 4, 1); P3: Allocation (2, 0, 0), Max (3, 4, 0)। Available = (2, 5, 5)। क्या सिस्टम safe state में है?",
-      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 3, 2), Max (7, 7, 6); P1: Allocation (1, 0, 0), Max (5, 3, 3); P2: Allocation (2, 3, 0), Max (5, 4, 1); P3: Allocation (2, 0, 0), Max (3, 4, 0)। Available = (2, 5, 5)। क्या सिस्टम safe state में है?",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-4 में दिया है। क्या सिस्टम safe state में है?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-4 में दिया है। क्या सिस्टम safe state में है?",
       "options": {
         "A": {
           "text": "केवल Available देखकर कहा जा सकता है कि deadlock पक्का है",
@@ -298,15 +543,45 @@
         }
       },
       "explanation": "Need = P0(5, 4, 4), P1(4, 3, 3), P2(3, 1, 1), P3(1, 4, 0)। safe sequence: P3 → P1 → P0 → P2 मिलती है, इसलिए safe।",
-      "explanation_hi": "Need = P0(5, 4, 4), P1(4, 3, 3), P2(3, 1, 1), P3(1, 4, 0)। safe sequence: P3 → P1 → P0 → P2 मिलती है, इसलिए safe।"
+      "explanation_hi": "Need = P0(5, 4, 4), P1(4, 3, 3), P2(3, 1, 1), P3(1, 4, 0)। safe sequence: P3 → P1 → P0 → P2 मिलती है, इसलिए safe।",
+      "table": {
+        "caption": "तालिका-4: Banker's data — Available = (4, 7, 8)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "1 0 0",
+            "5 5 3"
+          ],
+          [
+            "P1",
+            "1 0 0",
+            "4 2 4"
+          ],
+          [
+            "P2",
+            "0 1 1",
+            "5 4 2"
+          ],
+          [
+            "P3",
+            "0 1 0",
+            "5 2 5"
+          ]
+        ]
+      }
     },
     {
       "question_number": 10,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 1, 2), Max (3, 2, 6); P1: Allocation (0, 0, 1), Max (1, 0, 1); P2: Allocation (1, 3, 0), Max (6, 6, 0); P3: Allocation (2, 0, 0), Max (6, 2, 4)। Available = (5, 8, 8)। P1 का Need (Max − Allocation) कितना है?",
-      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 1, 2), Max (3, 2, 6); P1: Allocation (0, 0, 1), Max (1, 0, 1); P2: Allocation (1, 3, 0), Max (6, 6, 0); P3: Allocation (2, 0, 0), Max (6, 2, 4)। Available = (5, 8, 8)। P1 का Need (Max − Allocation) कितना है?",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-8 में दिया है। P1 का Need (Max − Allocation) कितना है?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-8 में दिया है। P1 का Need (Max − Allocation) कितना है?",
       "options": {
         "A": {
           "text": "(1, 0, 0)",
@@ -330,15 +605,45 @@
         }
       },
       "explanation": "Need = Max − Allocation = (1, 0, 1) − (0, 0, 1) = (1, 0, 0)।",
-      "explanation_hi": "Need = Max − Allocation = (1, 0, 1) − (0, 0, 1) = (1, 0, 0)।"
+      "explanation_hi": "Need = Max − Allocation = (1, 0, 1) − (0, 0, 1) = (1, 0, 0)।",
+      "table": {
+        "caption": "तालिका-8: Banker's data — Available = (3, 3, 4)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "1 2 1",
+            "2 6 6"
+          ],
+          [
+            "P1",
+            "1 2 3",
+            "4 5 3"
+          ],
+          [
+            "P2",
+            "3 1 1",
+            "6 4 4"
+          ],
+          [
+            "P3",
+            "0 2 1",
+            "3 5 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 11,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (3, 1, 3), Max (6, 4, 6); P1: Allocation (1, 2, 1), Max (2, 5, 4); P2: Allocation (0, 2, 1), Max (2, 3, 3); P3: Allocation (1, 3, 2), Max (6, 3, 5)। Available = (5, 2, 3)। safe sequence P2 → P0 → P1 → P3 में पहले दो processes (P2 → P0) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
-      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (3, 1, 3), Max (6, 4, 6); P1: Allocation (1, 2, 1), Max (2, 5, 4); P2: Allocation (0, 2, 1), Max (2, 3, 3); P3: Allocation (1, 3, 2), Max (6, 3, 5)। Available = (5, 2, 3)। safe sequence P2 → P0 → P1 → P3 में पहले दो processes (P2 → P0) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-12 में दिया है। 4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (3, 1, 3), Max (6, 4, 6); P1: Allocation (1, 2, 1), Max (2, 5, 4); P2: Allocation (0, 2, 1), Max (2, 3, 3); P3: Allocation (1, 3, 2), Max (6, 3, 5)। Available = (5, 2, 3)। safe sequence P2 → P0 → P1 → P3 में पहले दो processes (P2 → P0) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-12 में दिया है। 4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (3, 1, 3), Max (6, 4, 6); P1: Allocation (1, 2, 1), Max (2, 5, 4); P2: Allocation (0, 2, 1), Max (2, 3, 3); P3: Allocation (1, 3, 2), Max (6, 3, 5)। Available = (5, 2, 3)। safe sequence P2 → P0 → P1 → P3 में पहले दो processes (P2 → P0) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
       "options": {
         "A": {
           "text": "(9, 7, 8)",
@@ -362,15 +667,45 @@
         }
       },
       "explanation": "Available (5, 2, 3) में क्रम से P2 और P0 का Allocation जोड़ने पर (8, 5, 7) मिलता है।",
-      "explanation_hi": "Available (5, 2, 3) में क्रम से P2 और P0 का Allocation जोड़ने पर (8, 5, 7) मिलता है।"
+      "explanation_hi": "Available (5, 2, 3) में क्रम से P2 और P0 का Allocation जोड़ने पर (8, 5, 7) मिलता है।",
+      "table": {
+        "caption": "तालिका-12: Banker's data — Available = ()",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "3 1 3",
+            "6 4 6"
+          ],
+          [
+            "P1",
+            "1 2 1",
+            "2 5 4"
+          ],
+          [
+            "P2",
+            "0 2 1",
+            "2 3 3"
+          ],
+          [
+            "P3",
+            "1 3 2",
+            "6 3 5"
+          ]
+        ]
+      }
     },
     {
       "question_number": 12,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 3, 2), Max (2, 5, 5); P1: Allocation (2, 1, 3), Max (2, 5, 8); P2: Allocation (3, 2, 3), Max (4, 7, 8); P3: Allocation (1, 1, 3), Max (6, 4, 3)। Available = (3, 1, 1)। क्या सिस्टम safe state में है?",
-      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 3, 2), Max (2, 5, 5); P1: Allocation (2, 1, 3), Max (2, 5, 8); P2: Allocation (3, 2, 3), Max (4, 7, 8); P3: Allocation (1, 1, 3), Max (6, 4, 3)। Available = (3, 1, 1)। क्या सिस्टम safe state में है?",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-4 में दिया है। क्या सिस्टम safe state में है?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-4 में दिया है। क्या सिस्टम safe state में है?",
       "options": {
         "A": {
           "text": "केवल Available देखकर कहा जा सकता है कि deadlock पक्का है",
@@ -394,15 +729,45 @@
         }
       },
       "explanation": "Need = P0(2, 2, 3), P1(0, 4, 5), P2(1, 5, 5), P3(5, 3, 0)। Available (3, 1, 1) से कोई पूरा क्रम नहीं बनता, इसलिए unsafe।",
-      "explanation_hi": "Need = P0(2, 2, 3), P1(0, 4, 5), P2(1, 5, 5), P3(5, 3, 0)। Available (3, 1, 1) से कोई पूरा क्रम नहीं बनता, इसलिए unsafe।"
+      "explanation_hi": "Need = P0(2, 2, 3), P1(0, 4, 5), P2(1, 5, 5), P3(5, 3, 0)। Available (3, 1, 1) से कोई पूरा क्रम नहीं बनता, इसलिए unsafe।",
+      "table": {
+        "caption": "तालिका-4: Banker's data — Available = (4, 7, 8)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "1 0 0",
+            "5 5 3"
+          ],
+          [
+            "P1",
+            "1 0 0",
+            "4 2 4"
+          ],
+          [
+            "P2",
+            "0 1 1",
+            "5 4 2"
+          ],
+          [
+            "P3",
+            "0 1 0",
+            "5 2 5"
+          ]
+        ]
+      }
     },
     {
       "question_number": 13,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 0, 0), Max (4, 3, 0); P1: Allocation (3, 1, 1), Max (3, 4, 2); P2: Allocation (2, 3, 0), Max (3, 6, 5); P3: Allocation (0, 2, 0), Max (0, 4, 1); P4: Allocation (2, 0, 2), Max (5, 4, 2)। Available = (2, 4, 6)। P4 का Need (Max − Allocation) कितना है?",
-      "question_text_hi": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 0, 0), Max (4, 3, 0); P1: Allocation (3, 1, 1), Max (3, 4, 2); P2: Allocation (2, 3, 0), Max (3, 6, 5); P3: Allocation (0, 2, 0), Max (0, 4, 1); P4: Allocation (2, 0, 2), Max (5, 4, 2)। Available = (2, 4, 6)। P4 का Need (Max − Allocation) कितना है?",
+      "question_text": "5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-14 में दिया है। P4 का Need (Max − Allocation) कितना है?",
+      "question_text_hi": "5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-14 में दिया है। P4 का Need (Max − Allocation) कितना है?",
       "options": {
         "A": {
           "text": "(5, 4, 2)",
@@ -426,15 +791,50 @@
         }
       },
       "explanation": "Need = Max − Allocation = (5, 4, 2) − (2, 0, 2) = (3, 4, 0)।",
-      "explanation_hi": "Need = Max − Allocation = (5, 4, 2) − (2, 0, 2) = (3, 4, 0)।"
+      "explanation_hi": "Need = Max − Allocation = (5, 4, 2) − (2, 0, 2) = (3, 4, 0)।",
+      "table": {
+        "caption": "तालिका-14: Banker's data — Available = (2, 4, 6)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "1 0 0",
+            "4 3 0"
+          ],
+          [
+            "P1",
+            "3 1 1",
+            "3 4 2"
+          ],
+          [
+            "P2",
+            "2 3 0",
+            "3 6 5"
+          ],
+          [
+            "P3",
+            "0 2 0",
+            "0 4 1"
+          ],
+          [
+            "P4",
+            "2 0 2",
+            "5 4 2"
+          ]
+        ]
+      }
     },
     {
       "question_number": 14,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 0, 1), Max (5, 5, 6); P1: Allocation (1, 1, 0), Max (2, 3, 4); P2: Allocation (2, 0, 2), Max (2, 0, 4); P3: Allocation (0, 2, 0), Max (5, 3, 5); P4: Allocation (1, 2, 1), Max (1, 6, 1)। Available = (2, 1, 6)। वर्तमान Available से कितने processes की Need तुरंत पूरी की जा सकती है (बिना किसी process के पूरे हुए)?",
-      "question_text_hi": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 0, 1), Max (5, 5, 6); P1: Allocation (1, 1, 0), Max (2, 3, 4); P2: Allocation (2, 0, 2), Max (2, 0, 4); P3: Allocation (0, 2, 0), Max (5, 3, 5); P4: Allocation (1, 2, 1), Max (1, 6, 1)। Available = (2, 1, 6)। वर्तमान Available से कितने processes की Need तुरंत पूरी की जा सकती है (बिना किसी process के पूरे हुए)?",
+      "question_text": "5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-15 में दिया है। 5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 0, 1), Max (5, 5, 6); P1: Allocation (1, 1, 0), Max (2, 3, 4); P2: Allocation (2, 0, 2), Max (2, 0, 4); P3: Allocation (0, 2, 0), Max (5, 3, 5); P4: Allocation (1, 2, 1), Max (1, 6, 1)। Available = (2, 1, 6)। वर्तमान Available से कितने processes की Need तुरंत पूरी की जा सकती है (बिना किसी process के पूरे हुए)?",
+      "question_text_hi": "5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-15 में दिया है। 5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 0, 1), Max (5, 5, 6); P1: Allocation (1, 1, 0), Max (2, 3, 4); P2: Allocation (2, 0, 2), Max (2, 0, 4); P3: Allocation (0, 2, 0), Max (5, 3, 5); P4: Allocation (1, 2, 1), Max (1, 6, 1)। Available = (2, 1, 6)। वर्तमान Available से कितने processes की Need तुरंत पूरी की जा सकती है (बिना किसी process के पूरे हुए)?",
       "options": {
         "A": {
           "text": "1",
@@ -458,15 +858,50 @@
         }
       },
       "explanation": "Need = P0(3, 5, 5), P1(1, 2, 4), P2(0, 0, 2), P3(5, 1, 5), P4(0, 4, 0); Available (2, 1, 6) से 1 processes की Need ≤ Available है।",
-      "explanation_hi": "Need = P0(3, 5, 5), P1(1, 2, 4), P2(0, 0, 2), P3(5, 1, 5), P4(0, 4, 0); Available (2, 1, 6) से 1 processes की Need ≤ Available है।"
+      "explanation_hi": "Need = P0(3, 5, 5), P1(1, 2, 4), P2(0, 0, 2), P3(5, 1, 5), P4(0, 4, 0); Available (2, 1, 6) से 1 processes की Need ≤ Available है।",
+      "table": {
+        "caption": "तालिका-15: Banker's data — Available = ()",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "2 0 1",
+            "5 5 6"
+          ],
+          [
+            "P1",
+            "1 1 0",
+            "2 3 4"
+          ],
+          [
+            "P2",
+            "2 0 2",
+            "2 0 4"
+          ],
+          [
+            "P3",
+            "0 2 0",
+            "5 3 5"
+          ],
+          [
+            "P4",
+            "1 2 1",
+            "1 6 1"
+          ]
+        ]
+      }
     },
     {
       "question_number": 15,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 3, 2), Max (4, 7, 7); P1: Allocation (2, 0, 1), Max (6, 1, 1); P2: Allocation (0, 0, 0), Max (1, 4, 5); P3: Allocation (1, 2, 1), Max (6, 3, 3)। Available = (6, 4, 5)। क्या सिस्टम safe state में है?",
-      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (2, 3, 2), Max (4, 7, 7); P1: Allocation (2, 0, 1), Max (6, 1, 1); P2: Allocation (0, 0, 0), Max (1, 4, 5); P3: Allocation (1, 2, 1), Max (6, 3, 3)। Available = (6, 4, 5)। क्या सिस्टम safe state में है?",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-4 में दिया है। क्या सिस्टम safe state में है?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-4 में दिया है। क्या सिस्टम safe state में है?",
       "options": {
         "A": {
           "text": "इसे Banker's algorithm से तय नहीं किया जा सकता",
@@ -490,15 +925,45 @@
         }
       },
       "explanation": "Need = P0(2, 4, 5), P1(4, 1, 0), P2(1, 4, 5), P3(5, 1, 2)। safe sequence: P0 → P1 → P2 → P3 मिलती है, इसलिए safe।",
-      "explanation_hi": "Need = P0(2, 4, 5), P1(4, 1, 0), P2(1, 4, 5), P3(5, 1, 2)। safe sequence: P0 → P1 → P2 → P3 मिलती है, इसलिए safe।"
+      "explanation_hi": "Need = P0(2, 4, 5), P1(4, 1, 0), P2(1, 4, 5), P3(5, 1, 2)। safe sequence: P0 → P1 → P2 → P3 मिलती है, इसलिए safe।",
+      "table": {
+        "caption": "तालिका-4: Banker's data — Available = (4, 7, 8)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "1 0 0",
+            "5 5 3"
+          ],
+          [
+            "P1",
+            "1 0 0",
+            "4 2 4"
+          ],
+          [
+            "P2",
+            "0 1 1",
+            "5 4 2"
+          ],
+          [
+            "P3",
+            "0 1 0",
+            "5 2 5"
+          ]
+        ]
+      }
     },
     {
       "question_number": 16,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 3, 0), Max (2, 6, 5); P1: Allocation (2, 3, 3), Max (3, 8, 5); P2: Allocation (2, 1, 0), Max (6, 5, 5); P3: Allocation (0, 1, 3), Max (0, 1, 7)। Available = (2, 3, 3)। P1 का Need (Max − Allocation) कितना है?",
-      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (1, 3, 0), Max (2, 6, 5); P1: Allocation (2, 3, 3), Max (3, 8, 5); P2: Allocation (2, 1, 0), Max (6, 5, 5); P3: Allocation (0, 1, 3), Max (0, 1, 7)। Available = (2, 3, 3)। P1 का Need (Max − Allocation) कितना है?",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-8 में दिया है। P1 का Need (Max − Allocation) कितना है?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-8 में दिया है। P1 का Need (Max − Allocation) कितना है?",
       "options": {
         "A": {
           "text": "(3, 8, 5)",
@@ -522,15 +987,45 @@
         }
       },
       "explanation": "Need = Max − Allocation = (3, 8, 5) − (2, 3, 3) = (1, 5, 2)।",
-      "explanation_hi": "Need = Max − Allocation = (3, 8, 5) − (2, 3, 3) = (1, 5, 2)।"
+      "explanation_hi": "Need = Max − Allocation = (3, 8, 5) − (2, 3, 3) = (1, 5, 2)।",
+      "table": {
+        "caption": "तालिका-8: Banker's data — Available = (3, 3, 4)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "1 2 1",
+            "2 6 6"
+          ],
+          [
+            "P1",
+            "1 2 3",
+            "4 5 3"
+          ],
+          [
+            "P2",
+            "3 1 1",
+            "6 4 4"
+          ],
+          [
+            "P3",
+            "0 2 1",
+            "3 5 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 17,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 2, 1), Max (2, 2, 4); P1: Allocation (1, 1, 3), Max (1, 5, 3); P2: Allocation (3, 3, 0), Max (8, 5, 2); P3: Allocation (2, 1, 0), Max (6, 2, 2)। Available = (5, 3, 7)। safe sequence P0 → P1 → P2 → P3 में पहले दो processes (P0 → P1) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
-      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 2, 1), Max (2, 2, 4); P1: Allocation (1, 1, 3), Max (1, 5, 3); P2: Allocation (3, 3, 0), Max (8, 5, 2); P3: Allocation (2, 1, 0), Max (6, 2, 2)। Available = (5, 3, 7)। safe sequence P0 → P1 → P2 → P3 में पहले दो processes (P0 → P1) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
+      "question_text": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-18 में दिया है। 4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 2, 1), Max (2, 2, 4); P1: Allocation (1, 1, 3), Max (1, 5, 3); P2: Allocation (3, 3, 0), Max (8, 5, 2); P3: Allocation (2, 1, 0), Max (6, 2, 2)। Available = (5, 3, 7)। safe sequence P0 → P1 → P2 → P3 में पहले दो processes (P0 → P1) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
+      "question_text_hi": "4 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-18 में दिया है। 4 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 2, 1), Max (2, 2, 4); P1: Allocation (1, 1, 3), Max (1, 5, 3); P2: Allocation (3, 3, 0), Max (8, 5, 2); P3: Allocation (2, 1, 0), Max (6, 2, 2)। Available = (5, 3, 7)। safe sequence P0 → P1 → P2 → P3 में पहले दो processes (P0 → P1) पूरे होकर अपने resources लौटाएँ तो Available क्या होगा?",
       "options": {
         "A": {
           "text": "(5, 5, 8)",
@@ -554,15 +1049,45 @@
         }
       },
       "explanation": "Available (5, 3, 7) में क्रम से P0 और P1 का Allocation जोड़ने पर (6, 6, 11) मिलता है।",
-      "explanation_hi": "Available (5, 3, 7) में क्रम से P0 और P1 का Allocation जोड़ने पर (6, 6, 11) मिलता है।"
+      "explanation_hi": "Available (5, 3, 7) में क्रम से P0 और P1 का Allocation जोड़ने पर (6, 6, 11) मिलता है।",
+      "table": {
+        "caption": "तालिका-18: Banker's data — Available = ()",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 2 1",
+            "2 2 4"
+          ],
+          [
+            "P1",
+            "1 1 3",
+            "1 5 3"
+          ],
+          [
+            "P2",
+            "3 3 0",
+            "8 5 2"
+          ],
+          [
+            "P3",
+            "2 1 0",
+            "6 2 2"
+          ]
+        ]
+      }
     },
     {
       "question_number": 18,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 0, 2), Max (2, 2, 2); P1: Allocation (1, 3, 3), Max (1, 6, 7); P2: Allocation (2, 0, 0), Max (2, 2, 2); P3: Allocation (0, 1, 0), Max (0, 4, 5); P4: Allocation (0, 1, 0), Max (5, 6, 5)। Available = (4, 1, 2)। क्या सिस्टम safe state में है?",
-      "question_text_hi": "5 processes और 3 resource types (A, B, C) हैं। P0: Allocation (0, 0, 2), Max (2, 2, 2); P1: Allocation (1, 3, 3), Max (1, 6, 7); P2: Allocation (2, 0, 0), Max (2, 2, 2); P3: Allocation (0, 1, 0), Max (0, 4, 5); P4: Allocation (0, 1, 0), Max (5, 6, 5)। Available = (4, 1, 2)। क्या सिस्टम safe state में है?",
+      "question_text": "5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-19 में दिया है। क्या सिस्टम safe state में है?",
+      "question_text_hi": "5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-19 में दिया है। क्या सिस्टम safe state में है?",
       "options": {
         "A": {
           "text": "नहीं, सिस्टम unsafe state में है",
@@ -586,15 +1111,50 @@
         }
       },
       "explanation": "Need = P0(2, 2, 0), P1(0, 3, 4), P2(0, 2, 2), P3(0, 3, 5), P4(5, 5, 5)। Available (4, 1, 2) से कोई पूरा क्रम नहीं बनता, इसलिए unsafe।",
-      "explanation_hi": "Need = P0(2, 2, 0), P1(0, 3, 4), P2(0, 2, 2), P3(0, 3, 5), P4(5, 5, 5)। Available (4, 1, 2) से कोई पूरा क्रम नहीं बनता, इसलिए unsafe।"
+      "explanation_hi": "Need = P0(2, 2, 0), P1(0, 3, 4), P2(0, 2, 2), P3(0, 3, 5), P4(5, 5, 5)। Available (4, 1, 2) से कोई पूरा क्रम नहीं बनता, इसलिए unsafe।",
+      "table": {
+        "caption": "तालिका-19: Banker's data — Available = (4, 1, 2)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 0 2",
+            "2 2 2"
+          ],
+          [
+            "P1",
+            "1 3 3",
+            "1 6 7"
+          ],
+          [
+            "P2",
+            "2 0 0",
+            "2 2 2"
+          ],
+          [
+            "P3",
+            "0 1 0",
+            "0 4 5"
+          ],
+          [
+            "P4",
+            "0 1 0",
+            "5 6 5"
+          ]
+        ]
+      }
     },
     {
       "question_number": 19,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P1 के पूरा होने के बाद Available (5,3,2) है। अगला कौन सा process safe sequence में आ सकता है?",
-      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P1 के पूरा होने के बाद Available (5,3,2) है। अगला कौन सा process safe sequence में आ सकता है?",
+      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। अगला कौन सा process safe sequence में आ सकता है?",
+      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। अगला कौन सा process safe sequence में आ सकता है?",
       "options": {
         "A": {
           "text": "P0 (Need (7,4,3))",
@@ -618,15 +1178,50 @@
         }
       },
       "explanation": "Available (5, 3, 2) से P3 की Need (0, 1, 1) पूरी हो सकती है; P0 की (7, 4, 3) और P2 की (6, 0, 0) नहीं।",
-      "explanation_hi": "Available (5, 3, 2) से P3 की Need (0, 1, 1) पूरी हो सकती है; P0 की (7, 4, 3) और P2 की (6, 0, 0) नहीं।"
+      "explanation_hi": "Available (5, 3, 2) से P3 की Need (0, 1, 1) पूरी हो सकती है; P0 की (7, 4, 3) और P2 की (6, 0, 0) नहीं।",
+      "table": {
+        "caption": "तालिका-1: Banker's data — Available = (3, 3, 2)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 1 0",
+            "7 5 3"
+          ],
+          [
+            "P1",
+            "2 0 0",
+            "3 2 2"
+          ],
+          [
+            "P2",
+            "3 0 2",
+            "9 0 2"
+          ],
+          [
+            "P3",
+            "2 1 1",
+            "2 2 2"
+          ],
+          [
+            "P4",
+            "0 0 2",
+            "4 3 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 20,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। Available (3,3,2) पर कितने processes की Need तुरंत पूरी हो सकती है?",
-      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। Available (3,3,2) पर कितने processes की Need तुरंत पूरी हो सकती है?",
+      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। Available (3,3,2) पर कितने processes की Need तुरंत पूरी हो सकती है?",
+      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। Available (3,3,2) पर कितने processes की Need तुरंत पूरी हो सकती है?",
       "options": {
         "A": {
           "text": "1",
@@ -650,15 +1245,50 @@
         }
       },
       "explanation": "P1 (1,2,2) और P3 (0,1,1) ≤ (3,3,2) हैं; P0, P2, P4 की नहीं।",
-      "explanation_hi": "P1 (1,2,2) और P3 (0,1,1) ≤ (3,3,2) हैं; P0, P2, P4 की नहीं।"
+      "explanation_hi": "P1 (1,2,2) और P3 (0,1,1) ≤ (3,3,2) हैं; P0, P2, P4 की नहीं।",
+      "table": {
+        "caption": "तालिका-1: Banker's data — Available = (3, 3, 2)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 1 0",
+            "7 5 3"
+          ],
+          [
+            "P1",
+            "2 0 0",
+            "3 2 2"
+          ],
+          [
+            "P2",
+            "3 0 2",
+            "9 0 2"
+          ],
+          [
+            "P3",
+            "2 1 1",
+            "2 2 2"
+          ],
+          [
+            "P4",
+            "0 0 2",
+            "4 3 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 21,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P0 की Need (7, 4, 3) कब पूरी हो सकती है?",
-      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P0 की Need (7, 4, 3) कब पूरी हो सकती है?",
+      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। P0 की Need (7, 4, 3) कब पूरी हो सकती है?",
+      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। P0 की Need (7, 4, 3) कब पूरी हो सकती है?",
       "options": {
         "A": {
           "text": "जब Available कम से कम (7, 4, 3) हो जाए",
@@ -682,15 +1312,50 @@
         }
       },
       "explanation": "Need ≤ Available की शर्त पर ही process पूरा हो सकता है।",
-      "explanation_hi": "Need ≤ Available की शर्त पर ही process पूरा हो सकता है।"
+      "explanation_hi": "Need ≤ Available की शर्त पर ही process पूरा हो सकता है।",
+      "table": {
+        "caption": "तालिका-1: Banker's data — Available = (3, 3, 2)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 1 0",
+            "7 5 3"
+          ],
+          [
+            "P1",
+            "2 0 0",
+            "3 2 2"
+          ],
+          [
+            "P2",
+            "3 0 2",
+            "9 0 2"
+          ],
+          [
+            "P3",
+            "2 1 1",
+            "2 2 2"
+          ],
+          [
+            "P4",
+            "0 0 2",
+            "4 3 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 22,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P2 की Need (6, 0, 0) कब पूरी हो सकती है?",
-      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P2 की Need (6, 0, 0) कब पूरी हो सकती है?",
+      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। P2 की Need (6, 0, 0) कब पूरी हो सकती है?",
+      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। P2 की Need (6, 0, 0) कब पूरी हो सकती है?",
       "options": {
         "A": {
           "text": "तुरंत (3,3,2) पर",
@@ -714,7 +1379,42 @@
         }
       },
       "explanation": "(3,3,2) में पहला घटक 3 < 6 है; P1, P3 के बाद Available (7,4,3) होने पर पूरी हो सकती है।",
-      "explanation_hi": "(3,3,2) में पहला घटक 3 < 6 है; P1, P3 के बाद Available (7,4,3) होने पर पूरी हो सकती है।"
+      "explanation_hi": "(3,3,2) में पहला घटक 3 < 6 है; P1, P3 के बाद Available (7,4,3) होने पर पूरी हो सकती है।",
+      "table": {
+        "caption": "तालिका-1: Banker's data — Available = (3, 3, 2)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 1 0",
+            "7 5 3"
+          ],
+          [
+            "P1",
+            "2 0 0",
+            "3 2 2"
+          ],
+          [
+            "P2",
+            "3 0 2",
+            "9 0 2"
+          ],
+          [
+            "P3",
+            "2 1 1",
+            "2 2 2"
+          ],
+          [
+            "P4",
+            "0 0 2",
+            "4 3 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 23,
@@ -1169,8 +1869,8 @@
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P1 अतिरिक्त (1,0,2) माँगता है। क्या यह उसकी Need (1,2,2) से ≤ है?",
-      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P1 अतिरिक्त (1,0,2) माँगता है। क्या यह उसकी Need (1,2,2) से ≤ है?",
+      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। P1 अतिरिक्त (1,0,2) माँगता है। क्या यह उसकी Need (1,2,2) से ≤ है?",
+      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। P1 अतिरिक्त (1,0,2) माँगता है। क्या यह उसकी Need (1,2,2) से ≤ है?",
       "options": {
         "A": {
           "text": "केवल एक घटक",
@@ -1194,15 +1894,50 @@
         }
       },
       "explanation": "(1,0,2) ≤ (1,2,2) और ≤ Available (3,3,2), इसलिए प्रारंभिक जाँच पास है।",
-      "explanation_hi": "(1,0,2) ≤ (1,2,2) और ≤ Available (3,3,2), इसलिए प्रारंभिक जाँच पास है।"
+      "explanation_hi": "(1,0,2) ≤ (1,2,2) और ≤ Available (3,3,2), इसलिए प्रारंभिक जाँच पास है।",
+      "table": {
+        "caption": "तालिका-1: Banker's data — Available = (3, 3, 2)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 1 0",
+            "7 5 3"
+          ],
+          [
+            "P1",
+            "2 0 0",
+            "3 2 2"
+          ],
+          [
+            "P2",
+            "3 0 2",
+            "9 0 2"
+          ],
+          [
+            "P3",
+            "2 1 1",
+            "2 2 2"
+          ],
+          [
+            "P4",
+            "0 0 2",
+            "4 3 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 38,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P1 अतिरिक्त (1,0,2) माँगता है और यह safe पाया जाता है। नया Available क्या होगा?",
-      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P1 अतिरिक्त (1,0,2) माँगता है और यह safe पाया जाता है। नया Available क्या होगा?",
+      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P1 अतिरिक्त (1,0,2) माँगता है और यह safe पाया जाता है। नया Available क्या होगा?",
+      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P1 अतिरिक्त (1,0,2) माँगता है और यह safe पाया जाता है। नया Available क्या होगा?",
       "options": {
         "A": {
           "text": "(3, 3, 2)",
@@ -1226,15 +1961,50 @@
         }
       },
       "explanation": "(3,3,2) − (1,0,2) = (2,3,0)।",
-      "explanation_hi": "(3,3,2) − (1,0,2) = (2,3,0)।"
+      "explanation_hi": "(3,3,2) − (1,0,2) = (2,3,0)।",
+      "table": {
+        "caption": "तालिका-1: Banker's data — Available = (3, 3, 2)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 1 0",
+            "7 5 3"
+          ],
+          [
+            "P1",
+            "2 0 0",
+            "3 2 2"
+          ],
+          [
+            "P2",
+            "3 0 2",
+            "9 0 2"
+          ],
+          [
+            "P3",
+            "2 1 1",
+            "2 2 2"
+          ],
+          [
+            "P4",
+            "0 0 2",
+            "4 3 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 39,
       "subject_code": "CIT",
       "topic_id": 1115,
       "difficulty": "medium",
-      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P4 अतिरिक्त (3,3,0) माँगता है। क्या होगा?",
-      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं: Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3); Available (3,3,2)। P4 अतिरिक्त (3,3,0) माँगता है। क्या होगा?",
+      "question_text": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। P4 अतिरिक्त (3,3,0) माँगता है। क्या होगा?",
+      "question_text_hi": "एक Banker's सिस्टम में 5 processes और 3 resource types (A, B, C) हैं, जिनका Allocation, Max और Available तालिका-1 में दिया है। P4 अतिरिक्त (3,3,0) माँगता है। क्या होगा?",
       "options": {
         "A": {
           "text": "Request पूरा करने पर Available (0,0,2) रहेगा और स्थिति unsafe होगी, इसलिए अस्वीकार",
@@ -1258,7 +2028,42 @@
         }
       },
       "explanation": "Need (4,3,1) से (3,3,0) ≤ है पर देने के बाद कोई process पूरा नहीं हो सकता, इसलिए unsafe।",
-      "explanation_hi": "Need (4,3,1) से (3,3,0) ≤ है पर देने के बाद कोई process पूरा नहीं हो सकता, इसलिए unsafe।"
+      "explanation_hi": "Need (4,3,1) से (3,3,0) ≤ है पर देने के बाद कोई process पूरा नहीं हो सकता, इसलिए unsafe।",
+      "table": {
+        "caption": "तालिका-1: Banker's data — Available = (3, 3, 2)",
+        "headers": [
+          "Process",
+          "Allocation (A B C)",
+          "Max (A B C)"
+        ],
+        "rows": [
+          [
+            "P0",
+            "0 1 0",
+            "7 5 3"
+          ],
+          [
+            "P1",
+            "2 0 0",
+            "3 2 2"
+          ],
+          [
+            "P2",
+            "3 0 2",
+            "9 0 2"
+          ],
+          [
+            "P3",
+            "2 1 1",
+            "2 2 2"
+          ],
+          [
+            "P4",
+            "0 0 2",
+            "4 3 3"
+          ]
+        ]
+      }
     },
     {
       "question_number": 40,

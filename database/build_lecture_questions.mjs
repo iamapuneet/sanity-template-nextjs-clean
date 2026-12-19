@@ -8,7 +8,7 @@ import path from 'path'
 import { pool } from './db.mjs'
 import { OS_LECTURES } from './seed_os_lecture_topics.mjs'
 
-const OVERRIDES_FILE = path.join(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1')), '..', 'mock_data', 'src_os', 'media', 'overrides.json')
+const OVERRIDES_FILE = path.resolve('mock_data/src_os/media/overrides.json')
 const OVERRIDES = fs.existsSync(OVERRIDES_FILE) ? JSON.parse(fs.readFileSync(OVERRIDES_FILE, 'utf8')) : {}
 
 const SRC = path.resolve('mock_data/src_os')
@@ -78,7 +78,7 @@ async function build(n, check) {
     const payload = {
       exam_code: 'RAJ_IA_2026', title, slug: `${lec[2]}-${DIFF[d][0]}`,
       description: `${lec[1]} पर ${DIFF[d][1]} स्तर के ${qs.length} अभ्यास प्रश्न (हिंदी, व्याख्या सहित)`,
-      source: '', assessment_type: 'practice', difficulty_level: DIFF[d][0],
+      source: 'Computech Coaching', assessment_type: 'practice', difficulty_level: DIFF[d][0],
       duration_minutes: Math.max(15, Math.round(qs.length * 0.8)), passing_percentage: 40, marks_per_question: 1, negative_marks_per_question: 0.25,
       main_topic_id: Number(topicId), questions: qs,
     }
